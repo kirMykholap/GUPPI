@@ -13718,3 +13718,11 @@ instruction. The global feed; a page's own `## History` is the per-page view.
 - 2026-11-28 lessons/lesson-frontier-brief-line-of-a-sprint-item-closed-kept created · raw/2026-11-28/1722/ledger.md#L45 · generate
 - 2026-11-28 rules/rule-github-repository status: draft → built · cascade · generate
 - 2026-11-28 estimates/estimate-sprint-plugin-pull-requests-reviewed-on-github archived · cleanup
+- 2026-11-28 estimates/estimate-clean-branch-pages-name-no-fixed-main-branch status: pending → passed · raw/2026-11-28/2034/ledger.md#L1 · generate
+- 2026-11-28 decisions/decision-case-1100 created · raw/2026-11-28/2034/ledger.md#case-1100 · generate
+- 2026-11-28 rules/rule-skill-hi updated: a Cases line of the brief or added by the person that names an item of a later milestone of the sprint takes the source sprint · [[decision-case-1100]] · generate
+- 2026-11-28 estimates/estimate-hi-writes-frontier updated: the Criterion replaced whole — a Cases line of the brief or added by the person that names an item of a later milestone of the sprint takes the source sprint · [[decision-case-1100]] · generate
+- 2026-11-28 estimates/estimate-hi-writes-frontier status: pending → passed · raw/2026-11-28/2034/ledger.md#L4 · generate
+- 2026-11-28 lessons/lesson-chat-replies-written-in-english-in-plan-mode created · raw/2026-11-28/2034/ledger.md#L5 · generate
+- 2026-11-28 rules/rule-clean-branch status: draft → built · cascade · generate
+- 2026-11-28 rules/rule-skill-hi status: draft → built · cascade · generate

@@ -6,7 +6,7 @@
 
 | Case | Name | ⛔ open stops | 🔍 open checks |
 |---|---|---|---|
-| 1100 | A Cases line that names an item of a later milestone stands as a sprint line | 0 | 1 |
+| 1100 | A Cases line that names an item of a later milestone stands as a sprint line | 0 | 0 |
 
 ```mermaid
 flowchart TD
@@ -14,10 +14,10 @@ flowchart TD
 ```
 
 - 🧩 **1100 — A Cases line that names an item of a later milestone stands as a sprint line** · `vault/raw/2026-11-28/2034/cases/case-1100.md`
-  - [ ] update `rule-skill-hi` — a Cases line of the brief or added by the person that names an item of a later milestone of the sprint takes the source sprint
-  - [ ] update `estimate-hi-writes-frontier` — the Criterion replaced whole — a Cases line of the brief or added by the person that names an item of a later milestone of the sprint takes the source sprint
-  - [ ] `uv run --project .guppi guppi render`: `.claude/skills/hi/SKILL.md`
-  - [ ] 🔍 read `estimate-hi-writes-frontier`
+  - [x] update `rule-skill-hi` — a Cases line of the brief or added by the person that names an item of a later milestone of the sprint takes the source sprint
+  - [x] update `estimate-hi-writes-frontier` — the Criterion replaced whole — a Cases line of the brief or added by the person that names an item of a later milestone of the sprint takes the source sprint
+  - [x] `uv run --project .guppi guppi render`: `.claude/skills/hi/SKILL.md`
+  - [x] read `estimate-hi-writes-frontier`
 
 ## Case 1100 — A Cases line that names an item of a later milestone stands as a sprint line
 
@@ -86,8 +86,8 @@ update:
 ```
 
 ```tasks
-- [ ] update `rule-skill-hi`
-- [ ] update `estimate-hi-writes-frontier`
-- [ ] `uv run --project .guppi guppi render`: `.claude/skills/hi/SKILL.md`
-- [ ] read `estimate-hi-writes-frontier`
+- [x] update `rule-skill-hi`
+- [x] update `estimate-hi-writes-frontier`
+- [x] `uv run --project .guppi guppi render`: `.claude/skills/hi/SKILL.md`
+- [x] read `estimate-hi-writes-frontier`
 ```

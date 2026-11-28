@@ -1,10 +1,11 @@
 ---
 type: estimate
 kind: QA
-status: pending
+status: passed
 target: "[[rule-clean-branch]]"
 purpose: Whether a test of guppi test fails on a page that the clean version takes and that writes main as the fixed name of a branch, but for the name taken when no name is set and the value of the key in the Render of rule-guppi-config, and finds none once the pages of this change are applied
 method: "uv run --project .guppi pytest .guppi/tests/test_ship.py -k fixed_main; by hand, after the librarian's run of the session that sets this method: the same command, recorded in the estimate line"
+checked: 2026-11-28
 origin: raw/2026-11-28/1722/ledger.md#case-1098.8
 sprint: plugin
 created: 2026-11-28
@@ -24,6 +25,11 @@ A test reads each page that `plan` of `.guppi/guppi/ship.py` takes into the clea
 **＋** After that run, `rule-default-mode`, `rule-skill-hi`, `rule-guppi-config`, `rule-lessons-schema` and the shipped Estimates name the main branch in words, by `<main>` or by the key `main_branch`, and the test finds no such place.
 **－** The files that `guppi render` writes from those pages are not read, since in the repository of GUPPI they write `main` from `{{main_branch}}`.
 
+## Result
+
+2026-11-28, `uv run --project .guppi pytest .guppi/tests/test_ship.py -k fixed_main` after the librarian's run of session 1722: 2 passed, 83 deselected, exit 0; the ten reworded pages each hold the History line `the main branch by its setting` (brief of 1722), so none is passed by and the test finds no place that writes `main` as a fixed branch name
+
 ## History
 
 - 2026-11-28 created · [[decision-case-1098.8]]
+- 2026-11-28 status: pending → passed · raw/2026-11-28/2034/ledger.md#L1

@@ -8,7 +8,7 @@
 |---|---|---|---|
 | 1096 | The pull request check leaves the sprint plugin | 0 | 1 |
 | 1097 | A put-off Estimate keeps no page from built | 0 | 0 |
-| 1098 | The shipped texts name the main branch by its setting | 0 | 1 |
+| 1098 | The shipped texts name the main branch by its setting | 0 | 0 |
 | 1099 | Retro and Work approve the commands they run as they load | 0 | 0 |
 
 ```mermaid
@@ -111,7 +111,7 @@ flowchart TD
   - [x] update `rule-lessons-schema` — the example lesson names the main branch by its setting, not as main
   - [x] `uv run --project .guppi guppi render`: `vault/wiki/lessons/schema.yaml`
   - [x] `.guppi/tests/test_ship.py`: a test `test_the_shipped_pages_name_no_fixed_main_branch` that runs `ship.plan(REPO)` and, over the `purpose`, the `method` and each section but `## Result` and `## History` of each page it returns, asserts no place that writes `main` as the name of a branch — `main` in a code span of its own not followed by ` where`, `-b main`, `--base main`, `origin/main`, `commits/main`, `switch main`, or `"main"` outside the line `main_branch = "main"` of the `## Render` of `rule-guppi-config` — and names the page and the line of each; a list of the pages this Case rewords, the six Estimates of 1098.1 to 1098.6 and `rule-default-mode`, `rule-skill-hi`, `rule-guppi-config` and `rule-lessons-schema`, each passed by while its `## History` holds no line with `the main branch by its setting`, which a Case of a later session removes; a test `test_fixed_main_found_in_a_sample_page` over a sample tree under a temporary folder, where each form fails and the form followed by ` where` and the value line pass; both names hold `fixed_main`, and the module docstring names them with `estimate-clean-branch-pages-name-no-fixed-main-branch`.
-  - [ ] 🔍 read `estimate-clean-branch-pages-name-no-fixed-main-branch` — Whether a test of guppi test fails on a page that the clean version takes and that writes main as the fixed name of a branch, but for the name taken when no name is set and the value of the key in the Render of rule-guppi-config, and finds none once the pages of this change are applied
+  - [x] read `estimate-clean-branch-pages-name-no-fixed-main-branch` — Whether a test of guppi test fails on a page that the clean version takes and that writes main as the fixed name of a branch, but for the name taken when no name is set and the value of the key in the Render of rule-guppi-config, and finds none once the pages of this change are applied
 - 🧩 **1099 — Retro and Work approve the commands they run as they load** · `vault/raw/2026-11-28/1722/cases/case-1099.md`
 - 🧩 **1099.1 — Retro approves its three commands** · `vault/raw/2026-11-28/1722/cases/case-1099.md`
   - [x] update `rule-retro` — the frontmatter of /retro approves its three commands by allowed-tools, so that they run as the skill loads in auto mode
@@ -786,7 +786,7 @@ update:
 - [x] update `rule-lessons-schema`
 - [x] `uv run --project .guppi guppi render`: `vault/wiki/lessons/schema.yaml`
 - [x] `.guppi/tests/test_ship.py`: a test `test_the_shipped_pages_name_no_fixed_main_branch` that runs `ship.plan(REPO)` and, over the `purpose`, the `method` and each section but `## Result` and `## History` of each page it returns, asserts no place that writes `main` as the name of a branch — `main` in a code span of its own not followed by ` where`, `-b main`, `--base main`, `origin/main`, `commits/main`, `switch main`, or `"main"` outside the line `main_branch = "main"` of the `## Render` of `rule-guppi-config` — and names the page and the line of each; a list of the pages this Case rewords, the six Estimates of 1098.1 to 1098.6 and `rule-default-mode`, `rule-skill-hi`, `rule-guppi-config` and `rule-lessons-schema`, each passed by while its `## History` holds no line with `the main branch by its setting`, which a Case of a later session removes; a test `test_fixed_main_found_in_a_sample_page` over a sample tree under a temporary folder, where each form fails and the form followed by ` where` and the value line pass; both names hold `fixed_main`, and the module docstring names them with `estimate-clean-branch-pages-name-no-fixed-main-branch`.
-- [ ] read `estimate-clean-branch-pages-name-no-fixed-main-branch`
+- [x] read `estimate-clean-branch-pages-name-no-fixed-main-branch`
 ```
 
 ## Case 1099 — Retro and Work approve the commands they run as they load

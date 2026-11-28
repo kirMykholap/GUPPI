@@ -6,10 +6,10 @@
 
 | Case | Name | ⛔ open stops | 🔍 open checks |
 |---|---|---|---|
-| 1092 | The maps of the plan file and of spec.md hold no marker lines | 0 | 1 |
-| 1093 | The main agent knows the working note of case-guppi | 0 | 1 |
+| 1092 | The maps of the plan file and of spec.md hold no marker lines | 0 | 0 |
+| 1093 | The main agent knows the working note of case-guppi | 0 | 0 |
 | 1094 | The checks of a push run the tests on Linux too | 0 | 2 |
-| 1095 | Six Estimates of the sprint page are read at the Retro of this session | 0 | 6 |
+| 1095 | Six Estimates of the sprint page are read at the Retro of this session | 0 | 0 |
 
 ```mermaid
 flowchart TD
@@ -39,46 +39,46 @@ flowchart TD
 ```
 
 - 🧩 **1092 — The maps of the plan file and of spec.md hold no marker lines** · `vault/raw/2026-11-28/1134/cases/case-1092.md`
-  - [ ] update `rule-spec-write` — a map holds no marker line: it opens with its first line and ends before the first heading below it
-  - [ ] create `estimate-spec-write-map-has-no-marker-lines` — Whether the maps of the plan file and of spec.md hold no line that only marks where they start or end, are found by their first line by one function one document at a time, each in a spec.md of several approved documents, and end before a heading, a --- separator or an approval stamp, and whether a map of the old form between two HTML comment lines is still found and rebuilt in the new form
+  - [x] update `rule-spec-write` — a map holds no marker line: it opens with its first line and ends before the first heading below it
+  - [x] create `estimate-spec-write-map-has-no-marker-lines` — Whether the maps of the plan file and of spec.md hold no line that only marks where they start or end, are found by their first line by one function one document at a time, each in a spec.md of several approved documents, and end before a heading, a --- separator or an approval stamp, and whether a map of the old form between two HTML comment lines is still found and rebuilt in the new form
   - [x] `.guppi/guppi/ratified.py`: `case_map` writes no `MAP_OPEN` and no `MAP_CLOSE` line, so a map opens with its head line; one function finds where each map stands, one document at a time, a document being the text from one line that opens with `APPROVED` to the next, or the whole text where no such line stands: in each document, by a head line that starts with the bold words Map of the Cases and stands before any Case heading of that document, or by an old `MAP_OPEN` line, and ends it at an old `MAP_CLOSE` line or just before the first line that `materialize.HEADING` matches, that is a `---` separator line or that opens with `APPROVED`, or at the end of the document; `without_map`, `without_maps`, `plan_cases`, `with_map` and `rebuild_spec_maps` use it, and the docstring of the module says it, its pointer to this Case in a bracket of its own.
   - [x] `.guppi/tests/test_ratified.py`: `map_lines` takes a map by the function of `ratified.py` that finds it; the tests of the map assert the head line in place of `MAP_OPEN` and `MAP_CLOSE`; new tests with `map` in their names assert that no line of a map opens with `<!--`, that a plan file and a `spec.md` with a map of the old form, with and without its closing line, get one map of the new form, that a `spec.md` of two approved documents with maps of the new form has the map of each one found, cut out by `without_maps` and rebuilt, that a map with no heading below it ends before the `---` separator line and the stamp of the next document, and that a line of the head words below a Case heading opens no map.
   - [x] `.guppi/tests/test_spec.py`: the tests of an approval with a Cases file assert that `spec.md` holds the head line `MAP_HEAD` before the first Case and no line `<!-- map:` or `<!-- /map -->`; `MAP_PLAN` stays in the old form, and new tests with `map` in their names run the approval on a plan of the new form twice and find one copy of it, run a second approval of the same session into a `spec.md` that already holds a document with a map of the new form and find it appended under `---` and its stamp, and append a plan with no Cases file before a later approval and find its map kept whole.
   - [x] `uv run --project .guppi pytest .guppi/tests/test_ratified.py .guppi/tests/test_spec.py .guppi/tests/test_generate.py .guppi/tests/test_render.py .guppi/tests/test_sprint_close.py -k map`, before the commit
-  - [ ] 🔍 read `estimate-spec-write-map-has-no-marker-lines` — Whether the maps of the plan file and of spec.md hold no line that only marks where they start or end, are found by their first line by one function one document at a time, each in a spec.md of several approved documents, and end before a heading, a --- separator or an approval stamp, and whether a map of the old form between two HTML comment lines is still found and rebuilt in the new form
+  - [x] read `estimate-spec-write-map-has-no-marker-lines` — Whether the maps of the plan file and of spec.md hold no line that only marks where they start or end, are found by their first line by one function one document at a time, each in a spec.md of several approved documents, and end before a heading, a --- separator or an approval stamp, and whether a map of the old form between two HTML comment lines is still found and rebuilt in the new form
 - 🧩 **1093 — The main agent knows the working note of case-guppi** · `vault/raw/2026-11-28/1134/cases/case-1093.md`
-  - [ ] update `rule-orchestration` — the main agent knows the working note of case-guppi, which goes to the archive with its session folder
-  - [ ] create `estimate-orchestration-names-the-working-note-of-case-guppi` — Whether the main agent knows from orchestration.md that case-guppi keeps a working note beside each Case, also with no Case, takes it for no stray file that goes to the archive with its session folder, and asks nobody where it goes
-  - [ ] `uv run --project .guppi guppi render`: `vault/wiki/orchestration.md`
-  - [ ] 🔍 read `estimate-orchestration-names-the-working-note-of-case-guppi` — Whether the main agent knows from orchestration.md that case-guppi keeps a working note beside each Case, also with no Case, takes it for no stray file that goes to the archive with its session folder, and asks nobody where it goes
+  - [x] update `rule-orchestration` — the main agent knows the working note of case-guppi, which goes to the archive with its session folder
+  - [x] create `estimate-orchestration-names-the-working-note-of-case-guppi` — Whether the main agent knows from orchestration.md that case-guppi keeps a working note beside each Case, also with no Case, takes it for no stray file that goes to the archive with its session folder, and asks nobody where it goes
+  - [x] `uv run --project .guppi guppi render`: `vault/wiki/orchestration.md`
+  - [x] read `estimate-orchestration-names-the-working-note-of-case-guppi` — Whether the main agent knows from orchestration.md that case-guppi keeps a working note beside each Case, also with no Case, takes it for no stray file that goes to the archive with its session folder, and asks nobody where it goes
 - 🧩 **1094 — The checks of a push run the tests on Linux too** · `vault/raw/2026-11-28/1134/cases/case-1094.md`
 - 🧩 **1094.1 — The job test-linux runs the tests on Linux** · `vault/raw/2026-11-28/1134/cases/case-1094.md`
   - [x] `.github/workflows/checks.yml`: add the job `test-linux` after the job `test`, with `runs-on: ubuntu-latest` and the same three steps as `test` (`actions/checkout@v4`, `astral-sh/setup-uv@v5`, `uv run --project .guppi guppi test`), and replace its comment sentence `The runner is Windows, where the suite is known to run.` with one that says the jobs `style`, `test` and `lint` run on Windows, where the suite is known to run, and the job `test-linux` runs the tests on Linux too, so that a failure that shows only there appears on each push and each pull request, its pointer to case 1094 in a bracket at the end of the sentence, with no name of a page, no `Makefile` and no `[[`.
-  - [ ] update `rule-github-repository` — the job test-linux of checks.yml runs guppi test on ubuntu-latest and blocks no merge
-  - [ ] create `estimate-github-repository-checks-run-the-tests-on-linux` — Whether checks.yml runs guppi test on ubuntu-latest in the job test-linux on each push and pull request, beside its Windows jobs, with no Linux run of style or lint, and whether the ruleset on main leaves that job out of its required checks
+  - [x] update `rule-github-repository` — the job test-linux of checks.yml runs guppi test on ubuntu-latest and blocks no merge
+  - [x] create `estimate-github-repository-checks-run-the-tests-on-linux` — Whether checks.yml runs guppi test on ubuntu-latest in the job test-linux on each push and pull request, beside its Windows jobs, with no Linux run of style or lint, and whether the ruleset on main leaves that job out of its required checks
   - [ ] 🔍 read `estimate-github-repository-checks-run-the-tests-on-linux` — Whether checks.yml runs guppi test on ubuntu-latest in the job test-linux on each push and pull request, beside its Windows jobs, with no Linux run of style or lint, and whether the ruleset on main leaves that job out of its required checks
 - 🧩 **1094.2 — The tested copy of prod no longer binds checks.yml** · `vault/raw/2026-11-28/1134/cases/case-1094.md`
-  - [ ] update `estimate-clean-branch-prod-commits-only-a-tested-copy` — the Criterion replaced whole, without its line that checks.yml does not change, since case 1094.1 adds the job test-linux to it
+  - [x] update `estimate-clean-branch-prod-commits-only-a-tested-copy` — the Criterion replaced whole, without its line that checks.yml does not change, since case 1094.1 adds the job test-linux to it
   - [ ] 🔍 read `estimate-clean-branch-prod-commits-only-a-tested-copy`
 - 🧩 **1095 — Six Estimates of the sprint page are read at the Retro of this session** · `vault/raw/2026-11-28/1134/cases/case-1095.md`
 - 🧩 **1095.1 — The root cause of the lesson holds no bare link, read now** · `vault/raw/2026-11-28/1134/cases/case-1095.md`
-  - [ ] update `estimate-sprint-plugin-lesson-root-cause-holds-no-bare-link` — the Criterion written back word for word and the method read at the Retro of this session, so that the reading is taken before the close
-  - [ ] 🔍 read `estimate-sprint-plugin-lesson-root-cause-holds-no-bare-link`
+  - [x] update `estimate-sprint-plugin-lesson-root-cause-holds-no-bare-link` — the Criterion written back word for word and the method read at the Retro of this session, so that the reading is taken before the close
+  - [x] read `estimate-sprint-plugin-lesson-root-cause-holds-no-bare-link`
 - 🧩 **1095.2 — The graph of the links is gone, read now** · `vault/raw/2026-11-28/1134/cases/case-1095.md`
-  - [ ] update `estimate-sprint-plugin-link-graph-is-gone` — the search of the Criterion leaves out sprint.md, which renders the purpose of this check, the rest of the Criterion kept word for word, and the method read at the Retro of this session, so that the reading is taken before the close
-  - [ ] 🔍 read `estimate-sprint-plugin-link-graph-is-gone`
+  - [x] update `estimate-sprint-plugin-link-graph-is-gone` — the search of the Criterion leaves out sprint.md, which renders the purpose of this check, the rest of the Criterion kept word for word, and the method read at the Retro of this session, so that the reading is taken before the close
+  - [x] read `estimate-sprint-plugin-link-graph-is-gone`
 - 🧩 **1095.3 — The skills name the main branch by its setting, read now** · `vault/raw/2026-11-28/1134/cases/case-1095.md`
-  - [ ] update `estimate-sprint-plugin-skills-name-the-main-branch-by-its-setting` — the When of the Criterion names the render it waits for, its Then kept word for word, and the method read at the Retro of this session, so that the reading is taken before the close
-  - [ ] 🔍 read `estimate-sprint-plugin-skills-name-the-main-branch-by-its-setting`
+  - [x] update `estimate-sprint-plugin-skills-name-the-main-branch-by-its-setting` — the When of the Criterion names the render it waits for, its Then kept word for word, and the method read at the Retro of this session, so that the reading is taken before the close
+  - [x] read `estimate-sprint-plugin-skills-name-the-main-branch-by-its-setting`
 - 🧩 **1095.4 — The texts of the vault writers name the main branch, read now** · `vault/raw/2026-11-28/1134/cases/case-1095.md`
-  - [ ] update `estimate-sprint-plugin-vault-writer-texts-name-the-main-branch` — the When of the Criterion names the run it waits for, its Then kept word for word, and the method read at the Retro of this session, so that the reading is taken before the close
-  - [ ] 🔍 read `estimate-sprint-plugin-vault-writer-texts-name-the-main-branch`
+  - [x] update `estimate-sprint-plugin-vault-writer-texts-name-the-main-branch` — the When of the Criterion names the run it waits for, its Then kept word for word, and the method read at the Retro of this session, so that the reading is taken before the close
+  - [x] read `estimate-sprint-plugin-vault-writer-texts-name-the-main-branch`
 - 🧩 **1095.5 — Done counts a one-off reading, read now** · `vault/raw/2026-11-28/1134/cases/case-1095.md`
-  - [ ] update `estimate-sprint-plugin-done-counts-a-one-off-reading` — the When of the Criterion names the run it waits for, its Then kept word for word, and the method read at the Retro of this session, so that the reading is taken before the close
-  - [ ] 🔍 read `estimate-sprint-plugin-done-counts-a-one-off-reading`
+  - [x] update `estimate-sprint-plugin-done-counts-a-one-off-reading` — the When of the Criterion names the run it waits for, its Then kept word for word, and the method read at the Retro of this session, so that the reading is taken before the close
+  - [x] read `estimate-sprint-plugin-done-counts-a-one-off-reading`
 - 🧩 **1095.6 — A passed one-off Estimate is not read again, read now** · `vault/raw/2026-11-28/1134/cases/case-1095.md`
-  - [ ] update `estimate-sprint-plugin-passed-one-off-estimate-is-not-read-again` — the Criterion written back word for word and the method read at the Retro of this session, so that the reading is taken before the close
-  - [ ] 🔍 read `estimate-sprint-plugin-passed-one-off-estimate-is-not-read-again`
+  - [x] update `estimate-sprint-plugin-passed-one-off-estimate-is-not-read-again` — the Criterion written back word for word and the method read at the Retro of this session, so that the reading is taken before the close
+  - [x] read `estimate-sprint-plugin-passed-one-off-estimate-is-not-read-again`
 
 ## Case 1092 — The maps of the plan file and of spec.md hold no marker lines
 
@@ -149,13 +149,13 @@ update:
 ```
 
 ```tasks
-- [ ] update `rule-spec-write`
-- [ ] create `estimate-spec-write-map-has-no-marker-lines`
+- [x] update `rule-spec-write`
+- [x] create `estimate-spec-write-map-has-no-marker-lines`
 - [x] `.guppi/guppi/ratified.py`: `case_map` writes no `MAP_OPEN` and no `MAP_CLOSE` line, so a map opens with its head line; one function finds where each map stands, one document at a time, a document being the text from one line that opens with `APPROVED` to the next, or the whole text where no such line stands: in each document, by a head line that starts with the bold words Map of the Cases and stands before any Case heading of that document, or by an old `MAP_OPEN` line, and ends it at an old `MAP_CLOSE` line or just before the first line that `materialize.HEADING` matches, that is a `---` separator line or that opens with `APPROVED`, or at the end of the document; `without_map`, `without_maps`, `plan_cases`, `with_map` and `rebuild_spec_maps` use it, and the docstring of the module says it, its pointer to this Case in a bracket of its own.
 - [x] `.guppi/tests/test_ratified.py`: `map_lines` takes a map by the function of `ratified.py` that finds it; the tests of the map assert the head line in place of `MAP_OPEN` and `MAP_CLOSE`; new tests with `map` in their names assert that no line of a map opens with `<!--`, that a plan file and a `spec.md` with a map of the old form, with and without its closing line, get one map of the new form, that a `spec.md` of two approved documents with maps of the new form has the map of each one found, cut out by `without_maps` and rebuilt, that a map with no heading below it ends before the `---` separator line and the stamp of the next document, and that a line of the head words below a Case heading opens no map.
 - [x] `.guppi/tests/test_spec.py`: the tests of an approval with a Cases file assert that `spec.md` holds the head line `MAP_HEAD` before the first Case and no line `<!-- map:` or `<!-- /map -->`; `MAP_PLAN` stays in the old form, and new tests with `map` in their names run the approval on a plan of the new form twice and find one copy of it, run a second approval of the same session into a `spec.md` that already holds a document with a map of the new form and find it appended under `---` and its stamp, and append a plan with no Cases file before a later approval and find its map kept whole.
 - [x] `uv run --project .guppi pytest .guppi/tests/test_ratified.py .guppi/tests/test_spec.py .guppi/tests/test_generate.py .guppi/tests/test_render.py .guppi/tests/test_sprint_close.py -k map`, before the commit
-- [ ] read `estimate-spec-write-map-has-no-marker-lines`
+- [x] read `estimate-spec-write-map-has-no-marker-lines`
 ```
 
 ## Case 1093 — The main agent knows the working note of case-guppi
@@ -210,10 +210,10 @@ update:
 ```
 
 ```tasks
-- [ ] update `rule-orchestration`
-- [ ] create `estimate-orchestration-names-the-working-note-of-case-guppi`
-- [ ] `uv run --project .guppi guppi render`: `vault/wiki/orchestration.md`
-- [ ] read `estimate-orchestration-names-the-working-note-of-case-guppi`
+- [x] update `rule-orchestration`
+- [x] create `estimate-orchestration-names-the-working-note-of-case-guppi`
+- [x] `uv run --project .guppi guppi render`: `vault/wiki/orchestration.md`
+- [x] read `estimate-orchestration-names-the-working-note-of-case-guppi`
 ```
 
 ## Case 1094 — The checks of a push run the tests on Linux too
@@ -273,8 +273,8 @@ update:
 
 ```tasks
 - [x] `.github/workflows/checks.yml`: add the job `test-linux` after the job `test`, with `runs-on: ubuntu-latest` and the same three steps as `test` (`actions/checkout@v4`, `astral-sh/setup-uv@v5`, `uv run --project .guppi guppi test`), and replace its comment sentence `The runner is Windows, where the suite is known to run.` with one that says the jobs `style`, `test` and `lint` run on Windows, where the suite is known to run, and the job `test-linux` runs the tests on Linux too, so that a failure that shows only there appears on each push and each pull request, its pointer to case 1094 in a bracket at the end of the sentence, with no name of a page, no `Makefile` and no `[[`.
-- [ ] update `rule-github-repository`
-- [ ] create `estimate-github-repository-checks-run-the-tests-on-linux`
+- [x] update `rule-github-repository`
+- [x] create `estimate-github-repository-checks-run-the-tests-on-linux`
 - [ ] read `estimate-github-repository-checks-run-the-tests-on-linux`
 ```
 
@@ -304,7 +304,7 @@ update:
 ```
 
 ```tasks
-- [ ] update `estimate-clean-branch-prod-commits-only-a-tested-copy`
+- [x] update `estimate-clean-branch-prod-commits-only-a-tested-copy`
 - [ ] read `estimate-clean-branch-prod-commits-only-a-tested-copy`
 ```
 
@@ -361,8 +361,8 @@ update:
 ```
 
 ```tasks
-- [ ] update `estimate-sprint-plugin-lesson-root-cause-holds-no-bare-link`
-- [ ] read `estimate-sprint-plugin-lesson-root-cause-holds-no-bare-link`
+- [x] update `estimate-sprint-plugin-lesson-root-cause-holds-no-bare-link`
+- [x] read `estimate-sprint-plugin-lesson-root-cause-holds-no-bare-link`
 ```
 
 ### Case 1095.2 — The graph of the links is gone, read now
@@ -408,8 +408,8 @@ update:
 ```
 
 ```tasks
-- [ ] update `estimate-sprint-plugin-link-graph-is-gone`
-- [ ] read `estimate-sprint-plugin-link-graph-is-gone`
+- [x] update `estimate-sprint-plugin-link-graph-is-gone`
+- [x] read `estimate-sprint-plugin-link-graph-is-gone`
 ```
 
 ### Case 1095.3 — The skills name the main branch by its setting, read now
@@ -455,8 +455,8 @@ update:
 ```
 
 ```tasks
-- [ ] update `estimate-sprint-plugin-skills-name-the-main-branch-by-its-setting`
-- [ ] read `estimate-sprint-plugin-skills-name-the-main-branch-by-its-setting`
+- [x] update `estimate-sprint-plugin-skills-name-the-main-branch-by-its-setting`
+- [x] read `estimate-sprint-plugin-skills-name-the-main-branch-by-its-setting`
 ```
 
 ### Case 1095.4 — The texts of the vault writers name the main branch, read now
@@ -497,8 +497,8 @@ update:
 ```
 
 ```tasks
-- [ ] update `estimate-sprint-plugin-vault-writer-texts-name-the-main-branch`
-- [ ] read `estimate-sprint-plugin-vault-writer-texts-name-the-main-branch`
+- [x] update `estimate-sprint-plugin-vault-writer-texts-name-the-main-branch`
+- [x] read `estimate-sprint-plugin-vault-writer-texts-name-the-main-branch`
 ```
 
 ### Case 1095.5 — Done counts a one-off reading, read now
@@ -535,8 +535,8 @@ update:
 ```
 
 ```tasks
-- [ ] update `estimate-sprint-plugin-done-counts-a-one-off-reading`
-- [ ] read `estimate-sprint-plugin-done-counts-a-one-off-reading`
+- [x] update `estimate-sprint-plugin-done-counts-a-one-off-reading`
+- [x] read `estimate-sprint-plugin-done-counts-a-one-off-reading`
 ```
 
 ### Case 1095.6 — A passed one-off Estimate is not read again, read now
@@ -584,6 +584,6 @@ update:
 ```
 
 ```tasks
-- [ ] update `estimate-sprint-plugin-passed-one-off-estimate-is-not-read-again`
-- [ ] read `estimate-sprint-plugin-passed-one-off-estimate-is-not-read-again`
+- [x] update `estimate-sprint-plugin-passed-one-off-estimate-is-not-read-again`
+- [x] read `estimate-sprint-plugin-passed-one-off-estimate-is-not-read-again`
 ```

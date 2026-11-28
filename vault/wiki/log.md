@@ -13611,3 +13611,42 @@ instruction. The global feed; a page's own `## History` is the per-page view.
 - 2026-11-28 rules/rule-clean-branch status: draft → built · cascade · generate
 - 2026-11-28 rules/rule-spec-capture status: draft → built · cascade · generate
 - 2026-11-28 rules/rule-work-mode status: draft → built · cascade · generate
+- 2026-11-28 estimates/estimate-spec-write-shows-the-boxes-in-the-plan-file status: pending → passed · raw/2026-11-28/1134/ledger.md#L1 · generate
+- 2026-11-28 decisions/decision-case-1092 created · raw/2026-11-28/1134/ledger.md#case-1092 · generate
+- 2026-11-28 rules/rule-spec-write updated: a map holds no marker line: it opens with its first line and ends before the first heading below it · [[decision-case-1092]] · generate
+- 2026-11-28 estimates/estimate-spec-write-map-has-no-marker-lines created · [[decision-case-1092]] · generate
+- 2026-11-28 estimates/estimate-spec-write-map-has-no-marker-lines status: pending → passed · raw/2026-11-28/1134/ledger.md#L15 · generate
+- 2026-11-28 rules/rule-spec-write estimate estimate-spec-write-map-has-no-marker-lines added · [[decision-case-1092]] · generate
+- 2026-11-28 decisions/decision-case-1093 created · raw/2026-11-28/1134/ledger.md#case-1093 · generate
+- 2026-11-28 rules/rule-orchestration updated: the main agent knows the working note of case-guppi, which goes to the archive with its session folder · [[decision-case-1093]] · generate
+- 2026-11-28 estimates/estimate-orchestration-names-the-working-note-of-case-guppi created · [[decision-case-1093]] · generate
+- 2026-11-28 estimates/estimate-orchestration-names-the-working-note-of-case-guppi status: pending → passed · raw/2026-11-28/1134/ledger.md#L16 · generate
+- 2026-11-28 rules/rule-orchestration estimate estimate-orchestration-names-the-working-note-of-case-guppi added · [[decision-case-1093]] · generate
+- 2026-11-28 decisions/decision-case-1094 created · raw/2026-11-28/1134/ledger.md#case-1094 · generate
+- 2026-11-28 decisions/decision-case-1094.1 created · raw/2026-11-28/1134/ledger.md#case-1094.1 · generate
+- 2026-11-28 rules/rule-github-repository updated: the job test-linux of checks.yml runs guppi test on ubuntu-latest and blocks no merge · [[decision-case-1094.1]] · generate
+- 2026-11-28 estimates/estimate-github-repository-checks-run-the-tests-on-linux created · [[decision-case-1094.1]] · generate
+- 2026-11-28 rules/rule-github-repository estimate estimate-github-repository-checks-run-the-tests-on-linux added · [[decision-case-1094.1]] · generate
+- 2026-11-28 decisions/decision-case-1094.2 created · raw/2026-11-28/1134/ledger.md#case-1094.2 · generate
+- 2026-11-28 estimates/estimate-clean-branch-prod-commits-only-a-tested-copy updated: the Criterion replaced whole, without its line that checks.yml does not change, since case 1094.1 adds the job test-linux to it · [[decision-case-1094.2]] · generate
+- 2026-11-28 decisions/decision-case-1095 created · raw/2026-11-28/1134/ledger.md#case-1095 · generate
+- 2026-11-28 decisions/decision-case-1095.1 created · raw/2026-11-28/1134/ledger.md#case-1095.1 · generate
+- 2026-11-28 estimates/estimate-sprint-plugin-lesson-root-cause-holds-no-bare-link updated: the Criterion written back word for word and the method read at the Retro of this session, so that the reading is taken before the close · [[decision-case-1095.1]] · generate
+- 2026-11-28 decisions/decision-case-1095.2 created · raw/2026-11-28/1134/ledger.md#case-1095.2 · generate
+- 2026-11-28 estimates/estimate-sprint-plugin-link-graph-is-gone updated: the search of the Criterion leaves out sprint.md, which renders the purpose of this check, the rest of the Criterion kept word for word, and the method read at the Retro of this session, so that the reading is taken before the close · [[decision-case-1095.2]] · generate
+- 2026-11-28 decisions/decision-case-1095.3 created · raw/2026-11-28/1134/ledger.md#case-1095.3 · generate
+- 2026-11-28 estimates/estimate-sprint-plugin-skills-name-the-main-branch-by-its-setting updated: the When of the Criterion names the render it waits for, its Then kept word for word, and the method read at the Retro of this session, so that the reading is taken before the close · [[decision-case-1095.3]] · generate
+- 2026-11-28 decisions/decision-case-1095.4 created · raw/2026-11-28/1134/ledger.md#case-1095.4 · generate
+- 2026-11-28 estimates/estimate-sprint-plugin-vault-writer-texts-name-the-main-branch updated: the When of the Criterion names the run it waits for, its Then kept word for word, and the method read at the Retro of this session, so that the reading is taken before the close · [[decision-case-1095.4]] · generate
+- 2026-11-28 decisions/decision-case-1095.5 created · raw/2026-11-28/1134/ledger.md#case-1095.5 · generate
+- 2026-11-28 estimates/estimate-sprint-plugin-done-counts-a-one-off-reading updated: the When of the Criterion names the run it waits for, its Then kept word for word, and the method read at the Retro of this session, so that the reading is taken before the close · [[decision-case-1095.5]] · generate
+- 2026-11-28 decisions/decision-case-1095.6 created · raw/2026-11-28/1134/ledger.md#case-1095.6 · generate
+- 2026-11-28 estimates/estimate-sprint-plugin-passed-one-off-estimate-is-not-read-again updated: the Criterion written back word for word and the method read at the Retro of this session, so that the reading is taken before the close · [[decision-case-1095.6]] · generate
+- 2026-11-28 estimates/estimate-sprint-plugin-lesson-root-cause-holds-no-bare-link status: pending → passed · raw/2026-11-28/1134/ledger.md#L17 · generate
+- 2026-11-28 estimates/estimate-sprint-plugin-link-graph-is-gone status: pending → passed · raw/2026-11-28/1134/ledger.md#L18 · generate
+- 2026-11-28 estimates/estimate-sprint-plugin-skills-name-the-main-branch-by-its-setting status: pending → passed · raw/2026-11-28/1134/ledger.md#L19 · generate
+- 2026-11-28 estimates/estimate-sprint-plugin-vault-writer-texts-name-the-main-branch status: pending → passed · raw/2026-11-28/1134/ledger.md#L20 · generate
+- 2026-11-28 estimates/estimate-sprint-plugin-done-counts-a-one-off-reading status: pending → passed · raw/2026-11-28/1134/ledger.md#L21 · generate
+- 2026-11-28 estimates/estimate-sprint-plugin-passed-one-off-estimate-is-not-read-again status: pending → passed · raw/2026-11-28/1134/ledger.md#L22 · generate
+- 2026-11-28 rules/rule-clean-branch status: built → draft · cascade · generate
+- 2026-11-28 rules/rule-spec-write status: draft → built · cascade · generate

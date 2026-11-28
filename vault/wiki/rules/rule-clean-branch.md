@@ -2,7 +2,7 @@
 type: rule
 kind: Leaf
 purpose: Prevents a reference to a case, a mention of a session of this repository or a page that stays in this repository from reaching the clean version of GUPPI that other people install
-status: draft
+status: built
 enforcement: check
 implementation_ref: [.guppi/guppi/ship.py, .guppi/guppi/codewrite.py, .guppi/tests/test_ship.py, .claude/settings.json, .github/workflows/prod.yml, plugin/plugin.json, plugin/marketplace.json, plugin/assets]
 estimates: ["[[estimate-clean-branch-writes-a-clean-copy]]", "[[estimate-clean-branch-code-holds-pointers-only-in-brackets]]", "[[estimate-clean-branch-pages-hold-pointers-only-in-brackets]]", "[[estimate-clean-branch-installs-as-a-plugin]]", "[[estimate-clean-branch-ships-no-ship-command]]", "[[estimate-clean-branch-ships-the-passed-estimates]]", "[[estimate-clean-branch-ships-the-tests]]", "[[estimate-clean-branch-writes-the-session-files]]", "[[estimate-clean-branch-ships-a-blank-project-description]]", "[[estimate-clean-branch-ships-the-checks-workflow]]", "[[estimate-clean-branch-ships-neutral-texts]]", "[[estimate-clean-branch-refuses-a-draft-core-page]]", "[[estimate-clean-branch-ships-estimates-with-pointers-only-in-brackets]]", "[[estimate-clean-branch-tests-judge-the-live-code]]", "[[estimate-clean-branch-ships-the-plugin-icon]]", "[[estimate-clean-branch-ships-the-setup-not-done]]", "[[estimate-clean-branch-leaves-out-the-source-pictures]]", "[[estimate-clean-branch-names-a-pointer-at-the-write]]", "[[estimate-clean-branch-ships-no-code-write-hook]]", "[[estimate-clean-branch-copy-passes-its-style-and-tests]]", "[[estimate-clean-branch-prod-commits-only-a-tested-copy]]", "[[estimate-clean-branch-ships-the-license]]"]
@@ -99,3 +99,5 @@ The workflow `.github/workflows/prod.yml` runs it on each push to `main`, and on
 - 2026-11-25 updated: the clean version holds LICENSE at its root and at .guppi/LICENSE · [[decision-case-1049.1]]
 - 2026-11-25 estimate estimate-clean-branch-ships-the-license added · [[decision-case-1049.1]]
 - 2026-11-27 updated: plugin/assets/ also holds the first sketch that README.md shows · [[decision-case-1076]]
+- 2026-11-28 updated: the tag prod-0.4.0 pushed by the owner on the last commit of plugin, so that a run of prod.yml tests the clean copy before it commits · [[decision-case-1090]]
+- 2026-11-28 status: draft → built · cascade

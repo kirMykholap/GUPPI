@@ -19,12 +19,12 @@ flowchart TD
 ```
 
 - 🧩 **1090 — The tag prod-0.4.0 is pushed and its run of prod.yml is read** · `vault/raw/2026-11-28/0041/cases/case-1090.md`
-  - [ ] update `rule-clean-branch` — the tag prod-0.4.0 pushed by the owner on the last commit of plugin, so that a run of prod.yml tests the clean copy before it commits
+  - [x] update `rule-clean-branch` — the tag prod-0.4.0 pushed by the owner on the last commit of plugin, so that a run of prod.yml tests the clean copy before it commits
   - [x] `uv run --project .guppi pytest .guppi/tests/test_ship.py -k own_style` and `uv run --project .guppi pytest .guppi/tests/test_ship.py -m live -k own_tests`, on this machine, before the stop
   - [x] stop: `! git push origin plugin`, `! git tag prod-0.4.0 plugin` and `! git push origin prod-0.4.0`, run by the owner by hand; the agent gives the three commands whole and goes on after the owner says they ran
   - [x] `gh run watch` on the run of `prod.yml` that the tag starts, then `gh run view --log` of that run, kept for the reading of `estimate-clean-branch-prod-commits-only-a-tested-copy`
 - 🧩 **1091 — The tests of plan_path build their paths for the machine they run on** · `vault/raw/2026-11-28/0041/cases/case-1091.md`
-  - [ ] update `rule-event-log` — the tests of plan_path in test_event.py and test_gate.py build their paths by Path, with the separator of the machine where they run, so that they pass on the Linux runner of prod.yml
+  - [x] update `rule-event-log` — the tests of plan_path in test_event.py and test_gate.py build their paths by Path, with the separator of the machine where they run, so that they pass on the Linux runner of prod.yml
   - [x] `.guppi/tests/test_event.py`: `test_a_long_file_path_stays_whole_and_plan_path_finds_it` builds its plan path as `str()` of a `Path` made from parts written with `/`, still longer than 80 characters, and keeps its assertions.
   - [x] `.guppi/tests/test_gate.py`: `test_plan_path_takes_the_last_line_under_claude_plans` builds each path of its event log as `str()` of a `Path` made from parts written with `/`, and keeps its assertions.
   - [x] `uv run --project .guppi pytest .guppi/tests/test_event.py .guppi/tests/test_gate.py`, `uv run --project .guppi pytest .guppi/tests/test_ship.py -k own_style` and `uv run --project .guppi pytest .guppi/tests/test_ship.py -m live -k own_tests`, on this machine, before the commit
@@ -85,7 +85,7 @@ update:
 ```
 
 ```tasks
-- [ ] update `rule-clean-branch`
+- [x] update `rule-clean-branch`
 - [x] `uv run --project .guppi pytest .guppi/tests/test_ship.py -k own_style` and `uv run --project .guppi pytest .guppi/tests/test_ship.py -m live -k own_tests`, on this machine, before the stop
 - [x] stop: `! git push origin plugin`, `! git tag prod-0.4.0 plugin` and `! git push origin prod-0.4.0`, run by the owner by hand; the agent gives the three commands whole and goes on after the owner says they ran
 - [x] `gh run watch` on the run of `prod.yml` that the tag starts, then `gh run view --log` of that run, kept for the reading of `estimate-clean-branch-prod-commits-only-a-tested-copy`
@@ -140,7 +140,7 @@ update:
 ```
 
 ```tasks
-- [ ] update `rule-event-log`
+- [x] update `rule-event-log`
 - [x] `.guppi/tests/test_event.py`: `test_a_long_file_path_stays_whole_and_plan_path_finds_it` builds its plan path as `str()` of a `Path` made from parts written with `/`, still longer than 80 characters, and keeps its assertions.
 - [x] `.guppi/tests/test_gate.py`: `test_plan_path_takes_the_last_line_under_claude_plans` builds each path of its event log as `str()` of a `Path` made from parts written with `/`, and keeps its assertions.
 - [x] `uv run --project .guppi pytest .guppi/tests/test_event.py .guppi/tests/test_gate.py`, `uv run --project .guppi pytest .guppi/tests/test_ship.py -k own_style` and `uv run --project .guppi pytest .guppi/tests/test_ship.py -m live -k own_tests`, on this machine, before the commit

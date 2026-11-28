@@ -43,3 +43,4 @@ crashes. It is gitignored: debugging material, not traceability. Its governance 
 - 2026-10-26 updated: the label of the stamp paragraph says what holds, not what was lifted · [[decision-case-881.18]]
 - 2026-10-30 updated: ## How it works left the Leaf, its mechanism in the docstrings of .guppi/guppi/event.py and .guppi/guppi/gate.py · [[decision-case-942.1]]
 - 2026-11-25 estimate estimate-event-log-keeps-the-whole-path added · [[decision-case-1045]]
+- 2026-11-28 updated: the tests of plan_path in test_event.py and test_gate.py build their paths by Path, with the separator of the machine where they run, so that they pass on the Linux runner of prod.yml · [[decision-case-1091]]

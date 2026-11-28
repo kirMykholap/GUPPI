@@ -2,7 +2,7 @@
 type: rule
 kind: Leaf
 purpose: Prevents an approved Spec from existing only in Claude Code's plan file, outside the repository
-status: draft
+status: built
 enforcement: hook
 implementation_ref: [.guppi/guppi/spec.py, .claude/settings.json]
 parent: "[[rule-plan-mode]]"
@@ -67,3 +67,4 @@ into the context — `/work`, Work Mode on the Spec, or `/carry` to conserve it 
 - 2026-11-27 updated: the maps of spec.md are rebuilt by the hooks of rule-spec-write and the scripts that tick it · [[decision-case-1085.1]]
 - 2026-11-28 updated: the approval writes the map of the plan and then the Cases file beside it into spec.md · [[decision-case-1087.12]]
 - 2026-11-28 status: built → draft · cascade
+- 2026-11-28 status: draft → built · cascade

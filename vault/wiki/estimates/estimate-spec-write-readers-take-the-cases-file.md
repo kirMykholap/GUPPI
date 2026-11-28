@@ -1,10 +1,11 @@
 ---
 type: estimate
 kind: QA
-status: pending
+status: passed
 target: "[[rule-spec-write]]"
 purpose: Whether the pre-spec check, the exit gate of Plan Mode, the check of a Case file and the gate of /retro read the Cases of the plan from the plan file and its Cases file by one function, and whether /pre-spec gives ask-guppi both paths
 method: "uv run --project .guppi pytest .guppi/tests/test_ledger.py -k cases_file; by hand, after the librarian's run that renders .claude/skills/pre-spec/SKILL.md: that file read against the Criterion"
+checked: 2026-11-28
 origin: raw/2026-11-27/2214/ledger.md#case-1087.13
 sprint: plugin
 created: 2026-11-27
@@ -23,6 +24,11 @@ Each of those readers reads the Cases of the plan from the plan file and then it
 **＋** `/pre-spec` dispatches `ask-guppi` with the absolute paths of the plan file and of its Cases file.
 **－** With no Cases file, the plan file alone is read, its own Cases included.
 
+## Result
+
+2026-11-28, `uv run --project .guppi pytest .guppi/tests/test_ledger.py -k cases_file` and `.claude/skills/pre-spec/SKILL.md` line 8 read against the Criterion; 8 passed, 170 deselected; `prespec.py`, `casecheck.py`, `gate.py`, `spec.py` and `ratified.py` import `plan_cases_text` from `guppi.ledger` (Grep) and keep no copy of it; the skill dispatches `ask-guppi` "with the absolute paths of the plan file and of the Cases file beside it, `<plan stem>.cases.md`"
+
 ## History
 
 - 2026-11-28 created · [[decision-case-1087.13]]
+- 2026-11-28 status: pending → passed · raw/2026-11-28/0041/ledger.md#L1

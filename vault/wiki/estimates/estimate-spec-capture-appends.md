@@ -1,10 +1,10 @@
 ---
 type: estimate
 kind: QA
-status: pending
+status: passed
 target: "[[rule-spec-capture]]"
 method: "pytest in .guppi/tests/test_spec.py with piped payloads against a temp vault; by hand, after the approval of a plan in a later session: the spec.md of that session read against the Criterion"
-checked: 2026-09-27
+checked: 2026-11-28
 origin: raw/2026-09-09/ledger.md#case-20
 sprint: migration
 created: 2026-09-09
@@ -27,7 +27,7 @@ In a session with a `hi`, `raw/<hi date>/<hi HHMM>/spec.md` gets, once, even whe
 
 ## Result
 
-2026-09-27, uv run pytest tests/test_spec.py: 14 passed; by hand, the approval of session 1819: vault/raw/2026-09-27/1819/spec.md opens with <!-- approved 20:18:32 · session 938809b2 --> and the plan text, once
+2026-11-28, `vault/raw/2026-11-28/0041/spec.md` of this session read against the Criterion after the approval of its plan by `ExitPlanMode` at 01:14:12: line 1 the one stamp `<!-- approved 01:14:12 · session 1118623f -->` (no `---`, the file had no content), line 3 the title line of the plan, line 7 the map rebuilt with "each box copies the box of its task line below", then `## Case 1090` from the Cases file `velvety-discovering-flask-of-1118623f-1ce5-4584-b265-f4355281dea9.cases.md` beside the plan file; `## Case 1091`, ratified in Work Mode, written below it by the `Stop` hook, the earlier text left as it stood
 
 ## History
 
@@ -44,3 +44,4 @@ In a session with a `hi`, `raw/<hi date>/<hi HHMM>/spec.md` gets, once, even whe
 - 2026-10-15 reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]]
 - 2026-10-26 updated: the part by hand of the method names its moment by its kind · [[decision-case-881.25]]
 - 2026-11-28 updated: the Criterion replaced whole — the map of the plan and then its Cases file are appended · [[decision-case-1087.12]]
+- 2026-11-28 status: pending → passed · raw/2026-11-28/0041/ledger.md#L6

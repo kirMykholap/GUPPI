@@ -2,7 +2,7 @@
 type: rule
 kind: Leaf
 purpose: Prevents implementation starting before the plan, branch and baseline exist
-status: draft
+status: built
 enforcement: render
 governs: .claude/skills/work/SKILL.md
 render_mode: full
@@ -153,3 +153,4 @@ When the last task is done, run `uv run --project .guppi guppi test` in full and
 - 2026-11-26 updated: Work Mode stops on the main branch that guppi.toml names, by {{main_branch}}, or on the name that the setup Case of the Spec sets · [[decision-case-1070.4]]
 - 2026-11-27 deferred · [[decision-case-1080]]
 - 2026-11-27 updated: the style check runs before each stop: task, also after a clean run with no file changed · [[decision-case-1084]]
+- 2026-11-28 status: draft → built · cascade

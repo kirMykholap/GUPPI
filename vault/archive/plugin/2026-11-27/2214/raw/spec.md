@@ -8,7 +8,7 @@
 
 | Case | Name | ⛔ open stops | 🔍 open checks |
 |---|---|---|---|
-| 1087 | The plan file holds the map, and the Cases wait beside it | 0 | 3 |
+| 1087 | The plan file holds the map, and the Cases wait beside it | 0 | 1 |
 | 1088 | A Frontier line closes by one edit of the whole line | 0 | 0 |
 
 ```mermaid
@@ -110,7 +110,7 @@ flowchart TD
   - [x] update `estimate-spec-capture-appends` — the Criterion replaced whole — the map of the plan and then its Cases file are appended
   - [x] `.guppi/guppi/spec.py`: `typed` appends `plan_cases_text` of `.guppi/guppi/ledger.py` of the plan file; `run` appends `with_cases` of the same module of the plan text of `tool_response.plan` and the plan file that `plan_path` finds, or the plan text alone where it finds none; both join no text themselves, and both rebuild the maps of `spec.md` by `rebuild_spec_maps` of `.guppi/guppi/ratified.py`; the module docstring follows.
   - [x] `.guppi/tests/test_spec.py`: an approval with a Cases file beside the plan file appends the map and then its Cases once, the map rebuilt with the line of `spec.md`; an approval with no Cases file appends the plan alone; a typed `/approve-spec` appends both.
-  - [ ] 🔍 read `estimate-spec-capture-appends`
+  - [x] read `estimate-spec-capture-appends`
 - 🧩 **1087.13 — The checks before the approval read the Cases file** · `vault/raw/2026-11-27/2214/cases/case-1087.md`
   - [x] create `estimate-spec-write-readers-take-the-cases-file` — Whether the pre-spec check, the exit gate of Plan Mode, the check of a Case file and the gate of /retro read the Cases of the plan from the plan file and its Cases file by one function, and whether /pre-spec gives ask-guppi both paths
   - [x] update `rule-prespec-hook` — the exit gate and --check read the Cases file beside the plan file
@@ -120,7 +120,7 @@ flowchart TD
   - [x] `.guppi/guppi/gate.py`: `spec_check` reads the plan by `plan_cases_text`; the module docstring follows.
   - [x] `.guppi/tests/test_ledger.py`: under `-k cases_file`, `plan_cases_text` on a plan file with and without a Cases file, and each reader — `prespec --check`, `gate_refusal`, the check of a Case file and `spec_check` — on a Case that stands only in the Cases file.
   - [x] `uv run --project .guppi guppi render`: `.claude/skills/pre-spec/SKILL.md`
-  - [ ] 🔍 read `estimate-spec-write-readers-take-the-cases-file` — Whether the pre-spec check, the exit gate of Plan Mode, the check of a Case file and the gate of /retro read the Cases of the plan from the plan file and its Cases file by one function, and whether /pre-spec gives ask-guppi both paths
+  - [x] read `estimate-spec-write-readers-take-the-cases-file` — Whether the pre-spec check, the exit gate of Plan Mode, the check of a Case file and the gate of /retro read the Cases of the plan from the plan file and its Cases file by one function, and whether /pre-spec gives ask-guppi both paths
 - 🧩 **1087.14 — After a compaction, the Cases file is read back with the plan file** · `vault/raw/2026-11-27/2214/cases/case-1087.md`
   - [x] update `estimate-compact-recall-reloads` — the Criterion replaced whole — before the approval the Cases file beside the plan file is named with it
   - [x] `.guppi/guppi/recall.py`: before the approval `recall` names the plan file and then its Cases file by `plan_cases_file` of `.guppi/guppi/ledger.py` when that file stands; the module docstring follows.
@@ -768,7 +768,7 @@ update:
 - [x] update `estimate-spec-capture-appends`
 - [x] `.guppi/guppi/spec.py`: `typed` appends `plan_cases_text` of `.guppi/guppi/ledger.py` of the plan file; `run` appends `with_cases` of the same module of the plan text of `tool_response.plan` and the plan file that `plan_path` finds, or the plan text alone where it finds none; both join no text themselves, and both rebuild the maps of `spec.md` by `rebuild_spec_maps` of `.guppi/guppi/ratified.py`; the module docstring follows.
 - [x] `.guppi/tests/test_spec.py`: an approval with a Cases file beside the plan file appends the map and then its Cases once, the map rebuilt with the line of `spec.md`; an approval with no Cases file appends the plan alone; a typed `/approve-spec` appends both.
-- [ ] read `estimate-spec-capture-appends`
+- [x] read `estimate-spec-capture-appends`
 ```
 
 ### Case 1087.13 — The checks before the approval read the Cases file
@@ -827,7 +827,7 @@ update:
 - [x] `.guppi/guppi/gate.py`: `spec_check` reads the plan by `plan_cases_text`; the module docstring follows.
 - [x] `.guppi/tests/test_ledger.py`: under `-k cases_file`, `plan_cases_text` on a plan file with and without a Cases file, and each reader — `prespec --check`, `gate_refusal`, the check of a Case file and `spec_check` — on a Case that stands only in the Cases file.
 - [x] `uv run --project .guppi guppi render`: `.claude/skills/pre-spec/SKILL.md`
-- [ ] read `estimate-spec-write-readers-take-the-cases-file`
+- [x] read `estimate-spec-write-readers-take-the-cases-file`
 ```
 
 ### Case 1087.14 — After a compaction, the Cases file is read back with the plan file

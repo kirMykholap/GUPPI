@@ -13598,3 +13598,16 @@ instruction. The global feed; a page's own `## History` is the per-page view.
 - 2026-11-28 lessons/lesson-frontier-line-closed-in-two-edits archived · insight actioned · generate
 - 2026-11-28 lessons/lesson-frontier-line-closed-in-two-edits archived · cleanup
 - 2026-11-28 decisions/decision-case-1081 archived · cleanup
+- 2026-11-28 estimates/estimate-spec-write-readers-take-the-cases-file status: pending → passed · raw/2026-11-28/0041/ledger.md#L1 · generate
+- 2026-11-28 decisions/decision-case-1090 created · raw/2026-11-28/0041/ledger.md#case-1090 · generate
+- 2026-11-28 rules/rule-clean-branch updated: the tag prod-0.4.0 pushed by the owner on the last commit of plugin, so that a run of prod.yml tests the clean copy before it commits · [[decision-case-1090]] · generate
+- 2026-11-28 decisions/decision-case-1091 created · raw/2026-11-28/0041/ledger.md#case-1091 · generate
+- 2026-11-28 rules/rule-event-log updated: the tests of plan_path in test_event.py and test_gate.py build their paths by Path, with the separator of the machine where they run, so that they pass on the Linux runner of prod.yml · [[decision-case-1091]] · generate
+- 2026-11-28 estimates/estimate-clean-branch-prod-commits-only-a-tested-copy status: pending → failed · raw/2026-11-28/0041/ledger.md#L4 · generate
+- 2026-11-28 estimates/estimate-clean-branch-prod-commits-only-a-tested-copy status: failed → passed · raw/2026-11-28/0041/ledger.md#L5 · generate
+- 2026-11-28 estimates/estimate-spec-capture-appends status: pending → passed · raw/2026-11-28/0041/ledger.md#L6 · generate
+- 2026-11-28 estimates/estimate-work-mode-runs-the-style-check-before-a-stop status: pending → passed · raw/2026-11-28/0041/ledger.md#L7 · generate
+- 2026-11-28 lessons/lesson-ci-tests-write-windows-paths-by-hand created · raw/2026-11-28/0041/ledger.md#L8 · generate
+- 2026-11-28 rules/rule-clean-branch status: draft → built · cascade · generate
+- 2026-11-28 rules/rule-spec-capture status: draft → built · cascade · generate
+- 2026-11-28 rules/rule-work-mode status: draft → built · cascade · generate

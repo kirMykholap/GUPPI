@@ -43,6 +43,7 @@ whose names hold `license`, `estimate-clean-branch-ships-the-license` (case 1049
 import io
 import json
 import os
+import re
 import shutil
 import subprocess
 import sys
@@ -1474,3 +1475,78 @@ def test_own_tests_pass_over_the_copy(tmp_path):
             command, cwd=out, env=env, capture_output=True, text=True, check=False
         )
         assert result.returncode == 0, result.stdout[-4000:] + result.stderr[-2000:]
+
+
+# --- the shipped pages name the main branch by its setting, never as a fixed main (case
+# 1098.8) -------------------------------------------------------------------------------------
+
+# the places that write `main` as the fixed name of a branch: `main` in a code span of its own
+# but the fallback `main` where no name is set, a flag or a path that names the branch, and
+# the word quoted as a value
+FIXED_MAIN = re.compile(
+    r"`main`(?! where)|-b main\b|--base main\b|origin/main\b|commits/main\b|switch main\b|\"main\""
+)
+# the one line where the value is the setting itself, in the Render of `rule-guppi-config`
+VALUE_LINE = ("rule-guppi-config", 'main_branch = "main"')
+# the sections a fixed `main` may stand in: the record of a reading and of a page's changes
+RECORD_SECTIONS = ("## Result", "## History")
+# the pages this change rewords, passed by until the librarian's run writes their new text,
+# whose History line names it; a Case of a later session removes this list
+REWORDED = (
+    "estimate-guppi-config-fills-the-main-branch",
+    "estimate-where-to-stop-stops-only-on-its-conditions",
+    "estimate-work-mode-runs-the-spec-on-a-branch-from-a-baseline",
+    "estimate-skill-sprint-open-merges-the-closed-sprint-branch",
+    "estimate-skill-sprint-close-leads-the-closing-session",
+    "estimate-git-context-offers-git-init",
+    "rule-default-mode",
+    "rule-skill-hi",
+    "rule-guppi-config",
+    "rule-lessons-schema",
+)
+REWORDED_MARK = "the main branch by its setting"
+
+
+def fixed_main_places(pages) -> list[str]:
+    """`<slug>: <line>` for each line of the `purpose`, the `method` and each section but
+    `RECORD_SECTIONS` of the pages that writes `main` as the fixed name of a branch."""
+    found = []
+    for page in pages:
+        texts = [str(page.props.get(key) or "") for key in ("purpose", "method")]
+        texts += [text for name, text in page.sections.items() if name not in RECORD_SECTIONS]
+        for text in texts:
+            for line in text.splitlines():
+                if (page.slug, line.strip()) == VALUE_LINE:
+                    continue
+                if FIXED_MAIN.search(line):
+                    found.append(f"{page.slug}: {line.strip()}")
+    return found
+
+
+def test_the_shipped_pages_name_no_fixed_main_branch():
+    _, pages, _, _ = ship.plan(REPO)
+    waiting = {
+        page.slug
+        for page in pages
+        if page.slug in REWORDED and REWORDED_MARK not in page.sections.get("## History", "")
+    }
+    assert fixed_main_places([page for page in pages if page.slug not in waiting]) == []
+
+
+def test_fixed_main_found_in_a_sample_page(tmp_path):
+    root = tmp_path / "p"
+    failing = [
+        "Work Mode does not start on `main`.",
+        "the person types `! git init -b main` first",
+        "it opens a pull request with --base main",
+        "it fetches origin/main first",
+        "it reads repos/x/commits/main",
+        "the agent types git switch main",
+        'the key holds "main"',
+    ]
+    passing = ["`main` where that line names no branch", "the main branch the setting names"]
+    body = "\n\n".join(failing + passing)
+    tree(root, rule_guppi_config=page("rule", "rule-guppi-config", body=body, render=VALUE_LINE[1]))
+    _, pages, _, _ = ship.plan(root)
+    found = fixed_main_places([p for p in pages if p.slug == "rule-guppi-config"])
+    assert found == [f"rule-guppi-config: {line}" for line in failing]

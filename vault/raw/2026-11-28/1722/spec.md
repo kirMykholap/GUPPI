@@ -7,9 +7,9 @@
 | Case | Name | ⛔ open stops | 🔍 open checks |
 |---|---|---|---|
 | 1096 | The pull request check leaves the sprint plugin | 0 | 1 |
-| 1097 | A put-off Estimate keeps no page from built | 0 | 2 |
-| 1098 | The shipped texts name the main branch by its setting | 0 | 8 |
-| 1099 | Retro and Work approve the commands they run as they load | 0 | 2 |
+| 1097 | A put-off Estimate keeps no page from built | 0 | 0 |
+| 1098 | The shipped texts name the main branch by its setting | 0 | 1 |
+| 1099 | Retro and Work approve the commands they run as they load | 0 | 0 |
 
 ```mermaid
 flowchart TD
@@ -49,80 +49,80 @@ flowchart TD
 ```
 
 - 🧩 **1096 — The pull request check leaves the sprint plugin** · `vault/raw/2026-11-28/1722/cases/case-1096.md`
-  - [ ] delete `estimate-sprint-plugin-pull-requests-reviewed-on-github` — entity-sprint-plugin no longer lists it; the check is kept as a Backlog line of that page
-  - [ ] update `entity-sprint-plugin` — the check of a pull request from another account taken out of the sprint into its Backlog
-  - [ ] create `estimate-sprint-plugin-review-check-left-the-sprint` — Whether the check of a pull request from another account has left the sprint plugin, kept only as a Backlog line of its page
-  - [ ] `uv run --project .guppi guppi sprint`
+  - [x] delete `estimate-sprint-plugin-pull-requests-reviewed-on-github` — entity-sprint-plugin no longer lists it; the check is kept as a Backlog line of that page
+  - [x] update `entity-sprint-plugin` — the check of a pull request from another account taken out of the sprint into its Backlog
+  - [x] create `estimate-sprint-plugin-review-check-left-the-sprint` — Whether the check of a pull request from another account has left the sprint plugin, kept only as a Backlog line of its page
+  - [x] `uv run --project .guppi guppi sprint`
   - [ ] 🔍 read `estimate-sprint-plugin-review-check-left-the-sprint` — Whether the check of a pull request from another account has left the sprint plugin, kept only as a Backlog line of its page
 - 🧩 **1097 — A put-off Estimate keeps no page from built** · `vault/raw/2026-11-28/1722/cases/case-1097.md`
 - 🧩 **1097.1 — The cascade does not count a put-off Estimate** · `vault/raw/2026-11-28/1722/cases/case-1097.md`
-  - [ ] update `rule-page-generation` — the cascade does not count a pending Estimate that a defer put off
-  - [ ] update `estimate-generate-cascades` — the Criterion replaced whole — a pending Estimate that a defer put off is not counted, a failed one is
-  - [ ] update `rule-entities-schema` — an Entity is built without the reading of a pending Estimate that a defer put off
-  - [ ] update `rule-rules-schema` — a Rule is built without the reading of a pending Estimate that a defer put off
-  - [ ] `uv run --project .guppi guppi render`: `vault/wiki/entities/schema.yaml`
-  - [ ] `uv run --project .guppi guppi render`: `vault/wiki/rules/schema.yaml`
-  - [ ] `.guppi/guppi/pages.py`: a function `is_put_off(page)`, True when the page is an Estimate that stands `pending` and whose `deferred_by` holds at least one slug, read as `is_draft_core` reads a list field; its docstring names it the one judgment of a put-off Estimate, which `check_unread` of `.guppi/guppi/lint.py` imports; and a function `counted_estimates(page, by_slug)`, the Estimates that count for the status of a page: for each slug of its `estimates`, in order, the page `by_slug` gives when that page is of the category `estimates`, does not stand `archived` and is not accepted by `is_put_off`; its docstring names it the one judgment of the Estimates that count, which `cascade` of `.guppi/guppi/generate.py` and `check_status` of `.guppi/guppi/lint.py` import.
-  - [ ] `.guppi/guppi/generate.py`: `cascade` takes the Estimates of a page from `counted_estimates`, imported, in place of its own filter of a missing slug and an archived Estimate; the paragraph of the cascade in the docstring says so, and that a `failed` one is counted.
-  - [ ] `.guppi/tests/test_generate.py`: tests of the cascade — a page whose other Estimates passed and whose last one is `pending` with `deferred_by` becomes `built`; the same page with that one `failed` stays `draft`; a `built` page that gets a put-off `pending` Estimate stays `built`; a page whose only Estimate is put off keeps its status; a page whose `estimates` names a slug of a rule page, beside a passed Estimate, becomes `built`.
-  - [ ] 🔍 read `estimate-generate-cascades`
+  - [x] update `rule-page-generation` — the cascade does not count a pending Estimate that a defer put off
+  - [x] update `estimate-generate-cascades` — the Criterion replaced whole — a pending Estimate that a defer put off is not counted, a failed one is
+  - [x] update `rule-entities-schema` — an Entity is built without the reading of a pending Estimate that a defer put off
+  - [x] update `rule-rules-schema` — a Rule is built without the reading of a pending Estimate that a defer put off
+  - [x] `uv run --project .guppi guppi render`: `vault/wiki/entities/schema.yaml`
+  - [x] `uv run --project .guppi guppi render`: `vault/wiki/rules/schema.yaml`
+  - [x] `.guppi/guppi/pages.py`: a function `is_put_off(page)`, True when the page is an Estimate that stands `pending` and whose `deferred_by` holds at least one slug, read as `is_draft_core` reads a list field; its docstring names it the one judgment of a put-off Estimate, which `check_unread` of `.guppi/guppi/lint.py` imports; and a function `counted_estimates(page, by_slug)`, the Estimates that count for the status of a page: for each slug of its `estimates`, in order, the page `by_slug` gives when that page is of the category `estimates`, does not stand `archived` and is not accepted by `is_put_off`; its docstring names it the one judgment of the Estimates that count, which `cascade` of `.guppi/guppi/generate.py` and `check_status` of `.guppi/guppi/lint.py` import.
+  - [x] `.guppi/guppi/generate.py`: `cascade` takes the Estimates of a page from `counted_estimates`, imported, in place of its own filter of a missing slug and an archived Estimate; the paragraph of the cascade in the docstring says so, and that a `failed` one is counted.
+  - [x] `.guppi/tests/test_generate.py`: tests of the cascade — a page whose other Estimates passed and whose last one is `pending` with `deferred_by` becomes `built`; the same page with that one `failed` stays `draft`; a `built` page that gets a put-off `pending` Estimate stays `built`; a page whose only Estimate is put off keeps its status; a page whose `estimates` names a slug of a rule page, beside a passed Estimate, becomes `built`.
+  - [x] read `estimate-generate-cascades`
 - 🧩 **1097.2 — Lint does not count a put-off Estimate** · `vault/raw/2026-11-28/1722/cases/case-1097.md`
-  - [ ] update `rule-lint` — a pending Estimate that a defer put off is not red and is not counted for a status
-  - [ ] update `estimate-lint-checks-the-statuses` — the Criterion replaced whole — a pending Estimate that a defer put off is not counted for a status and earns no unread finding, and the counted Estimates come from the one judgment the cascade imports
-  - [ ] update `rule-estimates-schema` — a pending Estimate that a defer put off keeps no page from built and earns no unread finding
-  - [ ] update `entity-glossary` — the status rows of an Entity and a Rule: a pending Estimate that a defer put off keeps no page from built
-  - [ ] `uv run --project .guppi guppi render`: `vault/wiki/estimates/schema.yaml`
-  - [ ] `uv run --project .guppi guppi glossary`
-  - [ ] `.guppi/guppi/lint.py`: `check_status` takes the Estimates of a page from `counted_estimates` of `.guppi/guppi/pages.py`, imported, in place of its own lookup, and `check_unread` gives no finding to an Estimate that `is_put_off` of the same module accepts, imported; the docstring of the classes `status` and `unread` says so, and that a `failed` one is counted and red.
-  - [ ] `.guppi/tests/test_lint.py`: tests — a `built` page whose other Estimates passed and whose last one is put off earns no `status` finding; a `draft` page in that state earns `draft while every Estimate is passed` where `ship_stands` answers yes; a put-off `pending` Estimate whose `method` waits for nothing earns no `unread` finding; a put-off `failed` one earns its `unread` finding and keeps a `built` page a `status` finding; one test that runs the cascade of `guppi generate` and `check_status` over the same vault, once with each of the inputs where they parted before — an Estimate standing `archived` with its file still under `wiki/estimates/`, and a slug in `estimates` that names a rule page — and once with a put-off Estimate, each beside a passed Estimate, and asserts each time that the cascade sets the page `built` and `check_status` gives it no `status` finding; and one test that asserts `generate.counted_estimates` and `lint.counted_estimates` are `pages.counted_estimates`, and `lint.is_put_off` is `pages.is_put_off`.
-  - [ ] 🔍 read `estimate-lint-checks-the-statuses`
+  - [x] update `rule-lint` — a pending Estimate that a defer put off is not red and is not counted for a status
+  - [x] update `estimate-lint-checks-the-statuses` — the Criterion replaced whole — a pending Estimate that a defer put off is not counted for a status and earns no unread finding, and the counted Estimates come from the one judgment the cascade imports
+  - [x] update `rule-estimates-schema` — a pending Estimate that a defer put off keeps no page from built and earns no unread finding
+  - [x] update `entity-glossary` — the status rows of an Entity and a Rule: a pending Estimate that a defer put off keeps no page from built
+  - [x] `uv run --project .guppi guppi render`: `vault/wiki/estimates/schema.yaml`
+  - [x] `uv run --project .guppi guppi glossary`
+  - [x] `.guppi/guppi/lint.py`: `check_status` takes the Estimates of a page from `counted_estimates` of `.guppi/guppi/pages.py`, imported, in place of its own lookup, and `check_unread` gives no finding to an Estimate that `is_put_off` of the same module accepts, imported; the docstring of the classes `status` and `unread` says so, and that a `failed` one is counted and red.
+  - [x] `.guppi/tests/test_lint.py`: tests — a `built` page whose other Estimates passed and whose last one is put off earns no `status` finding; a `draft` page in that state earns `draft while every Estimate is passed` where `ship_stands` answers yes; a put-off `pending` Estimate whose `method` waits for nothing earns no `unread` finding; a put-off `failed` one earns its `unread` finding and keeps a `built` page a `status` finding; one test that runs the cascade of `guppi generate` and `check_status` over the same vault, once with each of the inputs where they parted before — an Estimate standing `archived` with its file still under `wiki/estimates/`, and a slug in `estimates` that names a rule page — and once with a put-off Estimate, each beside a passed Estimate, and asserts each time that the cascade sets the page `built` and `check_status` gives it no `status` finding; and one test that asserts `generate.counted_estimates` and `lint.counted_estimates` are `pages.counted_estimates`, and `lint.is_put_off` is `pages.is_put_off`.
+  - [x] read `estimate-lint-checks-the-statuses`
 - 🧩 **1097.3 — A milestone item ticks over a put-off Estimate** · `vault/raw/2026-11-28/1722/cases/case-1097.md`
-  - [ ] update `rule-sprint` — a milestone item ticks over a page built over a put-off Estimate, and the Done when line of a put-off Estimate stays unticked
-  - [ ] `.guppi/tests/test_sprint.py`: one test — a live sprint page whose current milestone names a page that stands `built` and lists a passed Estimate and a `pending` one with `deferred_by`, and whose own `estimates` lists a `pending` Estimate with `deferred_by`; `guppi sprint` writes the item `- [x]` with `built`, and the Done when line of the sprint page's put-off Estimate `- [ ]` with `pending`.
+  - [x] update `rule-sprint` — a milestone item ticks over a page built over a put-off Estimate, and the Done when line of a put-off Estimate stays unticked
+  - [x] `.guppi/tests/test_sprint.py`: one test — a live sprint page whose current milestone names a page that stands `built` and lists a passed Estimate and a `pending` one with `deferred_by`, and whose own `estimates` lists a `pending` Estimate with `deferred_by`; `guppi sprint` writes the item `- [x]` with `built`, and the Done when line of the sprint page's put-off Estimate `- [ ]` with `pending`.
 - 🧩 **1098 — The shipped texts name the main branch by its setting** · `vault/raw/2026-11-28/1722/cases/case-1098.md`
 - 🧩 **1098.1 — The check of the setting names no fixed branch** · `vault/raw/2026-11-28/1722/cases/case-1098.md`
-  - [ ] update `estimate-guppi-config-fills-the-main-branch` — the Criterion replaced whole — it names the main branch by its setting, not as main
-  - [ ] 🔍 read `estimate-guppi-config-fills-the-main-branch`
+  - [x] update `estimate-guppi-config-fills-the-main-branch` — the Criterion replaced whole — it names the main branch by its setting, not as main
+  - [x] read `estimate-guppi-config-fills-the-main-branch`
 - 🧩 **1098.2 — The check of the stops names no fixed branch** · `vault/raw/2026-11-28/1722/cases/case-1098.md`
-  - [ ] update `estimate-where-to-stop-stops-only-on-its-conditions` — the Criterion replaced whole — it names the main branch by its setting, not as main
-  - [ ] 🔍 read `estimate-where-to-stop-stops-only-on-its-conditions`
+  - [x] update `estimate-where-to-stop-stops-only-on-its-conditions` — the Criterion replaced whole — it names the main branch by its setting, not as main
+  - [x] read `estimate-where-to-stop-stops-only-on-its-conditions`
 - 🧩 **1098.3 — The check of Work Mode names no fixed branch** · `vault/raw/2026-11-28/1722/cases/case-1098.md`
-  - [ ] update `estimate-work-mode-runs-the-spec-on-a-branch-from-a-baseline` — the Criterion replaced whole — it names the main branch by its setting, not as main
-  - [ ] 🔍 read `estimate-work-mode-runs-the-spec-on-a-branch-from-a-baseline`
+  - [x] update `estimate-work-mode-runs-the-spec-on-a-branch-from-a-baseline` — the Criterion replaced whole — it names the main branch by its setting, not as main
+  - [x] read `estimate-work-mode-runs-the-spec-on-a-branch-from-a-baseline`
 - 🧩 **1098.4 — The check of the opening Case names no fixed branch** · `vault/raw/2026-11-28/1722/cases/case-1098.md`
-  - [ ] update `estimate-skill-sprint-open-merges-the-closed-sprint-branch` — the Criterion replaced whole — it names the main branch by its setting, not as main
-  - [ ] 🔍 read `estimate-skill-sprint-open-merges-the-closed-sprint-branch`
+  - [x] update `estimate-skill-sprint-open-merges-the-closed-sprint-branch` — the Criterion replaced whole — it names the main branch by its setting, not as main
+  - [x] read `estimate-skill-sprint-open-merges-the-closed-sprint-branch`
 - 🧩 **1098.5 — The check of the closing session names no fixed branch** · `vault/raw/2026-11-28/1722/cases/case-1098.md`
-  - [ ] update `estimate-skill-sprint-close-leads-the-closing-session` — the Criterion replaced whole — it names the main branch by its setting, not as main
-  - [ ] 🔍 read `estimate-skill-sprint-close-leads-the-closing-session`
+  - [x] update `estimate-skill-sprint-close-leads-the-closing-session` — the Criterion replaced whole — it names the main branch by its setting, not as main
+  - [x] read `estimate-skill-sprint-close-leads-the-closing-session`
 - 🧩 **1098.6 — The check of the step outside a git repository reads its text** · `vault/raw/2026-11-28/1722/cases/case-1098.md`
-  - [ ] update `estimate-git-context-offers-git-init` — the Criterion replaced whole — it names the main branch by its setting, not as main, and its method reads the text of the step
-  - [ ] 🔍 read `estimate-git-context-offers-git-init`
+  - [x] update `estimate-git-context-offers-git-init` — the Criterion replaced whole — it names the main branch by its setting, not as main, and its method reads the text of the step
+  - [x] read `estimate-git-context-offers-git-init`
 - 🧩 **1098.7 — The earlier trial shows the step outside a git repository** · `vault/raw/2026-11-28/1722/cases/case-1098.md`
-  - [ ] create `estimate-sprint-plugin-git-init-step-read-from-the-earlier-trial` — Whether the saved transcript of the earlier trial install into a folder that was no git repository shows /hi telling the person to type ! git init -b main, the person's command making the repository in Plan Mode, and the next /hi printing main and going on
-  - [ ] `uv run --project .guppi guppi sprint`
-  - [ ] 🔍 read `estimate-sprint-plugin-git-init-step-read-from-the-earlier-trial` — Whether the saved transcript of the earlier trial install into a folder that was no git repository shows /hi telling the person to type ! git init -b main, the person's command making the repository in Plan Mode, and the next /hi printing main and going on
+  - [x] create `estimate-sprint-plugin-git-init-step-read-from-the-earlier-trial` — Whether the saved transcript of the earlier trial install into a folder that was no git repository shows /hi telling the person to type ! git init -b main, the person's command making the repository in Plan Mode, and the next /hi printing main and going on
+  - [x] `uv run --project .guppi guppi sprint`
+  - [x] read `estimate-sprint-plugin-git-init-step-read-from-the-earlier-trial` — Whether the saved transcript of the earlier trial install into a folder that was no git repository shows /hi telling the person to type ! git init -b main, the person's command making the repository in Plan Mode, and the next /hi printing main and going on
 - 🧩 **1098.8 — A test finds a fixed main branch in the shipped pages** · `vault/raw/2026-11-28/1722/cases/case-1098.md`
-  - [ ] create `estimate-clean-branch-pages-name-no-fixed-main-branch` — Whether a test of guppi test fails on a page that the clean version takes and that writes main as the fixed name of a branch, but for the name taken when no name is set and the value of the key in the Render of rule-guppi-config, and finds none once the pages of this change are applied
-  - [ ] update `rule-clean-branch` — a test finds main written as the fixed name of a branch in the shipped pages, which name the main branch by its setting
-  - [ ] update `rule-default-mode` — the git step names the main branch by its setting, not as main
-  - [ ] update `rule-skill-hi` — the git step names the main branch by its setting, not as main
-  - [ ] update `rule-guppi-config` — the Purpose names the main branch by its setting, not as main
-  - [ ] update `rule-lessons-schema` — the example lesson names the main branch by its setting, not as main
-  - [ ] `uv run --project .guppi guppi render`: `vault/wiki/lessons/schema.yaml`
-  - [ ] `.guppi/tests/test_ship.py`: a test `test_the_shipped_pages_name_no_fixed_main_branch` that runs `ship.plan(REPO)` and, over the `purpose`, the `method` and each section but `## Result` and `## History` of each page it returns, asserts no place that writes `main` as the name of a branch — `main` in a code span of its own not followed by ` where`, `-b main`, `--base main`, `origin/main`, `commits/main`, `switch main`, or `"main"` outside the line `main_branch = "main"` of the `## Render` of `rule-guppi-config` — and names the page and the line of each; a list of the pages this Case rewords, the six Estimates of 1098.1 to 1098.6 and `rule-default-mode`, `rule-skill-hi`, `rule-guppi-config` and `rule-lessons-schema`, each passed by while its `## History` holds no line with `the main branch by its setting`, which a Case of a later session removes; a test `test_fixed_main_found_in_a_sample_page` over a sample tree under a temporary folder, where each form fails and the form followed by ` where` and the value line pass; both names hold `fixed_main`, and the module docstring names them with `estimate-clean-branch-pages-name-no-fixed-main-branch`.
+  - [x] create `estimate-clean-branch-pages-name-no-fixed-main-branch` — Whether a test of guppi test fails on a page that the clean version takes and that writes main as the fixed name of a branch, but for the name taken when no name is set and the value of the key in the Render of rule-guppi-config, and finds none once the pages of this change are applied
+  - [x] update `rule-clean-branch` — a test finds main written as the fixed name of a branch in the shipped pages, which name the main branch by its setting
+  - [x] update `rule-default-mode` — the git step names the main branch by its setting, not as main
+  - [x] update `rule-skill-hi` — the git step names the main branch by its setting, not as main
+  - [x] update `rule-guppi-config` — the Purpose names the main branch by its setting, not as main
+  - [x] update `rule-lessons-schema` — the example lesson names the main branch by its setting, not as main
+  - [x] `uv run --project .guppi guppi render`: `vault/wiki/lessons/schema.yaml`
+  - [x] `.guppi/tests/test_ship.py`: a test `test_the_shipped_pages_name_no_fixed_main_branch` that runs `ship.plan(REPO)` and, over the `purpose`, the `method` and each section but `## Result` and `## History` of each page it returns, asserts no place that writes `main` as the name of a branch — `main` in a code span of its own not followed by ` where`, `-b main`, `--base main`, `origin/main`, `commits/main`, `switch main`, or `"main"` outside the line `main_branch = "main"` of the `## Render` of `rule-guppi-config` — and names the page and the line of each; a list of the pages this Case rewords, the six Estimates of 1098.1 to 1098.6 and `rule-default-mode`, `rule-skill-hi`, `rule-guppi-config` and `rule-lessons-schema`, each passed by while its `## History` holds no line with `the main branch by its setting`, which a Case of a later session removes; a test `test_fixed_main_found_in_a_sample_page` over a sample tree under a temporary folder, where each form fails and the form followed by ` where` and the value line pass; both names hold `fixed_main`, and the module docstring names them with `estimate-clean-branch-pages-name-no-fixed-main-branch`.
   - [ ] 🔍 read `estimate-clean-branch-pages-name-no-fixed-main-branch` — Whether a test of guppi test fails on a page that the clean version takes and that writes main as the fixed name of a branch, but for the name taken when no name is set and the value of the key in the Render of rule-guppi-config, and finds none once the pages of this change are applied
 - 🧩 **1099 — Retro and Work approve the commands they run as they load** · `vault/raw/2026-11-28/1722/cases/case-1099.md`
 - 🧩 **1099.1 — Retro approves its three commands** · `vault/raw/2026-11-28/1722/cases/case-1099.md`
-  - [ ] update `rule-retro` — the frontmatter of /retro approves its three commands by allowed-tools, so that they run as the skill loads in auto mode
-  - [ ] create `estimate-retro-skill-approves-its-commands` — Whether the allowed-tools line of /retro names its three commands as its lines Tests, Style and Ledger write them, and no other command
-  - [ ] `uv run --project .guppi guppi render`: `.claude/skills/retro/SKILL.md`
-  - [ ] 🔍 read `estimate-retro-skill-approves-its-commands` — Whether the allowed-tools line of /retro names its three commands as its lines Tests, Style and Ledger write them, and no other command
+  - [x] update `rule-retro` — the frontmatter of /retro approves its three commands by allowed-tools, so that they run as the skill loads in auto mode
+  - [x] create `estimate-retro-skill-approves-its-commands` — Whether the allowed-tools line of /retro names its three commands as its lines Tests, Style and Ledger write them, and no other command
+  - [x] `uv run --project .guppi guppi render`: `.claude/skills/retro/SKILL.md`
+  - [x] read `estimate-retro-skill-approves-its-commands` — Whether the allowed-tools line of /retro names its three commands as its lines Tests, Style and Ledger write them, and no other command
 - 🧩 **1099.2 — Work approves its two guppi commands** · `vault/raw/2026-11-28/1722/cases/case-1099.md`
-  - [ ] update `rule-work-mode` — the frontmatter of /work approves its two guppi commands by allowed-tools, so that they run as the skill loads in auto mode
-  - [ ] create `estimate-work-mode-skill-approves-its-commands` — Whether the allowed-tools line of /work names its two guppi commands as its lines Tests and Lint write them, and no other command
-  - [ ] `uv run --project .guppi guppi render`: `.claude/skills/work/SKILL.md`
-  - [ ] 🔍 read `estimate-work-mode-skill-approves-its-commands` — Whether the allowed-tools line of /work names its two guppi commands as its lines Tests and Lint write them, and no other command
+  - [x] update `rule-work-mode` — the frontmatter of /work approves its two guppi commands by allowed-tools, so that they run as the skill loads in auto mode
+  - [x] create `estimate-work-mode-skill-approves-its-commands` — Whether the allowed-tools line of /work names its two guppi commands as its lines Tests and Lint write them, and no other command
+  - [x] `uv run --project .guppi guppi render`: `.claude/skills/work/SKILL.md`
+  - [x] read `estimate-work-mode-skill-approves-its-commands` — Whether the allowed-tools line of /work names its two guppi commands as its lines Tests and Lint write them, and no other command
 
 ## Case 1096 — The pull request check leaves the sprint plugin
 
@@ -208,10 +208,10 @@ delete:
 ```
 
 ```tasks
-- [ ] delete `estimate-sprint-plugin-pull-requests-reviewed-on-github`
-- [ ] update `entity-sprint-plugin`
-- [ ] create `estimate-sprint-plugin-review-check-left-the-sprint`
-- [ ] `uv run --project .guppi guppi sprint`
+- [x] delete `estimate-sprint-plugin-pull-requests-reviewed-on-github`
+- [x] update `entity-sprint-plugin`
+- [x] create `estimate-sprint-plugin-review-check-left-the-sprint`
+- [x] `uv run --project .guppi guppi sprint`
 - [ ] read `estimate-sprint-plugin-review-check-left-the-sprint`
 ```
 
@@ -292,16 +292,16 @@ update:
 ```
 
 ```tasks
-- [ ] update `rule-page-generation`
-- [ ] update `estimate-generate-cascades`
-- [ ] update `rule-entities-schema`
-- [ ] update `rule-rules-schema`
-- [ ] `uv run --project .guppi guppi render`: `vault/wiki/entities/schema.yaml`
-- [ ] `uv run --project .guppi guppi render`: `vault/wiki/rules/schema.yaml`
+- [x] update `rule-page-generation`
+- [x] update `estimate-generate-cascades`
+- [x] update `rule-entities-schema`
+- [x] update `rule-rules-schema`
+- [x] `uv run --project .guppi guppi render`: `vault/wiki/entities/schema.yaml`
+- [x] `uv run --project .guppi guppi render`: `vault/wiki/rules/schema.yaml`
 - [x] `.guppi/guppi/pages.py`: a function `is_put_off(page)`, True when the page is an Estimate that stands `pending` and whose `deferred_by` holds at least one slug, read as `is_draft_core` reads a list field; its docstring names it the one judgment of a put-off Estimate, which `check_unread` of `.guppi/guppi/lint.py` imports; and a function `counted_estimates(page, by_slug)`, the Estimates that count for the status of a page: for each slug of its `estimates`, in order, the page `by_slug` gives when that page is of the category `estimates`, does not stand `archived` and is not accepted by `is_put_off`; its docstring names it the one judgment of the Estimates that count, which `cascade` of `.guppi/guppi/generate.py` and `check_status` of `.guppi/guppi/lint.py` import.
 - [x] `.guppi/guppi/generate.py`: `cascade` takes the Estimates of a page from `counted_estimates`, imported, in place of its own filter of a missing slug and an archived Estimate; the paragraph of the cascade in the docstring says so, and that a `failed` one is counted.
 - [x] `.guppi/tests/test_generate.py`: tests of the cascade — a page whose other Estimates passed and whose last one is `pending` with `deferred_by` becomes `built`; the same page with that one `failed` stays `draft`; a `built` page that gets a put-off `pending` Estimate stays `built`; a page whose only Estimate is put off keeps its status; a page whose `estimates` names a slug of a rule page, beside a passed Estimate, becomes `built`.
-- [ ] read `estimate-generate-cascades`
+- [x] read `estimate-generate-cascades`
 ```
 
 ### Case 1097.2 — Lint does not count a put-off Estimate
@@ -364,15 +364,15 @@ update:
 ```
 
 ```tasks
-- [ ] update `rule-lint`
-- [ ] update `estimate-lint-checks-the-statuses`
-- [ ] update `rule-estimates-schema`
-- [ ] update `entity-glossary`
-- [ ] `uv run --project .guppi guppi render`: `vault/wiki/estimates/schema.yaml`
-- [ ] `uv run --project .guppi guppi glossary`
+- [x] update `rule-lint`
+- [x] update `estimate-lint-checks-the-statuses`
+- [x] update `rule-estimates-schema`
+- [x] update `entity-glossary`
+- [x] `uv run --project .guppi guppi render`: `vault/wiki/estimates/schema.yaml`
+- [x] `uv run --project .guppi guppi glossary`
 - [x] `.guppi/guppi/lint.py`: `check_status` takes the Estimates of a page from `counted_estimates` of `.guppi/guppi/pages.py`, imported, in place of its own lookup, and `check_unread` gives no finding to an Estimate that `is_put_off` of the same module accepts, imported; the docstring of the classes `status` and `unread` says so, and that a `failed` one is counted and red.
 - [x] `.guppi/tests/test_lint.py`: tests — a `built` page whose other Estimates passed and whose last one is put off earns no `status` finding; a `draft` page in that state earns `draft while every Estimate is passed` where `ship_stands` answers yes; a put-off `pending` Estimate whose `method` waits for nothing earns no `unread` finding; a put-off `failed` one earns its `unread` finding and keeps a `built` page a `status` finding; one test that runs the cascade of `guppi generate` and `check_status` over the same vault, once with each of the inputs where they parted before — an Estimate standing `archived` with its file still under `wiki/estimates/`, and a slug in `estimates` that names a rule page — and once with a put-off Estimate, each beside a passed Estimate, and asserts each time that the cascade sets the page `built` and `check_status` gives it no `status` finding; and one test that asserts `generate.counted_estimates` and `lint.counted_estimates` are `pages.counted_estimates`, and `lint.is_put_off` is `pages.is_put_off`.
-- [ ] read `estimate-lint-checks-the-statuses`
+- [x] read `estimate-lint-checks-the-statuses`
 ```
 
 ### Case 1097.3 — A milestone item ticks over a put-off Estimate
@@ -401,7 +401,7 @@ update:
 ```
 
 ```tasks
-- [ ] update `rule-sprint`
+- [x] update `rule-sprint`
 - [x] `.guppi/tests/test_sprint.py`: one test — a live sprint page whose current milestone names a page that stands `built` and lists a passed Estimate and a `pending` one with `deferred_by`, and whose own `estimates` lists a `pending` Estimate with `deferred_by`; `guppi sprint` writes the item `- [x]` with `built`, and the Done when line of the sprint page's put-off Estimate `- [ ]` with `pending`.
 ```
 
@@ -458,8 +458,8 @@ update:
 ```
 
 ```tasks
-- [ ] update `estimate-guppi-config-fills-the-main-branch`
-- [ ] read `estimate-guppi-config-fills-the-main-branch`
+- [x] update `estimate-guppi-config-fills-the-main-branch`
+- [x] read `estimate-guppi-config-fills-the-main-branch`
 ```
 
 ### Case 1098.2 — The check of the stops names no fixed branch
@@ -505,8 +505,8 @@ update:
 ```
 
 ```tasks
-- [ ] update `estimate-where-to-stop-stops-only-on-its-conditions`
-- [ ] read `estimate-where-to-stop-stops-only-on-its-conditions`
+- [x] update `estimate-where-to-stop-stops-only-on-its-conditions`
+- [x] read `estimate-where-to-stop-stops-only-on-its-conditions`
 ```
 
 ### Case 1098.3 — The check of Work Mode names no fixed branch
@@ -557,8 +557,8 @@ update:
 ```
 
 ```tasks
-- [ ] update `estimate-work-mode-runs-the-spec-on-a-branch-from-a-baseline`
-- [ ] read `estimate-work-mode-runs-the-spec-on-a-branch-from-a-baseline`
+- [x] update `estimate-work-mode-runs-the-spec-on-a-branch-from-a-baseline`
+- [x] read `estimate-work-mode-runs-the-spec-on-a-branch-from-a-baseline`
 ```
 
 ### Case 1098.4 — The check of the opening Case names no fixed branch
@@ -602,8 +602,8 @@ update:
 ```
 
 ```tasks
-- [ ] update `estimate-skill-sprint-open-merges-the-closed-sprint-branch`
-- [ ] read `estimate-skill-sprint-open-merges-the-closed-sprint-branch`
+- [x] update `estimate-skill-sprint-open-merges-the-closed-sprint-branch`
+- [x] read `estimate-skill-sprint-open-merges-the-closed-sprint-branch`
 ```
 
 ### Case 1098.5 — The check of the closing session names no fixed branch
@@ -639,8 +639,8 @@ update:
 ```
 
 ```tasks
-- [ ] update `estimate-skill-sprint-close-leads-the-closing-session`
-- [ ] read `estimate-skill-sprint-close-leads-the-closing-session`
+- [x] update `estimate-skill-sprint-close-leads-the-closing-session`
+- [x] read `estimate-skill-sprint-close-leads-the-closing-session`
 ```
 
 ### Case 1098.6 — The check of the step outside a git repository reads its text
@@ -672,8 +672,8 @@ update:
 ```
 
 ```tasks
-- [ ] update `estimate-git-context-offers-git-init`
-- [ ] read `estimate-git-context-offers-git-init`
+- [x] update `estimate-git-context-offers-git-init`
+- [x] read `estimate-git-context-offers-git-init`
 ```
 
 ### Case 1098.7 — The earlier trial shows the step outside a git repository
@@ -710,9 +710,9 @@ create:
 ```
 
 ```tasks
-- [ ] create `estimate-sprint-plugin-git-init-step-read-from-the-earlier-trial`
-- [ ] `uv run --project .guppi guppi sprint`
-- [ ] read `estimate-sprint-plugin-git-init-step-read-from-the-earlier-trial`
+- [x] create `estimate-sprint-plugin-git-init-step-read-from-the-earlier-trial`
+- [x] `uv run --project .guppi guppi sprint`
+- [x] read `estimate-sprint-plugin-git-init-step-read-from-the-earlier-trial`
 ```
 
 ### Case 1098.8 — A test finds a fixed main branch in the shipped pages
@@ -778,13 +778,13 @@ update:
 ```
 
 ```tasks
-- [ ] create `estimate-clean-branch-pages-name-no-fixed-main-branch`
-- [ ] update `rule-clean-branch`
-- [ ] update `rule-default-mode`
-- [ ] update `rule-skill-hi`
-- [ ] update `rule-guppi-config`
-- [ ] update `rule-lessons-schema`
-- [ ] `uv run --project .guppi guppi render`: `vault/wiki/lessons/schema.yaml`
+- [x] create `estimate-clean-branch-pages-name-no-fixed-main-branch`
+- [x] update `rule-clean-branch`
+- [x] update `rule-default-mode`
+- [x] update `rule-skill-hi`
+- [x] update `rule-guppi-config`
+- [x] update `rule-lessons-schema`
+- [x] `uv run --project .guppi guppi render`: `vault/wiki/lessons/schema.yaml`
 - [x] `.guppi/tests/test_ship.py`: a test `test_the_shipped_pages_name_no_fixed_main_branch` that runs `ship.plan(REPO)` and, over the `purpose`, the `method` and each section but `## Result` and `## History` of each page it returns, asserts no place that writes `main` as the name of a branch — `main` in a code span of its own not followed by ` where`, `-b main`, `--base main`, `origin/main`, `commits/main`, `switch main`, or `"main"` outside the line `main_branch = "main"` of the `## Render` of `rule-guppi-config` — and names the page and the line of each; a list of the pages this Case rewords, the six Estimates of 1098.1 to 1098.6 and `rule-default-mode`, `rule-skill-hi`, `rule-guppi-config` and `rule-lessons-schema`, each passed by while its `## History` holds no line with `the main branch by its setting`, which a Case of a later session removes; a test `test_fixed_main_found_in_a_sample_page` over a sample tree under a temporary folder, where each form fails and the form followed by ` where` and the value line pass; both names hold `fixed_main`, and the module docstring names them with `estimate-clean-branch-pages-name-no-fixed-main-branch`.
 - [ ] read `estimate-clean-branch-pages-name-no-fixed-main-branch`
 ```
@@ -845,10 +845,10 @@ update:
 ```
 
 ```tasks
-- [ ] update `rule-retro`
-- [ ] create `estimate-retro-skill-approves-its-commands`
-- [ ] `uv run --project .guppi guppi render`: `.claude/skills/retro/SKILL.md`
-- [ ] read `estimate-retro-skill-approves-its-commands`
+- [x] update `rule-retro`
+- [x] create `estimate-retro-skill-approves-its-commands`
+- [x] `uv run --project .guppi guppi render`: `.claude/skills/retro/SKILL.md`
+- [x] read `estimate-retro-skill-approves-its-commands`
 ```
 
 ### Case 1099.2 — Work approves its two guppi commands
@@ -892,8 +892,8 @@ update:
 ```
 
 ```tasks
-- [ ] update `rule-work-mode`
-- [ ] create `estimate-work-mode-skill-approves-its-commands`
-- [ ] `uv run --project .guppi guppi render`: `.claude/skills/work/SKILL.md`
-- [ ] read `estimate-work-mode-skill-approves-its-commands`
+- [x] update `rule-work-mode`
+- [x] create `estimate-work-mode-skill-approves-its-commands`
+- [x] `uv run --project .guppi guppi render`: `.claude/skills/work/SKILL.md`
+- [x] read `estimate-work-mode-skill-approves-its-commands`
 ```

@@ -34,7 +34,7 @@ description: |
 
   Slug. Meaningful, written by the main agent in the Case and checked by pre-spec for collisions. The decision that created it is `decision-case-<N>`, reachable through the page's `origin`; the relationship is readable without opening either page.
 
-  `built` is not a field you set. `status: built` follows from every Estimate having passed. The cascade of `generate` computes it. Writing it by hand would create a second source of truth about whether the work is done.
+  `built` is not a field you set. `status: built` follows from every Estimate having passed, but for a `pending` one that a `defer` put off. The cascade of `generate` computes it. Writing it by hand would create a second source of truth about whether the work is done.
 
   `How it works` is unratified, and that is fine. Purpose and criteria are ratified in the Case, before anything is built. `How it works` describes what was actually built, so it can only be written afterwards — by the main agent at handoff, which is the only point where someone has watched the tasks close. The boundary: it describes structure, it does not introduce claims. New statements about what the thing is for, or what counts as correct, belong in a Case. If writing this section reveals that what was built differs from what was decided, that is not a wording fix — it is a flag for `brief.md`.
 
@@ -67,7 +67,7 @@ fields:
   purpose: |
     required; one line. Why this exists. Lives in properties, not the body, because the index line of the category is built from it and must stay one line per page. The body expands on it; the property stays short.
   status: |
-    required; `draft` | `built` | `archived`. Flat list, like every other category. `built` is set by the cascade of `generate`, not by hand: an Entity is built only once all of its Estimates pass — a graph property.
+    required; `draft` | `built` | `archived`. Flat list, like every other category. `built` is set by the cascade of `generate`, not by hand: an Entity is built only once all of its Estimates pass, but for a `pending` one that a `defer` put off — a graph property.
   parent: |
     required on a Leaf; quoted wikilink `"[[slug]]"`. The MOC above it. Written by the script from the ledger's `ref`. The scripts read the slug through the brackets; a slug without a category prefix stays bare (case 148.2). The field is the link; no body section repeats it (case 166.1).
   children: |
@@ -176,3 +176,4 @@ examples:
 - 2026-10-14 updated: each pointer stands in a bracket of its own · [[decision-case-809]]
 - 2026-10-16 updated: the description of core names the repository of GUPPI and says that a page without it is a page of the project that holds it · [[decision-case-856.1]]
 - 2026-10-26 updated: the old forms said by what lint accepts, their dates in brackets · [[decision-case-881.21]]
+- 2026-11-28 updated: an Entity is built without the reading of a pending Estimate that a defer put off · [[decision-case-1097.1]]

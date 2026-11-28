@@ -13650,3 +13650,71 @@ instruction. The global feed; a page's own `## History` is the per-page view.
 - 2026-11-28 estimates/estimate-sprint-plugin-passed-one-off-estimate-is-not-read-again status: pending → passed · raw/2026-11-28/1134/ledger.md#L22 · generate
 - 2026-11-28 rules/rule-clean-branch status: built → draft · cascade · generate
 - 2026-11-28 rules/rule-spec-write status: draft → built · cascade · generate
+- 2026-11-28 estimates/estimate-github-repository-checks-run-the-tests-on-linux status: pending → passed · raw/2026-11-28/1722/ledger.md#L1 · generate
+- 2026-11-28 estimates/estimate-clean-branch-prod-commits-only-a-tested-copy status: pending → passed · raw/2026-11-28/1722/ledger.md#L2 · generate
+- 2026-11-28 decisions/decision-case-1096 created · raw/2026-11-28/1722/ledger.md#case-1096 · generate
+- 2026-11-28 estimates/estimate-sprint-plugin-pull-requests-reviewed-on-github deleted · [[decision-case-1096]] · generate
+- 2026-11-28 entities/entity-sprint-plugin updated: the check of a pull request from another account taken out of the sprint into its Backlog · [[decision-case-1096]] · generate
+- 2026-11-28 estimates/estimate-sprint-plugin-review-check-left-the-sprint created · [[decision-case-1096]] · generate
+- 2026-11-28 decisions/decision-case-1097 created · raw/2026-11-28/1722/ledger.md#case-1097 · generate
+- 2026-11-28 decisions/decision-case-1097.1 created · raw/2026-11-28/1722/ledger.md#case-1097.1 · generate
+- 2026-11-28 rules/rule-page-generation updated: the cascade does not count a pending Estimate that a defer put off · [[decision-case-1097.1]] · generate
+- 2026-11-28 estimates/estimate-generate-cascades updated: the Criterion replaced whole — a pending Estimate that a defer put off is not counted, a failed one is · [[decision-case-1097.1]] · generate
+- 2026-11-28 rules/rule-entities-schema updated: an Entity is built without the reading of a pending Estimate that a defer put off · [[decision-case-1097.1]] · generate
+- 2026-11-28 rules/rule-rules-schema updated: a Rule is built without the reading of a pending Estimate that a defer put off · [[decision-case-1097.1]] · generate
+- 2026-11-28 decisions/decision-case-1097.2 created · raw/2026-11-28/1722/ledger.md#case-1097.2 · generate
+- 2026-11-28 rules/rule-lint updated: a pending Estimate that a defer put off is not red and is not counted for a status · [[decision-case-1097.2]] · generate
+- 2026-11-28 estimates/estimate-lint-checks-the-statuses updated: the Criterion replaced whole — a pending Estimate that a defer put off is not counted for a status and earns no unread finding, and the counted Estimates come from the one judgment the cascade imports · [[decision-case-1097.2]] · generate
+- 2026-11-28 rules/rule-estimates-schema updated: a pending Estimate that a defer put off keeps no page from built and earns no unread finding · [[decision-case-1097.2]] · generate
+- 2026-11-28 entities/entity-glossary updated: the status rows of an Entity and a Rule: a pending Estimate that a defer put off keeps no page from built · [[decision-case-1097.2]] · generate
+- 2026-11-28 estimates/estimate-sprint-plugin-setup-takes-a-main-branch-other-than-main status: pending → failed · raw/2026-11-28/1722/ledger.md#L14 · generate
+- 2026-11-28 estimates/estimate-sprint-plugin-retro-loads-in-the-cli status: pending → failed · raw/2026-11-28/1722/ledger.md#L15 · generate
+- 2026-11-28 decisions/decision-case-1098 created · raw/2026-11-28/1722/ledger.md#case-1098 · generate
+- 2026-11-28 decisions/decision-case-1098.1 created · raw/2026-11-28/1722/ledger.md#case-1098.1 · generate
+- 2026-11-28 estimates/estimate-guppi-config-fills-the-main-branch updated: the Criterion replaced whole — it names the main branch by its setting, not as main · [[decision-case-1098.1]] · generate
+- 2026-11-28 decisions/decision-case-1098.2 created · raw/2026-11-28/1722/ledger.md#case-1098.2 · generate
+- 2026-11-28 estimates/estimate-where-to-stop-stops-only-on-its-conditions updated: the Criterion replaced whole — it names the main branch by its setting, not as main · [[decision-case-1098.2]] · generate
+- 2026-11-28 decisions/decision-case-1098.3 created · raw/2026-11-28/1722/ledger.md#case-1098.3 · generate
+- 2026-11-28 estimates/estimate-work-mode-runs-the-spec-on-a-branch-from-a-baseline updated: the Criterion replaced whole — it names the main branch by its setting, not as main · [[decision-case-1098.3]] · generate
+- 2026-11-28 decisions/decision-case-1098.4 created · raw/2026-11-28/1722/ledger.md#case-1098.4 · generate
+- 2026-11-28 estimates/estimate-skill-sprint-open-merges-the-closed-sprint-branch updated: the Criterion replaced whole — it names the main branch by its setting, not as main · [[decision-case-1098.4]] · generate
+- 2026-11-28 decisions/decision-case-1098.5 created · raw/2026-11-28/1722/ledger.md#case-1098.5 · generate
+- 2026-11-28 estimates/estimate-skill-sprint-close-leads-the-closing-session updated: the Criterion replaced whole — it names the main branch by its setting, not as main · [[decision-case-1098.5]] · generate
+- 2026-11-28 decisions/decision-case-1098.6 created · raw/2026-11-28/1722/ledger.md#case-1098.6 · generate
+- 2026-11-28 estimates/estimate-git-context-offers-git-init updated: the Criterion replaced whole — it names the main branch by its setting, not as main, and its method reads the text of the step · [[decision-case-1098.6]] · generate
+- 2026-11-28 decisions/decision-case-1098.7 created · raw/2026-11-28/1722/ledger.md#case-1098.7 · generate
+- 2026-11-28 estimates/estimate-sprint-plugin-git-init-step-read-from-the-earlier-trial created · [[decision-case-1098.7]] · generate
+- 2026-11-28 estimates/estimate-sprint-plugin-git-init-step-read-from-the-earlier-trial status: pending → passed · raw/2026-11-28/1722/ledger.md#L42 · generate
+- 2026-11-28 entities/entity-sprint-plugin estimate estimate-sprint-plugin-git-init-step-read-from-the-earlier-trial added · [[decision-case-1098.7]] · generate
+- 2026-11-28 decisions/decision-case-1098.8 created · raw/2026-11-28/1722/ledger.md#case-1098.8 · generate
+- 2026-11-28 estimates/estimate-clean-branch-pages-name-no-fixed-main-branch created · [[decision-case-1098.8]] · generate
+- 2026-11-28 rules/rule-clean-branch estimate estimate-clean-branch-pages-name-no-fixed-main-branch added · [[decision-case-1098.8]] · generate
+- 2026-11-28 rules/rule-clean-branch updated: a test finds main written as the fixed name of a branch in the shipped pages, which name the main branch by its setting · [[decision-case-1098.8]] · generate
+- 2026-11-28 rules/rule-default-mode updated: the git step names the main branch by its setting, not as main · [[decision-case-1098.8]] · generate
+- 2026-11-28 rules/rule-skill-hi updated: the git step names the main branch by its setting, not as main · [[decision-case-1098.8]] · generate
+- 2026-11-28 rules/rule-guppi-config updated: the Purpose names the main branch by its setting, not as main · [[decision-case-1098.8]] · generate
+- 2026-11-28 rules/rule-lessons-schema updated: the example lesson names the main branch by its setting, not as main · [[decision-case-1098.8]] · generate
+- 2026-11-28 decisions/decision-case-1099 created · raw/2026-11-28/1722/ledger.md#case-1099 · generate
+- 2026-11-28 decisions/decision-case-1099.1 created · raw/2026-11-28/1722/ledger.md#case-1099.1 · generate
+- 2026-11-28 rules/rule-retro updated: the frontmatter of /retro approves its three commands by allowed-tools, so that they run as the skill loads in auto mode · [[decision-case-1099.1]] · generate
+- 2026-11-28 estimates/estimate-retro-skill-approves-its-commands created · [[decision-case-1099.1]] · generate
+- 2026-11-28 estimates/estimate-retro-skill-approves-its-commands status: pending → passed · raw/2026-11-28/1722/ledger.md#L43 · generate
+- 2026-11-28 rules/rule-retro estimate estimate-retro-skill-approves-its-commands added · [[decision-case-1099.1]] · generate
+- 2026-11-28 decisions/decision-case-1099.2 created · raw/2026-11-28/1722/ledger.md#case-1099.2 · generate
+- 2026-11-28 rules/rule-work-mode updated: the frontmatter of /work approves its two guppi commands by allowed-tools, so that they run as the skill loads in auto mode · [[decision-case-1099.2]] · generate
+- 2026-11-28 estimates/estimate-work-mode-skill-approves-its-commands created · [[decision-case-1099.2]] · generate
+- 2026-11-28 estimates/estimate-work-mode-skill-approves-its-commands status: pending → passed · raw/2026-11-28/1722/ledger.md#L44 · generate
+- 2026-11-28 rules/rule-work-mode estimate estimate-work-mode-skill-approves-its-commands added · [[decision-case-1099.2]] · generate
+- 2026-11-28 decisions/decision-case-1097.3 created · raw/2026-11-28/1722/ledger.md#case-1097.3 · generate
+- 2026-11-28 rules/rule-sprint updated: a milestone item ticks over a page built over a put-off Estimate, and the Done when line of a put-off Estimate stays unticked · [[decision-case-1097.3]] · generate
+- 2026-11-28 estimates/estimate-generate-cascades status: pending → passed · raw/2026-11-28/1722/ledger.md#L34 · generate
+- 2026-11-28 estimates/estimate-lint-checks-the-statuses status: pending → passed · raw/2026-11-28/1722/ledger.md#L35 · generate
+- 2026-11-28 estimates/estimate-guppi-config-fills-the-main-branch status: pending → passed · raw/2026-11-28/1722/ledger.md#L36 · generate
+- 2026-11-28 estimates/estimate-where-to-stop-stops-only-on-its-conditions status: pending → passed · raw/2026-11-28/1722/ledger.md#L37 · generate
+- 2026-11-28 estimates/estimate-work-mode-runs-the-spec-on-a-branch-from-a-baseline status: pending → passed · raw/2026-11-28/1722/ledger.md#L38 · generate
+- 2026-11-28 estimates/estimate-skill-sprint-open-merges-the-closed-sprint-branch status: pending → passed · raw/2026-11-28/1722/ledger.md#L39 · generate
+- 2026-11-28 estimates/estimate-skill-sprint-close-leads-the-closing-session status: pending → passed · raw/2026-11-28/1722/ledger.md#L40 · generate
+- 2026-11-28 estimates/estimate-git-context-offers-git-init status: pending → passed · raw/2026-11-28/1722/ledger.md#L41 · generate
+- 2026-11-28 lessons/lesson-frontier-brief-line-of-a-sprint-item-closed-kept created · raw/2026-11-28/1722/ledger.md#L45 · generate
+- 2026-11-28 rules/rule-github-repository status: draft → built · cascade · generate
+- 2026-11-28 estimates/estimate-sprint-plugin-pull-requests-reviewed-on-github archived · cleanup

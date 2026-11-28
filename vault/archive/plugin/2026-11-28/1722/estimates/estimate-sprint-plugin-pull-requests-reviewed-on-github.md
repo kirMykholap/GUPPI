@@ -1,7 +1,7 @@
 ---
 type: estimate
 kind: QA
-status: pending
+status: archived
 target: "[[entity-sprint-plugin]]"
 purpose: Whether a pull request from another account, a second account of the owner included, runs the checks of CI on GitHub and can be reviewed and merged into the branch main by the owner alone
 method: by hand, a pull request from a second account read on GitHub, in a session of the sprint plugin before its close
@@ -35,3 +35,5 @@ The workflow `.github/workflows/checks.yml` runs its jobs `test`, `lint` and `st
 - 2026-10-15 reworded: `make test` → `uv run --project .guppi guppi test` · [[decision-case-820.7]]
 - 2026-10-15 reworded: `make style` → `uv run --project .guppi guppi style` · [[decision-case-820.7]]
 - 2026-10-15 updated: the Criterion replaced whole — the jobs of CI run guppi test, guppi check and guppi style in place of the targets of the Makefile · [[decision-case-820.8]]
+- 2026-11-28 deleted · [[decision-case-1096]]
+- 2026-11-28 archived · cleanup

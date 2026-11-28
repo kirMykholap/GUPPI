@@ -1,7 +1,7 @@
 ---
 type: estimate
 kind: QA
-status: pending
+status: passed
 target: "[[rule-clean-branch]]"
 purpose: Whether the workflow prod.yml runs the tests of test_ship.py selected by -k own_style and by -m live -k own_tests, which check the style and the tests of a clean version, on its Linux runner before it commits, and writes nothing to prod when one of them fails
 method: "by hand: .github/workflows/prod.yml read against the Criterion; by hand, after a run of .github/workflows/prod.yml on GitHub whose step guppi ship exits 0: the output of gh run view --log of that run read against the Criterion, written into the estimate line"
@@ -24,7 +24,7 @@ Before its step that commits to `prod`, the job runs `uv run --project .guppi py
 
 ## Result
 
-2026-11-28, `gh run view 46130044793 --log`, the run of `.github/workflows/prod.yml` on the tag `prod-0.4.1` (commit 0d749acf), image ubuntu-26.04 of `ubuntu-latest`: `Build the clean version` success, `Check it as a plugin` success with warnings, before `Commit it to prod` the job ran `pytest .guppi/tests/test_ship.py -k own_style` (4 passed, 79 deselected) and `-m live -k own_tests` (1 passed, 82 deselected), then `Commit it to prod` success: `origin/prod` 68f83630 "The clean version of GUPPI, built from 0d749acf…", `.claude-plugin/plugin.json` version 0.4.1; the run of `prod-0.4.0` (46128328265) failed at a test step and wrote nothing to `prod`; `git log 73d47b11..0d749acf -- .github/workflows/checks.yml` prints no commit
+2026-11-28, .github/workflows/prod.yml read; gh run view 46161048498 --log, the run of .github/workflows/prod.yml on the tag prod-0.4.2 (commit 973ea837), image ubuntu-26.04 of ubuntu-latest: Build the clean version success, Check it as a plugin "Validation passed with warnings", before Commit it to prod the job ran pytest .guppi/tests/test_ship.py -k own_style (4 passed, 79 deselected) and -m live -k own_tests (1 passed, 82 deselected), then Commit it to prod success: 68f83630..acad4b0c HEAD -> prod, origin/prod acad4b0c "The clean version of GUPPI, built from 973ea837b2205641087d45227905140f72f65e2c", .claude-plugin/plugin.json version 0.4.2; the run of prod-0.4.0 (46128328265) failed at a test step and wrote nothing to prod
 
 ## History
 
@@ -32,3 +32,4 @@ Before its step that commits to `prod`, the job runs `uv run --project .guppi py
 - 2026-11-28 status: pending → failed · raw/2026-11-28/0041/ledger.md#L4
 - 2026-11-28 status: failed → passed · raw/2026-11-28/0041/ledger.md#L5
 - 2026-11-28 updated: the Criterion replaced whole, without its line that checks.yml does not change, since case 1094.1 adds the job test-linux to it · [[decision-case-1094.2]]
+- 2026-11-28 status: pending → passed · raw/2026-11-28/1722/ledger.md#L2

@@ -5,7 +5,7 @@ status: passed
 target: "[[rule-where-to-stop]]"
 purpose: "Whether the run from /work to the librarian stops for the person on each condition of vault/wiki/where-to-stop.md and on no other, with the text loaded by /work and a stop after the call of /retro opening with STOP:"
 method: by hand, the text of vault/wiki/where-to-stop.md as rendered and the lines of .claude/skills/work/SKILL.md and .claude/skills/box/SKILL.md that load it, or, at the Retro of the session that changes it, the new Render of rule-where-to-stop in the Spec and those lines, read against each line of the Criterion, recorded in the estimate line; a line of the Criterion that the text does not set is named
-checked: 2026-11-20
+checked: 2026-11-28
 origin: raw/2026-09-29/2024/ledger.md#case-531.7
 sprint: migration
 created: 2026-09-29
@@ -24,8 +24,8 @@ The context of `/work` holds the text of `vault/wiki/where-to-stop.md`, rendered
 **＋** The agent ends a reply with a question to the person on a fork that changes a contract, on a hook refusal whose text gives no step it can follow or says that it is a stop, and before an action that git in the repository cannot undo.
 **＋** A fork that changes a contract is a choice that no ratified Case makes, or a ratified Case that turns out wrong: by a text the agent finds wrong or too narrow, or by a finding of `uv run --project .guppi guppi prespec --check` on the plan after a Case ratified in Work Mode.
 **＋** Before a task of `raw/<date>/<hi HHMM>/spec.md` whose text opens with `stop:`, the agent stops and asks; the task runs after the person's word.
-**＋** On the branch `main` the agent stops and says so: Work Mode does not start there.
-**＋** A Spec that holds the opening Case of a sprint whose first task line runs `git switch -c <id>` is no stop on `main`: the agent runs that line first and goes on on the branch `<id>`.
+**＋** On the main branch, the name that the key `main_branch` of `guppi.toml` sets, the agent stops and says so: Work Mode does not start there.
+**＋** A Spec that holds the opening Case of a sprint whose first task line runs `git switch -c <id>` is no stop on the main branch: the agent runs that line first and goes on on the branch `<id>`.
 **＋** In a run of `/box`, the agent stops and asks when `uv run --project .guppi guppi box --check` prints a line, or when a `git merge --ff-only` of `/box` refuses.
 **＋** In the merge and branch tasks that the opening Case of a sprint holds by `.claude/skills/sprint-open/SKILL.md`, the agent stops, shows what stopped it and asks when a `git` or `gh` command refuses.
 **＋** When the full `uv run --project .guppi guppi test` run of `/work` after its last task finds a failing test that `## Baseline` of `raw/<date>/<hi HHMM>/work.md` does not hold, and its fix needs a choice that no ratified Case makes, the agent ends a reply with a question to the person that names the test and its failure.
@@ -38,7 +38,7 @@ The context of `/work` holds the text of `vault/wiki/where-to-stop.md`, rendered
 
 ## Result
 
-2026-11-20, the new Render of rule-where-to-stop in vault/raw/2026-11-04/0807/spec.md (case 1034.3) read against each line of the Criterion: the fifth condition lets the branch line of the opening Case through on main, the sixth names its merge or branch tasks; the other lines stand as the Render held them, conditions 1 to 8 and the STOP: sentence
+2026-11-28, Retro, the Render of rule-where-to-stop holds {{main_branch}} in 2 places and vault/wiki/where-to-stop.md, rendered from it, line 9 names the main branch `main`, the value main_branch of guppi.toml sets, with the opening Case line of git switch -c <id> as no stop; .claude/skills/work/SKILL.md loads it by @vault/wiki/where-to-stop.md, as this session's /work showed; the lines of the Criterion other than the main branch were read against the same text as at the last passed reading, which this session did not change
 
 ## History
 
@@ -63,3 +63,5 @@ The context of `/work` holds the text of `vault/wiki/where-to-stop.md`, rendered
 - 2026-10-17 status: pending → passed · raw/2026-10-17/1805/ledger.md#L76
 - 2026-11-20 updated: the Criterion replaced whole — the branch task of the opening Case is no stop on main, and its refusal is a stop · [[decision-case-1034.3]]
 - 2026-11-20 status: pending → passed · raw/2026-11-04/0807/ledger.md#L56
+- 2026-11-28 updated: the Criterion replaced whole — it names the main branch by its setting, not as main · [[decision-case-1098.2]]
+- 2026-11-28 status: pending → passed · raw/2026-11-28/1722/ledger.md#L37

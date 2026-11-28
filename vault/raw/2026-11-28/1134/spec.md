@@ -8,7 +8,7 @@
 |---|---|---|---|
 | 1092 | The maps of the plan file and of spec.md hold no marker lines | 0 | 0 |
 | 1093 | The main agent knows the working note of case-guppi | 0 | 0 |
-| 1094 | The checks of a push run the tests on Linux too | 0 | 2 |
+| 1094 | The checks of a push run the tests on Linux too | 0 | 0 |
 | 1095 | Six Estimates of the sprint page are read at the Retro of this session | 0 | 0 |
 
 ```mermaid
@@ -56,10 +56,10 @@ flowchart TD
   - [x] `.github/workflows/checks.yml`: add the job `test-linux` after the job `test`, with `runs-on: ubuntu-latest` and the same three steps as `test` (`actions/checkout@v4`, `astral-sh/setup-uv@v5`, `uv run --project .guppi guppi test`), and replace its comment sentence `The runner is Windows, where the suite is known to run.` with one that says the jobs `style`, `test` and `lint` run on Windows, where the suite is known to run, and the job `test-linux` runs the tests on Linux too, so that a failure that shows only there appears on each push and each pull request, its pointer to case 1094 in a bracket at the end of the sentence, with no name of a page, no `Makefile` and no `[[`.
   - [x] update `rule-github-repository` — the job test-linux of checks.yml runs guppi test on ubuntu-latest and blocks no merge
   - [x] create `estimate-github-repository-checks-run-the-tests-on-linux` — Whether checks.yml runs guppi test on ubuntu-latest in the job test-linux on each push and pull request, beside its Windows jobs, with no Linux run of style or lint, and whether the ruleset on main leaves that job out of its required checks
-  - [ ] 🔍 read `estimate-github-repository-checks-run-the-tests-on-linux` — Whether checks.yml runs guppi test on ubuntu-latest in the job test-linux on each push and pull request, beside its Windows jobs, with no Linux run of style or lint, and whether the ruleset on main leaves that job out of its required checks
+  - [x] read `estimate-github-repository-checks-run-the-tests-on-linux` — Whether checks.yml runs guppi test on ubuntu-latest in the job test-linux on each push and pull request, beside its Windows jobs, with no Linux run of style or lint, and whether the ruleset on main leaves that job out of its required checks
 - 🧩 **1094.2 — The tested copy of prod no longer binds checks.yml** · `vault/raw/2026-11-28/1134/cases/case-1094.md`
   - [x] update `estimate-clean-branch-prod-commits-only-a-tested-copy` — the Criterion replaced whole, without its line that checks.yml does not change, since case 1094.1 adds the job test-linux to it
-  - [ ] 🔍 read `estimate-clean-branch-prod-commits-only-a-tested-copy`
+  - [x] read `estimate-clean-branch-prod-commits-only-a-tested-copy`
 - 🧩 **1095 — Six Estimates of the sprint page are read at the Retro of this session** · `vault/raw/2026-11-28/1134/cases/case-1095.md`
 - 🧩 **1095.1 — The root cause of the lesson holds no bare link, read now** · `vault/raw/2026-11-28/1134/cases/case-1095.md`
   - [x] update `estimate-sprint-plugin-lesson-root-cause-holds-no-bare-link` — the Criterion written back word for word and the method read at the Retro of this session, so that the reading is taken before the close
@@ -275,7 +275,7 @@ update:
 - [x] `.github/workflows/checks.yml`: add the job `test-linux` after the job `test`, with `runs-on: ubuntu-latest` and the same three steps as `test` (`actions/checkout@v4`, `astral-sh/setup-uv@v5`, `uv run --project .guppi guppi test`), and replace its comment sentence `The runner is Windows, where the suite is known to run.` with one that says the jobs `style`, `test` and `lint` run on Windows, where the suite is known to run, and the job `test-linux` runs the tests on Linux too, so that a failure that shows only there appears on each push and each pull request, its pointer to case 1094 in a bracket at the end of the sentence, with no name of a page, no `Makefile` and no `[[`.
 - [x] update `rule-github-repository`
 - [x] create `estimate-github-repository-checks-run-the-tests-on-linux`
-- [ ] read `estimate-github-repository-checks-run-the-tests-on-linux`
+- [x] read `estimate-github-repository-checks-run-the-tests-on-linux`
 ```
 
 ### Case 1094.2 — The tested copy of prod no longer binds checks.yml
@@ -305,7 +305,7 @@ update:
 
 ```tasks
 - [x] update `estimate-clean-branch-prod-commits-only-a-tested-copy`
-- [ ] read `estimate-clean-branch-prod-commits-only-a-tested-copy`
+- [x] read `estimate-clean-branch-prod-commits-only-a-tested-copy`
 ```
 
 ## Case 1095 — Six Estimates of the sprint page are read at the Retro of this session

@@ -1,6 +1,7 @@
 ---
 name: retro
 description: Review this session's work — tests, style, readings, lessons — commit it and go on to /handoff, in the turn that /work runs, with no stop for the person.
+allowed-tools: Bash(uv run --project .guppi guppi test --exit-zero), Bash(uv run --project .guppi guppi style --exit-zero), Bash(uv run --project .guppi guppi tail)
 ---
 
 

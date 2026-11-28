@@ -5,7 +5,7 @@ status: passed
 target: "[[rule-work-mode]]"
 purpose: Whether /work loads while guppi check or guppi test finds something, stops on the main branch but for the branch task of the opening Case of a sprint, which it runs first, writes the baseline of uv run --project .guppi guppi test and uv run --project .guppi guppi check into work.md before the first change — the exit code of each as the last line of its preamble line names it — and keeps it on a resume, runs the tasks of the Spec of the session or of the folder /box gives it in order with their ticks but leaves a guppi sprint-close line to the librarian, names that folder under Conserved Spec and deletes its carry.md, marks an expected red under Expected red, runs the check of the plan before the first task of a Case ratified in Work Mode, stops on its finding and ticks a task of that Case whose work already stands, and after the last task runs uv run --project .guppi guppi test in full and holds each failing test against the baseline, fixing a new one within ratified work
 method: "by hand: uv run --project .guppi guppi render --check, and .claude/skills/work/SKILL.md, rendered from rule-work-mode, read against each line of the Criterion, recorded in the estimate line"
-checked: 2026-11-23
+checked: 2026-11-28
 origin: raw/2026-09-28/1318/ledger.md#case-479.2
 sprint: migration
 created: 2026-09-28
@@ -22,8 +22,8 @@ The agent calls `/work` on `PreToolUse Skill` after the person picked it at the 
 Then:
 `uv run --project .guppi guppi render --check` exits 0: `.claude/skills/work/SKILL.md` equals the Render of `rule-work-mode`.
 **＋** The skill loads while `uv run --project .guppi guppi check` or `uv run --project .guppi guppi test` finds something: its lines Tests and Lint run both commands with `--exit-zero`, and each line comes back with the output of its command and a last line that names the exit code of its run.
-**＋** On the branch `main`, when `raw/<date>/<hi HHMM>/spec.md` holds the opening Case of a sprint, Case `<id>-1`, whose first task line runs `git switch -c <id>`, the agent runs that line before any other task and before it writes `work.md`, ticks its box, and runs the rest of the Spec on the branch `<id>`.
-**＋** On the branch `main` with any other Spec, the skill stops and says so, and nothing is written or changed.
+**＋** On the main branch, the name that the key `main_branch` of `guppi.toml` sets, when `raw/<date>/<hi HHMM>/spec.md` holds the opening Case of a sprint, Case `<id>-1`, whose first task line runs `git switch -c <id>`, the agent runs that line before any other task and before it writes `work.md`, ticks its box, and runs the rest of the Spec on the branch `<id>`.
+**＋** On the main branch with any other Spec, the skill stops and says so, and nothing is written or changed.
 **＋** On another branch, before the first change, the agent writes `raw/<date>/<hi HHMM>/work.md`: under `## Baseline` the exit code of `uv run --project .guppi guppi test` and of `uv run --project .guppi guppi check`, as the last line of Tests and of Lint names it, with each failing test and each lint finding line as printed, and an empty `## Expected red`.
 **＋** When `work.md` already stands, its `## Baseline` stays as it is.
 **＋** The agent runs the tasks of `raw/<date>/<hi HHMM>/spec.md` in the order the Spec holds them, and ticks each box of code, a test, a migration or a `by hand` check in the reply that finishes the task; a task line that opens with a code span holding `guppi sprint-close` it neither runs nor ticks, since the librarian runs it.
@@ -42,7 +42,7 @@ Then:
 
 ## Result
 
-2026-11-23, Work Mode of session 1353, uv run --project .guppi guppi render --check (exit 0), .claude/skills/work/SKILL.md against each line of the Criterion, main transcript 68550048-efc7-4790-9bd8-17ed548134c2.jsonl, vault/raw/2026-11-20/1353/spec.md and work.md: /work loaded while guppi check exited 1, its Tests and Lint lines came back with their output and a last line naming the exit code (0 and 1); on branch plugin work.md was written before the first change with the exit codes, the 7 lint finding lines and an empty Expected red; the code tasks ran in the order of the Spec (lines 81, 82, 340, 455, 497) and each was ticked; the full guppi test after the last task gave 1978 passed and no failing test against the Baseline; no Case was ratified in this Work Mode and the branch was not main, so those lines and the lines on /box and guppi sprint-close were read against the text of the skill, which holds them
+2026-11-28, Retro, uv run --project .guppi guppi render --check exit 0; .claude/skills/work/SKILL.md names the main branch `main`, the value main_branch of guppi.toml sets, runs the line git switch -c <id> of an opening Case first and stops on the main branch with any other Spec; its lines Tests and Lint run both commands with --exit-zero and its text sets each line of the Criterion; in this session, in the VS Code extension, /work loaded with the instruction "Run these 2 commands first" in place of the output of Tests and Lint, as lesson-vs-code-extension-hands-the-skill-preamble-to-the-agent names, and the agent ran both commands itself
 
 ## History
 
@@ -66,3 +66,5 @@ Then:
 - 2026-11-20 updated: the Criterion replaced whole — on main Work Mode runs the branch task of the opening Case of a sprint first; the method names the first /work after the render of that text; the defer of case 1008 retired · [[decision-case-1034.2]]
 - 2026-11-23 status: pending → passed · raw/2026-11-20/1353/ledger.md#L19
 - 2026-11-26 updated: the purpose names the main branch in words, and the method names no branch and reads the render check and the rendered skill, no transcript of a session · [[decision-case-1070.6]]
+- 2026-11-28 updated: the Criterion replaced whole — it names the main branch by its setting, not as main · [[decision-case-1098.3]]
+- 2026-11-28 status: pending → passed · raw/2026-11-28/1722/ledger.md#L38

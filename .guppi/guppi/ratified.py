@@ -91,8 +91,9 @@ The map. After each run that writes, places or removes a Case or a defer, the
 hook rebuilds the map of the plan file right under its title line, cut from the Cases of the
 plan — the plan file and then its Cases file, by `ledger.plan_cases_text`, the one reading of
 the Cases of the plan; a plan file that holds Cases of its own, written before its Cases file
-stood, keeps them — between `MAP_OPEN` and
-`MAP_CLOSE`: a table of one row per top-level Case with its open `stop:` lines and open `read`
+stood, keeps them — opening with its head line, the bold words Map of the Cases,
+with no line that only marks where it starts or ends: a table of one row per
+top-level Case with its open `stop:` lines and open `read`
 lines, a Mermaid diagram of the Cases in order, and an entry per Case and sub-case — 🧩, its id
 and name and the path of its case file, then each task line without its sub-points, indented
 under the entry after its box: `[x]` for a ticked line, `[ ] ⛔` for an open
@@ -107,7 +108,14 @@ with a box at its first character, a heading or `# `, and none is `## Deferred`,
 `split_cases`, the tickers and `place` read the plan and `spec.md` as before. The line that
 opens a map of `spec.md` says that each box copies the box of its task line below and is no
 task of its own; the line that opens the map of the plan file, `plan_map_head`, names its
-Cases file, where those task lines stand. `guppi ratified --map <file>
+Cases file, where those task lines stand. One function, `map_spans`, finds where
+each map stands, one document at a time — the text from one line that opens with `APPROVED` to
+the next, or the whole text where none stands: a map opens at its head line, or at the old
+`MAP_OPEN` line, before any Case heading of its document, and ends at the old `MAP_CLOSE` line
+or just before the first heading, `---` separator line or `APPROVED` line below it, or at the
+end of its document; `without_map`, `without_maps`, `plan_cases`, `with_map` and
+`rebuild_spec_maps` use it, so that a map of the old form, its closing line there or not, is
+cut out and rebuilt in the new form. `guppi ratified --map <file>
 --session <stamp>` prints the map of the Cases of a file and of the Cases file beside it, its
 boxes taken in the same way, before any payload is read, and writes nothing.
 
@@ -912,8 +920,11 @@ def write_parent(plan: Path, case: str, text: str, approved: Path | None = None)
 
 # --- the map ----------------------------------------------------------
 
+# The lines that opened and closed a map before its head line did: still read, so that an old
+# map is found and rebuilt in the new form, and never written.
 MAP_OPEN = "<!-- map: written by guppi ratified from the Cases below -->"
 MAP_CLOSE = "<!-- /map -->"
+MAP_WORDS = "**Map of the Cases**"  # the words that open the head line of every map
 TICKED = ("[x]", "[X]")
 TICKED_BOX, OPEN_BOX = "[x]", "[ ]"
 CASE_SIGN, STOP_SIGN, CHECK_SIGN = "🧩", "⛔", "🔍"
@@ -1053,7 +1064,7 @@ def case_map(
         case: map_tasks(keep_boxes(boxes, case, lines) if boxes else lines)
         for case, _, lines in live
     }
-    out = [MAP_OPEN, "", head, ""]
+    out = [head, ""]
     tops = [(c, n) for c, n, _ in live if "." not in c]
     if tops:
         out += ["| Case | Name | ⛔ open stops | 🔍 open checks |", "|---|---|---|---|"]
@@ -1092,37 +1103,83 @@ def case_map(
             out.append(f"  - {box} {lead}{task}{tail}")
     if later:
         out += ["", "**Deferred:** " + "; ".join(f"{case} — {name}" for case, name in later)]
-    out += ["", MAP_CLOSE]
+    while out and not out[-1]:
+        out.pop()
     return out
 
 
-def without_map(text: str) -> str:
-    """`text` with no map: the lines from `MAP_OPEN` to `MAP_CLOSE` out, with the blank line
-    after them."""
-    lines = text.splitlines()
-    starts = [i for i, line in enumerate(lines) if line.strip() == MAP_OPEN]
-    if not starts:
-        return text
-    start = starts[0]
-    end = next((j for j in range(start, len(lines)) if lines[j].strip() == MAP_CLOSE), None)
-    if end is None:
-        return text
-    end += 1
-    while end < len(lines) and not lines[end].strip():
-        end += 1
-    del lines[start:end]
+def ends_map(line: str) -> bool:
+    """A line that ends a map just before it: a heading, a `---` separator line or the stamp
+    of an approved document."""
+    return bool(HEADING.match(line)) or line.strip() == "---" or line.startswith(APPROVED)
+
+
+def map_in(lines: list[str], start: int, end: int) -> tuple[int, int] | None:
+    """`(first, after)` of the map of the document `lines[start:end]`, `after` the index past
+    its last line that is not blank; None when the document holds none. A map opens at a line
+    that starts with `MAP_WORDS`, or at an old `MAP_OPEN` line, before any Case heading of the
+    document; an old map ends at its `MAP_CLOSE` line, and any other map, an old one with no
+    closing line included, just before the first line `ends_map` takes, or at the end of the
+    document."""
+    first = None
+    for i in range(start, end):
+        if CASE_HEADING.match(lines[i]):
+            return None
+        if lines[i].strip() == MAP_OPEN or lines[i].startswith(MAP_WORDS):
+            first = i
+            break
+    if first is None:
+        return None
+    old = lines[first].strip() == MAP_OPEN
+    after = first + 1
+    while after < end and not ends_map(lines[after]):
+        if old and lines[after].strip() == MAP_CLOSE:
+            return first, after + 1
+        after += 1
+    while after > first + 1 and not lines[after - 1].strip():
+        after -= 1
+    return first, after
+
+
+def map_spans(lines: list[str]) -> list[tuple[int, int]]:
+    """`(first, after)` of each map of `lines`, one document at a time: a document is the text
+    from one line that opens with `APPROVED` to the next, or the whole text where none stands,
+    so that in a `spec.md` of several approved documents the map of each one is found. The one
+    judgment of where a map stands."""
+    stamps = [i for i, line in enumerate(lines) if line.startswith(APPROVED)]
+    bounds = sorted({0, *stamps, len(lines)})
+    spans = []
+    for start, end in pairwise(bounds):
+        found = map_in(lines, start, end)
+        if found is not None:
+            spans.append(found)
+    return spans
+
+
+def cut_spans(lines: list[str], spans: list[tuple[int, int]]) -> str:
+    """`lines` with each span out, with the blank lines after it."""
+    lines = list(lines)
+    for first, after in reversed(spans):
+        while after < len(lines) and not lines[after].strip():
+            after += 1
+        del lines[first:after]
     return "\n".join(lines).rstrip("\n") + "\n"
 
 
+def without_map(text: str) -> str:
+    """`text` with its first map out, as `map_spans` finds it, with the blank lines after it."""
+    lines = text.splitlines()
+    spans = map_spans(lines)
+    return cut_spans(lines, spans[:1]) if spans else text
+
+
 def without_maps(text: str) -> str:
-    """`text` with every map out, by `without_map` one at a time: the text of a `spec.md` of
-    several approved documents, or of a Spec, judged apart from its maps, which are rebuilt
-    once the document stands."""
-    while True:
-        bare = without_map(text)
-        if bare == text:
-            return text
-        text = bare
+    """`text` with every map out, as `map_spans` finds them, one document at a time: the text
+    of a `spec.md` of several approved documents, or of a Spec, judged apart from its maps,
+    which are rebuilt once the document stands."""
+    lines = text.splitlines()
+    spans = map_spans(lines)
+    return cut_spans(lines, spans) if spans else text
 
 
 def with_map(
@@ -1227,7 +1284,7 @@ def rebuild_spec_maps(spec: Path, project_dir: Path | None = None) -> bool:
     for start, end in pairwise(bounds):
         part = lines[start:end]
         before_any = start == 0 and 0 not in starts  # the text before the first stamp
-        if before_any or not any(line.strip() == MAP_OPEN for line in part):
+        if before_any or not map_spans(part):
             out += part
             continue
         body = list(part)

@@ -2,12 +2,12 @@
 type: rule
 kind: Leaf
 purpose: Prevents implementation starting before the plan, branch and baseline exist
-status: draft
+status: built
 enforcement: render
 governs: .claude/skills/work/SKILL.md
 render_mode: full
 parent: "[[rule-session]]"
-estimates: ["[[estimate-work-mode-runs-the-spec-on-a-branch-from-a-baseline]]", "[[estimate-work-mode-takes-the-work-readings]]"]
+estimates: ["[[estimate-work-mode-runs-the-spec-on-a-branch-from-a-baseline]]", "[[estimate-work-mode-takes-the-work-readings]]", "[[estimate-work-mode-runs-the-style-check-before-a-stop]]"]
 origin: guppi
 sprint: guppi
 created: 2026-11-28

@@ -389,13 +389,14 @@ def test_an_approval_with_a_cases_file_appends_the_map_and_then_its_cases_once(t
     with_cases_file(tmp_path)
     for _ in range(2):  # the hook runs twice: the Spec once
         assert run(payload(plan=MAP_PLAN), tmp_path) == (0, "")
-    text = spec_text(tmp_path)
-    assert text.count("## Case 7 — example") == 1 and text.count("<!-- map:") == 1
-    assert text.index("<!-- /map -->") < text.index("## Case 7 — example")
-    assert text.startswith(STAMP + "\n\n# Slice 2\n")
-    from guppi.ratified import MAP_HEAD  # the line of spec.md, its task lines below
+    from guppi.ratified import MAP_HEAD, MAP_WORDS  # the line of spec.md, its task lines below
 
-    assert MAP_HEAD in text and "`the-plan.cases.md`" not in text
+    text = spec_text(tmp_path)
+    assert text.count("## Case 7 — example") == 1 and text.count(MAP_WORDS) == 1
+    assert text.index(MAP_HEAD) < text.index("## Case 7 — example")
+    assert "<!-- map:" not in text and "<!-- /map -->" not in text  # no marker line
+    assert text.startswith(STAMP + "\n\n# Slice 2\n")
+    assert "`the-plan.cases.md`" not in text
 
 
 def test_an_approval_with_no_cases_file_appends_the_plan_alone(tmp_path):
@@ -409,9 +410,73 @@ def test_typed_approve_spec_appends_the_map_and_then_the_cases(tmp_path, monkeyp
     with_cases_file(tmp_path)
     code, _, err = run_typed(prompt(), tmp_path)
     assert (code, err) == (0, "")
+    from guppi.ratified import MAP_HEAD
+
     text = spec_text(tmp_path)
     assert "# Slice 2" in text and text.count("## Case 7 — example") == 1
-    assert text.index("<!-- /map -->") < text.index("## Case 7 — example")
+    assert text.index(MAP_HEAD) < text.index("## Case 7 — example")
+    assert "<!-- map:" not in text and "<!-- /map -->" not in text  # no marker line
+
+
+# --- the map of the new form, with no marker line ---------------------------
+
+MAP_PLAN_NEW = MAP_PLAN.replace(
+    "<!-- map: written by guppi ratified from the Cases below -->\n\n", ""
+).replace("\n\n<!-- /map -->", "")
+CASES_TWO = (
+    CASES + "\n## Case 8 — more\n\n> **then:**\n> More.\n\n```tasks\n- [ ] `guppi/y.py`\n```\n"
+)
+
+
+def test_map_of_the_new_form_approved_twice_stands_once(tmp_path):
+    from guppi.ratified import MAP_HEAD, MAP_WORDS
+
+    assert "<!--" not in MAP_PLAN_NEW
+    with_cases_file(tmp_path, plan=MAP_PLAN_NEW)
+    for _ in range(2):  # the hook runs twice: the Spec once
+        assert run(payload(plan=MAP_PLAN_NEW), tmp_path) == (0, "")
+    text = spec_text(tmp_path)
+    assert text.count("## Case 7 — example") == 1 and text.count(MAP_WORDS) == 1
+    assert text.index(MAP_HEAD) < text.index("## Case 7 — example")
+    assert "<!--" not in text.replace(STAMP, "")
+
+
+def test_map_a_second_approval_of_the_session_appends_under_the_separator_and_its_stamp(
+    tmp_path,
+):
+    from guppi.ratified import MAP_WORDS
+
+    with_cases_file(tmp_path, plan=MAP_PLAN_NEW)
+    assert run(payload(plan=MAP_PLAN_NEW), tmp_path) == (0, "")
+    later = MAP_PLAN_NEW.replace("# Slice 2", "# Slice 3")
+    with_cases_file(tmp_path, plan=later, cases=CASES_TWO)
+    assert run(payload(plan=later), tmp_path) == (0, "")
+    text = spec_text(tmp_path)
+    first, second = text.split("\n---\n\n" + STAMP + "\n\n")
+    assert first.startswith(STAMP + "\n\n# Slice 2\n") and second.startswith("# Slice 3\n")
+    assert first.count(MAP_WORDS) == 1 and second.count(MAP_WORDS) == 1
+    assert "## Case 8 — more" not in first and "| 8 | more | 0 | 0 |" in second
+    assert "<!--" not in text.replace(STAMP, "")
+
+
+def test_map_of_a_plan_with_no_cases_file_stays_whole_after_a_later_approval(tmp_path):
+    from guppi.ratified import MAP_WORDS, map_spans
+
+    alone = MAP_PLAN_NEW + "\n" + CASES  # a plan file that holds its Case itself
+    with_plan_file(tmp_path, alone)
+    assert run(payload(plan=alone), tmp_path) == (0, "")
+    before = spec_text(tmp_path)
+    lines = before.splitlines()
+    ((first, after),) = map_spans(lines)
+    kept = lines[first:after]
+    assert kept[0].startswith(MAP_WORDS) and "| 7 | example | 0 | 0 |" in kept
+    later = MAP_PLAN_NEW.replace("# Slice 2", "# Slice 3")
+    with_cases_file(tmp_path, plan=later, cases=CASES_TWO)
+    assert run(payload(plan=later), tmp_path) == (0, "")
+    text = spec_text(tmp_path)
+    assert text.startswith(before.rstrip("\n") + "\n\n---\n\n" + STAMP + "\n\n# Slice 3\n")
+    assert map_spans(text.splitlines())[0] == (first, after)
+    assert text.splitlines()[first:after] == kept
 
 
 def test_spec_joins_no_text_itself():

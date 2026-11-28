@@ -1,6 +1,6 @@
 {
   "name": "guppi",
-  "version": "0.4.1",
+  "version": "0.4.2",
   "description": "A Claude Code harness governed by ratified decisions, and the Obsidian vault it compiles into",
   "author": {
     "name": "kirMykholap"

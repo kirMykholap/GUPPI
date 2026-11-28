@@ -1856,10 +1856,10 @@ defer:
 
 
 def map_lines(text):
-    """The lines of the map of `text`, its markers included."""
+    """The lines of the first map of `text`, as `ratified.map_spans` finds it."""
     lines = text.splitlines()
-    start = lines.index(ratified.MAP_OPEN)
-    return lines[start : lines.index(ratified.MAP_CLOSE) + 1]
+    first, after = ratified.map_spans(lines)[0]
+    return lines[first:after]
 
 
 def map_run(project, argv):
@@ -1873,8 +1873,10 @@ def map_run(project, argv):
 def test_map_stands_under_the_title_line_with_table_diagram_and_entries(working):
     assert stop(working, ACK, SHOWING, ACK) == (0, "")
     plan = plan_of(working).read_text(encoding="utf-8")
-    assert plan.startswith(f"# Spec — 2026-09-09, session 1501\n\n{ratified.MAP_OPEN}\n")
+    head = ratified.plan_map_head(plan_of(working))
+    assert plan.startswith(f"# Spec — 2026-09-09, session 1501\n\n{head}\n")
     found = map_lines(plan)
+    assert found[0] == head
     assert "| 7 | пример | 0 | 1 |" in found
     assert "```mermaid" in found and '    c7["🧩 7 — пример"]' in found
     assert "- 🧩 **7 — пример** · `vault/raw/2026-09-09/1501/cases/case-7.md`" in found
@@ -1958,7 +1960,7 @@ def test_map_no_line_opens_with_a_box_a_heading_or_deferred(working):
 
 def test_map_split_cases_reads_the_plan_as_before(working):
     with_map = ratified.with_map(MAP_CASES, None, working)
-    assert ratified.MAP_OPEN in with_map
+    assert ratified.MAP_HEAD in with_map
     assert split_cases(with_map) == split_cases(MAP_CASES)
     assert ratified.without_map(with_map) == MAP_CASES
 
@@ -1968,7 +1970,7 @@ def test_map_rebuilt_after_a_write_and_after_a_removal(working):
     reply = short_case(8, "rule-y") + "```LEDGER\n" + defer_line(8, "rule-y") + "```\n"
     assert stop(working, reply, reply) == (0, "")
     plan = plan_of(working).read_text(encoding="utf-8")
-    assert plan.count(ratified.MAP_OPEN) == 1
+    assert plan.count(ratified.MAP_WORDS) == 1
     assert "**Deferred:** 8 — отложено" in map_lines(plan)
     seed_old(working)
     ratified.rebuild_map(plan_of(working), None, working)
@@ -2002,8 +2004,11 @@ def test_approved_spec_places_a_case_after_the_map(working):
     before = map_lines(spec.read_text(encoding="utf-8"))
     assert stop(working, ACK, SHOWING, ACK) == (0, "")
     text = spec.read_text(encoding="utf-8")
-    assert text.index(ratified.MAP_CLOSE) < text.index("## Case 7 —") < text.index("## Deferred")
-    after = map_lines(text)  # the map of spec.md now holds the placed Case
+    assert text.index(ratified.MAP_HEAD) < text.index("## Case 7 —") < text.index("## Deferred")
+    after = map_lines(text)
+    assert not any(
+        line.startswith("## ") for line in after
+    )  # the map of spec.md now holds the placed Case
     assert after != before and "| 7 | пример | 0 | 1 |" in after
     assert "| 5 | first | 1 | 1 |" in after
 
@@ -2085,7 +2090,7 @@ def test_spec_map_an_edit_of_the_sessions_spec_rebuilds_the_plan_map(working):
     assert boxes_run(working, spec) == (0, "", "")
     found = map_lines(plan.read_text(encoding="utf-8"))
     assert "  - [x] `guppi/x.py` — the code" in found
-    assert found[2] == ratified.plan_map_head(plan)  # the line that names its Cases file
+    assert found[0] == ratified.plan_map_head(plan)  # the line that names its Cases file
 
 
 def test_spec_map_the_map_of_spec_md_keeps_its_line_after_an_approval_of_the_plan_map(working):
@@ -2098,7 +2103,7 @@ def test_spec_map_the_map_of_spec_md_keeps_its_line_after_an_approval_of_the_pla
     spec = approved_spec(working, f"{STAMP}\n\n{joined}")
     assert ratified.rebuild_spec_maps(spec, working)
     found = map_lines(spec.read_text(encoding="utf-8"))
-    assert found[2] == ratified.MAP_HEAD
+    assert found[0] == ratified.MAP_HEAD
     assert ratified.plan_map_head(plan) not in spec.read_text(encoding="utf-8")
 
 
@@ -2122,6 +2127,92 @@ def test_spec_map_a_file_that_is_no_spec_of_a_session_folder_is_left(working):
         other.write_text(text, encoding="utf-8")
         assert boxes_run(working, other) == (0, "", "")
         assert other.read_text(encoding="utf-8") == text, where
+
+
+# --- the map with no marker line ----------------------------------------------
+
+
+def old_form(text, closed=True):
+    """`text` with its first map in the form written before its head line opened it: after a
+    `MAP_OPEN` line and, when `closed`, before a `MAP_CLOSE` line."""
+    lines = text.splitlines()
+    first, after = ratified.map_spans(lines)[0]
+    tail = ["", ratified.MAP_CLOSE] if closed else []
+    marked = [*lines[:first], ratified.MAP_OPEN, "", *lines[first:after], *tail, *lines[after:]]
+    return "\n".join(marked) + "\n"
+
+
+def test_map_no_line_of_a_map_opens_with_an_html_comment(working):
+    assert not any(line.startswith("<!--") for line in ratified.case_map(MAP_CASES, None, working))
+    assert stop(working, ACK, SHOWING, ACK) == (0, "")
+    plan = plan_of(working).read_text(encoding="utf-8")
+    assert not any(line.startswith("<!--") for line in plan.splitlines())
+    spec = two_documents(working, folder="0900")
+    ratified.rebuild_spec_maps(spec, working)
+    for document in documents(spec.read_text(encoding="utf-8")):
+        found = map_lines(document)
+        assert found[0] == ratified.MAP_HEAD
+        assert not any(line.startswith("<!--") for line in found)
+
+
+def test_map_of_the_old_form_with_or_without_its_closing_line_is_rebuilt_in_the_new_form(
+    working,
+):
+    assert stop(working, ACK, SHOWING, ACK) == (0, "")
+    plan = plan_of(working)
+    new = plan.read_text(encoding="utf-8")
+    document = ratified.with_map(MAP_CASES, None, working)
+    for closed in (True, False):
+        plan.write_text(old_form(new, closed), encoding="utf-8")
+        assert ratified.MAP_OPEN in plan.read_text(encoding="utf-8")
+        ratified.rebuild_map(plan, None, working)
+        text = plan.read_text(encoding="utf-8")
+        assert "<!--" not in text and text.count(ratified.MAP_WORDS) == 1, closed
+        assert "| 7 | пример | 0 | 1 |" in map_lines(text)
+        spec = approved_spec(working, f"{STAMP}\n\n{old_form(document, closed)}")
+        assert ratified.rebuild_spec_maps(spec, working)
+        text = spec.read_text(encoding="utf-8")
+        assert "<!--" not in text.replace(STAMP, "") and text.count(ratified.MAP_WORDS) == 1
+        assert map_lines(text)[0] == ratified.MAP_HEAD
+        assert split_cases(text) == split_cases(MAP_CASES)
+
+
+def test_map_of_each_of_two_documents_is_found_cut_out_and_rebuilt(working):
+    spec = two_documents(working, folder="0900")
+    text = spec.read_text(encoding="utf-8")
+    assert len(ratified.map_spans(text.splitlines())) == 2
+    bare = ratified.without_maps(text)
+    assert ratified.MAP_WORDS not in bare and bare.count("<!-- approved ") == 2
+    assert split_cases(bare) == split_cases(text)
+    stale = text.replace("| 8 | second | 0 | 1 |", "| 8 | second | 9 | 9 |")
+    stale = stale.replace("| 5 | first | 1 | 1 |", "| 5 | first | 9 | 9 |")
+    spec.write_text(stale, encoding="utf-8")
+    assert ratified.rebuild_spec_maps(spec, working)
+    first, second = documents(spec.read_text(encoding="utf-8"))
+    assert "| 5 | first | 1 | 1 |" in map_lines(first)
+    assert "| 8 | second | 0 | 1 |" in map_lines(second)
+    assert spec.read_text(encoding="utf-8").count(ratified.MAP_WORDS) == 2
+
+
+def test_map_with_no_heading_below_it_ends_before_the_separator_and_the_next_stamp(working):
+    alone = ratified.case_map(MAP_CASES, None, working)
+    later = "<!-- approved 16:00:00 · session 44c1aae1 -->"
+    second = ratified.with_map(SECOND_CASES, None, working)
+    text = f"{STAMP}\n\n# Plan alone\n\n" + "\n".join(alone) + f"\n\n---\n\n{later}\n\n{second}"
+    lines = text.splitlines()
+    (first, after), (other, _) = ratified.map_spans(lines)
+    assert lines[first:after] == alone
+    assert after <= lines.index("---") < lines.index(later) < other
+    bare = ratified.without_maps(text)
+    assert "\n---\n" in bare and later in bare and "## Case 8 — second" in bare
+    assert ratified.MAP_WORDS not in bare
+
+
+def test_map_the_head_words_below_a_case_heading_open_no_map(working):
+    text = MAP_CASES.replace("> First.", f"> First.\n\n{ratified.MAP_HEAD}")
+    assert ratified.MAP_HEAD in text
+    assert ratified.map_spans(text.splitlines()) == []
+    assert ratified.without_map(text) == text and ratified.without_maps(text) == text
 
 
 def test_spec_map_boxes_exits_0_with_nothing_on_stdout_on_a_payload_it_cannot_read(working):

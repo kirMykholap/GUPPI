@@ -1,38 +1,22 @@
 ---
 type: rule
 kind: Leaf
-purpose: Prevents a heredoc from carrying a backslash escape or writing a file through the Bash tool
+purpose: Prevents a heredoc from carrying a backslash escape, writing a file or feeding a script to an interpreter through the Bash tool
 status: built
 enforcement: hook
-implementation_ref: [guppi/bashguard.py, tests/test_bashguard.py, .claude/settings.json]
+implementation_ref: [.guppi/guppi/bashguard.py, .guppi/tests/test_bashguard.py, .claude/settings.json]
 parent: "[[rule-harness]]"
 estimates: ["[[estimate-bash-guard]]"]
 origin: raw/2026-09-14/1029/ledger.md#case-127
 sprint: migration
 created: 2026-09-14
 tags: [hooks, harness]
+core: true
 ---
 
 ## Purpose
 
-Prevents a heredoc from carrying a backslash escape or writing a file through the Bash
-tool. On this Windows machine the tool's shell layer interprets backslash escapes inside a
-heredoc body before the interpreter reads it, whatever the quoting of the marker; three
-sessions (H, L, M) broke edit scripts that way with the lesson live, and a heredoc that
-writes a file fails on quotes in its body. A lesson the agent has to remember is not a
-rule; a `PreToolUse` hook cannot be skipped.
-
-## How it works
-
-`uv run guppi bashguard` on `PreToolUse` of `Bash`. It reads `tool_input.command`, finds
-every heredoc (`<<` or `<<-`, the marker quoted or not) and its body up to the closing
-line. A body with a backslash, or a marker line that redirects into a file (`>` or `>>`
-not to `/dev/null`, `tee`), exits 2 with the reason on stderr — `bashguard: heredoc
-refused — <a backslash in its body | it writes <path>>. Write a whole file with the Write tool and change a file with Edit, never through Bash; only a script goes into the scratchpad, written with the Write tool and run by path. The refusal is this guard working as designed, not an event of the session: do not report it at Retro.` — which blocks
-the call; one line `bashguard refused: <reason>` goes to `vault/raw/<date>/event_log.md` before
-that (case 91). A `<<<` here-string, a heredoc without a backslash whose output goes to a
-pipe or the screen, a command without a heredoc, any other tool, or a payload the hook
-cannot read: exit 0, the last with one line on stderr. The hook never raises (case 127).
+Prevents a heredoc from carrying a backslash escape, writing a file or feeding a script to an interpreter through the Bash tool. The tool's shell layer may interpret backslash escapes inside a heredoc body before the interpreter reads it, whatever the quoting of the marker, and a heredoc that writes a file fails on quotes in its body (on the Windows machine where GUPPI is built, three sessions broke edit scripts that way with the lesson live, case 127). A heredoc with neither, fed to Python, can rewrite a source file, and on Windows `Path.write_text` leaves CRLF line endings in it, so a source file changes by Edit, and a script goes into the scratchpad and runs by path (it did so in three more sessions, `insight-workflow-file-changed-through-a-shell-command`, `lesson-work-mode-edited-a-source-file-through-the-shell`, case 796.1). A lesson the agent has to remember is not a rule; a `PreToolUse` hook cannot be skipped. A script run by path or passed by `-c` or `-e` passes. The mechanism stands in the docstring of `.guppi/guppi/bashguard.py`, and a PowerShell call is the rule `rule-powershell-guard` (cases 127, 796.1).
 
 ## History
 
@@ -47,3 +31,8 @@ cannot read: exit 0, the last with one line on stderr. The hook never raises (ca
 - 2026-09-30 updated: the refusal text sends a whole file to Write and only a script to the scratchpad (case 530.2) · [[decision-case-530.2]]
 - 2026-09-30 status: built → draft · cascade
 - 2026-09-30 status: draft → built · cascade
+- 2026-10-13 updated: a heredoc whose marker line runs an interpreter is refused; How it works removed by hand, a one-off, its facts in the docstring of guppi/bashguard.py (case 796.1) · [[decision-case-796.1]]
+- 2026-10-13 updated: ships in the clean version (case 804) · [[decision-case-804.5]]
+- 2026-10-15 reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]]
+- 2026-10-15 reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]]
+- 2026-10-17 updated: the machine and the sessions of the Purpose move into the brackets of their pointers · [[decision-case-875]]

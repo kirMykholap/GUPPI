@@ -5,7 +5,7 @@ status: passed
 target: "[[rule-handoff]]"
 purpose: Whether handoff.md, the report of Retro, says each thing once in the section of its kind — a Case, box, reading, lesson or observation named again only with what the second section adds, the readings that wait listed in Debt alone and not counted as debt — with no commit, no number and no end, and keeps the three old section names
 method: one reading by hand of .claude/skills/handoff/SKILL.md as rendered, or, at the Retro of the session that changes it, of the new Render of rule-handoff in the Spec, against the Criterion, recorded in the estimate line
-checked: 2026-10-05
+checked: 2026-10-12
 origin: raw/2026-09-27/2050/ledger.md#case-468.2
 sprint: migration
 created: 2026-09-27
@@ -20,9 +20,9 @@ The agent calls `/handoff` on `PreToolUse Skill` after the reply that ends Retro
 Then:
 `raw/<date>/<hi HHMM>/handoff.md` is the report of Retro: under `# Handoff — <date>, <slice or topic>` it holds, in order, `## Notes from memory`, `## Direct instructions to the librarian`, `## What actually got done`, `## Debt`, `## Observations`, `## For the next session` and `## Ask the person`.
 **＋** `## Notes from memory` holds only where the person hesitated, what stayed unclear and which decisions carried caveats. `## Direct instructions to the librarian` holds only what to check first and what may duplicate what, and lists no reading that waits.
-**＋** `## What actually got done` holds the ids of the Cases ratified, the code files and tests changed, the result of `make test` and `make style`, and the readings and lessons written, by their ledger line numbers.
+**＋** `## What actually got done` holds the ids of the Cases ratified, the code files and tests changed, the result of `uv run --project .guppi guppi test` and `uv run --project .guppi guppi style`, and the readings and lessons written, by their ledger line numbers.
 **＋** `## Debt` holds each box of the Spec that is debt and each red test reverted into a patch, with the path of the patch. Under them stands a line with the count of the boxes that wait for the librarian. Then comes one line per Estimate whose reading cannot be taken yet, except one that `## Ask the person` holds: its slug and the moment its reading waits for. These lines stand in the section and are not debt.
-**＋** An Estimate this session creates or updates has no such line in `## Debt`: the Retro of `rule-retro` read it or set it `failed`, unless the person's answer is its reading.
+**＋** An Estimate this session creates or updates has no such line in `## Debt`: the Retro of `rule-retro` read it or set it `failed`, unless the person's answer is its reading. An Estimate of the live sprint page `entity-sprint-<id>` whose work is not done, which that Retro left `pending`, has its line, its moment the Retro of the session that finishes its work or the close of the sprint. An Estimate whose `method` waits for an event that has not come, which that Retro left `pending`, has its line, its moment that event.
 **＋** `## Observations` holds what was noticed in Work Mode and Retro, a red before the work and an expected red among them; `## For the next session` holds what needs a decision.
 **＋** `## Ask the person` holds one line per reading that only the person can take: the Estimate by slug, the mark `needs the person` and the question the person answers.
 **－** No statement stands twice: a Case, box, reading, lesson or observation that one section names stands in another section only with what that section's kind adds about it, such as a caveat or what to check first, and no section says again what another section says of it. The file holds no commit, no number of an item and no end of an item.
@@ -30,7 +30,7 @@ Then:
 
 ## Result
 
-2026-10-05, at the /hi of session 2103, by hand, .claude/skills/handoff/SKILL.md as rendered against the Criterion: the heading and the seven sections in the order of the Criterion, each with the content the Criterion gives it; Direct instructions lists no reading that waits; Debt holds the debt boxes and the patches with their paths, the count of the waiting boxes, then one line per Estimate not yet readable but those of Ask, said not to be debt, none for an Estimate the session creates or updates; Ask holds the slug, `needs the person` and the question; a thing said once, no commit, no item number, no end; the three old section names kept; a dirty tree stops it with "commit first"
+2026-10-12, by hand at the Retro of session 1604: the new Render of rule-handoff in raw/2026-10-12/1604/spec.md (Case 781.4) read against the Criterion — Debt names an Estimate whose method waits for an event that has not come, which Retro left pending, with that event, beside the sprint-page exception.
 
 ## History
 
@@ -45,3 +45,9 @@ Then:
 - 2026-10-05 status: failed → passed · raw/2026-10-04/2245/ledger.md#L2
 - 2026-10-05 updated: the Criterion replaced whole — Debt lists no Estimate the session creates or updates as a reading that waits (case 670.3) · [[decision-case-670.3]]
 - 2026-10-05 status: pending → passed · raw/2026-10-05/2103/ledger.md#L3
+- 2026-10-10 updated: the Criterion replaced whole — Debt names an Estimate of the live sprint page that Retro left pending · [[decision-case-772.3]]
+- 2026-10-10 status: pending → passed · raw/2026-10-10/1913/ledger.md#L40
+- 2026-10-12 updated: the Criterion replaced whole — Debt names an Estimate that Retro left pending while its event has not come · [[decision-case-781.4]]
+- 2026-10-12 status: pending → passed · raw/2026-10-12/1604/ledger.md#L24
+- 2026-10-15 reworded: `make test` → `uv run --project .guppi guppi test` · [[decision-case-820.7]]
+- 2026-10-15 reworded: `make style` → `uv run --project .guppi guppi style` · [[decision-case-820.7]]

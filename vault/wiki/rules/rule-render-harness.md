@@ -4,13 +4,14 @@ kind: Leaf
 purpose: Prevents a Rule page and the harness file it governs from becoming two copies of one text
 status: built
 enforcement: check
-implementation_ref: [guppi/render.py, guppi/config.py, tests/test_render.py, .claude/settings.json]
+implementation_ref: [.guppi/guppi/render.py, .guppi/guppi/config.py, .guppi/tests/test_render.py, .claude/settings.json]
 parent: "[[rule-harness]]"
 estimates: ["[[estimate-render-harness-reproduces]]", "[[estimate-render-sync-reports]]", "[[estimate-render-harness-ticks-the-spec]]"]
 origin: raw/2026-09-09/ledger.md#case-18.1
 sprint: migration
 created: 2026-09-09
 tags: [harness, render]
+core: true
 ---
 
 ## Purpose
@@ -19,7 +20,7 @@ Prevents a Rule page and the harness file it governs from becoming two copies of
 text. Without a renderer `enforcement: render` is a label: the skill and `CLAUDE.md` are
 edited by hand, the page follows or does not, and the vault stops being the source.
 
-`parent: rule-harness` names the MOC of the harness tools: the renderer runs with lint and as the librarian's step after `cleanup` (case 89.1); the tick of case 226.2 belongs to that step.
+`parent: rule-harness` names the MOC of the harness tools: the renderer runs with lint and as the librarian's step after `cleanup` (case 89.1), and its tick of the render lines of the Spec belongs to that step (case 226.2).
 
 ## History
 
@@ -48,3 +49,9 @@ edited by hand, the page follows or does not, and the vault stops being the sour
 - 2026-09-28 updated: the render fills the language placeholders of a Render from rule-guppi-config; How it works left for the docstring of guppi/render.py (cases 193, 476.1) · [[decision-case-476.1]]
 - 2026-09-29 status: built → draft · cascade
 - 2026-09-29 status: draft → built · cascade
+- 2026-10-13 updated: ships in the clean version (case 804) · [[decision-case-804.5]]
+- 2026-10-14 updated: the pointer stands in a bracket of its own · [[decision-case-809]]
+- 2026-10-15 reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]]
+- 2026-10-15 reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]]
+- 2026-11-27 status: built → draft · cascade
+- 2026-11-28 status: draft → built · cascade

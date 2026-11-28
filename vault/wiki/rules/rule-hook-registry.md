@@ -12,6 +12,7 @@ origin: raw/2026-09-09/ledger.md#case-18.2
 sprint: migration
 created: 2026-09-09
 tags: [hooks, harness, render]
+core: true
 ---
 
 ## Purpose
@@ -20,7 +21,7 @@ Prevents a hook from being registered by hand, outside a ratified decision. A ho
 Rule names `.claude/settings.json` in `implementation_ref`, but nothing ties the
 file to the pages: a registration added or dropped by hand changes what fires with
 no ledger line behind it. This page is the `"hooks"` key of that file; adding a
-hook is an `update` of this page in the same Case that creates the hook's Rule.
+hook is an `update` of this page in the same Case that creates the hook's Rule, or that adds the hook to the Rule whose check it runs.
 
 `parent: rule-settings`: the file is one text of several rules, and the registry is
 one of them (case 85.3). A hook in an agent's own frontmatter is part of that
@@ -30,41 +31,43 @@ agent's Render and is ratified with it; this page holds the registrations only.
 
 <!-- rule-hook-registry -->
     "SessionStart": [
-      { "hooks": [ { "type": "command", "command": "uv run guppi event session-start", "timeout": 30 },
-                   { "type": "command", "command": "uv run guppi render --sync", "timeout": 60 } ] },
+      { "hooks": [ { "type": "command", "command": "uv run --project \"${CLAUDE_PROJECT_DIR}/.guppi\" guppi event session-start", "timeout": 30 },
+                   { "type": "command", "command": "uv run --project \"${CLAUDE_PROJECT_DIR}/.guppi\" guppi render --sync", "timeout": 60 } ] },
       { "matcher": "compact",
-        "hooks": [ { "type": "command", "command": "uv run guppi recall", "timeout": 30 } ] }
+        "hooks": [ { "type": "command", "command": "uv run --project \"${CLAUDE_PROJECT_DIR}/.guppi\" guppi recall", "timeout": 30 } ] }
 ],
 "UserPromptSubmit": [
-  { "hooks": [ { "type": "command", "command": "uv run guppi event prompt", "timeout": 30 }, { "type": "command", "command": "uv run guppi context --prompt", "timeout": 30 }, { "type": "command", "command": "uv run guppi casecheck --prompt", "timeout": 30 }, { "type": "command", "command": "uv run guppi sprint --hi", "timeout": 30 },
-               { "type": "command", "command": "uv run guppi gate", "timeout": 30 } ] }
+  { "hooks": [ { "type": "command", "command": "uv run --project \"${CLAUDE_PROJECT_DIR}/.guppi\" guppi event prompt", "timeout": 30 }, { "type": "command", "command": "uv run --project \"${CLAUDE_PROJECT_DIR}/.guppi\" guppi context --prompt", "timeout": 30 }, { "type": "command", "command": "uv run --project \"${CLAUDE_PROJECT_DIR}/.guppi\" guppi casecheck --prompt", "timeout": 30 }, { "type": "command", "command": "uv run --project \"${CLAUDE_PROJECT_DIR}/.guppi\" guppi sprint --hi", "timeout": 30 }, { "type": "command", "command": "uv run --project \"${CLAUDE_PROJECT_DIR}/.guppi\" guppi spec --typed", "timeout": 30 },
+               { "type": "command", "command": "uv run --project \"${CLAUDE_PROJECT_DIR}/.guppi\" guppi gate", "timeout": 30 } ] }
 ],
 "PreToolUse": [
 
       { "matcher": "ExitPlanMode",
-        "hooks": [ { "type": "command", "command": "uv run guppi prespec", "timeout": 30 } ] },
+        "hooks": [ { "type": "command", "command": "uv run --project \"${CLAUDE_PROJECT_DIR}/.guppi\" guppi prespec", "timeout": 30 } ] },
       { "matcher": "Skill",
-        "hooks": [ { "type": "command", "command": "uv run guppi gate", "timeout": 30 } ] },
+        "hooks": [ { "type": "command", "command": "uv run --project \"${CLAUDE_PROJECT_DIR}/.guppi\" guppi gate", "timeout": 30 } ] },
       { "matcher": "Edit|Write|MultiEdit",
-  "hooks": [ { "type": "command", "command": "uv run guppi guard", "timeout": 30 }, { "type": "command", "command": "uv run guppi ratified --guard", "timeout": 30 } ] },
+  "hooks": [ { "type": "command", "command": "uv run --project \"${CLAUDE_PROJECT_DIR}/.guppi\" guppi guard", "timeout": 30 }, { "type": "command", "command": "uv run --project \"${CLAUDE_PROJECT_DIR}/.guppi\" guppi ratified --guard", "timeout": 30 }, { "type": "command", "command": "uv run --project \"${CLAUDE_PROJECT_DIR}/.guppi\" guppi frontierguard", "timeout": 30 } ] },
 { "matcher": "Bash",
-  "hooks": [ { "type": "command", "command": "uv run guppi bashguard", "timeout": 30 } ] },
+  "hooks": [ { "type": "command", "command": "uv run --project \"${CLAUDE_PROJECT_DIR}/.guppi\" guppi bashguard", "timeout": 30 }, { "type": "command", "command": "uv run --project \"${CLAUDE_PROJECT_DIR}/.guppi\" guppi frontierguard", "timeout": 30 } ] },
+{ "matcher": "PowerShell",
+  "hooks": [ { "type": "command", "command": "uv run --project \"${CLAUDE_PROJECT_DIR}/.guppi\" guppi powershellguard", "timeout": 30 }, { "type": "command", "command": "uv run --project \"${CLAUDE_PROJECT_DIR}/.guppi\" guppi frontierguard", "timeout": 30 } ] },
 { "matcher": "Read",
-  "hooks": [ { "type": "command", "command": "uv run guppi pageread", "timeout": 30 } ] },
+  "hooks": [ { "type": "command", "command": "uv run --project \"${CLAUDE_PROJECT_DIR}/.guppi\" guppi pageread", "timeout": 30 }, { "type": "command", "command": "uv run --project \"${CLAUDE_PROJECT_DIR}/.guppi\" guppi grepguard", "timeout": 30 } ] },
 { "matcher": "Grep",
-  "hooks": [ { "type": "command", "command": "uv run guppi grepguard", "timeout": 30 } ] }
+  "hooks": [ { "type": "command", "command": "uv run --project \"${CLAUDE_PROJECT_DIR}/.guppi\" guppi grepguard", "timeout": 30 } ] }
 
     ],
     "PostToolUse": [
-      { "hooks": [ { "type": "command", "command": "uv run guppi event tool", "timeout": 30 } ] },
+      { "hooks": [ { "type": "command", "command": "uv run --project \"${CLAUDE_PROJECT_DIR}/.guppi\" guppi event tool", "timeout": 30 } ] },
       { "matcher": "ExitPlanMode",
-        "hooks": [ { "type": "command", "command": "uv run guppi spec", "timeout": 30 } ] }, { "matcher": "Read", "hooks": [ { "type": "command", "command": "uv run guppi pageread --after", "timeout": 30 } ] }, { "matcher": "Bash|PowerShell", "hooks": [ { "type": "command", "command": "uv run guppi shellwrite", "timeout": 30 } ] }
+        "hooks": [ { "type": "command", "command": "uv run --project \"${CLAUDE_PROJECT_DIR}/.guppi\" guppi spec", "timeout": 30 } ] }, { "matcher": "Read", "hooks": [ { "type": "command", "command": "uv run --project \"${CLAUDE_PROJECT_DIR}/.guppi\" guppi pageread --after", "timeout": 30 } ] }, { "matcher": "Bash|PowerShell", "hooks": [ { "type": "command", "command": "uv run --project \"${CLAUDE_PROJECT_DIR}/.guppi\" guppi shellwrite", "timeout": 30 } ] }, { "matcher": "Edit|Write|MultiEdit", "hooks": [ { "type": "command", "command": "uv run --project \"${CLAUDE_PROJECT_DIR}/.guppi\" guppi ratified --boxes", "timeout": 30 } ] }, { "matcher": "Edit|Write|MultiEdit", "hooks": [ { "type": "command", "command": "uv run --project \"${CLAUDE_PROJECT_DIR}/.guppi\" guppi codewrite", "timeout": 30 } ] }
     ],
     "Stop": [
-      { "hooks": [ { "type": "command", "command": "uv run guppi ledger", "timeout": 30 }, { "type": "command", "command": "uv run guppi ratified", "timeout": 30 }, { "type": "command", "command": "uv run guppi casecheck", "timeout": 30 }, { "type": "command", "command": "uv run guppi context", "timeout": 30 }, { "type": "command", "command": "uv run guppi onward", "timeout": 30 }, { "type": "command", "command": "uv run guppi onward --plan", "timeout": 30 } ] }
+      { "hooks": [ { "type": "command", "command": "uv run --project \"${CLAUDE_PROJECT_DIR}/.guppi\" guppi ledger", "timeout": 30 }, { "type": "command", "command": "uv run --project \"${CLAUDE_PROJECT_DIR}/.guppi\" guppi ratified", "timeout": 30 }, { "type": "command", "command": "uv run --project \"${CLAUDE_PROJECT_DIR}/.guppi\" guppi casecheck", "timeout": 30 }, { "type": "command", "command": "uv run --project \"${CLAUDE_PROJECT_DIR}/.guppi\" guppi context", "timeout": 30 }, { "type": "command", "command": "uv run --project \"${CLAUDE_PROJECT_DIR}/.guppi\" guppi onward", "timeout": 30 }, { "type": "command", "command": "uv run --project \"${CLAUDE_PROJECT_DIR}/.guppi\" guppi onward --plan", "timeout": 30 } ] }
     ],
     "SubagentStop": [
-      { "hooks": [ { "type": "command", "command": "uv run guppi casecheck --subagent", "timeout": 30 } ] }
+      { "hooks": [ { "type": "command", "command": "uv run --project \"${CLAUDE_PROJECT_DIR}/.guppi\" guppi casecheck --subagent", "timeout": 30 }, { "type": "command", "command": "uv run --project \"${CLAUDE_PROJECT_DIR}/.guppi\" guppi libreport", "timeout": 30 } ] }
     ]
 <!-- /rule-hook-registry -->
 
@@ -105,3 +108,16 @@ agent's Render and is ratified with it; this page holds the registrations only.
 - 2026-10-07 updated: uv run guppi casecheck --prompt registered on UserPromptSubmit (case 699.1) · [[decision-case-699.1]]
 - 2026-10-07 updated: guppi shellwrite registered on PostToolUse of Bash and PowerShell (case 710.1) · [[decision-case-710.1]]
 - 2026-10-09 updated: UserPromptSubmit runs guppi sprint --hi, which tells the agent at /hi to start /sprint-open when the sprint is closed (case 743.7) · [[decision-case-743.7]]
+- 2026-10-13 updated: guppi powershellguard registered on PreToolUse of PowerShell (case 796.2) · [[decision-case-796.2]]
+- 2026-10-13 updated: ships in the clean version (case 804) · [[decision-case-804.5]]
+- 2026-10-15 reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]]
+- 2026-10-30 updated: the hook grepguard registered on PreToolUse of Read beside pageread (case 925.1) · [[decision-case-925.1]]
+- 2026-10-31 updated: the SubagentStop hook guppi libreport registered · [[decision-case-965]]
+- 2026-10-31 updated: the SessionStart hook guppi links --write registered · [[decision-case-967.3]]
+- 2026-11-01 updated: UserPromptSubmit → guppi spec --typed · [[decision-case-987.1]]
+- 2026-11-02 updated: the SessionStart hook guppi links --write removed with the graph of links · [[decision-case-999.1]]
+- 2026-11-03 updated: the PreToolUse hook guppi frontierguard registered on Edit, Write and MultiEdit · [[decision-case-1012]]
+- 2026-11-04 updated: guppi codewrite registered on PostToolUse of Edit, Write and MultiEdit · [[decision-case-1028.1]]
+- 2026-11-20 updated: each hook command names .guppi under the folder that Claude Code was opened in · [[decision-case-1032.1]]
+- 2026-11-26 updated: guppi frontierguard registered on PreToolUse of Bash and of PowerShell · [[decision-case-1069.1]]
+- 2026-11-27 updated: guppi ratified --boxes registered on PostToolUse of Edit, Write and MultiEdit · [[decision-case-1085.2]]

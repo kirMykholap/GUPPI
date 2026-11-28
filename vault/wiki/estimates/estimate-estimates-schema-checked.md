@@ -4,8 +4,8 @@ kind: QA
 status: passed
 target: "[[rule-estimates-schema]]"
 purpose: An Estimate page in the shape of the rendered schema has no schema finding and a page outside it has one per defect
-method: pytest tests/test_schemas.py -k estimate on the live vault/wiki/estimates/schema.yaml — a page in the shape, a page without method, then one defect at a time; the live reading make lint, no schema finding on wiki/estimates/
-checked: 2026-10-02
+method: "by hand, after the librarian's run that renders vault/wiki/estimates/schema.yaml from the Render of rule-estimates-schema that holds the field once: the output of uv run --project .guppi pytest .guppi/tests/test_schemas.py -k estimate over that live file, the tests of once among them, and the output of uv run --project .guppi guppi check, no schema finding on wiki/estimates/, read against the Criterion, both outputs in the estimate line"
+checked: 2026-10-31
 origin: raw/2026-09-22/0014/ledger.md#case-304.4
 sprint: migration
 created: 2026-09-22
@@ -18,15 +18,17 @@ When:
 `guppi render` writes `vault/wiki/estimates/schema.yaml` from `rule-estimates-schema`, and `guppi lint` reads a page of `vault/wiki/estimates/`.
 
 Then:
-The file equals the Render. Lint reads from it: required `type, kind, status, target, method, origin, sprint, created, tags`; optional `purpose, checked`; values `kind: QA | Research`, `status: pending | passed | failed`; the sections `## Criterion` and `## History` required, `## Result` optional, `## Result` required on `passed` and on `failed`.
+The file equals the Render. Lint reads from it: required `type, kind, status, target, method, origin, sprint, created, tags`; optional `purpose, checked, deferred_by, core, once`; values `kind: QA | Research`, `status: pending | passed | failed`, `core: true`, `once: true`; the sections `## Criterion` and `## History` required, `## Result` optional, `## Result` required on `passed` and on `failed`.
 **＋** An Estimate page with these fields, values and sections has no `schema` finding; one lacking a required field, with a value outside the list, with a conditional not met or lacking a required section has one finding per defect.
 **＋** An Estimate page without a `method` field has the finding `schema: missing field method`.
-**＋** `fields` and `sections` describe each name of these lists; `description` holds, among its paragraphs, the introduction, the `failed` paragraph, the fields deliberately absent, the two kinds, and the Result and Criterion paragraph; `examples` holds the example pages.
+**＋** An Estimate page in the shape with `core: true`, `origin: guppi` and `sprint: guppi` has no `schema` finding.
+**＋** An Estimate page in the shape with `once: true` has no `schema` finding, and one with any other value of `once` has one finding.
+**＋** `fields` and `sections` describe each name of these lists, `core` and `once` among them; the description of `once` says that a one-time Estimate targets the live sprint page and that lint reports one whose target is not a sprint page; the descriptions of `origin` and `sprint` name the value `guppi` on a page with `core: true` in the clean version; `description` holds, among its paragraphs, the introduction, the sentence on a one-time Estimate, the `failed` paragraph, the fields deliberately absent, the two kinds, and the Result and Criterion paragraph; `examples` holds the example pages.
 **－** `description`, `fields` and `sections` name no `unmigrated` count, no recut of an older page, no `## Context` or `## Method` section, and no `Given:` kept on an older page.
 
 ## Result
 
-2026-10-02, uv run pytest tests/test_schemas.py -k estimate: 6 passed, 1 skipped (estimates: no conditional on a field); make lint of the Baseline printed no schema line on wiki/estimates/
+2026-10-31, at the /hi of session 2307, by uv run --project .guppi pytest .guppi/tests/test_schemas.py -k estimate and uv run --project .guppi guppi check: 10 passed, 1 skipped (estimates: no conditional on a field), test_an_estimate_with_once_true_has_no_finding and test_an_estimate_with_once_false_is_one_finding among the passed, over the live vault/wiki/estimates/schema.yaml that the librarian of session 1831 rendered with once; guppi check printed 18 lines, exit 1, no render finding and no schema finding on wiki/estimates/
 
 ## History
 
@@ -43,3 +45,11 @@ The file equals the Render. Lint reads from it: required `type, kind, status, ta
 - 2026-10-01 updated: the test of a section required under a condition now covers ## Result on passed and failed; the Criterion stands, and the question case 576 put off is answered (case 583) · [[decision-case-583]]
 - 2026-10-02 updated: the Criterion restored whole — the text of case 506.1, which case 583 meant to keep and its update with change alone replaced (case 588.1) · [[decision-case-588.1]]
 - 2026-10-02 status: pending → passed · raw/2026-10-02/1834/ledger.md#L32
+- 2026-10-12 updated: the Criterion replaced whole — deferred_by is an optional field of an Estimate page · [[decision-case-781.7]]
+- 2026-10-12 status: pending → passed · raw/2026-10-12/1604/ledger.md#L27
+- 2026-10-13 updated: the Criterion replaced whole — the field core and the shipped values (case 804) · [[decision-case-804.3]]
+- 2026-10-13 status: pending → passed · raw/2026-10-13/1753/ledger.md#L118
+- 2026-10-15 reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]]
+- 2026-10-15 reworded: `make lint` → `uv run --project .guppi guppi check` · [[decision-case-820.7]]
+- 2026-10-31 updated: the Criterion replaced whole — the optional field once with its one value true; the method waits for the render of the schema · [[decision-case-969.1]]
+- 2026-11-01 status: pending → passed · raw/2026-10-31/2307/ledger.md#L2

@@ -12,11 +12,12 @@ origin: raw/2026-09-22/0014/ledger.md#case-306.1
 sprint: migration
 created: 2026-09-22
 tags: [harness, render, schema]
+core: true
 ---
 
 ## Purpose
 
-Prevents an Entity page from carrying a field or section outside the shape lint checks, or lacking one it needs. The Render is `vault/wiki/entities/schema.yaml`, the file `guppi lint` reads for every page of `wiki/entities/`. The lists are what lint reads; `description`, `fields`, `sections` and `examples` are the prose of the former `schema.md` as data — lint refuses a listed name without a description and a description without a name (case 304.8). `rules` is the backlink of the edge Rule → Entity, computed by the cascade of `generate` from the `applies_to` of the live rules (case 305); `## Terms` is the section of the glossary page, `entity-glossary` (case 306).
+Prevents an Entity page from carrying a field or section outside the shape lint checks, or lacking one it needs. The Render is `vault/wiki/entities/schema.yaml`, the file `guppi lint` reads for every page of `wiki/entities/`. The lists are what lint reads; `description`, `fields`, `sections` and `examples` are the prose of the schema as data — lint refuses a listed name without a description and a description without a name (case 304.8). `rules` is the backlink of the edge Rule → Entity, computed by the cascade of `generate` from the `applies_to` of the live rules (case 305); `## Terms` is the section of the glossary page, `entity-glossary` (case 306).
 
 ## Render
 
@@ -41,13 +42,14 @@ description: |
 
   Two Entities of GUPPI hold content in a section of their own: the sprint page, `entity-sprint-<id>`, in `## Milestones`, `## Backlog` and `## Closed` (case 234), and the glossary page, `entity-glossary`, in `## Terms` — a flat table of the terms; `guppi sprint` and `guppi glossary` render `sprint.md` and `glossary.md` from them, and `rule-sprint` and `rule-glossary` are their guards (case 306).
 
-  No body section is derived from a ref field: `estimates`, `children`, `parent`, `rules` and `code_ref` are the link, seen by Obsidian since case 148.1 (case 166.1). `deferred_by` is written on a defer and cleared on a `supersedes` by `guppi generate`, under the condition that `rule-case-protocol` sets, never by hand (case 52.3).
+  No body section is derived from a ref field: `estimates`, `children`, `parent`, `rules` and `code_ref` are the link, seen by Obsidian (since case 148.1; case 166.1). `deferred_by` is written on a defer and cleared on a `supersedes` by `guppi generate`, under the condition that `rule-case-protocol` sets, never by hand (case 52.3).
 properties:
   required: [type, kind, purpose, status, estimates, origin, sprint, created, tags]
-  optional: [parent, children, code_ref, deferred_by, rules]
+  optional: [parent, children, code_ref, deferred_by, rules, core]
   values:
     kind: [MOC, Leaf]
     status: [draft, built, archived]
+    core: [true]
   conditional:
     - when: {kind: Leaf}
       required: [parent]
@@ -79,9 +81,11 @@ fields:
   code_ref: |
     optional; list of paths. Code, commits or PRs. Allowed on both kinds: a Leaf points at files, a MOC may point at the directory or module it corresponds to. The field is the link; no body section repeats it (case 166.1).
   origin: |
-    required; `raw/YYYY-MM-DD/HHMM/ledger.md#case-N` — the date form, `raw/YYYY-MM-DD/ledger.md#case-N`, on pages born before 2026-09-13 (case 103.6). The ratified decision that created it.
+    required; `raw/YYYY-MM-DD/HHMM/ledger.md#case-N`, and lint also accepts the date form `raw/YYYY-MM-DD/ledger.md#case-N` (the form of the pages of the repository of GUPPI born before 2026-09-13, case 103.6). The ratified decision that created it. On a page with `core: true` in the clean version that `guppi ship` writes, it is `guppi`, and lint accepts it there (case 804).
   sprint: |
-    required; the sprint id.
+    required; the sprint id; `guppi` on a page with `core: true` in the clean version that `guppi ship` writes (case 804).
+  core: |
+    optional; `true`. The page is part of GUPPI: in the repository of GUPPI, `guppi ship` writes it into the clean version that a project installs; a page without it is a page of the project that holds it. Set by a Case, never by hand (case 804).
   created: |
     required; date.
   tags: |
@@ -167,3 +171,8 @@ examples:
 - 2026-09-29 status: built → draft · cascade
 - 2026-09-29 status: draft → built · cascade
 - 2026-09-30 updated: deferred_by is cleared on a supersedes under the condition that rule-case-protocol sets (case 549) · [[decision-case-549]]
+- 2026-10-13 updated: the field core, and the value guppi of origin and sprint on a page of the clean version (case 804) · [[decision-case-804.1]]
+- 2026-10-13 updated: ships in the clean version (case 804) · [[decision-case-804.5]]
+- 2026-10-14 updated: each pointer stands in a bracket of its own · [[decision-case-809]]
+- 2026-10-16 updated: the description of core names the repository of GUPPI and says that a page without it is a page of the project that holds it · [[decision-case-856.1]]
+- 2026-10-26 updated: the old forms said by what lint accepts, their dates in brackets · [[decision-case-881.21]]

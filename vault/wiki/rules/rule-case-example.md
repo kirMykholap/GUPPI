@@ -4,6 +4,7 @@ kind: Leaf
 purpose: Prevents a Case from being written in a form the check of its file refuses because the agent that writes it saw no example of the form
 status: built
 enforcement: render
+implementation_ref: [.guppi/tests/test_case_schema.py]
 governs: vault/wiki/case-example.md
 render_mode: full
 parent: "[[rule-plan-mode]]"
@@ -12,11 +13,12 @@ origin: raw/2026-10-07/1804/ledger.md#case-717.1
 sprint: migration
 created: 2026-10-07
 tags: [session, workflow, harness]
+core: true
 ---
 
 ## Purpose
 
-Prevents a Case from being written in a form the check of its file refuses because the agent that writes it saw no example of the form. Until case 717.1 the examples stood in `case-schema.md`, the Render of [[rule-case-protocol]], which `case-guppi` reads whole on every dispatch, a dispatch that answers only with rounds included, and every later turn of the dispatch read them again from the cache. Here they stand apart, and `case-guppi` reads them once in a dispatch, just before it first writes the file of a Case ([[rule-case-build]]). The example Case passes the check of `rule-case-check`, and the test of its Estimate runs that check over it (case 646).
+Prevents a Case from being written in a form the check of its file refuses because the agent that writes it saw no example of the form. The examples stand apart from `case-schema.md`, the Render of [[rule-case-protocol]], which `case-guppi` reads whole on every dispatch, a dispatch that answers only with rounds included (until case 717.1 they stood there, and every later turn of the dispatch read them again from the cache). Here `case-guppi` reads them once in a dispatch, just before it first writes the file of a Case ([[rule-case-build]]). The example Case passes the check of `rule-case-check`, and the test of its Estimate runs that check over it (case 646).
 
 ## Render
 
@@ -104,7 +106,7 @@ The Case below is written in the chat form that `case-guppi` writes into its fil
 >   - ref: `entity-cart`
 >   - kind: `QA`
 >   - purpose: `Whether the cart shows its items within 200 ms`
->   - method: `make test-cart, which runs uv run pytest tests/test_cart_view.py -k render_time`
+>   - method: `make test-cart, which runs pytest cart/tests/test_view.py -k render_time`
 >   - tags: `[cart, performance]`
 > - [ ] `src/cart/view.py`: the cart reads its items in one query.
 > - [ ] read `estimate-cart-renders-in-time`
@@ -134,7 +136,7 @@ create:
     ref: entity-cart
     kind: QA
     purpose: Whether the cart shows its items within 200 ms
-    method: make test-cart, which runs uv run pytest tests/test_cart_view.py -k render_time
+    method: make test-cart, which runs pytest cart/tests/test_view.py -k render_time
     tags: [cart, performance]
 update:
   - slug: entity-checkout
@@ -152,3 +154,7 @@ update:
 - 2026-10-07 estimate estimate-case-example-passes-the-check added · [[decision-case-717.1]]
 - 2026-10-07 status: draft → built · cascade
 - 2026-10-08 updated: the cart Estimate of both examples names a make target, the form a MOC's Estimate takes (case 735) · [[decision-case-735]]
+- 2026-10-13 updated: ships in the clean version (case 804) · [[decision-case-804.5]]
+- 2026-10-14 updated: the history of the examples stands in the bracket of its pointer · [[decision-case-809]]
+- 2026-10-15 updated: the example Estimate names a test path of the example project that the reword of rule-guppi-package does not touch · [[decision-case-819.1]]
+- 2026-10-29 updated: implementation_ref names the test of the example · [[decision-case-904.3]]

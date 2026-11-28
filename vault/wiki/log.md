@@ -9130,3 +9130,4523 @@ instruction. The global feed; a page's own `## History` is the per-page view.
 - 2026-10-10 decisions/decision-case-92 archived · cleanup
 - 2026-10-10 decisions/decision-case-99 archived · cleanup
 - 2026-10-10 entities/entity-sprint child entity-sprint-migration archived · cleanup
+- 2026-10-10 estimates/estimate-sprint-close-runs-in-the-librarian-run status: pending → passed · raw/2026-10-10/1713/ledger.md#L1 · generate
+- 2026-10-10 estimates/estimate-brief-written status: pending → failed · raw/2026-10-10/1713/ledger.md#L2 · generate
+- 2026-10-10 estimates/estimate-hi-takes-a-conserved-spec status: pending → passed · raw/2026-10-10/1713/ledger.md#L3 · generate
+- 2026-10-10 decisions/decision-case-756 created · raw/2026-10-10/1713/ledger.md#case-756 · generate
+- 2026-10-10 decisions/decision-case-756.1 created · raw/2026-10-10/1713/ledger.md#case-756.1 · generate
+- 2026-10-10 entities/entity-sprint-plugin created · [[decision-case-756.1]] · generate
+- 2026-10-10 entities/entity-sprint child entity-sprint-plugin added · [[decision-case-756.1]] · generate
+- 2026-10-10 decisions/decision-case-756.2 created · raw/2026-10-10/1713/ledger.md#case-756.2 · generate
+- 2026-10-10 estimates/estimate-sprint-plugin-close-steps-run-from-the-line created · [[decision-case-756.2]] · generate
+- 2026-10-10 entities/entity-sprint-plugin estimate estimate-sprint-plugin-close-steps-run-from-the-line added · [[decision-case-756.2]] · generate
+- 2026-10-10 decisions/decision-case-756.3 created · raw/2026-10-10/1713/ledger.md#case-756.3 · generate
+- 2026-10-10 estimates/estimate-sprint-plugin-readme-describes-the-project created · [[decision-case-756.3]] · generate
+- 2026-10-10 entities/entity-sprint-plugin estimate estimate-sprint-plugin-readme-describes-the-project added · [[decision-case-756.3]] · generate
+- 2026-10-10 decisions/decision-case-756.4 created · raw/2026-10-10/1713/ledger.md#case-756.4 · generate
+- 2026-10-10 estimates/estimate-sprint-plugin-pull-requests-reviewed-on-github created · [[decision-case-756.4]] · generate
+- 2026-10-10 entities/entity-sprint-plugin estimate estimate-sprint-plugin-pull-requests-reviewed-on-github added · [[decision-case-756.4]] · generate
+- 2026-10-10 decisions/decision-case-756.5 created · raw/2026-10-10/1713/ledger.md#case-756.5 · generate
+- 2026-10-10 estimates/estimate-sprint-plugin-ci-writes-a-clean-branch created · [[decision-case-756.5]] · generate
+- 2026-10-10 entities/entity-sprint-plugin estimate estimate-sprint-plugin-ci-writes-a-clean-branch added · [[decision-case-756.5]] · generate
+- 2026-10-10 decisions/decision-case-756.6 created · raw/2026-10-10/1713/ledger.md#case-756.6 · generate
+- 2026-10-10 estimates/estimate-sprint-plugin-installs-as-a-plugin created · [[decision-case-756.6]] · generate
+- 2026-10-10 entities/entity-sprint-plugin estimate estimate-sprint-plugin-installs-as-a-plugin added · [[decision-case-756.6]] · generate
+- 2026-10-10 decisions/decision-case-757 created · raw/2026-10-10/1713/ledger.md#case-757 · generate
+- 2026-10-10 decisions/decision-case-758 created · raw/2026-10-10/1713/ledger.md#case-758 · generate
+- 2026-10-10 rules/rule-morph deferred · [[decision-case-758]] · generate
+- 2026-10-10 decisions/decision-case-759 created · raw/2026-10-10/1713/ledger.md#case-759 · generate
+- 2026-10-10 decisions/decision-case-761 created · raw/2026-10-10/1713/ledger.md#case-761 · generate
+- 2026-10-10 rules/rule-brief updated: Cases of Next session hold each contradiction of Flags, one between archived pages too, once (case 761) · [[decision-case-761]] · generate
+- 2026-10-10 estimates/estimate-hi-writes-frontier status: pending → passed · raw/2026-10-10/1713/ledger.md#L14 · generate
+- 2026-10-10 estimates/estimate-brief-written updated: the Criterion replaced whole — Cases hold each contradiction of Flags, one between archived pages too, once; read by the person's answer on the brief after a sprint close (case 761) · [[decision-case-761]] · generate
+- 2026-10-10 decisions/decision-case-762 created · raw/2026-10-10/1713/ledger.md#case-762 · generate
+- 2026-10-10 decisions/decision-case-757 superseded by decision-case-762 · [[decision-case-762]] · generate
+- 2026-10-10 estimates/estimate-skill-sprint-close-migration-merged-into-main created · [[decision-case-762]] · generate
+- 2026-10-10 estimates/estimate-skill-sprint-close-migration-merged-into-main status: pending → passed · raw/2026-10-10/1713/ledger.md#L20 · generate
+- 2026-10-10 rules/rule-skill-sprint-close estimate estimate-skill-sprint-close-migration-merged-into-main added · [[decision-case-762]] · generate
+- 2026-10-10 decisions/decision-case-763 created · raw/2026-10-10/1713/ledger.md#case-763 · generate
+- 2026-10-10 decisions/decision-case-763.1 created · raw/2026-10-10/1713/ledger.md#case-763.1 · generate
+- 2026-10-10 decisions/decision-case-759 superseded by decision-case-763.1 · [[decision-case-763.1]] · generate
+- 2026-10-10 estimates/estimate-sprint-close-settles-unread-estimates updated: the Criterion replaced whole — a failed Estimate outside the sprint page is settled only when --carry or --archive-unread names it, as guppi/sprint_close.py does; the purpose set anew; the method the pytest run alone, since no sprint page is live to preview · [[decision-case-763.1]] · generate
+- 2026-10-10 decisions/decision-case-763.2 created · raw/2026-10-10/1713/ledger.md#case-763.2 · generate
+- 2026-10-10 estimates/estimate-sprint-close-takes-the-readings-in-groups updated: the Criterion replaced whole — the close line also names an Estimate read failed in Work Mode that the sprint page does not list; the purpose and the method set anew · [[decision-case-763.2]] · generate
+- 2026-10-10 rules/rule-skill-sprint-close updated: step 4: the close line also names an Estimate read failed in Work Mode that the sprint page does not list · [[decision-case-763.2]] · generate
+- 2026-10-10 estimates/estimate-sprint-close-settles-unread-estimates status: pending → passed · raw/2026-10-10/1713/ledger.md#L21 · generate
+- 2026-10-10 estimates/estimate-sprint-close-takes-the-readings-in-groups status: pending → passed · raw/2026-10-10/1713/ledger.md#L22 · generate
+- 2026-10-10 lessons/lesson-case-reading-moment-before-the-render-it-reads created · raw/2026-10-10/1713/ledger.md#L23 · generate
+- 2026-10-10 lessons/lesson-prespec-method-predicate-misses-a-sprint-session created · raw/2026-10-10/1713/ledger.md#L24 · generate
+- 2026-10-10 insights/insight-workflow-code-live-before-the-page-it-reads updated: child lesson-case-reading-moment-before-the-render-it-reads added (synthesis) · raw/2026-10-10/1713/ledger.md#L23 · generate
+- 2026-10-10 lessons/lesson-case-reading-moment-before-the-render-it-reads updated: clustered under insight-workflow-code-live-before-the-page-it-reads (synthesis) · raw/2026-10-10/1713/ledger.md#L23 · generate
+- 2026-10-10 rules/rule-skill-hi status: draft → built · cascade · generate
+- 2026-10-10 decisions/decision-case-757 archived · superseded · generate
+- 2026-10-10 decisions/decision-case-759 archived · superseded · generate
+- 2026-10-10 tags.md registers readme, ci, plugin · generate
+- 2026-10-10 decisions/decision-case-757 archived · cleanup
+- 2026-10-10 decisions/decision-case-759 archived · cleanup
+- 2026-10-10 decisions/decision-case-764 created · raw/2026-10-10/1913/ledger.md#case-764 · generate
+- 2026-10-10 decisions/decision-case-764.1 created · raw/2026-10-10/1913/ledger.md#case-764.1 · generate
+- 2026-10-10 decisions/decision-case-764.2 created · raw/2026-10-10/1913/ledger.md#case-764.2 · generate
+- 2026-10-10 decisions/decision-case-764.3 created · raw/2026-10-10/1913/ledger.md#case-764.3 · generate
+- 2026-10-10 decisions/decision-case-764.4 created · raw/2026-10-10/1913/ledger.md#case-764.4 · generate
+- 2026-10-10 decisions/decision-case-764.5 created · raw/2026-10-10/1913/ledger.md#case-764.5 · generate
+- 2026-10-10 decisions/decision-case-765 created · raw/2026-10-10/1913/ledger.md#case-765 · generate
+- 2026-10-10 estimates/estimate-sprint-plugin-readme-describes-the-project updated: the method names the moment of the reading: the /hi of the session after the one that writes the README · [[decision-case-765]] · generate
+- 2026-10-10 decisions/decision-case-766 created · raw/2026-10-10/1913/ledger.md#case-766 · generate
+- 2026-10-10 estimates/estimate-sprint-plugin-pull-requests-reviewed-on-github updated: the Criterion replaced whole — the pull request goes against the branch plugin, and a second account of the owner counts as another account · [[decision-case-766]] · generate
+- 2026-10-10 decisions/decision-case-767 created · raw/2026-10-10/1913/ledger.md#case-767 · generate
+- 2026-10-10 estimates/estimate-sprint-plugin-ci-writes-a-clean-branch updated: the Criterion replaced whole — CI starts on a commit to the branch plugin, where the sprint commits · [[decision-case-767]] · generate
+- 2026-10-10 decisions/decision-case-768 created · raw/2026-10-10/1913/ledger.md#case-768 · generate
+- 2026-10-10 estimates/estimate-sprint-plugin-installs-as-a-plugin updated: the reading waits for the milestone The plugin of entity-sprint-plugin; no clean branch exists to install before it · [[decision-case-768]] · generate
+- 2026-10-10 decisions/decision-case-769 created · raw/2026-10-10/1913/ledger.md#case-769 · generate
+- 2026-10-10 decisions/decision-case-769.1 created · raw/2026-10-10/1913/ledger.md#case-769.1 · generate
+- 2026-10-10 rules/rule-skill-sprint-open updated: the opening Case comes before any Frontier, and the reply that acknowledges it brings the Frontier (case 769.1) · [[decision-case-769.1]] · generate
+- 2026-10-10 estimates/estimate-skill-sprint-open-asks-the-opening-questions updated: the Criterion replaced whole — the opening Case is dispatched before any Frontier · [[decision-case-769.1]] · generate
+- 2026-10-10 decisions/decision-case-769.2 created · raw/2026-10-10/1913/ledger.md#case-769.2 · generate
+- 2026-10-10 rules/rule-skill-hi updated: at the opening of a sprint the Frontier comes after the opening Case and takes the first milestone from it (case 769.2) · [[decision-case-769.2]] · generate
+- 2026-10-10 rules/rule-session-start updated: in the session that opens a sprint the Frontier takes the first milestone from the opening Case and the reply that acknowledges that Case presents it (case 769.2) · [[decision-case-769.2]] · generate
+- 2026-10-10 estimates/estimate-hi-writes-frontier updated: the Criterion replaced whole — at an opening the Frontier takes the first milestone from the opening Case, and the opening line stands closed · [[decision-case-769.2]] · generate
+- 2026-10-10 decisions/decision-case-769.3 created · raw/2026-10-10/1913/ledger.md#case-769.3 · generate
+- 2026-10-10 estimates/estimate-hi-takes-its-readings updated: the Criterion replaced whole — the readings come with the Frontier, which at an opening is not the first reply · [[decision-case-769.3]] · generate
+- 2026-10-10 decisions/decision-case-769.4 created · raw/2026-10-10/1913/ledger.md#case-769.4 · generate
+- 2026-10-10 rules/rule-orchestration updated: the Frontier and the readings of /hi come before the reply that acknowledges the opening Case of a sprint, which shows that Frontier and puts its Ask questions (case 769.4) · [[decision-case-769.4]] · generate
+- 2026-10-10 estimates/estimate-orchestration-acknowledges-the-opening-with-the-frontier created · [[decision-case-769.4]] · generate
+- 2026-10-10 estimates/estimate-orchestration-acknowledges-the-opening-with-the-frontier status: pending → passed · raw/2026-10-10/1913/ledger.md#L37 · generate
+- 2026-10-10 rules/rule-orchestration estimate estimate-orchestration-acknowledges-the-opening-with-the-frontier added · [[decision-case-769.4]] · generate
+- 2026-10-10 decisions/decision-case-770 created · raw/2026-10-10/1913/ledger.md#case-770 · generate
+- 2026-10-10 estimates/estimate-cleanup-files-a-session-by-its-sprint created · [[decision-case-770]] · generate
+- 2026-10-10 estimates/estimate-cleanup-files-a-session-by-its-sprint status: pending → passed · raw/2026-10-10/1913/ledger.md#L43 · generate
+- 2026-10-10 rules/rule-cleanup estimate estimate-cleanup-files-a-session-by-its-sprint added · [[decision-case-770]] · generate
+- 2026-10-10 decisions/decision-case-771 created · raw/2026-10-10/1913/ledger.md#case-771 · generate
+- 2026-10-10 rules/rule-skill-sprint-open deferred · [[decision-case-771]] · generate
+- 2026-10-10 rules/rule-skill-sprint-close deferred · [[decision-case-771]] · generate
+- 2026-10-10 decisions/decision-case-772 created · raw/2026-10-10/1913/ledger.md#case-772 · generate
+- 2026-10-10 decisions/decision-case-772.1 created · raw/2026-10-10/1913/ledger.md#case-772.1 · generate
+- 2026-10-10 decisions/decision-case-764 superseded by decision-case-772.1 · [[decision-case-772.1]] · generate
+- 2026-10-10 decisions/decision-case-764.1 superseded by decision-case-772.1 · [[decision-case-772.1]] · generate
+- 2026-10-10 decisions/decision-case-764.2 superseded by decision-case-772.1 · [[decision-case-772.1]] · generate
+- 2026-10-10 decisions/decision-case-764.3 superseded by decision-case-772.1 · [[decision-case-772.1]] · generate
+- 2026-10-10 decisions/decision-case-764.4 superseded by decision-case-772.1 · [[decision-case-772.1]] · generate
+- 2026-10-10 decisions/decision-case-764.5 superseded by decision-case-772.1 · [[decision-case-772.1]] · generate
+- 2026-10-10 decisions/decision-case-764.1 superseded by decision-case-772.1 · [[decision-case-772.1]] · generate
+- 2026-10-10 rules/rule-brief updated: Work and Ask the person of Next session leave out a reading of the live sprint page whose work is not done, its read box included, and one whose method names the close of a sprint, until its moment (case 772.1) · [[decision-case-772.1]] · generate
+- 2026-10-10 estimates/estimate-brief-written updated: the Criterion replaced whole — Work and Ask the person leave out a reading that waits for a moment of the sprint, its read box included; the method reads it too · [[decision-case-772.1]] · generate
+- 2026-10-10 decisions/decision-case-772.2 created · raw/2026-10-10/1913/ledger.md#case-772.2 · generate
+- 2026-10-10 decisions/decision-case-764.2 superseded by decision-case-772.2 · [[decision-case-772.2]] · generate
+- 2026-10-10 rules/rule-retro updated: Retro leaves an Estimate of the live sprint page whose work is not done pending, its read line neither debt nor the librarian's, and names it under Ask the person once its work is done when the person's answer reads it (case 772.2) · [[decision-case-772.2]] · generate
+- 2026-10-10 estimates/estimate-retro-loads updated: the Criterion replaced whole — an Estimate of the live sprint page whose work is not done stays pending, its read line no debt · [[decision-case-772.2]] · generate
+- 2026-10-10 decisions/decision-case-772.3 created · raw/2026-10-10/1913/ledger.md#case-772.3 · generate
+- 2026-10-10 decisions/decision-case-764.3 superseded by decision-case-772.3 · [[decision-case-772.3]] · generate
+- 2026-10-10 rules/rule-handoff updated: Debt names an Estimate of the live sprint page that Retro left pending, with its moment (case 772.3) · [[decision-case-772.3]] · generate
+- 2026-10-10 estimates/estimate-handoff-holds-each-fact-once updated: the Criterion replaced whole — Debt names an Estimate of the live sprint page that Retro left pending · [[decision-case-772.3]] · generate
+- 2026-10-10 decisions/decision-case-772.4 created · raw/2026-10-10/1913/ledger.md#case-772.4 · generate
+- 2026-10-10 decisions/decision-case-764.4 superseded by decision-case-772.4 · [[decision-case-772.4]] · generate
+- 2026-10-10 rules/rule-case-protocol updated: an Estimate of a sprint page may wait for a later session of its sprint, and pre-spec catches a session of a sprint and the session that closes one (case 772.4) · [[decision-case-772.4]] · generate
+- 2026-10-10 estimates/estimate-prespec-hook-reports-a-method-that-waits-for-another-session updated: the Criterion replaced whole — the predicate catches a session of a sprint and the session that closes one, and an Estimate of a sprint page gives no finding · [[decision-case-772.4]] · generate
+- 2026-10-10 decisions/decision-case-772.5 created · raw/2026-10-10/1913/ledger.md#case-772.5 · generate
+- 2026-10-10 decisions/decision-case-764.5 superseded by decision-case-772.5 · [[decision-case-772.5]] · generate
+- 2026-10-10 estimates/estimate-prespec-hook-reports-a-kept-method-that-waits-for-another-session updated: the Criterion replaced whole — a kept method of an Estimate of a sprint page gives no finding, and the predicate names a session of a sprint and the session that closes one · [[decision-case-772.5]] · generate
+- 2026-10-10 decisions/decision-case-769.5 created · raw/2026-10-10/1913/ledger.md#case-769.5 · generate
+- 2026-10-10 estimates/estimate-sprint-close-next-session-opens-the-sprint updated: the Criterion replaced whole — the opening line reaches frontier.md after the opening Case, closed by it; the method runs in the session of case 769 · [[decision-case-769.5]] · generate
+- 2026-10-10 estimates/estimate-skill-sprint-open-asks-the-opening-questions status: pending → passed · raw/2026-10-10/1913/ledger.md#L35 · generate
+- 2026-10-10 estimates/estimate-hi-takes-its-readings status: pending → passed · raw/2026-10-10/1913/ledger.md#L36 · generate
+- 2026-10-10 estimates/estimate-sprint-close-next-session-opens-the-sprint status: pending → passed · raw/2026-10-10/1913/ledger.md#L38 · generate
+- 2026-10-10 estimates/estimate-retro-loads status: pending → passed · raw/2026-10-10/1913/ledger.md#L39 · generate
+- 2026-10-10 estimates/estimate-handoff-holds-each-fact-once status: pending → passed · raw/2026-10-10/1913/ledger.md#L40 · generate
+- 2026-10-10 estimates/estimate-prespec-hook-reports-a-method-that-waits-for-another-session status: pending → passed · raw/2026-10-10/1913/ledger.md#L41 · generate
+- 2026-10-10 estimates/estimate-prespec-hook-reports-a-kept-method-that-waits-for-another-session status: pending → passed · raw/2026-10-10/1913/ledger.md#L42 · generate
+- 2026-10-10 lessons/lesson-frontier-sprint-line-closed-by-a-case-that-updates-no-sprint-page created · raw/2026-10-10/1913/ledger.md#L44 · generate
+- 2026-10-10 lessons/lesson-hi-brief-line-judged-apart-from-a-broad-milestone-line created · raw/2026-10-10/1913/ledger.md#L45 · generate
+- 2026-10-10 rules/rule-skill-hi status: built → draft · cascade · generate
+- 2026-10-10 rules/rule-sprint-close status: draft → built · cascade · generate
+- 2026-10-10 decisions/decision-case-764.1 archived · superseded · generate
+- 2026-10-10 decisions/decision-case-764.2 archived · superseded · generate
+- 2026-10-10 decisions/decision-case-764.3 archived · superseded · generate
+- 2026-10-10 decisions/decision-case-764.4 archived · superseded · generate
+- 2026-10-10 decisions/decision-case-764.5 archived · superseded · generate
+- 2026-10-10 decisions/decision-case-764 archived · superseded · generate
+- 2026-10-10 decisions/decision-case-764.1 archived · cleanup
+- 2026-10-10 decisions/decision-case-764.2 archived · cleanup
+- 2026-10-10 decisions/decision-case-764.3 archived · cleanup
+- 2026-10-10 decisions/decision-case-764.4 archived · cleanup
+- 2026-10-10 decisions/decision-case-764.5 archived · cleanup
+- 2026-10-10 decisions/decision-case-764 archived · cleanup
+- 2026-10-11 decisions/decision-case-773 created · raw/2026-10-10/2350/ledger.md#case-773 · generate
+- 2026-10-11 estimates/estimate-generate-writes-the-decision-page updated: the Criterion replaced whole — a page whose superseded_by already names the new page, by an earlier step of the same record too, gets no second History line and no second log line; the method is the test run alone · [[decision-case-773]] · generate
+- 2026-10-11 decisions/decision-case-774 created · raw/2026-10-10/2350/ledger.md#case-774 · generate
+- 2026-10-11 entities/entity-sprint-plugin updated: the note on the opening and the close of a sprint leaves the milestone The sprint turn and GitHub; the Purpose names only the close · [[decision-case-774]] · generate
+- 2026-10-11 decisions/decision-case-775 created · raw/2026-10-10/2350/ledger.md#case-775 · generate
+- 2026-10-11 decisions/decision-case-775.1 created · raw/2026-10-10/2350/ledger.md#case-775.1 · generate
+- 2026-10-11 decisions/decision-case-771 superseded by decision-case-775.1 · [[decision-case-775.1]] · generate
+- 2026-10-11 rules/rule-skill-sprint-open defer by decision-case-771 superseded · [[decision-case-775.1]] · generate
+- 2026-10-11 rules/rule-skill-sprint-open updated: the opening Case of a sprint merges the closed sprint's branch into main by a fast-forward and moves the work to a branch named by the new sprint · [[decision-case-775.1]] · generate
+- 2026-10-11 estimates/estimate-skill-sprint-open-merges-the-closed-sprint-branch created · [[decision-case-775.1]] · generate
+- 2026-10-11 estimates/estimate-skill-sprint-open-merges-the-closed-sprint-branch status: pending → passed · raw/2026-10-10/2350/ledger.md#L10 · generate
+- 2026-10-11 rules/rule-skill-sprint-open estimate estimate-skill-sprint-open-merges-the-closed-sprint-branch added · [[decision-case-775.1]] · generate
+- 2026-10-11 decisions/decision-case-775.2 created · raw/2026-10-10/2350/ledger.md#case-775.2 · generate
+- 2026-10-11 decisions/decision-case-771 superseded by decision-case-775.2 · [[decision-case-775.2]] · generate
+- 2026-10-11 rules/rule-skill-sprint-close defer by decision-case-771 superseded · [[decision-case-775.2]] · generate
+- 2026-10-11 rules/rule-skill-sprint-close updated: the closing Case leaves no merge line; the opening Case of the next sprint holds the merge · [[decision-case-775.2]] · generate
+- 2026-10-11 estimates/estimate-skill-sprint-close-leads-the-closing-session updated: the Criterion replaced whole — the closing Case holds no merge line, the opening Case of the next sprint holds the merge · [[decision-case-775.2]] · generate
+- 2026-10-11 decisions/decision-case-775.3 created · raw/2026-10-10/2350/ledger.md#case-775.3 · generate
+- 2026-10-11 rules/rule-where-to-stop updated: condition 6 also covers a refused merge or branch deletion in the merge tasks of the opening Case of a sprint · [[decision-case-775.3]] · generate
+- 2026-10-11 estimates/estimate-where-to-stop-stops-only-on-its-conditions updated: the Criterion replaced whole — a refused merge or branch deletion in the merge tasks of the opening Case of a sprint is a stop · [[decision-case-775.3]] · generate
+- 2026-10-11 estimates/estimate-generate-writes-the-decision-page status: pending → passed · raw/2026-10-10/2350/ledger.md#L9 · generate
+- 2026-10-11 estimates/estimate-skill-sprint-close-leads-the-closing-session status: pending → passed · raw/2026-10-10/2350/ledger.md#L11 · generate
+- 2026-10-11 estimates/estimate-where-to-stop-stops-only-on-its-conditions status: pending → passed · raw/2026-10-10/2350/ledger.md#L12 · generate
+- 2026-10-11 lessons/lesson-hi-unread-sprint-reading-made-a-case-line created · raw/2026-10-10/2350/ledger.md#L13 · generate
+- 2026-10-11 decisions/decision-case-771 archived · superseded · generate
+- 2026-10-11 decisions/decision-case-771 archived · cleanup
+- 2026-10-12 decisions/decision-case-776 created · raw/2026-10-12/1449/ledger.md#case-776 · generate
+- 2026-10-12 rules/rule-materialize updated: the superseded_by of an entry is a list, one Case per line that retires it (case 776) · [[decision-case-776]] · generate
+- 2026-10-12 estimates/estimate-materialize-marks-superseded updated: the Criterion replaced whole — the superseded_by of an entry lists every Case that retires it; the method is the test run alone (case 776) · [[decision-case-776]] · generate
+- 2026-10-12 decisions/decision-case-777 created · raw/2026-10-12/1449/ledger.md#case-777 · generate
+- 2026-10-12 decisions/decision-case-778 created · raw/2026-10-12/1449/ledger.md#case-778 · generate
+- 2026-10-12 rules/rule-skill-hi updated: an open W line of an Estimate of the live sprint page whose reading cannot run now stays open under Work and makes no Cases line (case 778) · [[decision-case-778]] · generate
+- 2026-10-12 estimates/estimate-hi-takes-its-readings updated: the Criterion replaced whole — an open W line of an Estimate of the live sprint page whose reading cannot run now stays open under Work and is no Cases line · [[decision-case-778]] · generate
+- 2026-10-12 decisions/decision-case-779 created · raw/2026-10-12/1449/ledger.md#case-779 · generate
+- 2026-10-12 decisions/decision-case-777 superseded by decision-case-779 · [[decision-case-779]] · generate
+- 2026-10-12 estimates/estimate-sprint-close-next-session-opens-the-sprint updated: the Criterion replaced whole — the When names what the check reads, with no reading of a later session; the method runs in the session of case 779 · [[decision-case-779]] · generate
+- 2026-10-12 estimates/estimate-materialize-marks-superseded status: pending → passed · raw/2026-10-12/1449/ledger.md#L7 · generate
+- 2026-10-12 estimates/estimate-hi-takes-its-readings status: pending → passed · raw/2026-10-12/1449/ledger.md#L8 · generate
+- 2026-10-12 estimates/estimate-sprint-close-next-session-opens-the-sprint status: pending → passed · raw/2026-10-12/1449/ledger.md#L9 · generate
+- 2026-10-12 lessons/lesson-case-build-recommended-a-trigger-that-keeps-the-defect created · raw/2026-10-12/1449/ledger.md#L10 · generate
+- 2026-10-12 decisions/decision-case-777 archived · superseded · generate
+- 2026-10-12 decisions/decision-case-777 archived · cleanup
+- 2026-10-12 decisions/decision-case-780 created · raw/2026-10-12/1604/ledger.md#case-780 · generate
+- 2026-10-12 rules/rule-case-build updated: case-guppi judges each option of a round against the rule the defect of the item breaks, over the whole text the option leaves (case 780) · [[decision-case-780]] · generate
+- 2026-10-12 estimates/estimate-case-build-judges-options-against-the-broken-rule created · [[decision-case-780]] · generate
+- 2026-10-12 estimates/estimate-case-build-judges-options-against-the-broken-rule status: pending → passed · raw/2026-10-12/1604/ledger.md#L20 · generate
+- 2026-10-12 rules/rule-case-build estimate estimate-case-build-judges-options-against-the-broken-rule added · [[decision-case-780]] · generate
+- 2026-10-12 decisions/decision-case-781 created · raw/2026-10-12/1604/ledger.md#case-781 · generate
+- 2026-10-12 decisions/decision-case-781.1 created · raw/2026-10-12/1604/ledger.md#case-781.1 · generate
+- 2026-10-12 rules/rule-case-protocol updated: a method may wait for an event it names in a part that opens with after and names the event before a colon; pre-spec does not report it (case 781) · [[decision-case-781.1]] · generate
+- 2026-10-12 estimates/estimate-prespec-hook-reports-a-method-that-waits-for-another-session updated: the Criterion replaced whole — a method part that opens with after and names its event before a colon is no finding · [[decision-case-781.1]] · generate
+- 2026-10-12 decisions/decision-case-781.2 created · raw/2026-10-12/1604/ledger.md#case-781.2 · generate
+- 2026-10-12 estimates/estimate-prespec-hook-reports-a-kept-method-that-waits-for-another-session updated: the Criterion replaced whole — a kept method part that waits for an event it names is no finding · [[decision-case-781.2]] · generate
+- 2026-10-12 decisions/decision-case-781.3 created · raw/2026-10-12/1604/ledger.md#case-781.3 · generate
+- 2026-10-12 rules/rule-retro updated: Retro leaves an Estimate whose method waits for an event that has not come pending, its read line neither debt nor the librarian's, and the handoff names it with its event (case 781) · [[decision-case-781.3]] · generate
+- 2026-10-12 estimates/estimate-retro-loads updated: the Criterion replaced whole — an Estimate whose method waits for an event that has not come stays pending, its read line no debt · [[decision-case-781.3]] · generate
+- 2026-10-12 decisions/decision-case-781.4 created · raw/2026-10-12/1604/ledger.md#case-781.4 · generate
+- 2026-10-12 rules/rule-handoff updated: Debt names an Estimate whose method waits for an event that has not come, which Retro left pending, with its event (case 781) · [[decision-case-781.4]] · generate
+- 2026-10-12 estimates/estimate-handoff-holds-each-fact-once updated: the Criterion replaced whole — Debt names an Estimate that Retro left pending while its event has not come · [[decision-case-781.4]] · generate
+- 2026-10-12 decisions/decision-case-781.5 created · raw/2026-10-12/1604/ledger.md#case-781.5 · generate
+- 2026-10-12 rules/rule-brief updated: the brief holds a reading that waits for an event in Readings due until the librarian sees the event, proposes a defer into the backlog for a reading its session did not take, and leaves a deferred Estimate out of Work (case 781) · [[decision-case-781.5]] · generate
+- 2026-10-12 estimates/estimate-brief-written updated: the Criterion replaced whole — a reading that waits for an event stays in Readings due until the librarian sees it, a reading its session did not take is a Cases line that proposes a defer, and a deferred Estimate stays out of Work · [[decision-case-781.5]] · generate
+- 2026-10-12 decisions/decision-case-781.6 created · raw/2026-10-12/1604/ledger.md#case-781.6 · generate
+- 2026-10-12 rules/rule-page-generation updated: a defer marks an Estimate deferred_by as it marks a rule, an entity or an Insight (case 781) · [[decision-case-781.6]] · generate
+- 2026-10-12 estimates/estimate-generate-writes updated: the Criterion replaced whole — a defer marks an Estimate deferred_by, written after checked · [[decision-case-781.6]] · generate
+- 2026-10-12 decisions/decision-case-781.7 created · raw/2026-10-12/1604/ledger.md#case-781.7 · generate
+- 2026-10-12 rules/rule-estimates-schema updated: deferred_by is an optional field of an Estimate page (case 781) · [[decision-case-781.7]] · generate
+- 2026-10-12 estimates/estimate-estimates-schema-checked updated: the Criterion replaced whole — deferred_by is an optional field of an Estimate page · [[decision-case-781.7]] · generate
+- 2026-10-12 decisions/decision-case-781.8 created · raw/2026-10-12/1604/ledger.md#case-781.8 · generate
+- 2026-10-12 rules/rule-skill-hi updated: an open W line whose reading cannot run now stays open under Work and makes no Cases line (case 781) · [[decision-case-781.8]] · generate
+- 2026-10-12 estimates/estimate-hi-takes-its-readings updated: the Criterion replaced whole — an open W line whose reading cannot run now stays open under Work and is no Cases line · [[decision-case-781.8]] · generate
+- 2026-10-12 entities/entity-glossary updated: deferred_by: an Estimate may carry it, and backlog.md lists a deferred one (case 781) · [[decision-case-781.7]] · generate
+- 2026-10-12 decisions/decision-case-781.9 created · raw/2026-10-12/1604/ledger.md#case-781.9 · generate
+- 2026-10-12 estimates/estimate-hi-writes-frontier updated: the Criterion replaced whole — an open W line whose reading cannot run now is no Cases source · [[decision-case-781.9]] · generate
+- 2026-10-12 estimates/estimate-prespec-hook-reports-a-method-that-waits-for-another-session status: pending → passed · raw/2026-10-12/1604/ledger.md#L21 · generate
+- 2026-10-12 estimates/estimate-prespec-hook-reports-a-kept-method-that-waits-for-another-session status: pending → passed · raw/2026-10-12/1604/ledger.md#L22 · generate
+- 2026-10-12 estimates/estimate-retro-loads status: pending → passed · raw/2026-10-12/1604/ledger.md#L23 · generate
+- 2026-10-12 estimates/estimate-handoff-holds-each-fact-once status: pending → passed · raw/2026-10-12/1604/ledger.md#L24 · generate
+- 2026-10-12 estimates/estimate-brief-written status: pending → passed · raw/2026-10-12/1604/ledger.md#L25 · generate
+- 2026-10-12 estimates/estimate-generate-writes status: pending → passed · raw/2026-10-12/1604/ledger.md#L26 · generate
+- 2026-10-12 estimates/estimate-estimates-schema-checked status: pending → passed · raw/2026-10-12/1604/ledger.md#L27 · generate
+- 2026-10-12 estimates/estimate-hi-takes-its-readings status: pending → passed · raw/2026-10-12/1604/ledger.md#L28 · generate
+- 2026-10-12 lessons/lesson-case-build-sub-cases-contradicted-each-other created · raw/2026-10-12/1604/ledger.md#L29 · generate
+- 2026-10-12 rules/rule-brief status: draft → built · cascade · generate
+- 2026-10-12 decisions/decision-case-782 created · raw/2026-10-12/2252/ledger.md#case-782 · generate
+- 2026-10-12 decisions/decision-case-782.1 created · raw/2026-10-12/2252/ledger.md#case-782.1 · generate
+- 2026-10-12 rules/rule-prespec updated: the ask-guppi run at pre-spec is also asked whether the When or Then of a Criterion needs a reading only a later session can take (case 782) · [[decision-case-782.1]] · generate
+- 2026-10-12 estimates/estimate-prespec-reconciles updated: the Criterion replaced whole — ask-guppi is also asked whether the When or Then of a Criterion needs a reading only a later session can take · [[decision-case-782.1]] · generate
+- 2026-10-12 decisions/decision-case-782.2 created · raw/2026-10-12/2252/ledger.md#case-782.2 · generate
+- 2026-10-12 rules/rule-ask updated: at pre-spec ask-guppi answers each question the skill sets, in its order, and the agent file lists them no more (case 782) · [[decision-case-782.2]] · generate
+- 2026-10-12 estimates/estimate-ask-finds updated: the Criterion replaced whole — one list of findings under each question the skill sets, in its order; the method waits for a /pre-spec after the render · [[decision-case-782.2]] · generate
+- 2026-10-12 decisions/decision-case-783 created · raw/2026-10-12/2252/ledger.md#case-783 · generate
+- 2026-10-12 decisions/decision-case-783.1 created · raw/2026-10-12/2252/ledger.md#case-783.1 · generate
+- 2026-10-12 rules/rule-page-generation updated: a defer of an Estimate with no page writes no placeholder and fails as an entry (case 783) · [[decision-case-783.1]] · generate
+- 2026-10-12 entities/entity-glossary updated: Types: a defer writes no placeholder for an Estimate (case 783) · [[decision-case-783.1]] · generate
+- 2026-10-12 estimates/estimate-generate-writes updated: the Criterion replaced whole — a defer of an Estimate with no page writes no placeholder and fails alone · [[decision-case-783.1]] · generate
+- 2026-10-12 decisions/decision-case-783.2 created · raw/2026-10-12/2252/ledger.md#case-783.2 · generate
+- 2026-10-12 rules/rule-orchestration updated: a defer of an Estimate names a page that stands; a check not yet created is put off through the page it would check, and a pre-spec finding on such a defer is fixed by a new short Case that supersedes it (case 783) · [[decision-case-783.2]] · generate
+- 2026-10-12 estimates/estimate-prespec-checks-the-form-of-an-item updated: the Criterion replaced whole — a defer of an Estimate with no page is a finding · [[decision-case-783.2]] · generate
+- 2026-10-12 decisions/decision-case-784 created · raw/2026-10-12/2252/ledger.md#case-784 · generate
+- 2026-10-12 rules/rule-case-build updated: case-guppi reads side by side the sentences of all its sub-cases on one behaviour, field or term, whatever page each changes, and searches the live pages and .claude/ for the name of each field, term or command whose behaviour the Case changes (case 784) · [[decision-case-784]] · generate
+- 2026-10-12 estimates/estimate-case-build-checks-the-finished-case updated: the Criterion replaced whole — sub-cases read side by side by the behaviour, field or term they speak of, whatever page each changes, and a search for the name of each changed field, term or command (case 784) · [[decision-case-784]] · generate
+- 2026-10-12 estimates/estimate-prespec-reconciles status: pending → passed · raw/2026-10-12/2252/ledger.md#L12 · generate
+- 2026-10-12 estimates/estimate-generate-writes status: pending → passed · raw/2026-10-12/2252/ledger.md#L13 · generate
+- 2026-10-12 estimates/estimate-prespec-checks-the-form-of-an-item status: pending → passed · raw/2026-10-12/2252/ledger.md#L14 · generate
+- 2026-10-12 estimates/estimate-case-build-checks-the-finished-case status: pending → passed · raw/2026-10-12/2252/ledger.md#L15 · generate
+- 2026-10-12 lessons/lesson-case-build-reused-judgment-not-checked-against-the-other-side created · raw/2026-10-12/2252/ledger.md#L16 · generate
+- 2026-10-12 rules/rule-ask status: built → draft · cascade · generate
+- 2026-10-13 decisions/decision-case-785 created · raw/2026-10-12/2349/ledger.md#case-785 · generate
+- 2026-10-13 rules/rule-case-build updated: case-guppi reads whole the function each side calls before it names a shared judgment, asks the person where they part, and has a test run both sides over that input (case 785) · [[decision-case-785]] · generate
+- 2026-10-13 estimates/estimate-case-build-finds-an-existing-judgment updated: the Criterion replaced whole — case-guppi reads the function each side calls before it names a shared judgment, asks the person where they part, and a test runs both sides over that input (case 785) · [[decision-case-785]] · generate
+- 2026-10-13 decisions/decision-case-786 created · raw/2026-10-12/2349/ledger.md#case-786 · generate
+- 2026-10-13 decisions/decision-case-786.1 created · raw/2026-10-12/2349/ledger.md#case-786.1 · generate
+- 2026-10-13 rules/rule-page-generation updated: a defer with no page writes a placeholder only for a rule or an entity; any other kind fails as an entry (case 786) · [[decision-case-786.1]] · generate
+- 2026-10-13 entities/entity-glossary updated: Types: a defer writes a placeholder only for a rule or an entity (case 786) · [[decision-case-786.1]] · generate
+- 2026-10-13 estimates/estimate-generate-writes updated: the Criterion replaced whole — a defer with no page of anything but a rule or an entity writes no placeholder and fails alone · [[decision-case-786.1]] · generate
+- 2026-10-13 decisions/decision-case-786.2 created · raw/2026-10-12/2349/ledger.md#case-786.2 · generate
+- 2026-10-13 rules/rule-orchestration updated: a defer of an Insight, a Lesson or a Decision page names a page that stands; a pre-spec finding on one with no page is fixed by a new short Case that supersedes it (case 786) · [[decision-case-786.2]] · generate
+- 2026-10-13 estimates/estimate-prespec-checks-the-form-of-an-item updated: the Criterion replaced whole — a defer with no page of anything but a rule or an entity is a finding · [[decision-case-786.2]] · generate
+- 2026-10-13 decisions/decision-case-787 created · raw/2026-10-12/2349/ledger.md#case-787 · generate
+- 2026-10-13 decisions/decision-case-787.1 created · raw/2026-10-12/2349/ledger.md#case-787.1 · generate
+- 2026-10-13 decisions/decision-case-787.2 created · raw/2026-10-12/2349/ledger.md#case-787.2 · generate
+- 2026-10-13 rules/rule-git-context updated: the remote is the repository GUPPI on GitHub; /hi still runs no git pull · [[decision-case-787.2]] · generate
+- 2026-10-13 estimates/estimate-git-context-current updated: the Criterion replaced whole — git remote prints origin, the repository GUPPI on GitHub; /hi still runs no git pull · [[decision-case-787.2]] · generate
+- 2026-10-13 decisions/decision-case-788 created · raw/2026-10-12/2349/ledger.md#case-788 · generate
+- 2026-10-13 decisions/decision-case-788.1 created · raw/2026-10-12/2349/ledger.md#case-788.1 · generate
+- 2026-10-13 rules/rule-skill-sprint-open updated: the ledger hook refuses the create of a sprint page whose id a live or archived sprint page holds, and the opening Case is built again under another id (case 788.1) · [[decision-case-788.1]] · generate
+- 2026-10-13 rules/rule-ledger-write updated: refuses the create of a sprint page whose id a live or archived sprint page already holds (case 788.1) · [[decision-case-788.1]] · generate
+- 2026-10-13 estimates/estimate-skill-sprint-open-refuses-a-taken-sprint-id created · [[decision-case-788.1]] · generate
+- 2026-10-13 estimates/estimate-skill-sprint-open-refuses-a-taken-sprint-id status: pending → passed · raw/2026-10-12/2349/ledger.md#L47 · generate
+- 2026-10-13 rules/rule-skill-sprint-open estimate estimate-skill-sprint-open-refuses-a-taken-sprint-id added · [[decision-case-788.1]] · generate
+- 2026-10-13 decisions/decision-case-788.2 created · raw/2026-10-12/2349/ledger.md#case-788.2 · generate
+- 2026-10-13 rules/rule-ratification updated: a Case id carries the id of its sprint and starts again at 1 in each sprint; a plain id is a Case from before sprint ids (case 788.2) · [[decision-case-788.2]] · generate
+- 2026-10-13 rules/rule-decisions-schema updated: the slug and the field case show an id that carries its sprint (case 788.2) · [[decision-case-788.2]] · generate
+- 2026-10-13 rules/rule-orchestration updated: the main agent takes the id of a new top-level Case from uv run guppi caseid --next (case 788.2) · [[decision-case-788.2]] · generate
+- 2026-10-13 estimates/estimate-ratification-case-id-carries-the-sprint created · [[decision-case-788.2]] · generate
+- 2026-10-13 estimates/estimate-ratification-case-id-carries-the-sprint status: pending → passed · raw/2026-10-12/2349/ledger.md#L48 · generate
+- 2026-10-13 rules/rule-ratification estimate estimate-ratification-case-id-carries-the-sprint added · [[decision-case-788.2]] · generate
+- 2026-10-13 decisions/decision-case-789 created · raw/2026-10-12/2349/ledger.md#case-789 · generate
+- 2026-10-13 decisions/decision-case-789.1 created · raw/2026-10-12/2349/ledger.md#case-789.1 · generate
+- 2026-10-13 rules/rule-skill-sprint-open updated: the opening Case of a sprint pushes the closed sprint and opens its pull request into main; for the owner it merges it after its checks pass; the last milestone names /merge-main before the close · [[decision-case-789.1]] · generate
+- 2026-10-13 estimates/estimate-skill-sprint-open-merges-the-closed-sprint-branch updated: the Criterion replaced whole — the opening Case pushes the closed sprint and opens its pull request; the owner's is merged after its checks pass; /merge-main stands before the close line · [[decision-case-789.1]] · generate
+- 2026-10-13 decisions/decision-case-789.2 created · raw/2026-10-12/2349/ledger.md#case-789.2 · generate
+- 2026-10-13 rules/rule-skill-pr-review created · [[decision-case-789.2]] · generate
+- 2026-10-13 rules/rule-plan-mode child rule-skill-pr-review added · [[decision-case-789.2]] · generate
+- 2026-10-13 estimates/estimate-skill-pr-review-takes-a-pull-request-whole created · [[decision-case-789.2]] · generate
+- 2026-10-13 rules/rule-skill-pr-review estimate estimate-skill-pr-review-takes-a-pull-request-whole added · [[decision-case-789.2]] · generate
+- 2026-10-13 decisions/decision-case-789.3 created · raw/2026-10-12/2349/ledger.md#case-789.3 · generate
+- 2026-10-13 rules/rule-where-to-stop updated: condition 6 covers a refused git or gh command in the merge tasks of the opening Case of a sprint, of a review Case and of a merge Case, and a conflict that a merge Case does not settle · [[decision-case-789.3]] · generate
+- 2026-10-13 estimates/estimate-where-to-stop-stops-only-on-its-conditions updated: the Criterion replaced whole — a refused git or gh command in the merge tasks of the opening Case of a sprint, of a review Case or of a merge Case, and a conflict that a merge Case does not settle, is a stop · [[decision-case-789.3]] · generate
+- 2026-10-13 decisions/decision-case-790 created · raw/2026-10-12/2349/ledger.md#case-790 · generate
+- 2026-10-13 rules/rule-skill-merge-main created · [[decision-case-790]] · generate
+- 2026-10-13 rules/rule-plan-mode child rule-skill-merge-main added · [[decision-case-790]] · generate
+- 2026-10-13 estimates/estimate-skill-merge-main-joins-a-conflicted-page created · [[decision-case-790]] · generate
+- 2026-10-13 rules/rule-skill-merge-main estimate estimate-skill-merge-main-joins-a-conflicted-page added · [[decision-case-790]] · generate
+- 2026-10-13 rules/rule-page-generation updated: a merge of main by /merge-main writes the joined text of a conflicted page and git joins log.md and tags.md (case 790) · [[decision-case-790]] · generate
+- 2026-10-13 rules/rule-vault-layout updated: a merge of main by /merge-main writes the joined text of a conflicted page and git joins log.md and tags.md (case 790) · [[decision-case-790]] · generate
+- 2026-10-13 rules/rule-documentation updated: the librarian is the only writer to vault/wiki/ but for what a merge of main by /merge-main writes (case 790) · [[decision-case-790]] · generate
+- 2026-10-13 entities/entity-glossary updated: Librarian: the only writer to wiki/ but for what a merge of main by /merge-main writes (case 790) · [[decision-case-790]] · generate
+- 2026-10-13 decisions/decision-case-793 created · raw/2026-10-12/2349/ledger.md#case-793 · generate
+- 2026-10-13 rules/rule-page-generation deferred · [[decision-case-793]] · generate
+- 2026-10-13 decisions/decision-case-788.3 created · raw/2026-10-12/2349/ledger.md#case-788.3 · generate
+- 2026-10-13 rules/rule-skill-sprint-open updated: the main agent asks the sprint id before the dispatch, and the opening Case is Case <id>-1 (case 788.3) · [[decision-case-788.3]] · generate
+- 2026-10-13 estimates/estimate-skill-sprint-open-asks-the-opening-questions updated: the Criterion replaced whole — the main agent asks the sprint id before the dispatch, and the opening Case is Case <id>-1 (case 788.3) · [[decision-case-788.3]] · generate
+- 2026-10-13 decisions/decision-case-788.4 created · raw/2026-10-12/2349/ledger.md#case-788.4 · generate
+- 2026-10-13 estimates/estimate-case-check-sends-back-a-ratified-case-in-another-shape updated: the Criterion replaced whole — the new id is counted by next_id of guppi/caseid.py over the Decision pages, the ledger, the store and the Case files of the session (case 788.4) · [[decision-case-788.4]] · generate
+- 2026-10-13 decisions/decision-case-788.5 created · raw/2026-10-12/2349/ledger.md#case-788.5 · generate
+- 2026-10-13 estimates/estimate-spec-box-refuses-a-stale-spec updated: the Criterion replaced whole — a later Case is judged by the sprint and the number of its id, or by the date of its History line for another sprint (case 788.5) · [[decision-case-788.5]] · generate
+- 2026-10-13 decisions/decision-case-788.6 created · raw/2026-10-12/2349/ledger.md#case-788.6 · generate
+- 2026-10-13 estimates/estimate-spec-reconcile-refuses-a-case-file-another-agent-holds updated: the Criterion replaced whole — the guard reads a file name in either form of the id and names a free id (case 788.6) · [[decision-case-788.6]] · generate
+- 2026-10-13 decisions/decision-case-788.7 created · raw/2026-10-12/2349/ledger.md#case-788.7 · generate
+- 2026-10-13 estimates/estimate-case-check-sends-back-a-case-number-held-by-another-agent updated: the Criterion replaced whole — an id of a sprint is judged as a plain one, and an id held by guppi caseid --next gives no finding (case 788.7) · [[decision-case-788.7]] · generate
+- 2026-10-13 decisions/decision-case-791 created · raw/2026-10-12/2349/ledger.md#case-791 · generate
+- 2026-10-13 rules/rule-skill-sprint-close updated: /sprint-close refuses while the branch does not hold origin/main, and asks for /merge-main first (case 791) · [[decision-case-791]] · generate
+- 2026-10-13 estimates/estimate-skill-sprint-close-leads-the-closing-session updated: the Criterion replaced whole — /sprint-close refuses while the branch does not hold origin/main · [[decision-case-791]] · generate
+- 2026-10-13 decisions/decision-case-794 created · raw/2026-10-12/2349/ledger.md#case-794 · generate
+- 2026-10-13 decisions/decision-case-787.1 superseded by decision-case-794 · [[decision-case-794]] · generate
+- 2026-10-13 rules/rule-github-repository created · [[decision-case-794]] · generate
+- 2026-10-13 estimates/estimate-sprint-plugin-pull-requests-reviewed-on-github updated: the Criterion replaced whole — the pull request goes against main, only style and test block a merge, only the owner merges, the test pull request is closed without a merge · [[decision-case-794]] · generate
+- 2026-10-13 entities/entity-sprint-plugin updated: the milestone The sprint turn and GitHub closed — out of Milestones, named in Closed (case 794) · [[decision-case-794]] · generate
+- 2026-10-13 estimates/estimate-case-build-finds-an-existing-judgment status: pending → passed · raw/2026-10-12/2349/ledger.md#L44 · generate
+- 2026-10-13 estimates/estimate-generate-writes status: pending → passed · raw/2026-10-12/2349/ledger.md#L45 · generate
+- 2026-10-13 estimates/estimate-prespec-checks-the-form-of-an-item status: pending → passed · raw/2026-10-12/2349/ledger.md#L46 · generate
+- 2026-10-13 estimates/estimate-skill-sprint-open-asks-the-opening-questions status: pending → passed · raw/2026-10-12/2349/ledger.md#L49 · generate
+- 2026-10-13 estimates/estimate-case-check-sends-back-a-ratified-case-in-another-shape status: pending → passed · raw/2026-10-12/2349/ledger.md#L50 · generate
+- 2026-10-13 estimates/estimate-spec-box-refuses-a-stale-spec status: pending → passed · raw/2026-10-12/2349/ledger.md#L51 · generate
+- 2026-10-13 estimates/estimate-spec-reconcile-refuses-a-case-file-another-agent-holds status: pending → passed · raw/2026-10-12/2349/ledger.md#L52 · generate
+- 2026-10-13 estimates/estimate-case-check-sends-back-a-case-number-held-by-another-agent status: pending → passed · raw/2026-10-12/2349/ledger.md#L53 · generate
+- 2026-10-13 estimates/estimate-skill-sprint-open-merges-the-closed-sprint-branch status: pending → passed · raw/2026-10-12/2349/ledger.md#L54 · generate
+- 2026-10-13 estimates/estimate-where-to-stop-stops-only-on-its-conditions status: pending → passed · raw/2026-10-12/2349/ledger.md#L55 · generate
+- 2026-10-13 estimates/estimate-skill-sprint-close-leads-the-closing-session status: pending → passed · raw/2026-10-12/2349/ledger.md#L56 · generate
+- 2026-10-13 lessons/lesson-case-build-made-an-always-red-check-required created · raw/2026-10-12/2349/ledger.md#L57 · generate
+- 2026-10-13 lessons/lesson-case-build-chose-a-key-its-own-session-adds created · raw/2026-10-12/2349/ledger.md#L58 · generate
+- 2026-10-13 lessons/lesson-work-mode-edited-a-source-file-through-the-shell created · raw/2026-10-12/2349/ledger.md#L59 · generate
+- 2026-10-13 insights/insight-case-build-recommends-without-reading-the-governing-rule created · raw/2026-10-12/2349/ledger.md#L57 · generate
+- 2026-10-13 lessons/lesson-case-build-made-an-always-red-check-required updated: clustered under insight-case-build-recommends-without-reading-the-governing-rule (synthesis) · raw/2026-10-12/2349/ledger.md#L57 · generate
+- 2026-10-13 lessons/lesson-case-build-recommended-a-trigger-that-keeps-the-defect updated: clustered under insight-case-build-recommends-without-reading-the-governing-rule (synthesis) · raw/2026-10-12/2349/ledger.md#L57 · generate
+- 2026-10-13 insights/insight-workflow-code-live-before-the-page-it-reads updated: child lesson-case-build-chose-a-key-its-own-session-adds added (synthesis) · raw/2026-10-12/2349/ledger.md#L58 · generate
+- 2026-10-13 lessons/lesson-case-build-chose-a-key-its-own-session-adds updated: clustered under insight-workflow-code-live-before-the-page-it-reads (synthesis) · raw/2026-10-12/2349/ledger.md#L58 · generate
+- 2026-10-13 rules/rule-git-context status: built → draft · cascade · generate
+- 2026-10-13 decisions/decision-case-787.1 archived · superseded · generate
+- 2026-10-13 decisions/decision-case-787.1 archived · cleanup
+- 2026-10-13 decisions/decision-case-787 child decision-case-787.1 archived · cleanup
+- 2026-10-13 decisions/decision-case-795 created · raw/2026-10-13/1426/ledger.md#case-795 · generate
+- 2026-10-13 decisions/decision-case-795.1 created · raw/2026-10-13/1426/ledger.md#case-795.1 · generate
+- 2026-10-13 entities/entity-guppi-repository created · [[decision-case-795.1]] · generate
+- 2026-10-13 entities/entity-guppi child entity-guppi-repository added · [[decision-case-795.1]] · generate
+- 2026-10-13 rules/rule-github-repository updated: the rule guards entity-guppi-repository, so a live page names it (case 795.1) · [[decision-case-795.1]] · generate
+- 2026-10-13 entities/entity-guppi updated: the repository of GUPPI on GitHub is a part (case 795.1) · [[decision-case-795.1]] · generate
+- 2026-10-13 decisions/decision-case-795.2 created · raw/2026-10-13/1426/ledger.md#case-795.2 · generate
+- 2026-10-13 estimates/estimate-prespec-hook-reports-a-create-without-a-required-field updated: the Criterion replaced whole — the parent of a Leaf rule, or its applies_to, is judged by create_lacks on both sides (case 795.2) · [[decision-case-795.2]] · generate
+- 2026-10-13 decisions/decision-case-796 created · raw/2026-10-13/1426/ledger.md#case-796 · generate
+- 2026-10-13 decisions/decision-case-796.1 created · raw/2026-10-13/1426/ledger.md#case-796.1 · generate
+- 2026-10-13 rules/rule-bash-guard updated: a heredoc whose marker line runs an interpreter is refused; How it works removed by hand, a one-off, its facts in the docstring of guppi/bashguard.py (case 796.1) · [[decision-case-796.1]] · generate
+- 2026-10-13 estimates/estimate-bash-guard updated: the Criterion replaced whole — a heredoc fed into an interpreter is refused (case 796.1) · [[decision-case-796.1]] · generate
+- 2026-10-13 rules/rule-harness updated: the Bash guard named with its third reason (case 796.1) · [[decision-case-796.1]] · generate
+- 2026-10-13 decisions/decision-case-796.2 created · raw/2026-10-13/1426/ledger.md#case-796.2 · generate
+- 2026-10-13 rules/rule-powershell-guard created · [[decision-case-796.2]] · generate
+- 2026-10-13 rules/rule-harness child rule-powershell-guard added · [[decision-case-796.2]] · generate
+- 2026-10-13 estimates/estimate-powershell-guard-refuses-a-here-string-piped-into-an-interpreter created · [[decision-case-796.2]] · generate
+- 2026-10-13 rules/rule-powershell-guard estimate estimate-powershell-guard-refuses-a-here-string-piped-into-an-interpreter added · [[decision-case-796.2]] · generate
+- 2026-10-13 rules/rule-hook-registry updated: guppi powershellguard registered on PreToolUse of PowerShell (case 796.2) · [[decision-case-796.2]] · generate
+- 2026-10-13 rules/rule-harness updated: the PowerShell guard named among the rules in no pipeline (case 796.2) · [[decision-case-796.2]] · generate
+- 2026-10-13 decisions/decision-case-797 created · raw/2026-10-13/1426/ledger.md#case-797 · generate
+- 2026-10-13 decisions/decision-case-797.1 created · raw/2026-10-13/1426/ledger.md#case-797.1 · generate
+- 2026-10-13 rules/rule-case-build updated: case-guppi judges a Case by the state of the code and the pages at the moment its check or reading runs, and asks in a round when a Case needs a form another Case of the session adds (case 797.1) · [[decision-case-797.1]] · generate
+- 2026-10-13 estimates/estimate-case-build-judges-by-the-state-at-the-moment created · [[decision-case-797.1]] · generate
+- 2026-10-13 rules/rule-case-build estimate estimate-case-build-judges-by-the-state-at-the-moment added · [[decision-case-797.1]] · generate
+- 2026-10-13 decisions/decision-case-797.2 created · raw/2026-10-13/1426/ledger.md#case-797.2 · generate
+- 2026-10-13 estimates/estimate-case-build-keeps-the-old-form-until-the-writer-is-live updated: the Criterion replaced whole — the line that put the insight actioned is dropped, since the insight was reopened; the method names its event (case 797.2) · [[decision-case-797.2]] · generate
+- 2026-10-13 decisions/decision-case-798 created · raw/2026-10-13/1426/ledger.md#case-798 · generate
+- 2026-10-13 decisions/decision-case-798.1 created · raw/2026-10-13/1426/ledger.md#case-798.1 · generate
+- 2026-10-13 rules/rule-case-build updated: case-guppi reads the rule that governs what each option changes on every item, not only on an item that reports a defect, and context names it (case 798.1) · [[decision-case-798.1]] · generate
+- 2026-10-13 estimates/estimate-case-build-judges-options-against-the-broken-rule updated: the Criterion and purpose replaced whole — the rule that governs what an option changes is read on every item, not only on an item that reports a defect (case 798.1) · [[decision-case-798.1]] · generate
+- 2026-10-13 insights/insight-case-build-recommends-without-reading-the-governing-rule updated: actioned: case-guppi reads the rule that governs what each option changes on every item, and the last output of a check an option rests on (cases 798.1, 798.2) · [[decision-case-798.1]] · generate
+- 2026-10-13 decisions/decision-case-798.2 created · raw/2026-10-13/1426/ledger.md#case-798.2 · generate
+- 2026-10-13 rules/rule-case-build updated: case-guppi reads what a check printed at its last run, from the brief, before it recommends an option that rests on that check (case 798.2) · [[decision-case-798.2]] · generate
+- 2026-10-13 estimates/estimate-case-build-reads-the-last-output-of-a-check created · [[decision-case-798.2]] · generate
+- 2026-10-13 estimates/estimate-case-build-reads-the-last-output-of-a-check status: pending → failed · raw/2026-10-13/1426/ledger.md#L28 · generate
+- 2026-10-13 rules/rule-case-build estimate estimate-case-build-reads-the-last-output-of-a-check added · [[decision-case-798.2]] · generate
+- 2026-10-13 decisions/decision-case-799 created · raw/2026-10-13/1426/ledger.md#case-799 · generate
+- 2026-10-13 rules/rule-lint updated: a pending Estimate whose method waits for a later moment is no longer red; a failed one still is (case 799) · [[decision-case-799]] · generate
+- 2026-10-13 estimates/estimate-lint-checks-the-statuses updated: the Criterion and purpose replaced whole — a pending Estimate whose method waits for a later moment earns no unread finding (case 799) · [[decision-case-799]] · generate
+- 2026-10-13 estimates/estimate-ask-finds status: pending → passed · raw/2026-10-13/1426/ledger.md#L22 · generate
+- 2026-10-13 estimates/estimate-git-context-current status: pending → passed · raw/2026-10-13/1426/ledger.md#L23 · generate
+- 2026-10-13 estimates/estimate-prespec-hook-reports-a-create-without-a-required-field status: pending → passed · raw/2026-10-13/1426/ledger.md#L24 · generate
+- 2026-10-13 estimates/estimate-bash-guard status: pending → passed · raw/2026-10-13/1426/ledger.md#L25 · generate
+- 2026-10-13 estimates/estimate-lint-checks-the-statuses status: pending → passed · raw/2026-10-13/1426/ledger.md#L26 · generate
+- 2026-10-13 estimates/estimate-case-build-judges-options-against-the-broken-rule status: pending → passed · raw/2026-10-13/1426/ledger.md#L27 · generate
+- 2026-10-13 lessons/lesson-case-build-gave-a-sub-case-no-estimate created · raw/2026-10-13/1426/ledger.md#L29 · generate
+- 2026-10-13 lessons/lesson-ask-guppi-read-a-decision-page-without-a-reason created · raw/2026-10-13/1426/ledger.md#L30 · generate
+- 2026-10-13 rules/rule-ask status: draft → built · cascade · generate
+- 2026-10-13 rules/rule-case-build status: built → draft · cascade · generate
+- 2026-10-13 rules/rule-git-context status: draft → built · cascade · generate
+- 2026-10-13 entities/entity-guppi-repository rules: [rule-github-repository] · cascade · generate
+- 2026-10-13 lessons/lesson-case-build-made-an-always-red-check-required archived · insight actioned · generate
+- 2026-10-13 lessons/lesson-case-build-recommended-a-trigger-that-keeps-the-defect archived · insight actioned · generate
+- 2026-10-13 lessons/lesson-case-build-made-an-always-red-check-required archived · cleanup
+- 2026-10-13 lessons/lesson-case-build-recommended-a-trigger-that-keeps-the-defect archived · cleanup
+- 2026-10-13 estimates/estimate-powershell-guard-refuses-a-here-string-piped-into-an-interpreter status: pending → passed · raw/2026-10-13/1753/ledger.md#L1 · generate
+- 2026-10-13 decisions/decision-case-800 created · raw/2026-10-13/1753/ledger.md#case-800 · generate
+- 2026-10-13 decisions/decision-case-800.1 created · raw/2026-10-13/1753/ledger.md#case-800.1 · generate
+- 2026-10-13 rules/rule-case-build updated: an answer that no new Estimate is created closes the promise only with the existing Estimate named by slug in the round and in context (case 800.1) · [[decision-case-800.1]] · generate
+- 2026-10-13 estimates/estimate-case-build-answers-what-done-means updated: the Criterion replaced whole — the round on the promise names the existing Estimate, and an answer of no new Estimate closes the promise only with it named (case 800.1) · [[decision-case-800.1]] · generate
+- 2026-10-13 decisions/decision-case-800.2 created · raw/2026-10-13/1753/ledger.md#case-800.2 · generate
+- 2026-10-13 rules/rule-ask updated: at /pre-spec the Decision of a page with deferred_by is opened only after a finding names the page (case 800.2) · [[decision-case-800.2]] · generate
+- 2026-10-13 estimates/estimate-ask-opens-a-decision-only-for-a-finding created · [[decision-case-800.2]] · generate
+- 2026-10-13 rules/rule-ask estimate estimate-ask-opens-a-decision-only-for-a-finding added · [[decision-case-800.2]] · generate
+- 2026-10-13 decisions/decision-case-801 created · raw/2026-10-13/1753/ledger.md#case-801 · generate
+- 2026-10-13 rules/rule-case-build updated: context quotes the last output of a check with its source, as the Criterion of estimate-case-build-reads-the-last-output-of-a-check asks (case 801) · [[decision-case-801]] · generate
+- 2026-10-13 estimates/estimate-case-build-reads-the-last-output-of-a-check updated: the Criterion written again whole and the purpose set to quote the output with its source, after the failed reading of session 1426 (case 801) · [[decision-case-801]] · generate
+- 2026-10-13 decisions/decision-case-802 created · raw/2026-10-13/1753/ledger.md#case-802 · generate
+- 2026-10-13 decisions/decision-case-239 superseded by decision-case-802 · [[decision-case-802]] · generate
+- 2026-10-13 rules/rule-morph defer by decision-case-239 superseded · [[decision-case-802]] · generate
+- 2026-10-13 decisions/decision-case-745 superseded by decision-case-802 · [[decision-case-802]] · generate
+- 2026-10-13 rules/rule-morph defer by decision-case-745 superseded · [[decision-case-802]] · generate
+- 2026-10-13 decisions/decision-case-750 superseded by decision-case-802 · [[decision-case-802]] · generate
+- 2026-10-13 rules/rule-morph defer by decision-case-750 superseded · [[decision-case-802]] · generate
+- 2026-10-13 decisions/decision-case-758 superseded by decision-case-802 · [[decision-case-802]] · generate
+- 2026-10-13 rules/rule-morph defer by decision-case-758 superseded · [[decision-case-802]] · generate
+- 2026-10-13 rules/rule-morph updated: taken up: the install step is a skill at the first /hi whose answers become one ratified Case; the category set leaves for the Backlog of entity-sprint-plugin (case 802) · [[decision-case-802]] · generate
+- 2026-10-13 estimates/estimate-morph-sets-up-the-project-at-the-first-hi created · [[decision-case-802]] · generate
+- 2026-10-13 rules/rule-morph estimate estimate-morph-sets-up-the-project-at-the-first-hi added · [[decision-case-802]] · generate
+- 2026-10-13 rules/rule-guppi-config updated: the category set leaves rule-morph for the Backlog of entity-sprint-plugin (case 802) · [[decision-case-802]] · generate
+- 2026-10-13 entities/entity-sprint-plugin updated: the milestone The plugin names rule-morph, the install step; the Backlog takes the category set as data, out of rule-morph (case 802) · [[decision-case-802]] · generate
+- 2026-10-13 decisions/decision-case-803 created · raw/2026-10-13/1753/ledger.md#case-803 · generate
+- 2026-10-13 rules/rule-case-build updated: for code that the Case changes and no page covers, case-guppi reads the code and offers in a round a page, or the path added to a page that describes the thing (case 803) · [[decision-case-803]] · generate
+- 2026-10-13 rules/rule-case-protocol updated: code_ref leaves the list of derivable fields: a Case writes it when it gives a page the path of its code (case 803) · [[decision-case-803]] · generate
+- 2026-10-13 estimates/estimate-case-build-offers-a-page-for-code-no-page-covers created · [[decision-case-803]] · generate
+- 2026-10-13 estimates/estimate-case-build-offers-a-page-for-code-no-page-covers status: pending → passed · raw/2026-10-13/1753/ledger.md#L115 · generate
+- 2026-10-13 rules/rule-case-build estimate estimate-case-build-offers-a-page-for-code-no-page-covers added · [[decision-case-803]] · generate
+- 2026-10-13 decisions/decision-case-804 created · raw/2026-10-13/1753/ledger.md#case-804 · generate
+- 2026-10-13 decisions/decision-case-804.1 created · raw/2026-10-13/1753/ledger.md#case-804.1 · generate
+- 2026-10-13 rules/rule-entities-schema updated: the field core, and the value guppi of origin and sprint on a page of the clean version (case 804) · [[decision-case-804.1]] · generate
+- 2026-10-13 estimates/estimate-entities-schema-checked updated: the Criterion replaced whole — the field core and the shipped values (case 804) · [[decision-case-804.1]] · generate
+- 2026-10-13 decisions/decision-case-804.2 created · raw/2026-10-13/1753/ledger.md#case-804.2 · generate
+- 2026-10-13 rules/rule-rules-schema updated: the field core, and the value guppi of origin and sprint on a page of the clean version (case 804) · [[decision-case-804.2]] · generate
+- 2026-10-13 estimates/estimate-rules-schema-checked updated: the Criterion replaced whole — the field core and the shipped values (case 804) · [[decision-case-804.2]] · generate
+- 2026-10-13 decisions/decision-case-804.3 created · raw/2026-10-13/1753/ledger.md#case-804.3 · generate
+- 2026-10-13 rules/rule-estimates-schema updated: the field core, and the value guppi of origin and sprint on a page of the clean version (case 804) · [[decision-case-804.3]] · generate
+- 2026-10-13 estimates/estimate-estimates-schema-checked updated: the Criterion replaced whole — the field core and the shipped values (case 804) · [[decision-case-804.3]] · generate
+- 2026-10-13 decisions/decision-case-804.4 created · raw/2026-10-13/1753/ledger.md#case-804.4 · generate
+- 2026-10-13 estimates/estimate-lint-finds-a-broken-link updated: the Criterion replaced whole — the origin guppi on a page with core: true is no finding (case 804) · [[decision-case-804.4]] · generate
+- 2026-10-13 decisions/decision-case-804.5 created · raw/2026-10-13/1753/ledger.md#case-804.5 · generate
+- 2026-10-13 rules/rule-agent-writing updated: ships in the clean version (case 804) · [[decision-case-804.5]] · generate
+- 2026-10-13 rules/rule-ask updated: ships in the clean version (case 804) · [[decision-case-804.5]] · generate
+- 2026-10-13 rules/rule-atomicity updated: ships in the clean version (case 804) · [[decision-case-804.5]] · generate
+- 2026-10-13 rules/rule-backlog updated: ships in the clean version (case 804) · [[decision-case-804.5]] · generate
+- 2026-10-13 rules/rule-bash-guard updated: ships in the clean version (case 804) · [[decision-case-804.5]] · generate
+- 2026-10-13 rules/rule-brief updated: ships in the clean version (case 804) · [[decision-case-804.5]] · generate
+- 2026-10-13 rules/rule-carry-over updated: ships in the clean version (case 804) · [[decision-case-804.5]] · generate
+- 2026-10-13 rules/rule-case-build updated: ships in the clean version (case 804) · [[decision-case-804.5]] · generate
+- 2026-10-13 rules/rule-case-check updated: ships in the clean version (case 804) · [[decision-case-804.5]] · generate
+- 2026-10-13 rules/rule-case-example updated: ships in the clean version (case 804) · [[decision-case-804.5]] · generate
+- 2026-10-13 rules/rule-case-protocol updated: ships in the clean version (case 804) · [[decision-case-804.5]] · generate
+- 2026-10-13 rules/rule-claude-md updated: ships in the clean version (case 804) · [[decision-case-804.5]] · generate
+- 2026-10-13 rules/rule-cleanup updated: ships in the clean version (case 804) · [[decision-case-804.5]] · generate
+- 2026-10-13 rules/rule-close updated: ships in the clean version (case 804) · [[decision-case-804.5]] · generate
+- 2026-10-13 rules/rule-compact-recall updated: ships in the clean version (case 804) · [[decision-case-804.5]] · generate
+- 2026-10-13 rules/rule-context-size updated: ships in the clean version (case 804) · [[decision-case-804.5]] · generate
+- 2026-10-13 rules/rule-decisions-schema updated: ships in the clean version (case 804) · [[decision-case-804.5]] · generate
+- 2026-10-13 rules/rule-default-mode updated: ships in the clean version (case 804) · [[decision-case-804.5]] · generate
+- 2026-10-13 rules/rule-documentation updated: ships in the clean version (case 804) · [[decision-case-804.5]] · generate
+- 2026-10-13 rules/rule-end-of-work updated: ships in the clean version (case 804) · [[decision-case-804.5]] · generate
+- 2026-10-13 rules/rule-entities-schema updated: ships in the clean version (case 804) · [[decision-case-804.5]] · generate
+- 2026-10-13 rules/rule-estimates-schema updated: ships in the clean version (case 804) · [[decision-case-804.5]] · generate
+- 2026-10-13 rules/rule-event-log updated: ships in the clean version (case 804) · [[decision-case-804.5]] · generate
+- 2026-10-13 rules/rule-git-context updated: ships in the clean version (case 804) · [[decision-case-804.5]] · generate
+- 2026-10-13 rules/rule-glossary updated: ships in the clean version (case 804) · [[decision-case-804.5]] · generate
+- 2026-10-13 rules/rule-governed-files-hook updated: ships in the clean version (case 804) · [[decision-case-804.5]] · generate
+- 2026-10-13 rules/rule-guppi-config updated: ships in the clean version (case 804) · [[decision-case-804.5]] · generate
+- 2026-10-13 rules/rule-handoff updated: ships in the clean version (case 804) · [[decision-case-804.5]] · generate
+- 2026-10-13 rules/rule-harness updated: ships in the clean version (case 804) · [[decision-case-804.5]] · generate
+- 2026-10-13 rules/rule-hook-registry updated: ships in the clean version (case 804) · [[decision-case-804.5]] · generate
+- 2026-10-13 rules/rule-index-check updated: ships in the clean version (case 804) · [[decision-case-804.5]] · generate
+- 2026-10-13 rules/rule-insights-schema updated: ships in the clean version (case 804) · [[decision-case-804.5]] · generate
+- 2026-10-13 rules/rule-internal-context updated: ships in the clean version (case 804) · [[decision-case-804.5]] · generate
+- 2026-10-13 rules/rule-language updated: ships in the clean version (case 804) · [[decision-case-804.5]] · generate
+- 2026-10-13 rules/rule-ledger-tail updated: ships in the clean version (case 804) · [[decision-case-804.5]] · generate
+- 2026-10-13 rules/rule-ledger-write updated: ships in the clean version (case 804) · [[decision-case-804.5]] · generate
+- 2026-10-13 rules/rule-lessons-schema updated: ships in the clean version (case 804) · [[decision-case-804.5]] · generate
+- 2026-10-13 rules/rule-lint updated: ships in the clean version (case 804) · [[decision-case-804.5]] · generate
+- 2026-10-13 rules/rule-materialize updated: ships in the clean version (case 804) · [[decision-case-804.5]] · generate
+- 2026-10-13 rules/rule-morph updated: ships in the clean version (case 804) · [[decision-case-804.5]] · generate
+- 2026-10-13 rules/rule-one-judgment-one-implementation updated: ships in the clean version (case 804) · [[decision-case-804.5]] · generate
+- 2026-10-13 rules/rule-orchestration updated: ships in the clean version (case 804) · [[decision-case-804.5]] · generate
+- 2026-10-13 rules/rule-page-generation updated: ships in the clean version (case 804) · [[decision-case-804.5]] · generate
+- 2026-10-13 rules/rule-page-read updated: ships in the clean version (case 804) · [[decision-case-804.5]] · generate
+- 2026-10-13 rules/rule-page-schemas updated: ships in the clean version (case 804) · [[decision-case-804.5]] · generate
+- 2026-10-13 rules/rule-permissions updated: ships in the clean version (case 804) · [[decision-case-804.5]] · generate
+- 2026-10-13 rules/rule-plan-mode updated: ships in the clean version (case 804) · [[decision-case-804.5]] · generate
+- 2026-10-13 rules/rule-powershell-guard updated: ships in the clean version (case 804) · [[decision-case-804.5]] · generate
+- 2026-10-13 rules/rule-prespec updated: ships in the clean version (case 804) · [[decision-case-804.5]] · generate
+- 2026-10-13 rules/rule-prespec-hook updated: ships in the clean version (case 804) · [[decision-case-804.5]] · generate
+- 2026-10-13 rules/rule-prespec-onward updated: ships in the clean version (case 804) · [[decision-case-804.5]] · generate
+- 2026-10-13 rules/rule-python-utf8 updated: ships in the clean version (case 804) · [[decision-case-804.5]] · generate
+- 2026-10-13 rules/rule-ratification updated: ships in the clean version (case 804) · [[decision-case-804.5]] · generate
+- 2026-10-13 rules/rule-raw-archive updated: ships in the clean version (case 804) · [[decision-case-804.5]] · generate
+- 2026-10-13 rules/rule-render-harness updated: ships in the clean version (case 804) · [[decision-case-804.5]] · generate
+- 2026-10-13 rules/rule-retro updated: ships in the clean version (case 804) · [[decision-case-804.5]] · generate
+- 2026-10-13 rules/rule-retro-commit updated: ships in the clean version (case 804) · [[decision-case-804.5]] · generate
+- 2026-10-13 rules/rule-retro-onward updated: ships in the clean version (case 804) · [[decision-case-804.5]] · generate
+- 2026-10-13 rules/rule-rules-schema updated: ships in the clean version (case 804) · [[decision-case-804.5]] · generate
+- 2026-10-13 rules/rule-search-leaves-out-decisions updated: ships in the clean version (case 804) · [[decision-case-804.5]] · generate
+- 2026-10-13 rules/rule-session updated: ships in the clean version (case 804) · [[decision-case-804.5]] · generate
+- 2026-10-13 rules/rule-session-start updated: ships in the clean version (case 804) · [[decision-case-804.5]] · generate
+- 2026-10-13 rules/rule-settings updated: ships in the clean version (case 804) · [[decision-case-804.5]] · generate
+- 2026-10-13 rules/rule-shell-write-check updated: ships in the clean version (case 804) · [[decision-case-804.5]] · generate
+- 2026-10-13 rules/rule-skill-grill-me updated: ships in the clean version (case 804) · [[decision-case-804.5]] · generate
+- 2026-10-13 rules/rule-skill-hi updated: ships in the clean version (case 804) · [[decision-case-804.5]] · generate
+- 2026-10-13 rules/rule-skill-merge-main updated: ships in the clean version (case 804) · [[decision-case-804.5]] · generate
+- 2026-10-13 rules/rule-skill-pr-review updated: ships in the clean version (case 804) · [[decision-case-804.5]] · generate
+- 2026-10-13 rules/rule-skill-sprint-close updated: ships in the clean version (case 804) · [[decision-case-804.5]] · generate
+- 2026-10-13 rules/rule-skill-sprint-open updated: ships in the clean version (case 804) · [[decision-case-804.5]] · generate
+- 2026-10-13 rules/rule-skill-wait-what updated: ships in the clean version (case 804) · [[decision-case-804.5]] · generate
+- 2026-10-13 rules/rule-spec-box updated: ships in the clean version (case 804) · [[decision-case-804.5]] · generate
+- 2026-10-13 rules/rule-spec-capture updated: ships in the clean version (case 804) · [[decision-case-804.5]] · generate
+- 2026-10-13 rules/rule-spec-reconcile updated: ships in the clean version (case 804) · [[decision-case-804.5]] · generate
+- 2026-10-13 rules/rule-spec-write updated: ships in the clean version (case 804) · [[decision-case-804.5]] · generate
+- 2026-10-13 rules/rule-sprint updated: ships in the clean version (case 804) · [[decision-case-804.5]] · generate
+- 2026-10-13 rules/rule-sprint-close updated: ships in the clean version (case 804) · [[decision-case-804.5]] · generate
+- 2026-10-13 rules/rule-synthesis updated: ships in the clean version (case 804) · [[decision-case-804.5]] · generate
+- 2026-10-13 rules/rule-tests-clock-pinned updated: ships in the clean version (case 804) · [[decision-case-804.5]] · generate
+- 2026-10-13 rules/rule-vault-layout updated: ships in the clean version (case 804) · [[decision-case-804.5]] · generate
+- 2026-10-13 rules/rule-where-to-stop updated: ships in the clean version (case 804) · [[decision-case-804.5]] · generate
+- 2026-10-13 rules/rule-work-mode updated: ships in the clean version (case 804) · [[decision-case-804.5]] · generate
+- 2026-10-13 entities/entity-guppi updated: ships in the clean version (case 804) · [[decision-case-804.5]] · generate
+- 2026-10-13 entities/entity-sprint updated: ships in the clean version (case 804) · [[decision-case-804.5]] · generate
+- 2026-10-13 entities/entity-glossary updated: ships in the clean version (case 804) · [[decision-case-804.5]] · generate
+- 2026-10-13 decisions/decision-case-804.6 created · raw/2026-10-13/1753/ledger.md#case-804.6 · generate
+- 2026-10-13 rules/rule-clean-branch created · [[decision-case-804.6]] · generate
+- 2026-10-13 estimates/estimate-clean-branch-writes-a-clean-copy created · [[decision-case-804.6]] · generate
+- 2026-10-13 estimates/estimate-clean-branch-writes-a-clean-copy status: pending → passed · raw/2026-10-13/1753/ledger.md#L120 · generate
+- 2026-10-13 rules/rule-clean-branch estimate estimate-clean-branch-writes-a-clean-copy added · [[decision-case-804.6]] · generate
+- 2026-10-13 entities/entity-guppi-repository updated: its rules name rule-clean-branch beside rule-github-repository (case 804) · [[decision-case-804.6]] · generate
+- 2026-10-13 decisions/decision-case-804.7 created · raw/2026-10-13/1753/ledger.md#case-804.7 · generate
+- 2026-10-13 rules/rule-github-repository updated: deploy keys on the bypass list of prod, and the workflow of rule-clean-branch writes prod with the key of the secret PROD_DEPLOY_KEY (case 804) · [[decision-case-804.7]] · generate
+- 2026-10-13 estimates/estimate-sprint-plugin-ci-writes-a-clean-branch updated: the Criterion replaced whole — the run on a tag prod-* of plugin, the commit on top of prod, prod holds exactly the pages with core: true, the push with the deploy key of PROD_DEPLOY_KEY (case 804) · [[decision-case-804.7]] · generate
+- 2026-10-13 entities/entity-sprint-plugin updated: the item of The clean branch links rule-clean-branch and the Estimate of the live run (case 804) · [[decision-case-804.7]] · generate
+- 2026-10-13 estimates/estimate-case-build-answers-what-done-means status: pending → passed · raw/2026-10-13/1753/ledger.md#L113 · generate
+- 2026-10-13 estimates/estimate-case-build-reads-the-last-output-of-a-check status: pending → passed · raw/2026-10-13/1753/ledger.md#L114 · generate
+- 2026-10-13 estimates/estimate-entities-schema-checked status: pending → passed · raw/2026-10-13/1753/ledger.md#L116 · generate
+- 2026-10-13 estimates/estimate-rules-schema-checked status: pending → passed · raw/2026-10-13/1753/ledger.md#L117 · generate
+- 2026-10-13 estimates/estimate-estimates-schema-checked status: pending → passed · raw/2026-10-13/1753/ledger.md#L118 · generate
+- 2026-10-13 estimates/estimate-lint-finds-a-broken-link status: pending → passed · raw/2026-10-13/1753/ledger.md#L119 · generate
+- 2026-10-13 lessons/lesson-case-build-recommended-an-unchecked-github-fact created · raw/2026-10-13/1753/ledger.md#L121 · generate
+- 2026-10-13 rules/rule-ask status: built → draft · cascade · generate
+- 2026-10-13 rules/rule-clean-branch status: draft → built · cascade · generate
+- 2026-10-13 rules/rule-powershell-guard status: draft → built · cascade · generate
+- 2026-10-13 entities/entity-guppi-repository rules: [rule-clean-branch, rule-github-repository] · cascade · generate
+- 2026-10-13 decisions/decision-case-239 archived · superseded · generate
+- 2026-10-13 decisions/decision-case-745 archived · superseded · generate
+- 2026-10-13 decisions/decision-case-750 archived · superseded · generate
+- 2026-10-13 decisions/decision-case-758 archived · superseded · generate
+- 2026-10-13 decisions/decision-case-239 archived · cleanup
+- 2026-10-13 decisions/decision-case-745 archived · cleanup
+- 2026-10-13 decisions/decision-case-750 archived · cleanup
+- 2026-10-13 decisions/decision-case-758 archived · cleanup
+- 2026-10-14 estimates/estimate-case-build-judges-by-the-state-at-the-moment status: pending → passed · raw/2026-10-13/2118/ledger.md#L1 · generate
+- 2026-10-14 estimates/estimate-case-build-keeps-the-old-form-until-the-writer-is-live status: pending → passed · raw/2026-10-13/2118/ledger.md#L2 · generate
+- 2026-10-14 decisions/decision-case-805 created · raw/2026-10-13/2118/ledger.md#case-805 · generate
+- 2026-10-14 entities/entity-sprint-plugin deferred · [[decision-case-805]] · generate
+- 2026-10-14 decisions/decision-case-806 created · raw/2026-10-13/2118/ledger.md#case-806 · generate
+- 2026-10-14 decisions/decision-case-806.1 created · raw/2026-10-13/2118/ledger.md#case-806.1 · generate
+- 2026-10-14 rules/rule-orchestration updated: in Work Mode a ratified Case is not built again: a new Case under a new number replaces the sub-case that must change, and the replaced sub-case leaves the Spec; the reply that acknowledges it ends the turn (case 806.1) · [[decision-case-806.1]] · generate
+- 2026-10-14 estimates/estimate-orchestration-shows-the-built-case updated: the Criterion replaced whole — in Work Mode a new Case replaces the sub-case of a ratified Case that must change, and only that sub-case leaves the Spec (case 806.1) · [[decision-case-806.1]] · generate
+- 2026-10-14 decisions/decision-case-806.2 created · raw/2026-10-13/2118/ledger.md#case-806.2 · generate
+- 2026-10-14 rules/rule-case-build updated: in Work Mode case-guppi builds a new Case that holds whole each sub-case of a ratified Case it replaces and supersedes it, never the ratified Case again under its own number (case 806.2) · [[decision-case-806.2]] · generate
+- 2026-10-14 estimates/estimate-case-build-writes-the-case updated: the Criterion replaced whole — in Work Mode case-guppi builds a new Case that replaces the sub-case of a ratified Case, never that Case under its own number (case 806.2) · [[decision-case-806.2]] · generate
+- 2026-10-14 decisions/decision-case-806.3 created · raw/2026-10-13/2118/ledger.md#case-806.3 · generate
+- 2026-10-14 rules/rule-work-mode updated: after a Case ratified in Work Mode, /work runs the check of the plan before its first task, stops on a finding, and ticks a task whose work already stands (case 806.3) · [[decision-case-806.3]] · generate
+- 2026-10-14 estimates/estimate-work-mode-runs-the-spec-on-a-branch-from-a-baseline updated: the Criterion replaced whole — the check of the plan before the tasks of a Case ratified in Work Mode, the stop on its finding, and the tick of a task whose work already stands (case 806.3) · [[decision-case-806.3]] · generate
+- 2026-10-14 decisions/decision-case-807 created · raw/2026-10-13/2118/ledger.md#case-807 · generate
+- 2026-10-14 decisions/decision-case-807.1 created · raw/2026-10-13/2118/ledger.md#case-807.1 · generate
+- 2026-10-14 rules/rule-clean-branch updated: a pointer stands in a bracket of its own, which guppi ship removes whole; a link to a page left out becomes its slug; --review and --check (case 807.1) · [[decision-case-807.1]] · generate
+- 2026-10-14 estimates/estimate-clean-branch-writes-a-clean-copy updated: the Criterion replaced whole — each bracket that holds a pointer removed whole, a link to a page left out as its slug, samples and examples kept, --review and --check (case 807.1) · [[decision-case-807.1]] · generate
+- 2026-10-14 entities/entity-sprint-plugin updated: the clean branch: guppi ship removes each bracket that holds a pointer; the pages are reworded by a Case of the next session (case 807.1) · [[decision-case-807.1]] · generate
+- 2026-10-14 decisions/decision-case-807.2 created · raw/2026-10-13/2118/ledger.md#case-807.2 · generate
+- 2026-10-14 rules/rule-lint updated: make lint runs guppi ship --check as its last step (case 807.2) · [[decision-case-807.2]] · generate
+- 2026-10-14 estimates/estimate-lint-runs-every-step updated: the Criterion replaced whole — guppi ship --check is the last step of make lint (case 807.2) · [[decision-case-807.2]] · generate
+- 2026-10-14 decisions/decision-case-807.3 created · raw/2026-10-13/2118/ledger.md#case-807.3 · generate
+- 2026-10-14 estimates/estimate-clean-branch-code-holds-pointers-only-in-brackets created · [[decision-case-807.3]] · generate
+- 2026-10-14 estimates/estimate-clean-branch-code-holds-pointers-only-in-brackets status: pending → passed · raw/2026-10-13/2118/ledger.md#L22 · generate
+- 2026-10-14 rules/rule-clean-branch estimate estimate-clean-branch-code-holds-pointers-only-in-brackets added · [[decision-case-807.3]] · generate
+- 2026-10-14 decisions/decision-case-807.4 created · raw/2026-10-13/2118/ledger.md#case-807.4 · generate
+- 2026-10-14 estimates/estimate-prespec-hook-reports-a-pointer-outside-a-bracket created · [[decision-case-807.4]] · generate
+- 2026-10-14 estimates/estimate-prespec-hook-reports-a-pointer-outside-a-bracket status: pending → passed · raw/2026-10-13/2118/ledger.md#L23 · generate
+- 2026-10-14 rules/rule-prespec-hook estimate estimate-prespec-hook-reports-a-pointer-outside-a-bracket added · [[decision-case-807.4]] · generate
+- 2026-10-14 rules/rule-case-protocol updated: a pointer in the new text of a page with core: true stands in a bracket of its own (case 807.4) · [[decision-case-807.4]] · generate
+- 2026-10-14 decisions/decision-case-806.4 created · raw/2026-10-13/2118/ledger.md#case-806.4 · generate
+- 2026-10-14 rules/rule-where-to-stop updated: the first condition also covers a ratified Case found wrong, by a text the agent finds wrong or by a finding of the check of the plan in Work Mode; under /box no Case is built (case 806.4) · [[decision-case-806.4]] · generate
+- 2026-10-14 estimates/estimate-where-to-stop-stops-only-on-its-conditions updated: the Criterion replaced whole — a fork that changes a contract covers a ratified Case found wrong, by a text the agent finds wrong or by a finding of the check of the plan after a Case ratified in Work Mode (case 806.4) · [[decision-case-806.4]] · generate
+- 2026-10-14 estimates/estimate-clean-branch-writes-a-clean-copy status: pending → passed · raw/2026-10-13/2118/ledger.md#L20 · generate
+- 2026-10-14 estimates/estimate-lint-runs-every-step status: pending → passed · raw/2026-10-13/2118/ledger.md#L21 · generate
+- 2026-10-14 estimates/estimate-orchestration-shows-the-built-case status: pending → passed · raw/2026-10-13/2118/ledger.md#L24 · generate
+- 2026-10-14 estimates/estimate-case-build-writes-the-case status: pending → passed · raw/2026-10-13/2118/ledger.md#L25 · generate
+- 2026-10-14 estimates/estimate-where-to-stop-stops-only-on-its-conditions status: pending → passed · raw/2026-10-13/2118/ledger.md#L26 · generate
+- 2026-10-14 lessons/lesson-case-build-recommended-on-a-claim-about-code-it-did-not-read created · raw/2026-10-13/2118/ledger.md#L27 · generate
+- 2026-10-14 insights/insight-case-build-claims-what-code-does-without-reading-it created · raw/2026-10-13/2118/ledger.md#L27 · generate
+- 2026-10-14 lessons/lesson-case-build-reused-judgment-not-checked-against-the-other-side updated: clustered under insight-case-build-claims-what-code-does-without-reading-it (synthesis) · raw/2026-10-13/2118/ledger.md#L27 · generate
+- 2026-10-14 lessons/lesson-case-build-recommended-on-a-claim-about-code-it-did-not-read updated: clustered under insight-case-build-claims-what-code-does-without-reading-it (synthesis) · raw/2026-10-13/2118/ledger.md#L27 · generate
+- 2026-10-14 rules/rule-case-build status: draft → built · cascade · generate
+- 2026-10-14 rules/rule-work-mode status: built → draft · cascade · generate
+- 2026-10-14 decisions/decision-case-808 created · raw/2026-10-14/0101/ledger.md#case-808 · generate
+- 2026-10-14 decisions/decision-case-808.1 created · raw/2026-10-14/0101/ledger.md#case-808.1 · generate
+- 2026-10-14 rules/rule-clean-branch updated: a case number stands with its word; guppi ship reports a bare one in a comment or a docstring of the code · [[decision-case-808.1]] · generate
+- 2026-10-14 estimates/estimate-clean-branch-writes-a-clean-copy updated: the Criterion replaced whole — guppi ship reports a bare case number in a comment or a docstring of a Python file · [[decision-case-808.1]] · generate
+- 2026-10-14 decisions/decision-case-808.2 created · raw/2026-10-14/0101/ledger.md#case-808.2 · generate
+- 2026-10-14 estimates/estimate-clean-branch-code-holds-pointers-only-in-brackets updated: the Criterion replaced whole — the code writes each case number with its word · [[decision-case-808.2]] · generate
+- 2026-10-14 decisions/decision-case-809 created · raw/2026-10-14/0101/ledger.md#case-809 · generate
+- 2026-10-14 estimates/estimate-clean-branch-pages-hold-pointers-only-in-brackets created · [[decision-case-809]] · generate
+- 2026-10-14 rules/rule-clean-branch estimate estimate-clean-branch-pages-hold-pointers-only-in-brackets added · [[decision-case-809]] · generate
+- 2026-10-14 entities/entity-glossary updated: each pointer stands in a bracket of its own, a definition outside it · [[decision-case-809]] · generate
+- 2026-10-14 entities/entity-sprint updated: the slug of rule-sprint-close stands outside the bracket of its pointer · [[decision-case-809]] · generate
+- 2026-10-14 rules/rule-agent-writing updated: the history of the rule stands in the bracket of its pointer · [[decision-case-809]] · generate
+- 2026-10-14 rules/rule-backlog updated: each pointer stands in a bracket of its own, the slug of rule-sprint-close outside it · [[decision-case-809]] · generate
+- 2026-10-14 rules/rule-brief updated: the slug of rule-sprint-close stands outside the bracket of its pointer · [[decision-case-809]] · generate
+- 2026-10-14 rules/rule-carry-over updated: the slug of rule-spec-box stands outside the bracket of its pointer · [[decision-case-809]] · generate
+- 2026-10-14 rules/rule-case-build updated: the history of the agent stands in the bracket of its pointer · [[decision-case-809]] · generate
+- 2026-10-14 rules/rule-case-check updated: the history of the check stands in the bracket of its pointer · [[decision-case-809]] · generate
+- 2026-10-14 rules/rule-case-example updated: the history of the examples stands in the bracket of its pointer · [[decision-case-809]] · generate
+- 2026-10-14 rules/rule-case-protocol updated: each pointer stands in a bracket of its own; the definitions of replace, reword and rename and the slugs of shipped rules stand outside it · [[decision-case-809]] · generate
+- 2026-10-14 rules/rule-claude-md updated: the history of the page stands in the bracket of its pointers · [[decision-case-809]] · generate
+- 2026-10-14 rules/rule-cleanup updated: the slug of rule-sprint-close stands outside the bracket of its pointer · [[decision-case-809]] · generate
+- 2026-10-14 rules/rule-decisions-schema updated: each pointer stands in a bracket of its own with the history it names, the slug of rule-sprint-close outside it · [[decision-case-809]] · generate
+- 2026-10-14 rules/rule-documentation updated: the session's folder and the slugs of shipped rules stand outside the brackets of their pointers · [[decision-case-809]] · generate
+- 2026-10-14 rules/rule-end-of-work updated: the slug of rule-spec-box stands outside the bracket of its pointer · [[decision-case-809]] · generate
+- 2026-10-14 rules/rule-entities-schema updated: each pointer stands in a bracket of its own · [[decision-case-809]] · generate
+- 2026-10-14 rules/rule-estimates-schema updated: each pointer stands in a bracket of its own · [[decision-case-809]] · generate
+- 2026-10-14 rules/rule-event-log updated: the history of the marks stands in the bracket of its pointer · [[decision-case-809]] · generate
+- 2026-10-14 rules/rule-git-context updated: the history of the remote stands in the bracket of its pointers · [[decision-case-809]] · generate
+- 2026-10-14 rules/rule-insights-schema updated: the slug of rule-sprint-close stands outside the brackets of its pointers · [[decision-case-809]] · generate
+- 2026-10-14 rules/rule-internal-context updated: each pointer stands in a bracket of its own · [[decision-case-809]] · generate
+- 2026-10-14 rules/rule-language updated: the history of the rule stands in the bracket of its pointer · [[decision-case-809]] · generate
+- 2026-10-14 rules/rule-ledger-tail updated: the pointer stands in a bracket of its own · [[decision-case-809]] · generate
+- 2026-10-14 rules/rule-ledger-write updated: the slug of rule-sprint-close stands outside the bracket of its pointer · [[decision-case-809]] · generate
+- 2026-10-14 rules/rule-lessons-schema updated: the slug of rule-sprint-close stands outside the brackets of its pointers · [[decision-case-809]] · generate
+- 2026-10-14 rules/rule-materialize updated: the slug of rule-sprint-close stands outside the bracket of its pointer · [[decision-case-809]] · generate
+- 2026-10-14 rules/rule-orchestration updated: the slugs of shipped rules stand outside the brackets of their pointers · [[decision-case-809]] · generate
+- 2026-10-14 rules/rule-page-generation updated: the slug of rule-sprint stands outside the bracket of its pointer · [[decision-case-809]] · generate
+- 2026-10-14 rules/rule-page-read updated: the session stands in the bracket of the lesson · [[decision-case-809]] · generate
+- 2026-10-14 rules/rule-page-schemas updated: the history of the schemas stands in the bracket of its pointer · [[decision-case-809]] · generate
+- 2026-10-14 rules/rule-permissions updated: the session stands in the bracket of its pointer · [[decision-case-809]] · generate
+- 2026-10-14 rules/rule-prespec-hook updated: the old name stands in the bracket of its pointer · [[decision-case-809]] · generate
+- 2026-10-14 rules/rule-raw-archive updated: the slug of rule-sprint-close stands outside the brackets of its pointers · [[decision-case-809]] · generate
+- 2026-10-14 rules/rule-render-harness updated: the pointer stands in a bracket of its own · [[decision-case-809]] · generate
+- 2026-10-14 rules/rule-retro updated: the session's folder and the slug of rule-sprint-close stand outside the brackets of their pointers · [[decision-case-809]] · generate
+- 2026-10-14 rules/rule-retro-commit updated: the slug of rule-ledger-write stands outside the bracket of its pointer · [[decision-case-809]] · generate
+- 2026-10-14 rules/rule-retro-onward updated: each session stands in a bracket · [[decision-case-809]] · generate
+- 2026-10-14 rules/rule-rules-schema updated: each pointer stands in a bracket of its own, the slug of rule-sprint outside it · [[decision-case-809]] · generate
+- 2026-10-14 rules/rule-search-leaves-out-decisions updated: the session stands in a bracket · [[decision-case-809]] · generate
+- 2026-10-14 rules/rule-skill-grill-me updated: each pointer stands in a bracket of its own · [[decision-case-809]] · generate
+- 2026-10-14 rules/rule-skill-hi updated: each pointer stands in a bracket of its own, the slugs of shipped rules outside it · [[decision-case-809]] · generate
+- 2026-10-14 rules/rule-skill-sprint-close updated: each pointer stands in a bracket of its own, the link to rule-sprint-close outside it · [[decision-case-809]] · generate
+- 2026-10-14 rules/rule-skill-sprint-open updated: each pointer stands in a bracket of its own, the link to rule-sprint outside it · [[decision-case-809]] · generate
+- 2026-10-14 rules/rule-spec-capture updated: the slug of rule-spec-box stands outside the bracket of its pointer · [[decision-case-809]] · generate
+- 2026-10-14 rules/rule-spec-reconcile updated: the history of the guard stands in the brackets of its pointers · [[decision-case-809]] · generate
+- 2026-10-14 rules/rule-spec-write updated: the history of the hook stands in the bracket of its pointers · [[decision-case-809]] · generate
+- 2026-10-14 rules/rule-sprint updated: the slug of rule-sprint-close stands outside the bracket of its pointer · [[decision-case-809]] · generate
+- 2026-10-14 rules/rule-synthesis updated: the slug of rule-sprint-close stands outside the bracket of its pointer · [[decision-case-809]] · generate
+- 2026-10-14 rules/rule-work-mode updated: the slug of rule-sprint-close stands outside the bracket of its pointer · [[decision-case-809]] · generate
+- 2026-10-14 entities/entity-sprint-plugin updated: the milestone The clean branch says what remains after the rewording of the pages · [[decision-case-809]] · generate
+- 2026-10-14 estimates/estimate-ask-opens-a-decision-only-for-a-finding status: pending → passed · raw/2026-10-14/0101/ledger.md#L55 · generate
+- 2026-10-14 estimates/estimate-clean-branch-writes-a-clean-copy status: pending → passed · raw/2026-10-14/0101/ledger.md#L56 · generate
+- 2026-10-14 estimates/estimate-clean-branch-code-holds-pointers-only-in-brackets status: pending → passed · raw/2026-10-14/0101/ledger.md#L57 · generate
+- 2026-10-14 lessons/lesson-caseid-held-no-id-without-the-session-option created · raw/2026-10-14/0101/ledger.md#L58 · generate
+- 2026-10-14 rules/rule-ask status: draft → built · cascade · generate
+- 2026-10-14 rules/rule-clean-branch status: built → draft · cascade · generate
+- 2026-10-14 estimates/estimate-clean-branch-pages-hold-pointers-only-in-brackets status: pending → passed · raw/2026-10-14/0232/ledger.md#L1 · generate
+- 2026-10-14 decisions/decision-case-810 created · raw/2026-10-14/0232/ledger.md#case-810 · generate
+- 2026-10-14 decisions/decision-case-811 created · raw/2026-10-14/0232/ledger.md#case-811 · generate
+- 2026-10-14 rules/rule-clean-branch updated: guppi ship reports a list of bare case numbers at the opening of a comment or a docstring, or alone in a comment · [[decision-case-811]] · generate
+- 2026-10-14 estimates/estimate-clean-branch-writes-a-clean-copy updated: the Criterion replaced whole — guppi ship reports a list of bare case numbers at the opening of a comment or a docstring, or alone in a comment · [[decision-case-811]] · generate
+- 2026-10-14 decisions/decision-case-812 created · raw/2026-10-14/0232/ledger.md#case-812 · generate
+- 2026-10-14 decisions/decision-case-812.1 created · raw/2026-10-14/0232/ledger.md#case-812.1 · generate
+- 2026-10-14 decisions/decision-case-810 superseded by decision-case-812.1 · [[decision-case-812.1]] · generate
+- 2026-10-14 rules/rule-orchestration updated: the command for the id of a new Case carries --session with the stamp of the hi: line, and the plan file stands before its first run · [[decision-case-812.1]] · generate
+- 2026-10-14 rules/rule-ratification updated: guppi caseid --next takes --session, and prints no id without it or without the plan file of the session · [[decision-case-812.1]] · generate
+- 2026-10-14 estimates/estimate-ratification-case-id-carries-the-sprint updated: the Criterion replaced whole — guppi caseid --next takes --session with the stamp of the hi: line, and prints no id without it or without the plan file of the session · [[decision-case-812.1]] · generate
+- 2026-10-14 decisions/decision-case-812.2 created · raw/2026-10-14/0232/ledger.md#case-812.2 · generate
+- 2026-10-14 estimates/estimate-orchestration-shows-the-built-case updated: the Criterion replaced whole — the Work Mode dispatch names guppi caseid --next with --session and the stamp of the hi: line · [[decision-case-812.2]] · generate
+- 2026-10-14 estimates/estimate-clean-branch-writes-a-clean-copy status: pending → passed · raw/2026-10-14/0232/ledger.md#L11 · generate
+- 2026-10-14 estimates/estimate-ratification-case-id-carries-the-sprint status: pending → passed · raw/2026-10-14/0232/ledger.md#L12 · generate
+- 2026-10-14 estimates/estimate-orchestration-shows-the-built-case status: pending → passed · raw/2026-10-14/0232/ledger.md#L13 · generate
+- 2026-10-14 lessons/lesson-ci-prod-deploy-key-refused-at-checkout created · raw/2026-10-14/0232/ledger.md#L14 · generate
+- 2026-10-14 lessons/lesson-caseid-run-before-the-plan-file-held-no-id created · raw/2026-10-14/0232/ledger.md#L15 · generate
+- 2026-10-14 lessons/lesson-caseid-run-to-check-an-id-held-a-new-one created · raw/2026-10-14/0232/ledger.md#L16 · generate
+- 2026-10-14 insights/insight-caseid-printed-an-id-it-did-not-hold created · raw/2026-10-14/0232/ledger.md#L15 · generate
+- 2026-10-14 insights/insight-caseid-printed-an-id-it-did-not-hold updated: born actioned, its cause closed by case 812.1 (synthesis) · raw/2026-10-14/0232/ledger.md#L15 · generate
+- 2026-10-14 lessons/lesson-caseid-held-no-id-without-the-session-option updated: clustered under insight-caseid-printed-an-id-it-did-not-hold (synthesis) · raw/2026-10-14/0232/ledger.md#L15 · generate
+- 2026-10-14 lessons/lesson-caseid-run-before-the-plan-file-held-no-id updated: clustered under insight-caseid-printed-an-id-it-did-not-hold (synthesis) · raw/2026-10-14/0232/ledger.md#L15 · generate
+- 2026-10-14 rules/rule-clean-branch status: draft → built · cascade · generate
+- 2026-10-14 decisions/decision-case-810 archived · superseded · generate
+- 2026-10-14 lessons/lesson-caseid-held-no-id-without-the-session-option archived · insight actioned · generate
+- 2026-10-14 lessons/lesson-caseid-run-before-the-plan-file-held-no-id archived · insight actioned · generate
+- 2026-10-14 lessons/lesson-caseid-held-no-id-without-the-session-option archived · cleanup
+- 2026-10-14 lessons/lesson-caseid-run-before-the-plan-file-held-no-id archived · cleanup
+- 2026-10-14 decisions/decision-case-810 archived · cleanup
+- 2026-10-14 decisions/decision-case-813 created · raw/2026-10-14/1536/ledger.md#case-813 · generate
+- 2026-10-14 rules/rule-orchestration updated: the main agent runs guppi caseid --next only for the id of a new top-level Case, never to check an id · [[decision-case-813]] · generate
+- 2026-10-14 estimates/estimate-ratification-case-id-carries-the-sprint updated: the Criterion replaced whole — the main agent runs guppi caseid --next only for the id of a new top-level Case, never to check an id · [[decision-case-813]] · generate
+- 2026-10-14 estimates/estimate-sprint-plugin-ci-writes-a-clean-branch status: pending → failed · raw/2026-10-14/1536/ledger.md#L3 · generate
+- 2026-10-14 lessons/lesson-ship-example-file-exempt-whole-left-case-pointers created · raw/2026-10-14/1536/ledger.md#L4 · generate
+- 2026-10-14 decisions/decision-case-815 created · raw/2026-10-14/1536/ledger.md#case-815 · generate
+- 2026-10-14 rules/rule-clean-branch updated: guppi ship judges and cleans the text around the example Case; only its fenced blocks are set aside · [[decision-case-815]] · generate
+- 2026-10-14 estimates/estimate-clean-branch-writes-a-clean-copy updated: the Criterion replaced whole — case-example.md and the Render of rule-case-example are cleaned outside their fenced blocks · [[decision-case-815]] · generate
+- 2026-10-14 entities/entity-sprint-plugin updated: the milestone The clean branch says what remains after the fix of guppi ship for the example Case · [[decision-case-815]] · generate
+- 2026-10-14 estimates/estimate-ratification-case-id-carries-the-sprint status: pending → passed · raw/2026-10-14/1536/ledger.md#L8 · generate
+- 2026-10-14 estimates/estimate-clean-branch-writes-a-clean-copy status: pending → passed · raw/2026-10-14/1536/ledger.md#L9 · generate
+- 2026-10-14 estimates/estimate-sprint-plugin-ci-writes-a-clean-branch status: failed → passed · raw/2026-10-14/1536/ledger.md#L10 · generate
+- 2026-10-14 lessons/lesson-shell-bang-commands-given-in-bash-syntax-ran-in-powershell created · raw/2026-10-14/1536/ledger.md#L11 · generate
+- 2026-10-15 decisions/decision-case-816 created · raw/2026-10-15/0553/ledger.md#case-816 · generate
+- 2026-10-15 decisions/decision-case-816.1 created · raw/2026-10-15/0553/ledger.md#case-816.1 · generate
+- 2026-10-15 estimates/estimate-clean-branch-installs-as-a-plugin created · [[decision-case-816.1]] · generate
+- 2026-10-15 rules/rule-clean-branch estimate estimate-clean-branch-installs-as-a-plugin added · [[decision-case-816.1]] · generate
+- 2026-10-15 rules/rule-clean-branch updated: the clean version holds the manifest of the plugin guppi and the catalogue guppi-marketplace, copied from plugin/, and CI runs claude plugin validate before it commits · [[decision-case-816.1]] · generate
+- 2026-10-15 decisions/decision-case-816.2 created · raw/2026-10-15/0553/ledger.md#case-816.2 · generate
+- 2026-10-15 estimates/estimate-sprint-plugin-ci-writes-a-clean-branch updated: the Criterion replaced whole — the run on a tag prod-x.y.z writes prod with the version of that tag, and guppi ship exits 1 with no such tag in the history · [[decision-case-816.2]] · generate
+- 2026-10-15 rules/rule-clean-branch updated: the version of the plugin is the highest tag prod-x.y.z in the history, and guppi ship exits 1 with no such tag · [[decision-case-816.2]] · generate
+- 2026-10-15 decisions/decision-case-817 created · raw/2026-10-15/0553/ledger.md#case-817 · generate
+- 2026-10-15 rules/rule-morph updated: the install Case comes at the first /hi after /guppi:install, while a key of guppi.toml does not mark the install as done; the install step is no skill named install · [[decision-case-817]] · generate
+- 2026-10-15 estimates/estimate-morph-sets-up-the-project-at-the-first-hi updated: the Criterion replaced whole — the install Case comes at the first /hi after /guppi:install, while guppi.toml does not mark the install as done · [[decision-case-817]] · generate
+- 2026-10-15 decisions/decision-case-818 created · raw/2026-10-15/0553/ledger.md#case-818 · generate
+- 2026-10-15 decisions/decision-case-818.1 created · raw/2026-10-15/0553/ledger.md#case-818.1 · generate
+- 2026-10-15 rules/rule-plugin-install created · [[decision-case-818.1]] · generate
+- 2026-10-15 rules/rule-harness child rule-plugin-install added · [[decision-case-818.1]] · generate
+- 2026-10-15 estimates/estimate-plugin-install-writes-guppi-into-an-empty-project created · [[decision-case-818.1]] · generate
+- 2026-10-15 rules/rule-plugin-install estimate estimate-plugin-install-writes-guppi-into-an-empty-project added · [[decision-case-818.1]] · generate
+- 2026-10-15 rules/rule-clean-branch updated: guppi ship writes the skill of the plugin from plugin/skills/ to skills/ of the clean version, and --check judges it in place · [[decision-case-818.1]] · generate
+- 2026-10-15 decisions/decision-case-818.2 created · raw/2026-10-15/0553/ledger.md#case-818.2 · generate
+- 2026-10-15 estimates/estimate-sprint-plugin-installs-as-a-plugin updated: the Criterion replaced whole — the install is read from a local copy that guppi ship --allow-draft writes, and /guppi:install copies GUPPI into the empty project before /hi runs there · [[decision-case-818.2]] · generate
+- 2026-10-15 decisions/decision-case-819 created · raw/2026-10-15/0553/ledger.md#case-819 · generate
+- 2026-10-15 decisions/decision-case-819.1 created · raw/2026-10-15/0553/ledger.md#case-819.1 · generate
+- 2026-10-15 rules/rule-guppi-package created · [[decision-case-819.1]] · generate
+- 2026-10-15 rules/rule-harness child rule-guppi-package added · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-guppi-package-runs-from-its-own-folder created · [[decision-case-819.1]] · generate
+- 2026-10-15 rules/rule-guppi-package estimate estimate-guppi-package-runs-from-its-own-folder added · [[decision-case-819.1]] · generate
+- 2026-10-15 rules/rule-case-example updated: the example Estimate names a test path of the example project that the reword of rule-guppi-package does not touch · [[decision-case-819.1]] · generate
+- 2026-10-15 rules/rule-estimates-schema updated: a method names a test path under .guppi/tests/ or in the tests of the project's own code; the example names a path that the reword of rule-guppi-package does not touch · [[decision-case-819.1]] · generate
+- 2026-10-15 rules/rule-rules-schema updated: the example names a test path that the reword of rule-guppi-package does not touch · [[decision-case-819.1]] · generate
+- 2026-10-15 rules/rule-carry-over reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 rules/rule-case-protocol reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 rules/rule-compact-recall reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 rules/rule-documentation reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 rules/rule-event-log reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 rules/rule-git-context reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 rules/rule-governed-files-hook reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 rules/rule-hook-registry reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 rules/rule-ledger-tail reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 rules/rule-orchestration reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 rules/rule-page-read reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 rules/rule-prespec-hook reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 rules/rule-prespec-onward reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 rules/rule-prespec reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 rules/rule-ratification reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 rules/rule-raw-archive reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 rules/rule-retro-commit reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 rules/rule-retro reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 rules/rule-shell-write-check reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 rules/rule-skill-hi reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 rules/rule-skill-merge-main reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 rules/rule-skill-sprint-close reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 rules/rule-spec-box reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 rules/rule-spec-reconcile reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 rules/rule-spec-write reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 rules/rule-where-to-stop reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 rules/rule-work-mode reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-atomicity-rendered reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-backlog-checks-the-file reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-backlog-renders reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-bash-guard reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-brief-carries-the-run-facts reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-carry-over-writes reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-case-check-applies-the-pairs-of-the-session-in-order reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-case-check-exits-2-on-an-error reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-case-check-judges-a-showing-after-a-refusal reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-case-check-leaves-out-a-case-the-file-supersedes reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-case-check-notes-a-criterion-line-not-carried reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-case-check-notes-a-page-the-cascade-archives reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-case-check-notes-a-sentence-two-cases-change reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-case-check-notes-a-then-line-shared-by-siblings reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-case-check-refuses-a-changed-case-file reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-case-check-refuses-a-letter-outside-the-script reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-case-check-refuses-a-problem-in-a-sub-case reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-case-check-refuses-text-before-a-round reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-case-check-refuses-text-outside-the-list reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-case-check-requires-a-backlog-item-decided-on-its-page reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-case-check-requires-each-question-of-the-rounds reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-case-check-sends-back-a-case-number-held-by-another-agent reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-case-check-sends-back-a-clash-with-another-case reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-case-check-sends-back-a-faulty-case reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-case-check-sends-back-a-faulty-round reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-case-check-sends-back-a-pair-whose-sentence-was-not-read reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-case-check-sends-back-a-ratified-case-in-another-shape reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-case-check-sends-back-a-ratified-case-with-a-changed-create-line reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-case-check-sends-back-a-ratified-case-without-a-target reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-case-check-sends-back-an-unlisted-tag reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-case-check-shows-only-the-checked-case reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-case-protocol-loaded reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-claude-md-rendered reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-clean-branch-code-holds-pointers-only-in-brackets reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-clean-branch-installs-as-a-plugin reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-clean-branch-pages-hold-pointers-only-in-brackets reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-clean-branch-writes-a-clean-copy reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-cleanup-files-a-session-by-its-sprint reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-cleanup-moves reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-context-size-shown-after-each-reply reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-context-size-shows-its-error reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-context-size-warns-past-the-limit reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-documentation-completes reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-event-log-records reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-generate-cascades reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-generate-fails-alone reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-generate-ticks-the-spec reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-generate-walks-dates reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-generate-writes-the-decision-page reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-git-context-current reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-glossary-checks-the-file reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-glossary-renders-the-terms reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-glossary-terms-defined reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-glossary-ticks-the-spec reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-governed-files-hook-refuses reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-hi-no-read-calls reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-hi-takes-a-conserved-spec reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-hook-registry-rendered reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-insights-schema-checked reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-ledger-tail reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-ledger-write-asks-for-the-mark-of-a-lesson reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-ledger-write-exits-2-on-an-error reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-ledger-write-holds-a-decision-line-off-the-stored-case reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-ledger-write-lifts reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-ledger-write-names-the-kind-of-a-user-record reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-ledger-write-refuses-a-lesson-with-an-unlisted-tag reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-ledger-write-refuses-a-lesson-without-its-prefix reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-ledger-write-refuses-a-line-it-cannot-read reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-ledger-write-refuses-a-line-that-is-no-record reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-ledger-write-refuses-a-mark-with-no-decision-line reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-ledger-write-refuses-a-reading-of-a-change-of-the-session reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-ledger-write-reminds-of-the-mark-on-a-decision-line reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-lint-catches-a-broken-fence reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-lint-catches reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-lint-checks-the-method reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-lint-checks-the-statuses reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-lint-finds-a-broken-link reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-lint-reports-a-method-tied-to-a-one-off-moment reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-materialize-assembles reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-materialize-changes-a-named-part-alone reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-materialize-fills-the-type-from-the-category reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-materialize-lifts-a-create-by-the-schema reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-materialize-marks-a-comment reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-materialize-marks-exists reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-materialize-marks-superseded reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-materialize-shows reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-materialize-skips-a-carried-over-unit reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-materialize-walks-dates reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-orchestration-loaded reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-orchestration-shows-the-built-case reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-page-read-cuts-the-history reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-plugin-install-writes-guppi-into-an-empty-project reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-powershell-guard-refuses-a-here-string-piped-into-an-interpreter reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-prespec-binds-a-sprint-line reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-prespec-catches-a-broken-fence reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-prespec-catches-a-command-line-off-form reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-prespec-catches-a-method-without-a-form reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-prespec-catches-a-superseded-case reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-prespec-catches-an-indent-added-twice reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-prespec-catches-an-unwrapped-render reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-prespec-catches-two-cases-on-one-target reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-prespec-checks-the-form-of-an-item reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-prespec-checks-the-frontier reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-prespec-checks-the-plan reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-prespec-gathers-the-answers-after-findings reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-prespec-hook-gates reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-prespec-hook-reports-a-create-without-a-required-field reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-prespec-hook-reports-a-kept-method-that-waits-for-another-session reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-prespec-hook-reports-a-method-that-waits-for-another-session reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-prespec-hook-reports-a-pointer-outside-a-bracket reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-prespec-hook-reports-a-schema-condition-not-met reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-prespec-matches-lines-and-items reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-prespec-notes-a-page-another-case-defers reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-prespec-notes-a-page-the-cascade-archives reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-prespec-onward-reads-the-decisions-of-the-session reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-prespec-onward-sends-the-agent-on reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-prespec-onward-tells-the-loop-from-its-end reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-prespec-reconciles reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-prespec-requires-a-backlog-item-decided-on-its-page reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-prespec-requires-a-task-line reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-prespec-simulates-the-pairs reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-python-utf8-output-intact reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-ratification-case-id-carries-the-sprint reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-ratification-loaded reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-raw-archive-files-a-session-by-its-sprint reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-raw-archive reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-render-harness-reproduces reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-render-sync-reports reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-retro-onward-exits-2-on-an-error reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-retro-onward-sends-the-agent-to-the-handoff reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-search-leaves-out-decisions-by-the-grep-hook reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-search-leaves-out-decisions-in-every-agent reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-settings reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-shell-write-check-repairs-and-reports reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-skill-grill-me-asks-in-rounds reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-skill-merge-main-joins-a-conflicted-page reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-skill-sprint-close-leads-the-closing-session reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-skill-sprint-open-starts-at-hi reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-skill-wait-what-re-pitches reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-spec-box-refuses-a-stale-spec reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-spec-box-runs-a-conserved-spec reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-spec-capture-appends reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-spec-reconcile-refuses-a-case-file-another-agent-holds reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-spec-reconcile-refuses-an-edit-of-the-plan reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-spec-write-answers-a-refusal reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-spec-write-checks-the-written-case reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-spec-write-copies-the-ratified-case reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-spec-write-exits-2-on-an-error reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-spec-write-reaches-the-approved-spec reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-spec-write-reads-a-new-tag reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-spec-write-refuses-a-changed-case-file reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-spec-write-removes-a-superseded-case reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-spec-write-tells-each-reason-once reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-spec-write-writes-a-defer reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-sprint-checks-the-file reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-sprint-close-archives-done-insights-and-lone-lessons reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-sprint-close-archives-the-decisions reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-sprint-close-archives-the-sprint-page-and-keeps-the-rest reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-sprint-close-moves-old-event-logs reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-sprint-close-runs-in-the-librarian-run reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-sprint-close-settles-unread-estimates reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-sprint-close-sweeps-raw reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-sprint-items-move-only-by-a-case reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-sprint-marks-a-closed-sprint reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-sprint-plugin-ci-writes-a-clean-branch reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-sprint-renders-the-backlog reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-where-to-stop-stops-only-on-its-conditions reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-work-mode-runs-the-spec-on-a-branch-from-a-baseline reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-backlog-checks-the-file reworded: `uv run pytest` → `uv run --project .guppi pytest` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-backlog-renders reworded: `uv run pytest` → `uv run --project .guppi pytest` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-bash-guard reworded: `uv run pytest` → `uv run --project .guppi pytest` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-case-check-applies-the-pairs-of-the-session-in-order reworded: `uv run pytest` → `uv run --project .guppi pytest` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-case-check-exits-2-on-an-error reworded: `uv run pytest` → `uv run --project .guppi pytest` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-case-check-judges-a-showing-after-a-refusal reworded: `uv run pytest` → `uv run --project .guppi pytest` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-case-check-leaves-out-a-case-the-file-supersedes reworded: `uv run pytest` → `uv run --project .guppi pytest` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-case-check-notes-a-criterion-line-not-carried reworded: `uv run pytest` → `uv run --project .guppi pytest` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-case-check-notes-a-page-the-cascade-archives reworded: `uv run pytest` → `uv run --project .guppi pytest` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-case-check-notes-a-sentence-two-cases-change reworded: `uv run pytest` → `uv run --project .guppi pytest` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-case-check-notes-a-then-line-shared-by-siblings reworded: `uv run pytest` → `uv run --project .guppi pytest` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-case-check-refuses-a-changed-case-file reworded: `uv run pytest` → `uv run --project .guppi pytest` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-case-check-refuses-a-letter-outside-the-script reworded: `uv run pytest` → `uv run --project .guppi pytest` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-case-check-refuses-text-before-a-round reworded: `uv run pytest` → `uv run --project .guppi pytest` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-case-check-refuses-text-outside-the-list reworded: `uv run pytest` → `uv run --project .guppi pytest` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-case-check-requires-a-backlog-item-decided-on-its-page reworded: `uv run pytest` → `uv run --project .guppi pytest` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-case-check-sends-back-a-case-number-held-by-another-agent reworded: `uv run pytest` → `uv run --project .guppi pytest` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-case-check-sends-back-a-clash-with-another-case reworded: `uv run pytest` → `uv run --project .guppi pytest` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-case-check-sends-back-a-faulty-case reworded: `uv run pytest` → `uv run --project .guppi pytest` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-case-check-sends-back-a-faulty-round reworded: `uv run pytest` → `uv run --project .guppi pytest` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-case-check-sends-back-a-pair-whose-sentence-was-not-read reworded: `uv run pytest` → `uv run --project .guppi pytest` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-case-check-sends-back-a-ratified-case-in-another-shape reworded: `uv run pytest` → `uv run --project .guppi pytest` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-case-check-sends-back-a-ratified-case-with-a-changed-create-line reworded: `uv run pytest` → `uv run --project .guppi pytest` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-case-check-sends-back-a-ratified-case-without-a-target reworded: `uv run pytest` → `uv run --project .guppi pytest` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-case-check-sends-back-a-summary-without-the-case-name reworded: `uv run pytest` → `uv run --project .guppi pytest` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-case-check-sends-back-an-unlisted-tag reworded: `uv run pytest` → `uv run --project .guppi pytest` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-case-check-shows-only-the-checked-case reworded: `uv run pytest` → `uv run --project .guppi pytest` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-case-example-passes-the-check reworded: `uv run pytest` → `uv run --project .guppi pytest` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-clean-branch-installs-as-a-plugin reworded: `uv run pytest` → `uv run --project .guppi pytest` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-clean-branch-writes-a-clean-copy reworded: `uv run pytest` → `uv run --project .guppi pytest` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-cleanup-files-a-session-by-its-sprint reworded: `uv run pytest` → `uv run --project .guppi pytest` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-context-size-shown-after-each-reply reworded: `uv run pytest` → `uv run --project .guppi pytest` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-context-size-shows-its-error reworded: `uv run pytest` → `uv run --project .guppi pytest` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-context-size-warns-past-the-limit reworded: `uv run pytest` → `uv run --project .guppi pytest` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-generate-ticks-the-spec reworded: `uv run pytest` → `uv run --project .guppi pytest` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-generate-writes-the-decision-page reworded: `uv run pytest` → `uv run --project .guppi pytest` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-guppi-config-fills-the-languages reworded: `uv run pytest` → `uv run --project .guppi pytest` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-guppi-tests-green reworded: `uv run pytest` → `uv run --project .guppi pytest` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-language-spec-prose-in-english reworded: `uv run pytest` → `uv run --project .guppi pytest` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-ledger-write-asks-for-the-mark-of-a-lesson reworded: `uv run pytest` → `uv run --project .guppi pytest` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-ledger-write-exits-2-on-an-error reworded: `uv run pytest` → `uv run --project .guppi pytest` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-ledger-write-holds-a-decision-line-off-the-stored-case reworded: `uv run pytest` → `uv run --project .guppi pytest` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-ledger-write-names-the-kind-of-a-user-record reworded: `uv run pytest` → `uv run --project .guppi pytest` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-ledger-write-refuses-a-lesson-with-an-unlisted-tag reworded: `uv run pytest` → `uv run --project .guppi pytest` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-ledger-write-refuses-a-lesson-without-its-prefix reworded: `uv run pytest` → `uv run --project .guppi pytest` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-ledger-write-refuses-a-line-it-cannot-read reworded: `uv run pytest` → `uv run --project .guppi pytest` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-ledger-write-refuses-a-line-that-is-no-record reworded: `uv run pytest` → `uv run --project .guppi pytest` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-ledger-write-refuses-a-mark-with-no-decision-line reworded: `uv run pytest` → `uv run --project .guppi pytest` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-ledger-write-refuses-a-reading-of-a-change-of-the-session reworded: `uv run pytest` → `uv run --project .guppi pytest` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-ledger-write-reminds-of-the-mark-on-a-decision-line reworded: `uv run pytest` → `uv run --project .guppi pytest` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-lint-catches-a-broken-fence reworded: `uv run pytest` → `uv run --project .guppi pytest` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-lint-checks-the-method reworded: `uv run pytest` → `uv run --project .guppi pytest` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-lint-checks-the-statuses reworded: `uv run pytest` → `uv run --project .guppi pytest` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-lint-finds-a-broken-link reworded: `uv run pytest` → `uv run --project .guppi pytest` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-lint-reports-a-method-tied-to-a-one-off-moment reworded: `uv run pytest` → `uv run --project .guppi pytest` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-lint-runs-every-step reworded: `uv run pytest` → `uv run --project .guppi pytest` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-materialize-changes-a-named-part-alone reworded: `uv run pytest` → `uv run --project .guppi pytest` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-materialize-fills-the-type-from-the-category reworded: `uv run pytest` → `uv run --project .guppi pytest` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-materialize-judges-a-fence reworded: `uv run pytest` → `uv run --project .guppi pytest` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-materialize-lifts-a-create-by-the-schema reworded: `uv run pytest` → `uv run --project .guppi pytest` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-materialize-lifts-unfiltered-on-a-schema-change reworded: `uv run pytest` → `uv run --project .guppi pytest` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-materialize-marks-a-comment reworded: `uv run pytest` → `uv run --project .guppi pytest` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-materialize-refolds-a-reading-on-a-supersede reworded: `uv run pytest` → `uv run --project .guppi pytest` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-materialize-walks-dates reworded: `uv run pytest` → `uv run --project .guppi pytest` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-orchestration-defer-example-passes-the-hook reworded: `uv run pytest` → `uv run --project .guppi pytest` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-orchestration-showing-example-passes-the-check reworded: `uv run pytest` → `uv run --project .guppi pytest` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-page-read-cuts-the-history reworded: `uv run pytest` → `uv run --project .guppi pytest` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-powershell-guard-refuses-a-here-string-piped-into-an-interpreter reworded: `uv run pytest` → `uv run --project .guppi pytest` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-prespec-binds-a-sprint-line reworded: `uv run pytest` → `uv run --project .guppi pytest` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-prespec-catches-a-broken-fence reworded: `uv run pytest` → `uv run --project .guppi pytest` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-prespec-catches-a-method-without-a-form reworded: `uv run pytest` → `uv run --project .guppi pytest` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-prespec-catches-two-cases-on-one-target reworded: `uv run pytest` → `uv run --project .guppi pytest` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-prespec-checks-the-form-of-an-item reworded: `uv run pytest` → `uv run --project .guppi pytest` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-prespec-checks-the-frontier reworded: `uv run pytest` → `uv run --project .guppi pytest` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-prespec-hook-reports-a-create-without-a-required-field reworded: `uv run pytest` → `uv run --project .guppi pytest` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-prespec-hook-reports-a-kept-method-that-waits-for-another-session reworded: `uv run pytest` → `uv run --project .guppi pytest` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-prespec-hook-reports-a-method-that-waits-for-another-session reworded: `uv run pytest` → `uv run --project .guppi pytest` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-prespec-hook-reports-a-pointer-outside-a-bracket reworded: `uv run pytest` → `uv run --project .guppi pytest` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-prespec-hook-reports-a-schema-condition-not-met reworded: `uv run pytest` → `uv run --project .guppi pytest` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-prespec-matches-lines-and-items reworded: `uv run pytest` → `uv run --project .guppi pytest` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-prespec-notes-a-page-another-case-defers reworded: `uv run pytest` → `uv run --project .guppi pytest` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-prespec-notes-a-page-the-cascade-archives reworded: `uv run pytest` → `uv run --project .guppi pytest` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-prespec-onward-reads-the-decisions-of-the-session reworded: `uv run pytest` → `uv run --project .guppi pytest` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-prespec-onward-sends-the-agent-on reworded: `uv run pytest` → `uv run --project .guppi pytest` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-prespec-onward-tells-the-loop-from-its-end reworded: `uv run pytest` → `uv run --project .guppi pytest` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-prespec-requires-a-backlog-item-decided-on-its-page reworded: `uv run pytest` → `uv run --project .guppi pytest` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-prespec-requires-a-task-line reworded: `uv run pytest` → `uv run --project .guppi pytest` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-ratification-case-id-carries-the-sprint reworded: `uv run pytest` → `uv run --project .guppi pytest` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-raw-archive-files-a-session-by-its-sprint reworded: `uv run pytest` → `uv run --project .guppi pytest` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-retro-onward-exits-2-on-an-error reworded: `uv run pytest` → `uv run --project .guppi pytest` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-retro-onward-sends-the-agent-to-the-handoff reworded: `uv run pytest` → `uv run --project .guppi pytest` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-search-leaves-out-decisions-by-the-grep-hook reworded: `uv run pytest` → `uv run --project .guppi pytest` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-shell-write-check-repairs-and-reports reworded: `uv run pytest` → `uv run --project .guppi pytest` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-skill-sprint-open-refuses-a-taken-sprint-id reworded: `uv run pytest` → `uv run --project .guppi pytest` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-skill-sprint-open-starts-at-hi reworded: `uv run pytest` → `uv run --project .guppi pytest` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-spec-box-refuses-a-stale-spec reworded: `uv run pytest` → `uv run --project .guppi pytest` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-spec-capture-offers-the-fork reworded: `uv run pytest` → `uv run --project .guppi pytest` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-spec-reconcile-refuses-a-case-file-another-agent-holds reworded: `uv run pytest` → `uv run --project .guppi pytest` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-spec-reconcile-refuses-an-edit-of-the-plan reworded: `uv run pytest` → `uv run --project .guppi pytest` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-spec-write-answers-a-refusal reworded: `uv run pytest` → `uv run --project .guppi pytest` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-spec-write-checks-the-written-case reworded: `uv run pytest` → `uv run --project .guppi pytest` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-spec-write-copies-the-ratified-case reworded: `uv run pytest` → `uv run --project .guppi pytest` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-spec-write-exits-2-on-an-error reworded: `uv run pytest` → `uv run --project .guppi pytest` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-spec-write-reaches-the-approved-spec reworded: `uv run pytest` → `uv run --project .guppi pytest` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-spec-write-reads-a-new-tag reworded: `uv run pytest` → `uv run --project .guppi pytest` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-spec-write-refuses-a-changed-case-file reworded: `uv run pytest` → `uv run --project .guppi pytest` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-spec-write-removes-a-superseded-case reworded: `uv run pytest` → `uv run --project .guppi pytest` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-spec-write-tells-each-reason-once reworded: `uv run pytest` → `uv run --project .guppi pytest` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-spec-write-writes-a-defer reworded: `uv run pytest` → `uv run --project .guppi pytest` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-sprint-checks-the-file reworded: `uv run pytest` → `uv run --project .guppi pytest` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-sprint-close-moves-old-event-logs reworded: `uv run pytest` → `uv run --project .guppi pytest` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-sprint-close-sweeps-raw reworded: `uv run pytest` → `uv run --project .guppi pytest` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-sprint-items-move-only-by-a-case reworded: `uv run pytest` → `uv run --project .guppi pytest` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-sprint-marks-a-closed-sprint reworded: `uv run pytest` → `uv run --project .guppi pytest` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-sprint-plugin-ci-writes-a-clean-branch reworded: `uv run pytest` → `uv run --project .guppi pytest` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-vault-layout-holds reworded: `uv run pytest` → `uv run --project .guppi pytest` · [[decision-case-819.1]] · generate
+- 2026-10-15 rules/rule-backlog reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 rules/rule-bash-guard reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 rules/rule-case-build reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 rules/rule-case-check reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 rules/rule-clean-branch reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 rules/rule-cleanup reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 rules/rule-compact-recall reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 rules/rule-context-size reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 rules/rule-documentation reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 rules/rule-estimates-schema reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 rules/rule-event-log reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 rules/rule-glossary reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 rules/rule-governed-files-hook reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 rules/rule-guppi-config reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 rules/rule-ledger-tail reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 rules/rule-ledger-write reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 rules/rule-lint reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 rules/rule-materialize reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 rules/rule-page-generation reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 rules/rule-page-read reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 rules/rule-powershell-guard reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 rules/rule-prespec-hook reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 rules/rule-prespec-onward reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 rules/rule-prespec reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 rules/rule-python-utf8 reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 rules/rule-ratification reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 rules/rule-raw-archive reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 rules/rule-render-harness reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 rules/rule-retro-commit reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 rules/rule-retro-onward reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 rules/rule-search-leaves-out-decisions reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 rules/rule-shell-write-check reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 rules/rule-skill-sprint-open reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 rules/rule-spec-box reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 rules/rule-spec-capture reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 rules/rule-spec-reconcile reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 rules/rule-spec-write reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 rules/rule-sprint-close reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 rules/rule-sprint reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 rules/rule-tests-clock-pinned reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 rules/rule-vault-layout reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 entities/entity-guppi reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-backlog-renders reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-case-build-finds-an-existing-judgment reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-case-build-reads-the-test-code-over-a-changed-text reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-case-build-writes-the-case reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-case-check-applies-the-pairs-of-the-session-in-order reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-case-check-exits-2-on-an-error reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-case-check-judges-a-showing-after-a-refusal reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-case-check-leaves-out-a-case-the-file-supersedes reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-case-check-notes-a-criterion-line-not-carried reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-case-check-notes-a-page-the-cascade-archives reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-case-check-notes-a-sentence-two-cases-change reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-case-check-refuses-a-changed-case-file reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-case-check-refuses-a-letter-outside-the-script reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-case-check-refuses-a-problem-in-a-sub-case reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-case-check-refuses-text-before-a-round reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-case-check-refuses-text-outside-the-list reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-case-check-requires-a-backlog-item-decided-on-its-page reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-case-check-requires-each-question-of-the-rounds reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-case-check-sends-back-a-clash-with-another-case reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-case-check-sends-back-a-faulty-case reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-case-check-sends-back-a-faulty-round reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-case-check-sends-back-a-pair-whose-sentence-was-not-read reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-case-check-sends-back-a-ratified-case-in-another-shape reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-case-check-sends-back-a-ratified-case-with-a-changed-create-line reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-case-check-sends-back-a-ratified-case-without-a-target reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-case-check-sends-back-a-summary-without-the-case-name reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-case-check-sends-back-an-unlisted-tag reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-case-check-shows-only-the-checked-case reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-case-example-passes-the-check reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-clean-branch-code-holds-pointers-only-in-brackets reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-clean-branch-pages-hold-pointers-only-in-brackets reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-clean-branch-writes-a-clean-copy reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-cleanup-files-a-session-by-its-sprint reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-close-commits reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-compact-recall-reloads reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-context-size-shown-after-each-reply reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-context-size-shows-its-error reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-generate-replace-takes-the-leading-indent reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-generate-writes reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-guppi-config-fills-the-languages reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-handoff-dispatches reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-language-spec-prose-in-english reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-ledger-tail reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-ledger-write-asks-for-the-mark-of-a-lesson reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-ledger-write-exits-2-on-an-error reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-ledger-write-holds-a-decision-line-off-the-stored-case reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-ledger-write-lifts reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-ledger-write-names-the-kind-of-a-user-record reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-ledger-write-refuses-a-lesson-with-an-unlisted-tag reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-ledger-write-refuses-a-lesson-without-its-prefix reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-ledger-write-refuses-a-line-it-cannot-read reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-ledger-write-refuses-a-line-that-is-no-record reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-ledger-write-refuses-a-mark-with-no-decision-line reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-ledger-write-refuses-a-reading-of-a-change-of-the-session reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-ledger-write-reminds-of-the-mark-on-a-decision-line reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-lint-catches-a-broken-fence reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-lint-finds-a-broken-link reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-lint-reports-a-method-tied-to-a-one-off-moment reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-materialize-changes-a-named-part-alone reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-materialize-fails-alone reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-materialize-fills-the-type-from-the-category reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-materialize-judges-a-fence reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-materialize-marks-a-comment reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-materialize-marks-superseded reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-one-judgment-one-implementation-followed reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-orchestration-defer-example-passes-the-hook reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-orchestration-showing-example-passes-the-check reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-orchestration-takes-back-a-ratified-case reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-page-read-cuts-the-history reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-powershell-guard-refuses-a-here-string-piped-into-an-interpreter reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-prespec-catches-a-broken-fence reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-prespec-catches-a-method-without-a-form reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-prespec-catches-a-superseded-case reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-prespec-catches-an-indent-added-twice reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-prespec-catches-two-cases-on-one-target reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-prespec-checks-the-form-of-an-item reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-prespec-hook-gates reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-prespec-hook-reports-a-create-without-a-required-field reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-prespec-hook-reports-a-kept-method-that-waits-for-another-session reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-prespec-hook-reports-a-method-that-waits-for-another-session reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-prespec-hook-reports-a-pointer-outside-a-bracket reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-prespec-hook-reports-a-schema-condition-not-met reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-prespec-notes-a-page-another-case-defers reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-prespec-notes-a-page-the-cascade-archives reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-prespec-onward-reads-the-decisions-of-the-session reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-prespec-onward-sends-the-agent-on reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-prespec-onward-tells-the-loop-from-its-end reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-ratification-case-id-carries-the-sprint reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-raw-archive-files-a-session-by-its-sprint reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-retro-onward-exits-2-on-an-error reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-retro-onward-sends-the-agent-to-the-handoff reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-search-leaves-out-decisions-by-the-grep-hook reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-session-start-context reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-shell-write-check-repairs-and-reports reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-skill-sprint-open-refuses-a-taken-sprint-id reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-skill-sprint-open-starts-at-hi reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-spec-box-refuses-a-stale-spec reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-spec-capture-offers-the-fork reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-spec-reconcile-refuses-a-case-file-another-agent-holds reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-spec-reconcile-refuses-an-edit-of-the-plan reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-spec-write-copies-the-ratified-case reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-spec-write-exits-2-on-an-error reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-spec-write-reads-a-new-tag reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-spec-write-refuses-a-changed-case-file reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-spec-write-removes-a-superseded-case reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-spec-write-tells-each-reason-once reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-spec-write-writes-a-defer reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-sprint-close-moves-old-event-logs reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-sprint-close-runs-in-the-librarian-run reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-sprint-close-sweeps-raw reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-sprint-items-move-only-by-a-case reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-sprint-marks-a-closed-sprint reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-synthesis-reads-the-status-its-yaml-sets reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-tests-clock-pinned reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]] · generate
+- 2026-10-15 rules/rule-backlog reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 rules/rule-bash-guard reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 rules/rule-case-build reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 rules/rule-case-check reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 rules/rule-clean-branch reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 rules/rule-cleanup reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 rules/rule-compact-recall reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 rules/rule-context-size reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 rules/rule-documentation reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 rules/rule-event-log reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 rules/rule-glossary reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 rules/rule-governed-files-hook reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 rules/rule-guppi-config reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 rules/rule-ledger-tail reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 rules/rule-ledger-write reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 rules/rule-lint reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 rules/rule-materialize reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 rules/rule-page-generation reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 rules/rule-page-read reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 rules/rule-powershell-guard reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 rules/rule-prespec-onward reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 rules/rule-ratification reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 rules/rule-raw-archive reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 rules/rule-render-harness reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 rules/rule-retro-commit reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 rules/rule-retro-onward reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 rules/rule-search-leaves-out-decisions reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 rules/rule-shell-write-check reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 rules/rule-skill-sprint-open reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 rules/rule-spec-box reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 rules/rule-spec-reconcile reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 rules/rule-spec-write reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 rules/rule-sprint-close reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 rules/rule-sprint reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 rules/rule-tests-clock-pinned reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 rules/rule-vault-layout reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-backlog-checks-the-file reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-backlog-renders reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-bash-guard reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-case-build-reads-the-test-code-over-a-changed-text reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-case-build-reads-the-texts-a-test-runs-through-a-changed-check reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-case-check-applies-the-pairs-of-the-session-in-order reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-case-check-exits-2-on-an-error reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-case-check-judges-a-showing-after-a-refusal reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-case-check-leaves-out-a-case-the-file-supersedes reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-case-check-notes-a-criterion-line-not-carried reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-case-check-notes-a-page-the-cascade-archives reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-case-check-notes-a-sentence-two-cases-change reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-case-check-notes-a-then-line-shared-by-siblings reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-case-check-refuses-a-changed-case-file reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-case-check-refuses-a-letter-outside-the-script reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-case-check-refuses-a-problem-in-a-sub-case reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-case-check-refuses-text-before-a-round reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-case-check-refuses-text-outside-the-list reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-case-check-requires-a-backlog-item-decided-on-its-page reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-case-check-requires-each-question-of-the-rounds reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-case-check-sends-back-a-case-number-held-by-another-agent reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-case-check-sends-back-a-clash-with-another-case reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-case-check-sends-back-a-faulty-case reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-case-check-sends-back-a-faulty-round reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-case-check-sends-back-a-pair-whose-sentence-was-not-read reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-case-check-sends-back-a-ratified-case-in-another-shape reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-case-check-sends-back-a-ratified-case-with-a-changed-create-line reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-case-check-sends-back-a-ratified-case-without-a-target reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-case-check-sends-back-a-summary-without-the-case-name reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-case-check-sends-back-an-unlisted-tag reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-case-check-shows-only-the-checked-case reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-case-example-passes-the-check reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-clean-branch-installs-as-a-plugin reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-clean-branch-writes-a-clean-copy reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-cleanup-files-a-session-by-its-sprint reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-cleanup-moves reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-compact-recall-reloads reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-context-size-shown-after-each-reply reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-context-size-shows-its-error reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-context-size-warns-past-the-limit reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-decisions-schema-checked reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-default-mode reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-documentation-completes reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-entities-schema-checked reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-estimates-schema-checked reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-event-log-records reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-generate-cascades reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-generate-fails-alone reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-generate-renames reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-generate-replace-takes-the-leading-indent reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-generate-rewords reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-generate-ticks-the-spec reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-generate-walks-dates reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-generate-writes-rules-from-applies-to reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-generate-writes-the-decision-page reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-generate-writes reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-glossary-checks-the-file reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-glossary-renders-the-terms reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-glossary-ticks-the-spec reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-governed-files-hook-refuses reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-guppi-config-fills-the-languages reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-guppi-tests-green reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-harness-pipeline reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-hi-writes-frontier reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-hook-registry-rendered reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-insights-schema-checked reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-language-spec-prose-in-english reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-ledger-tail reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-ledger-write-asks-for-the-mark-of-a-lesson reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-ledger-write-exits-2-on-an-error reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-ledger-write-holds-a-decision-line-off-the-stored-case reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-ledger-write-lifts reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-ledger-write-names-the-kind-of-a-user-record reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-ledger-write-refuses-a-lesson-with-an-unlisted-tag reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-ledger-write-refuses-a-lesson-without-its-prefix reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-ledger-write-refuses-a-line-it-cannot-read reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-ledger-write-refuses-a-line-that-is-no-record reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-ledger-write-refuses-a-mark-with-no-decision-line reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-ledger-write-refuses-a-reading-of-a-change-of-the-session reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-ledger-write-reminds-of-the-mark-on-a-decision-line reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-lessons-schema-checked reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-lint-catches-a-broken-fence reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-lint-catches reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-lint-checks-the-method reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-lint-checks-the-statuses reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-lint-finds-a-broken-link reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-lint-reports-a-method-tied-to-a-one-off-moment reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-lint-runs-every-step reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-materialize-assembles reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-materialize-carries-addresses reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-materialize-changes-a-named-part-alone reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-materialize-fails-alone reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-materialize-fills-the-type-from-the-category reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-materialize-judges-a-fence reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-materialize-lifts-a-create-by-the-schema reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-materialize-lifts-a-lesson reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-materialize-lifts-unfiltered-on-a-schema-change reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-materialize-lifts-when-and-then reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-materialize-marks-a-comment reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-materialize-marks-exists reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-materialize-marks-superseded reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-materialize-refolds-a-reading-on-a-supersede reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-materialize-shows reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-materialize-skips-a-carried-over-unit reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-materialize-walks-dates reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-orchestration-defer-example-passes-the-hook reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-orchestration-showing-example-passes-the-check reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-page-read-cuts-the-history reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-page-schemas-one-file-per-rule reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-permissions reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-plan-mode-verified reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-powershell-guard-refuses-a-here-string-piped-into-an-interpreter reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-prespec-binds-a-sprint-line reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-prespec-catches-a-broken-fence reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-prespec-catches-a-command-line-off-form reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-prespec-catches-a-method-without-a-form reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-prespec-catches-a-superseded-case reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-prespec-catches-an-indent-added-twice reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-prespec-catches-an-unwrapped-render reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-prespec-catches-bare-wikilinks reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-prespec-catches-two-cases-on-one-target reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-prespec-checks-the-form-of-an-item reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-prespec-checks-the-frame reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-prespec-checks-the-frontier reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-prespec-checks-the-plan reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-prespec-hook-gates reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-prespec-hook-reports-a-create-without-a-required-field reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-prespec-hook-reports-a-kept-method-that-waits-for-another-session reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-prespec-hook-reports-a-method-that-waits-for-another-session reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-prespec-hook-reports-a-pointer-outside-a-bracket reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-prespec-hook-reports-a-schema-condition-not-met reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-prespec-matches-lines-and-items reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-prespec-notes-a-long-chain reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-prespec-notes-a-page-another-case-defers reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-prespec-notes-a-page-the-cascade-archives reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-prespec-onward-reads-the-decisions-of-the-session reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-prespec-onward-sends-the-agent-on reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-prespec-onward-tells-the-loop-from-its-end reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-prespec-refuses-a-pair-inside-a-criterion reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-prespec-requires-a-backlog-item-decided-on-its-page reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-prespec-requires-a-task-line reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-prespec-simulates-the-pairs reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-ratification-case-id-carries-the-sprint reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-raw-archive-files-a-session-by-its-sprint reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-raw-archive reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-render-harness-reproduces reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-render-harness-ticks-the-spec reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-render-sync-reports reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-retro-commit-gates reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-retro-onward-exits-2-on-an-error reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-retro-onward-sends-the-agent-to-the-handoff reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-rules-schema-checked reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-search-leaves-out-decisions-by-the-grep-hook reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-shell-write-check-repairs-and-reports reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-skill-sprint-open-refuses-a-taken-sprint-id reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-skill-sprint-open-starts-at-hi reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-spec-box-refuses-a-stale-spec reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-spec-capture-appends reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-spec-capture-offers-the-fork reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-spec-reconcile-refuses-a-case-file-another-agent-holds reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-spec-reconcile-refuses-an-edit-of-the-plan reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-spec-write-answers-a-refusal reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-spec-write-checks-the-written-case reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-spec-write-copies-the-ratified-case reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-spec-write-exits-2-on-an-error reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-spec-write-reaches-the-approved-spec reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-spec-write-reads-a-new-tag reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-spec-write-refuses-a-changed-case-file reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-spec-write-removes-a-superseded-case reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-spec-write-tells-each-reason-once reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-spec-write-writes-a-defer reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-sprint-checks-the-file reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-sprint-close-archives-done-insights-and-lone-lessons reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-sprint-close-archives-the-decisions reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-sprint-close-archives-the-sprint-page-and-keeps-the-rest reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-sprint-close-moves-old-event-logs reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-sprint-close-next-session-opens-the-sprint reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-sprint-close-runs-in-the-librarian-run reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-sprint-close-settles-unread-estimates reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-sprint-close-sweeps-raw reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-sprint-items-move-only-by-a-case reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-sprint-marks-a-closed-sprint reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-sprint-plugin-ci-writes-a-clean-branch reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-sprint-renders-the-backlog reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-sprint-ticks-the-spec reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-tests-clock-pinned reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 estimates/estimate-vault-layout-holds reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]] · generate
+- 2026-10-15 rules/rule-guppi-package updated: every live rule, entity and Estimate names the command, the code and the tests of GUPPI under .guppi/, and the page ships · [[decision-case-819.1]] · generate
+- 2026-10-15 decisions/decision-case-819.2 created · raw/2026-10-15/0553/ledger.md#case-819.2 · generate
+- 2026-10-15 rules/rule-page-generation updated: a reword pair whose old ends with / matches the start of a path and changes the link fields too · [[decision-case-819.2]] · generate
+- 2026-10-15 estimates/estimate-generate-rewords updated: the Criterion replaced whole — a pair whose old ends with / matches the start of a path, in the link fields too · [[decision-case-819.2]] · generate
+- 2026-10-15 decisions/decision-case-819.3 created · raw/2026-10-15/0553/ledger.md#case-819.3 · generate
+- 2026-10-15 rules/rule-clean-branch updated: guppi ship writes the code under .guppi/ without its tests and its environment, and no pyproject.toml or uv.lock at the root · [[decision-case-819.3]] · generate
+- 2026-10-15 estimates/estimate-clean-branch-writes-a-clean-copy updated: the Criterion replaced whole — the code ships under .guppi/, and the root pyproject.toml and uv.lock do not ship · [[decision-case-819.3]] · generate
+- 2026-10-15 decisions/decision-case-819.4 created · raw/2026-10-15/0553/ledger.md#case-819.4 · generate
+- 2026-10-15 rules/rule-plugin-install updated: /guppi:install checks uv before it writes and builds the Python environment by uv sync after the copy · [[decision-case-819.4]] · generate
+- 2026-10-15 estimates/estimate-guppi-package-is-ready-after-the-install created · [[decision-case-819.4]] · generate
+- 2026-10-15 rules/rule-guppi-package estimate estimate-guppi-package-is-ready-after-the-install added · [[decision-case-819.4]] · generate
+- 2026-10-15 decisions/decision-case-820 created · raw/2026-10-15/0553/ledger.md#case-820 · generate
+- 2026-10-15 decisions/decision-case-820.1 created · raw/2026-10-15/0553/ledger.md#case-820.1 · generate
+- 2026-10-15 rules/rule-lint updated: guppi check runs the six vault checks, and skips guppi ship --check where the command ship is missing · [[decision-case-820.1]] · generate
+- 2026-10-15 estimates/estimate-lint-runs-every-step updated: the Criterion replaced whole — guppi check runs the vault checks in place of the target lint of the Makefile · [[decision-case-820.1]] · generate
+- 2026-10-15 decisions/decision-case-820.2 created · raw/2026-10-15/0553/ledger.md#case-820.2 · generate
+- 2026-10-15 rules/rule-guppi-config updated: guppi.toml sets the commands of the tests and of the style check, which guppi test and guppi style run · [[decision-case-820.2]] · generate
+- 2026-10-15 estimates/estimate-guppi-config-runs-the-test-and-style-commands created · [[decision-case-820.2]] · generate
+- 2026-10-15 rules/rule-guppi-config estimate estimate-guppi-config-runs-the-test-and-style-commands added · [[decision-case-820.2]] · generate
+- 2026-10-15 decisions/decision-case-820.3 created · raw/2026-10-15/0553/ledger.md#case-820.3 · generate
+- 2026-10-15 rules/rule-estimates-schema updated: a method may name guppi test, guppi check or guppi style, and the Estimate of a MOC may name pytest with the test files of its pipeline · [[decision-case-820.3]] · generate
+- 2026-10-15 estimates/estimate-lint-checks-the-method updated: the Criterion replaced whole — the commands guppi test, guppi check and guppi style are forms, and on a MOC pytest with test files that exist passes · [[decision-case-820.3]] · generate
+- 2026-10-15 decisions/decision-case-820.4 created · raw/2026-10-15/0553/ledger.md#case-820.4 · generate
+- 2026-10-15 estimates/estimate-prespec-catches-a-method-without-a-form updated: the Criterion replaced whole — the commands guppi test, guppi check and guppi style are forms, and on a MOC pytest with a test path is one · [[decision-case-820.4]] · generate
+- 2026-10-15 decisions/decision-case-820.5 created · raw/2026-10-15/0553/ledger.md#case-820.5 · generate
+- 2026-10-15 rules/rule-clean-branch updated: the clean version holds no guppi/ship.py, and the judgment of a pointer lives in guppi/pointers.py · [[decision-case-820.5]] · generate
+- 2026-10-15 estimates/estimate-clean-branch-ships-no-ship-command created · [[decision-case-820.5]] · generate
+- 2026-10-15 rules/rule-clean-branch estimate estimate-clean-branch-ships-no-ship-command added · [[decision-case-820.5]] · generate
+- 2026-10-15 decisions/decision-case-820.6 created · raw/2026-10-15/0553/ledger.md#case-820.6 · generate
+- 2026-10-15 estimates/estimate-prespec-hook-reports-a-pointer-outside-a-bracket updated: the Criterion replaced whole — the judgment of a pointer is imported from guppi/pointers.py · [[decision-case-820.6]] · generate
+- 2026-10-15 decisions/decision-case-820.7 created · raw/2026-10-15/0553/ledger.md#case-820.7 · generate
+- 2026-10-15 rules/rule-harness updated: the Makefile stays for now: its target lint runs guppi check, and its other targets stand · [[decision-case-820.7]] · generate
+- 2026-10-15 estimates/estimate-harness-make-runs-in-both-shells updated: the Criterion replaced whole — the Makefile stays for now, and its target lint runs guppi check · [[decision-case-820.7]] · generate
+- 2026-10-15 rules/rule-backlog reworded: `make lint` → `uv run --project .guppi guppi check` · [[decision-case-820.7]] · generate
+- 2026-10-15 rules/rule-brief reworded: `make lint` → `uv run --project .guppi guppi check` · [[decision-case-820.7]] · generate
+- 2026-10-15 rules/rule-case-build reworded: `make lint` → `uv run --project .guppi guppi check` · [[decision-case-820.7]] · generate
+- 2026-10-15 rules/rule-case-protocol reworded: `make lint` → `uv run --project .guppi guppi check` · [[decision-case-820.7]] · generate
+- 2026-10-15 rules/rule-clean-branch reworded: `make lint` → `uv run --project .guppi guppi check` · [[decision-case-820.7]] · generate
+- 2026-10-15 rules/rule-close reworded: `make lint` → `uv run --project .guppi guppi check` · [[decision-case-820.7]] · generate
+- 2026-10-15 rules/rule-github-repository reworded: `make lint` → `uv run --project .guppi guppi check` · [[decision-case-820.7]] · generate
+- 2026-10-15 rules/rule-glossary reworded: `make lint` → `uv run --project .guppi guppi check` · [[decision-case-820.7]] · generate
+- 2026-10-15 rules/rule-harness reworded: `make lint` → `uv run --project .guppi guppi check` · [[decision-case-820.7]] · generate
+- 2026-10-15 rules/rule-retro reworded: `make lint` → `uv run --project .guppi guppi check` · [[decision-case-820.7]] · generate
+- 2026-10-15 rules/rule-sprint reworded: `make lint` → `uv run --project .guppi guppi check` · [[decision-case-820.7]] · generate
+- 2026-10-15 rules/rule-work-mode reworded: `make lint` → `uv run --project .guppi guppi check` · [[decision-case-820.7]] · generate
+- 2026-10-15 entities/entity-glossary reworded: `make lint` → `uv run --project .guppi guppi check` · [[decision-case-820.7]] · generate
+- 2026-10-15 estimates/estimate-backlog-checks-the-file reworded: `make lint` → `uv run --project .guppi guppi check` · [[decision-case-820.7]] · generate
+- 2026-10-15 estimates/estimate-case-build-keeps-the-old-form-until-the-writer-is-live reworded: `make lint` → `uv run --project .guppi guppi check` · [[decision-case-820.7]] · generate
+- 2026-10-15 estimates/estimate-case-build-reads-the-last-output-of-a-check reworded: `make lint` → `uv run --project .guppi guppi check` · [[decision-case-820.7]] · generate
+- 2026-10-15 estimates/estimate-case-protocol-case-form reworded: `make lint` → `uv run --project .guppi guppi check` · [[decision-case-820.7]] · generate
+- 2026-10-15 estimates/estimate-clean-branch-code-holds-pointers-only-in-brackets reworded: `make lint` → `uv run --project .guppi guppi check` · [[decision-case-820.7]] · generate
+- 2026-10-15 estimates/estimate-decisions-schema-checked reworded: `make lint` → `uv run --project .guppi guppi check` · [[decision-case-820.7]] · generate
+- 2026-10-15 estimates/estimate-documentation-completes reworded: `make lint` → `uv run --project .guppi guppi check` · [[decision-case-820.7]] · generate
+- 2026-10-15 estimates/estimate-entities-schema-checked reworded: `make lint` → `uv run --project .guppi guppi check` · [[decision-case-820.7]] · generate
+- 2026-10-15 estimates/estimate-estimates-schema-checked reworded: `make lint` → `uv run --project .guppi guppi check` · [[decision-case-820.7]] · generate
+- 2026-10-15 estimates/estimate-glossary-checks-the-file reworded: `make lint` → `uv run --project .guppi guppi check` · [[decision-case-820.7]] · generate
+- 2026-10-15 estimates/estimate-glossary-terms-defined reworded: `make lint` → `uv run --project .guppi guppi check` · [[decision-case-820.7]] · generate
+- 2026-10-15 estimates/estimate-harness-pipeline reworded: `make lint` → `uv run --project .guppi guppi check` · [[decision-case-820.7]] · generate
+- 2026-10-15 estimates/estimate-insights-schema-checked reworded: `make lint` → `uv run --project .guppi guppi check` · [[decision-case-820.7]] · generate
+- 2026-10-15 estimates/estimate-lessons-schema-checked reworded: `make lint` → `uv run --project .guppi guppi check` · [[decision-case-820.7]] · generate
+- 2026-10-15 estimates/estimate-lint-reports-a-method-tied-to-a-one-off-moment reworded: `make lint` → `uv run --project .guppi guppi check` · [[decision-case-820.7]] · generate
+- 2026-10-15 estimates/estimate-page-schemas-one-file-per-rule reworded: `make lint` → `uv run --project .guppi guppi check` · [[decision-case-820.7]] · generate
+- 2026-10-15 estimates/estimate-prespec-hook-reports-a-schema-condition-not-met reworded: `make lint` → `uv run --project .guppi guppi check` · [[decision-case-820.7]] · generate
+- 2026-10-15 estimates/estimate-raw-archive reworded: `make lint` → `uv run --project .guppi guppi check` · [[decision-case-820.7]] · generate
+- 2026-10-15 estimates/estimate-retro-red-check-of-an-updated-page-is-a-handoff-note reworded: `make lint` → `uv run --project .guppi guppi check` · [[decision-case-820.7]] · generate
+- 2026-10-15 estimates/estimate-rules-schema-checked reworded: `make lint` → `uv run --project .guppi guppi check` · [[decision-case-820.7]] · generate
+- 2026-10-15 estimates/estimate-sprint-plugin-pull-requests-reviewed-on-github reworded: `make lint` → `uv run --project .guppi guppi check` · [[decision-case-820.7]] · generate
+- 2026-10-15 estimates/estimate-vault-layout-holds reworded: `make lint` → `uv run --project .guppi guppi check` · [[decision-case-820.7]] · generate
+- 2026-10-15 estimates/estimate-work-mode-runs-the-spec-on-a-branch-from-a-baseline reworded: `make lint` → `uv run --project .guppi guppi check` · [[decision-case-820.7]] · generate
+- 2026-10-15 rules/rule-lint updated: every live rule, entity and Estimate names guppi check in place of the target lint of the Makefile · [[decision-case-820.7]] · generate
+- 2026-10-15 rules/rule-brief reworded: `make test` → `uv run --project .guppi guppi test` · [[decision-case-820.7]] · generate
+- 2026-10-15 rules/rule-case-build reworded: `make test` → `uv run --project .guppi guppi test` · [[decision-case-820.7]] · generate
+- 2026-10-15 rules/rule-github-repository reworded: `make test` → `uv run --project .guppi guppi test` · [[decision-case-820.7]] · generate
+- 2026-10-15 rules/rule-handoff reworded: `make test` → `uv run --project .guppi guppi test` · [[decision-case-820.7]] · generate
+- 2026-10-15 rules/rule-retro reworded: `make test` → `uv run --project .guppi guppi test` · [[decision-case-820.7]] · generate
+- 2026-10-15 rules/rule-spec-box reworded: `make test` → `uv run --project .guppi guppi test` · [[decision-case-820.7]] · generate
+- 2026-10-15 rules/rule-where-to-stop reworded: `make test` → `uv run --project .guppi guppi test` · [[decision-case-820.7]] · generate
+- 2026-10-15 rules/rule-work-mode reworded: `make test` → `uv run --project .guppi guppi test` · [[decision-case-820.7]] · generate
+- 2026-10-15 entities/entity-glossary reworded: `make test` → `uv run --project .guppi guppi test` · [[decision-case-820.7]] · generate
+- 2026-10-15 estimates/estimate-case-build-reads-the-last-output-of-a-check reworded: `make test` → `uv run --project .guppi guppi test` · [[decision-case-820.7]] · generate
+- 2026-10-15 estimates/estimate-case-build-reads-the-texts-a-test-runs-through-a-changed-check reworded: `make test` → `uv run --project .guppi guppi test` · [[decision-case-820.7]] · generate
+- 2026-10-15 estimates/estimate-clean-branch-code-holds-pointers-only-in-brackets reworded: `make test` → `uv run --project .guppi guppi test` · [[decision-case-820.7]] · generate
+- 2026-10-15 estimates/estimate-guppi-tests-green reworded: `make test` → `uv run --project .guppi guppi test` · [[decision-case-820.7]] · generate
+- 2026-10-15 estimates/estimate-handoff-holds-each-fact-once reworded: `make test` → `uv run --project .guppi guppi test` · [[decision-case-820.7]] · generate
+- 2026-10-15 estimates/estimate-retro-red-in-the-baseline-is-not-charged reworded: `make test` → `uv run --project .guppi guppi test` · [[decision-case-820.7]] · generate
+- 2026-10-15 estimates/estimate-retro-runs-on-to-the-handoff reworded: `make test` → `uv run --project .guppi guppi test` · [[decision-case-820.7]] · generate
+- 2026-10-15 estimates/estimate-skill-sprint-close-migration-merged-into-main reworded: `make test` → `uv run --project .guppi guppi test` · [[decision-case-820.7]] · generate
+- 2026-10-15 estimates/estimate-spec-box-runs-a-conserved-spec reworded: `make test` → `uv run --project .guppi guppi test` · [[decision-case-820.7]] · generate
+- 2026-10-15 estimates/estimate-sprint-plugin-pull-requests-reviewed-on-github reworded: `make test` → `uv run --project .guppi guppi test` · [[decision-case-820.7]] · generate
+- 2026-10-15 estimates/estimate-tests-clock-pinned reworded: `make test` → `uv run --project .guppi guppi test` · [[decision-case-820.7]] · generate
+- 2026-10-15 estimates/estimate-where-to-stop-stops-only-on-its-conditions reworded: `make test` → `uv run --project .guppi guppi test` · [[decision-case-820.7]] · generate
+- 2026-10-15 estimates/estimate-work-mode-runs-the-spec-on-a-branch-from-a-baseline reworded: `make test` → `uv run --project .guppi guppi test` · [[decision-case-820.7]] · generate
+- 2026-10-15 rules/rule-agent-writing reworded: `make style` → `uv run --project .guppi guppi style` · [[decision-case-820.7]] · generate
+- 2026-10-15 rules/rule-carry-over reworded: `make style` → `uv run --project .guppi guppi style` · [[decision-case-820.7]] · generate
+- 2026-10-15 rules/rule-claude-md reworded: `make style` → `uv run --project .guppi guppi style` · [[decision-case-820.7]] · generate
+- 2026-10-15 rules/rule-github-repository reworded: `make style` → `uv run --project .guppi guppi style` · [[decision-case-820.7]] · generate
+- 2026-10-15 rules/rule-handoff reworded: `make style` → `uv run --project .guppi guppi style` · [[decision-case-820.7]] · generate
+- 2026-10-15 rules/rule-retro reworded: `make style` → `uv run --project .guppi guppi style` · [[decision-case-820.7]] · generate
+- 2026-10-15 estimates/estimate-agent-writing-followed reworded: `make style` → `uv run --project .guppi guppi style` · [[decision-case-820.7]] · generate
+- 2026-10-15 estimates/estimate-carry-over-writes reworded: `make style` → `uv run --project .guppi guppi style` · [[decision-case-820.7]] · generate
+- 2026-10-15 estimates/estimate-handoff-holds-each-fact-once reworded: `make style` → `uv run --project .guppi guppi style` · [[decision-case-820.7]] · generate
+- 2026-10-15 estimates/estimate-retro-red-in-the-baseline-is-not-charged reworded: `make style` → `uv run --project .guppi guppi style` · [[decision-case-820.7]] · generate
+- 2026-10-15 estimates/estimate-retro-runs-on-to-the-handoff reworded: `make style` → `uv run --project .guppi guppi style` · [[decision-case-820.7]] · generate
+- 2026-10-15 estimates/estimate-sprint-plugin-pull-requests-reviewed-on-github reworded: `make style` → `uv run --project .guppi guppi style` · [[decision-case-820.7]] · generate
+- 2026-10-15 rules/rule-guppi-config updated: every live rule, entity and Estimate names guppi test and guppi style in place of the targets test and style of the Makefile · [[decision-case-820.7]] · generate
+- 2026-10-15 decisions/decision-case-820.8 created · raw/2026-10-15/0553/ledger.md#case-820.8 · generate
+- 2026-10-15 estimates/estimate-sprint-plugin-pull-requests-reviewed-on-github updated: the Criterion replaced whole — the jobs of CI run guppi test, guppi check and guppi style in place of the targets of the Makefile · [[decision-case-820.8]] · generate
+- 2026-10-15 decisions/decision-case-821 created · raw/2026-10-15/0553/ledger.md#case-821 · generate
+- 2026-10-15 decisions/decision-case-821.1 created · raw/2026-10-15/0553/ledger.md#case-821.1 · generate
+- 2026-10-15 decisions/decision-case-821.2 created · raw/2026-10-15/0553/ledger.md#case-821.2 · generate
+- 2026-10-15 decisions/decision-case-821.3 created · raw/2026-10-15/0553/ledger.md#case-821.3 · generate
+- 2026-10-15 decisions/decision-case-821.4 created · raw/2026-10-15/0553/ledger.md#case-821.4 · generate
+- 2026-10-15 decisions/decision-case-821.5 created · raw/2026-10-15/0553/ledger.md#case-821.5 · generate
+- 2026-10-15 decisions/decision-case-821.6 created · raw/2026-10-15/0553/ledger.md#case-821.6 · generate
+- 2026-10-15 decisions/decision-case-821.7 created · raw/2026-10-15/0553/ledger.md#case-821.7 · generate
+- 2026-10-15 lessons/lesson-ledger-window-stops-at-a-resume-on-the-next-day created · raw/2026-10-15/0553/ledger.md#L61 · generate
+- 2026-10-15 lessons/lesson-case-build-agent-context-grows-on-every-resume created · raw/2026-10-15/0553/ledger.md#L62 · generate
+- 2026-10-15 decisions/decision-case-822 created · raw/2026-10-15/0553/ledger.md#case-822 · generate
+- 2026-10-15 decisions/decision-case-822.1 created · raw/2026-10-15/0553/ledger.md#case-822.1 · generate
+- 2026-10-15 decisions/decision-case-821 superseded by decision-case-822.1 · [[decision-case-822.1]] · generate
+- 2026-10-15 decisions/decision-case-821.1 superseded by decision-case-822.1 · [[decision-case-822.1]] · generate
+- 2026-10-15 decisions/decision-case-821.2 superseded by decision-case-822.1 · [[decision-case-822.1]] · generate
+- 2026-10-15 decisions/decision-case-821.3 superseded by decision-case-822.1 · [[decision-case-822.1]] · generate
+- 2026-10-15 decisions/decision-case-821.4 superseded by decision-case-822.1 · [[decision-case-822.1]] · generate
+- 2026-10-15 decisions/decision-case-821.5 superseded by decision-case-822.1 · [[decision-case-822.1]] · generate
+- 2026-10-15 decisions/decision-case-821.6 superseded by decision-case-822.1 · [[decision-case-822.1]] · generate
+- 2026-10-15 decisions/decision-case-821.7 superseded by decision-case-822.1 · [[decision-case-822.1]] · generate
+- 2026-10-15 decisions/decision-case-805 superseded by decision-case-822.1 · [[decision-case-822.1]] · generate
+- 2026-10-15 entities/entity-sprint-plugin defer by decision-case-805 superseded · [[decision-case-822.1]] · generate
+- 2026-10-15 rules/rule-clean-branch updated: guppi ship writes each passed Estimate of a page it writes, with core: true and a Result of one line, but one whose method names a make target · [[decision-case-822.1]] · generate
+- 2026-10-15 rules/rule-estimates-schema updated: the field core of an Estimate is written by guppi ship into the copy of each passed Estimate of a shipped page · [[decision-case-822.1]] · generate
+- 2026-10-15 entities/entity-sprint-plugin updated: the question put off by decision-case-805 is decided by case 822: the passed Estimates of the shipped pages ship, and the tests ship · [[decision-case-822.1]] · generate
+- 2026-10-15 estimates/estimate-clean-branch-ships-the-passed-estimates created · [[decision-case-822.1]] · generate
+- 2026-10-15 rules/rule-clean-branch estimate estimate-clean-branch-ships-the-passed-estimates added · [[decision-case-822.1]] · generate
+- 2026-10-15 decisions/decision-case-822.2 created · raw/2026-10-15/0553/ledger.md#case-822.2 · generate
+- 2026-10-15 rules/rule-clean-branch updated: guppi ship writes the tests but those of ship, and in a test file it cleans and judges only the comments and the docstrings · [[decision-case-822.2]] · generate
+- 2026-10-15 estimates/estimate-clean-branch-ships-the-tests created · [[decision-case-822.2]] · generate
+- 2026-10-15 rules/rule-clean-branch estimate estimate-clean-branch-ships-the-tests added · [[decision-case-822.2]] · generate
+- 2026-10-15 decisions/decision-case-822.3 created · raw/2026-10-15/0553/ledger.md#case-822.3 · generate
+- 2026-10-15 rules/rule-clean-branch updated: guppi ship writes sprint.md, backlog.md, brief.md, glossary.md and log.md as skeletons · [[decision-case-822.3]] · generate
+- 2026-10-15 rules/rule-plugin-install updated: what a new project gets is set in rule-clean-branch · [[decision-case-822.3]] · generate
+- 2026-10-15 estimates/estimate-clean-branch-writes-the-session-files created · [[decision-case-822.3]] · generate
+- 2026-10-15 rules/rule-clean-branch estimate estimate-clean-branch-writes-the-session-files added · [[decision-case-822.3]] · generate
+- 2026-10-15 decisions/decision-case-822.4 created · raw/2026-10-15/0553/ledger.md#case-822.4 · generate
+- 2026-10-15 rules/rule-clean-branch updated: guppi ship writes a blank description of the project into rule-claude-md and CLAUDE.md · [[decision-case-822.4]] · generate
+- 2026-10-15 estimates/estimate-clean-branch-ships-a-blank-project-description created · [[decision-case-822.4]] · generate
+- 2026-10-15 rules/rule-clean-branch estimate estimate-clean-branch-ships-a-blank-project-description added · [[decision-case-822.4]] · generate
+- 2026-10-15 decisions/decision-case-822.5 created · raw/2026-10-15/0553/ledger.md#case-822.5 · generate
+- 2026-10-15 rules/rule-claude-md updated: the heading and the description of the project stand between marker lines of their own · [[decision-case-822.5]] · generate
+- 2026-10-15 estimates/estimate-claude-md-rendered updated: the Criterion replaced whole — the heading and the description stand between marker lines of their own · [[decision-case-822.5]] · generate
+- 2026-10-15 decisions/decision-case-822.6 created · raw/2026-10-15/0553/ledger.md#case-822.6 · generate
+- 2026-10-15 rules/rule-clean-branch updated: the clean version holds .github/workflows/checks.yml and no other file of .github/ · [[decision-case-822.6]] · generate
+- 2026-10-15 estimates/estimate-clean-branch-ships-the-checks-workflow created · [[decision-case-822.6]] · generate
+- 2026-10-15 rules/rule-clean-branch estimate estimate-clean-branch-ships-the-checks-workflow added · [[decision-case-822.6]] · generate
+- 2026-10-15 decisions/decision-case-822.7 created · raw/2026-10-15/0553/ledger.md#case-822.7 · generate
+- 2026-10-15 entities/entity-guppi updated: GUPPI is described as a harness and a vault, true in any project that uses it · [[decision-case-822.7]] · generate
+- 2026-10-15 rules/rule-language updated: the Purpose names the two languages by their role · [[decision-case-822.7]] · generate
+- 2026-10-15 rules/rule-case-build updated: the Purpose names the language of the chat by its role · [[decision-case-822.7]] · generate
+- 2026-10-15 estimates/estimate-clean-branch-ships-neutral-texts created · [[decision-case-822.7]] · generate
+- 2026-10-15 rules/rule-clean-branch estimate estimate-clean-branch-ships-neutral-texts added · [[decision-case-822.7]] · generate
+- 2026-10-15 decisions/decision-case-822.8 created · raw/2026-10-15/0553/ledger.md#case-822.8 · generate
+- 2026-10-15 rules/rule-clean-branch updated: guppi ship builds no clean version while a page with core: true is draft, but into a folder with --allow-draft · [[decision-case-822.8]] · generate
+- 2026-10-15 rules/rule-skill-merge-main updated: core taken off while the page is draft; a Case gives it back once it is built · [[decision-case-822.8]] · generate
+- 2026-10-15 rules/rule-skill-pr-review updated: core taken off while the page is draft; a Case gives it back once it is built · [[decision-case-822.8]] · generate
+- 2026-10-15 estimates/estimate-clean-branch-refuses-a-draft-core-page created · [[decision-case-822.8]] · generate
+- 2026-10-15 rules/rule-clean-branch estimate estimate-clean-branch-refuses-a-draft-core-page added · [[decision-case-822.8]] · generate
+- 2026-10-15 decisions/decision-case-822.9 created · raw/2026-10-15/0553/ledger.md#case-822.9 · generate
+- 2026-10-15 rules/rule-lint updated: lint reports a draft page with core: true where the module of ship stands · [[decision-case-822.9]] · generate
+- 2026-10-15 estimates/estimate-lint-checks-the-statuses updated: the Criterion replaced whole — a draft page with core: true is a status finding where the module of ship stands · [[decision-case-822.9]] · generate
+- 2026-10-15 entities/entity-sprint-plugin updated: the milestone line of rule-morph names what remains of the install step · [[decision-case-817]] · generate
+- 2026-10-15 decisions/decision-case-820.9 created · raw/2026-10-15/0553/ledger.md#case-820.9 · generate
+- 2026-10-15 rules/rule-harness updated: the Purpose names the folder of the code of GUPPI and the skill of the plugin among the rules that run in no pipeline · [[decision-case-820.9]] · generate
+- 2026-10-15 estimates/estimate-harness-pipeline updated: the Criterion replaced whole — the rules in no pipeline include the folder of the code and the skill of the plugin, and the vault checks run by guppi check · [[decision-case-820.9]] · generate
+- 2026-10-15 rules/rule-claude-md status: built → draft · cascade · generate
+- 2026-10-15 rules/rule-clean-branch status: built → draft · cascade · generate
+- 2026-10-15 rules/rule-guppi-config status: built → draft · cascade · generate
+- 2026-10-15 rules/rule-harness status: built → draft · cascade · generate
+- 2026-10-15 rules/rule-lint status: built → draft · cascade · generate
+- 2026-10-15 rules/rule-page-generation status: built → draft · cascade · generate
+- 2026-10-15 rules/rule-prespec-hook status: built → draft · cascade · generate
+- 2026-10-15 rules/rule-prespec status: built → draft · cascade · generate
+- 2026-10-15 decisions/decision-case-805 archived · superseded · generate
+- 2026-10-15 decisions/decision-case-821.1 archived · superseded · generate
+- 2026-10-15 decisions/decision-case-821.2 archived · superseded · generate
+- 2026-10-15 decisions/decision-case-821.3 archived · superseded · generate
+- 2026-10-15 decisions/decision-case-821.4 archived · superseded · generate
+- 2026-10-15 decisions/decision-case-821.5 archived · superseded · generate
+- 2026-10-15 decisions/decision-case-821.6 archived · superseded · generate
+- 2026-10-15 decisions/decision-case-821.7 archived · superseded · generate
+- 2026-10-15 decisions/decision-case-821 archived · superseded · generate
+- 2026-10-15 estimates/estimate-clean-branch-writes-a-clean-copy status: pending → passed · raw/2026-10-15/1739/ledger.md#L1 · generate
+- 2026-10-15 estimates/estimate-clean-branch-ships-no-ship-command status: pending → passed · raw/2026-10-15/1739/ledger.md#L2 · generate
+- 2026-10-15 estimates/estimate-clean-branch-ships-the-passed-estimates status: pending → passed · raw/2026-10-15/1739/ledger.md#L3 · generate
+- 2026-10-15 estimates/estimate-clean-branch-ships-the-checks-workflow status: pending → passed · raw/2026-10-15/1739/ledger.md#L4 · generate
+- 2026-10-15 estimates/estimate-clean-branch-refuses-a-draft-core-page status: pending → passed · raw/2026-10-15/1739/ledger.md#L5 · generate
+- 2026-10-15 estimates/estimate-clean-branch-ships-a-blank-project-description status: pending → passed · raw/2026-10-15/1739/ledger.md#L6 · generate
+- 2026-10-15 estimates/estimate-lint-checks-the-method status: pending → passed · raw/2026-10-15/1739/ledger.md#L7 · generate
+- 2026-10-15 estimates/estimate-lint-checks-the-statuses status: pending → passed · raw/2026-10-15/1739/ledger.md#L8 · generate
+- 2026-10-15 estimates/estimate-prespec-catches-a-method-without-a-form status: pending → passed · raw/2026-10-15/1739/ledger.md#L9 · generate
+- 2026-10-15 estimates/estimate-prespec-hook-reports-a-pointer-outside-a-bracket status: pending → passed · raw/2026-10-15/1739/ledger.md#L10 · generate
+- 2026-10-15 estimates/estimate-harness-make-runs-in-both-shells status: pending → passed · raw/2026-10-15/1739/ledger.md#L11 · generate
+- 2026-10-15 estimates/estimate-clean-branch-installs-as-a-plugin status: pending → failed · raw/2026-10-15/1739/ledger.md#L12 · generate
+- 2026-10-15 estimates/estimate-plugin-install-writes-guppi-into-an-empty-project status: pending → failed · raw/2026-10-15/1739/ledger.md#L13 · generate
+- 2026-10-15 estimates/estimate-harness-pipeline status: pending → failed · raw/2026-10-15/1739/ledger.md#L14 · generate
+- 2026-10-15 lessons/lesson-retro-red-test-that-a-case-ratified-to-wait-for-the-librarian created · raw/2026-10-15/1739/ledger.md#L15 · generate
+- 2026-10-15 lessons/lesson-box-cannot-act-on-the-prespec-findings-of-a-conserved-spec created · raw/2026-10-15/1739/ledger.md#L16 · generate
+- 2026-10-15 insights/insight-workflow-code-live-before-the-page-it-reads updated: child lesson-retro-red-test-that-a-case-ratified-to-wait-for-the-librarian added (synthesis) · raw/2026-10-15/1739/ledger.md#L15 · generate
+- 2026-10-15 lessons/lesson-retro-red-test-that-a-case-ratified-to-wait-for-the-librarian updated: clustered under insight-workflow-code-live-before-the-page-it-reads (synthesis) · raw/2026-10-15/1739/ledger.md#L15 · generate
+- 2026-10-15 rules/rule-prespec-hook status: draft → built · cascade · generate
+- 2026-10-15 rules/rule-prespec status: draft → built · cascade · generate
+- 2026-10-15 decisions/decision-case-805 archived · cleanup
+- 2026-10-15 decisions/decision-case-821.1 archived · cleanup
+- 2026-10-15 decisions/decision-case-821.2 archived · cleanup
+- 2026-10-15 decisions/decision-case-821.3 archived · cleanup
+- 2026-10-15 decisions/decision-case-821.4 archived · cleanup
+- 2026-10-15 decisions/decision-case-821.5 archived · cleanup
+- 2026-10-15 decisions/decision-case-821.6 archived · cleanup
+- 2026-10-15 decisions/decision-case-821.7 archived · cleanup
+- 2026-10-15 decisions/decision-case-821 archived · cleanup
+- 2026-10-15 estimates/estimate-claude-md-rendered status: pending → passed · raw/2026-10-15/1959/ledger.md#L1 · generate
+- 2026-10-15 estimates/estimate-generate-rewords status: pending → passed · raw/2026-10-15/1959/ledger.md#L2 · generate
+- 2026-10-15 estimates/estimate-guppi-config-runs-the-test-and-style-commands status: pending → passed · raw/2026-10-15/1959/ledger.md#L3 · generate
+- 2026-10-15 estimates/estimate-lint-runs-every-step status: pending → passed · raw/2026-10-15/1959/ledger.md#L4 · generate
+- 2026-10-15 estimates/estimate-guppi-package-runs-from-its-own-folder status: pending → failed · raw/2026-10-15/1959/ledger.md#L5 · generate
+- 2026-10-15 decisions/decision-case-823 created · raw/2026-10-15/1959/ledger.md#case-823 · generate
+- 2026-10-15 decisions/decision-case-823.1 created · raw/2026-10-15/1959/ledger.md#case-823.1 · generate
+- 2026-10-15 estimates/estimate-clean-branch-ships-estimates-with-pointers-only-in-brackets created · [[decision-case-823.1]] · generate
+- 2026-10-15 rules/rule-clean-branch estimate estimate-clean-branch-ships-estimates-with-pointers-only-in-brackets added · [[decision-case-823.1]] · generate
+- 2026-10-15 estimates/estimate-ask-finds updated: the pointer of the method stands in a bracket at its end · [[decision-case-823.1]] · generate
+- 2026-10-15 estimates/estimate-ask-query-before-a-create updated: the pointer of the method stands in a bracket at its end, and the method waits for the event it names · [[decision-case-823.1]] · generate
+- 2026-10-15 estimates/estimate-ask-opens-a-decision-only-for-a-finding updated: the pointer of the method stands in a bracket at its end · [[decision-case-823.1]] · generate
+- 2026-10-15 estimates/estimate-case-check-sends-back-a-faulty-round updated: the pointer of the method stands in a bracket at its end · [[decision-case-823.1]] · generate
+- 2026-10-15 estimates/estimate-orchestration-acknowledges-the-opening-with-the-frontier updated: the pointer of the method stands in a bracket at its end · [[decision-case-823.1]] · generate
+- 2026-10-15 estimates/estimate-orchestration-names-related-cases-in-the-dispatch updated: the pointers of the method stand in a bracket at the end of their sentence · [[decision-case-823.1]] · generate
+- 2026-10-15 estimates/estimate-orchestration-signs-items-taken-together updated: the pointers of the method stand in a bracket at its end · [[decision-case-823.1]] · generate
+- 2026-10-15 estimates/estimate-prespec-confirms-the-findings-once updated: the pointer of the method stands in a bracket at its end, and the method waits for the event it names · [[decision-case-823.1]] · generate
+- 2026-10-15 estimates/estimate-search-leaves-out-decisions-in-every-agent updated: the pointer of the method stands in a bracket at its end, and the method waits for the event it names · [[decision-case-823.1]] · generate
+- 2026-10-15 estimates/estimate-skill-sprint-close-leads-the-closing-session updated: the pointer of the method stands in a bracket at its end · [[decision-case-823.1]] · generate
+- 2026-10-15 estimates/estimate-skill-sprint-open-merges-the-closed-sprint-branch updated: the pointer of the method stands in a bracket at its end · [[decision-case-823.1]] · generate
+- 2026-10-15 estimates/estimate-sprint-close-next-session-opens-the-sprint updated: the pointer of the method stands in a bracket at its end · [[decision-case-823.1]] · generate
+- 2026-10-15 decisions/decision-case-823.2 created · raw/2026-10-15/1959/ledger.md#case-823.2 · generate
+- 2026-10-15 estimates/estimate-case-check-notes-a-then-line-shared-by-siblings updated: the Criterion replaced whole — its pointer stands in a bracket, it promises the note of the hook alone, and the method keeps its pytest run alone · [[decision-case-823.2]] · generate
+- 2026-10-15 decisions/decision-case-823.3 created · raw/2026-10-15/1959/ledger.md#case-823.3 · generate
+- 2026-10-15 estimates/estimate-ledger-write-holds-a-decision-line-off-the-stored-case updated: the Criterion replaced whole — its pointer stands in a bracket at the end of its sentence · [[decision-case-823.3]] · generate
+- 2026-10-15 decisions/decision-case-823.4 created · raw/2026-10-15/1959/ledger.md#case-823.4 · generate
+- 2026-10-15 estimates/estimate-orchestration-defer-example-passes-the-hook updated: the Criterion replaced whole — its pointer stands in a bracket, and the insight stands archived · [[decision-case-823.4]] · generate
+- 2026-10-15 decisions/decision-case-823.5 created · raw/2026-10-15/1959/ledger.md#case-823.5 · generate
+- 2026-10-15 estimates/estimate-ratification-case-id-carries-the-sprint updated: the Criterion replaced whole — its pointers stand in brackets; the method reads the live Renders · [[decision-case-823.5]] · generate
+- 2026-10-15 decisions/decision-case-823.6 created · raw/2026-10-15/1959/ledger.md#case-823.6 · generate
+- 2026-10-15 estimates/estimate-prespec-hook-reports-a-pointer-outside-a-bracket updated: the Criterion replaced whole — pre-spec judges the new text of an Estimate whose target carries core: true · [[decision-case-823.6]] · generate
+- 2026-10-15 decisions/decision-case-824 created · raw/2026-10-15/1959/ledger.md#case-824 · generate
+- 2026-10-15 rules/rule-language updated: the Purpose names ASD-STE100 only for a documentation language that is English · [[decision-case-824]] · generate
+- 2026-10-15 rules/rule-spec-write updated: the Purpose names the language of a Case by its role · [[decision-case-824]] · generate
+- 2026-10-15 rules/rule-case-build updated: the Render names the language of an answer in recommend by its placeholder · [[decision-case-824]] · generate
+- 2026-10-15 rules/rule-case-protocol updated: the Render names the language of an answer in recommend by its placeholder · [[decision-case-824]] · generate
+- 2026-10-15 rules/rule-morph updated: the Purpose names the repository of GUPPI where it meant it by this repository · [[decision-case-824]] · generate
+- 2026-10-15 rules/rule-permissions updated: the Purpose names the folder of saved transcripts by how it is named, and the repository of GUPPI where it meant it by this repository · [[decision-case-824]] · generate
+- 2026-10-15 estimates/estimate-clean-branch-ships-neutral-texts updated: the method waits for a tag prod-x.y.z, without which guppi ship writes nothing · [[decision-case-824]] · generate
+- 2026-10-15 decisions/decision-case-825 created · raw/2026-10-15/1959/ledger.md#case-825 · generate
+- 2026-10-15 rules/rule-morph updated: the Purpose tells the start of a new project in order: /guppi:install is no Case, the setup Case comes first at the first /hi, and /sprint-open follows it in the same session; the install Case is named the setup Case · [[decision-case-825]] · generate
+- 2026-10-15 estimates/estimate-morph-sets-up-the-project-at-the-first-hi updated: the Criterion replaced whole — the setup Case comes first at the first /hi and /sprint-open follows it in the same session; /guppi:install is no Case · [[decision-case-825]] · generate
+- 2026-10-15 rules/rule-claude-md updated: the Purpose names the setup Case of rule-morph by its new name · [[decision-case-825]] · generate
+- 2026-10-15 rules/rule-guppi-config updated: the Purpose names the setup Case of rule-morph by its new name · [[decision-case-825]] · generate
+- 2026-10-15 rules/rule-clean-branch updated: the Purpose names the setup Case of rule-morph by its new name · [[decision-case-825]] · generate
+- 2026-10-15 entities/entity-sprint-plugin updated: the milestone line of rule-morph names the setup Case, its order before the first sprint and what remains of it · [[decision-case-825]] · generate
+- 2026-10-15 decisions/decision-case-826 created · raw/2026-10-15/1959/ledger.md#case-826 · generate
+- 2026-10-15 lessons/lesson-retro-red-test-that-a-case-ratified-to-wait-for-the-librarian updated: tagged retro, the tag the ledger hook refused at the Retro of session 1739 · [[decision-case-826]] · generate
+- 2026-10-15 lessons/lesson-box-cannot-act-on-the-prespec-findings-of-a-conserved-spec updated: tagged box, the tag the ledger hook refused at the Retro of session 1739 · [[decision-case-826]] · generate
+- 2026-10-15 decisions/decision-case-827 created · raw/2026-10-15/1959/ledger.md#case-827 · generate
+- 2026-10-15 decisions/decision-case-827.1 created · raw/2026-10-15/1959/ledger.md#case-827.1 · generate
+- 2026-10-15 rules/rule-ledger-write updated: a newtag block of a lesson line declares a new tag for the ledger hook (case 827.1) · [[decision-case-827.1]] · generate
+- 2026-10-15 estimates/estimate-ledger-write-refuses-a-lesson-with-an-unlisted-tag updated: the Criterion replaced whole — a newtag block of a lesson line declares a tag (case 827.1) · [[decision-case-827.1]] · generate
+- 2026-10-15 decisions/decision-case-827.2 created · raw/2026-10-15/1959/ledger.md#case-827.2 · generate
+- 2026-10-15 rules/rule-materialize updated: a newtag block of a lesson line adds its tag to new_tags (case 827.2) · [[decision-case-827.2]] · generate
+- 2026-10-15 estimates/estimate-materialize-lifts-a-tag-of-a-lesson created · [[decision-case-827.2]] · generate
+- 2026-10-15 estimates/estimate-materialize-lifts-a-tag-of-a-lesson status: pending → passed · raw/2026-10-15/1959/ledger.md#L72 · generate
+- 2026-10-15 rules/rule-materialize estimate estimate-materialize-lifts-a-tag-of-a-lesson added · [[decision-case-827.2]] · generate
+- 2026-10-15 decisions/decision-case-827.3 created · raw/2026-10-15/1959/ledger.md#case-827.3 · generate
+- 2026-10-15 rules/rule-ratification updated: the one rule names a new tag a lesson line declares; the lesson line declares it by a newtag block (case 827.3) · [[decision-case-827.3]] · generate
+- 2026-10-15 estimates/estimate-ratification-ledger-line-form updated: the Criterion replaced whole — a lesson line declares a new tag by a newtag block (case 827.3) · [[decision-case-827.3]] · generate
+- 2026-10-15 decisions/decision-case-827.4 created · raw/2026-10-15/1959/ledger.md#case-827.4 · generate
+- 2026-10-15 rules/rule-vault-layout updated: the header of tags.md changes by a one-off task by hand; a tag enters from a Case or a lesson line (case 827.4) · [[decision-case-827.4]] · generate
+- 2026-10-15 rules/rule-page-generation updated: the header of tags.md is changed by a one-off task by hand, not by the script (case 827.4) · [[decision-case-827.4]] · generate
+- 2026-10-15 rules/rule-documentation updated: the header of tags.md is changed by a one-off task by hand, not by the librarian (case 827.4) · [[decision-case-827.4]] · generate
+- 2026-10-15 entities/entity-glossary updated: the rows Ratification, Working files and Librarian: a new tag a lesson line declares, and the header of tags.md changed by a one-off task by hand (case 827.4) · [[decision-case-827.4]] · generate
+- 2026-10-15 decisions/decision-case-828 created · raw/2026-10-15/1959/ledger.md#case-828 · generate
+- 2026-10-15 rules/rule-rules-schema deferred · [[decision-case-828]] · generate
+- 2026-10-15 decisions/decision-case-829 created · raw/2026-10-15/1959/ledger.md#case-829 · generate
+- 2026-10-15 estimates/estimate-guppi-tests-green deferred · [[decision-case-829]] · generate
+- 2026-10-15 estimates/estimate-page-schemas-one-file-per-rule deferred · [[decision-case-829]] · generate
+- 2026-10-15 decisions/decision-case-830 created · raw/2026-10-15/1959/ledger.md#case-830 · generate
+- 2026-10-15 entities/entity-sprint-plugin deferred · [[decision-case-830]] · generate
+- 2026-10-15 decisions/decision-case-831 created · raw/2026-10-15/1959/ledger.md#case-831 · generate
+- 2026-10-15 estimates/estimate-clean-branch-installs-as-a-plugin deferred · [[decision-case-831]] · generate
+- 2026-10-15 estimates/estimate-plugin-install-writes-guppi-into-an-empty-project deferred · [[decision-case-831]] · generate
+- 2026-10-15 estimates/estimate-guppi-package-is-ready-after-the-install deferred · [[decision-case-831]] · generate
+- 2026-10-15 decisions/decision-case-832 created · raw/2026-10-15/1959/ledger.md#case-832 · generate
+- 2026-10-15 estimates/estimate-guppi-package-is-ready-after-the-install deferred · [[decision-case-832]] · generate
+- 2026-10-15 decisions/decision-case-833 created · raw/2026-10-15/1959/ledger.md#case-833 · generate
+- 2026-10-15 estimates/estimate-harness-pipeline deferred · [[decision-case-833]] · generate
+- 2026-10-15 decisions/decision-case-834 created · raw/2026-10-15/1959/ledger.md#case-834 · generate
+- 2026-10-15 rules/rule-guppi-package deferred · [[decision-case-834]] · generate
+- 2026-10-15 decisions/decision-case-835 created · raw/2026-10-15/1959/ledger.md#case-835 · generate
+- 2026-10-15 insights/insight-case-build-claims-what-code-does-without-reading-it deferred · [[decision-case-835]] · generate
+- 2026-10-15 decisions/decision-case-836 created · raw/2026-10-15/1959/ledger.md#case-836 · generate
+- 2026-10-15 lessons/lesson-ledger-window-stops-at-a-resume-on-the-next-day deferred · [[decision-case-836]] · generate
+- 2026-10-15 lessons/lesson-case-build-agent-context-grows-on-every-resume deferred · [[decision-case-836]] · generate
+- 2026-10-15 decisions/decision-case-837 created · raw/2026-10-15/1959/ledger.md#case-837 · generate
+- 2026-10-15 estimates/estimate-guppi-package-runs-from-its-own-folder deferred · [[decision-case-837]] · generate
+- 2026-10-15 decisions/decision-case-838 created · raw/2026-10-15/1959/ledger.md#case-838 · generate
+- 2026-10-15 rules/rule-lint deferred · [[decision-case-838]] · generate
+- 2026-10-15 decisions/decision-case-839 created · raw/2026-10-15/1959/ledger.md#case-839 · generate
+- 2026-10-15 rules/rule-documentation deferred · [[decision-case-839]] · generate
+- 2026-10-15 rules/rule-permissions updated: the Purpose names the setup Case of rule-morph as the step that sets the folder name · [[decision-case-825]] · generate
+- 2026-10-15 estimates/estimate-case-check-notes-a-then-line-shared-by-siblings status: pending → passed · raw/2026-10-15/1959/ledger.md#L66 · generate
+- 2026-10-15 estimates/estimate-ledger-write-holds-a-decision-line-off-the-stored-case status: pending → passed · raw/2026-10-15/1959/ledger.md#L67 · generate
+- 2026-10-15 estimates/estimate-orchestration-defer-example-passes-the-hook status: pending → passed · raw/2026-10-15/1959/ledger.md#L68 · generate
+- 2026-10-15 estimates/estimate-ratification-case-id-carries-the-sprint status: pending → passed · raw/2026-10-15/1959/ledger.md#L69 · generate
+- 2026-10-15 estimates/estimate-prespec-hook-reports-a-pointer-outside-a-bracket status: pending → passed · raw/2026-10-15/1959/ledger.md#L70 · generate
+- 2026-10-15 estimates/estimate-ledger-write-refuses-a-lesson-with-an-unlisted-tag status: pending → passed · raw/2026-10-15/1959/ledger.md#L71 · generate
+- 2026-10-15 lessons/lesson-case-build-names-a-pytest-config-the-root-run-does-not-read created · raw/2026-10-15/1959/ledger.md#L73 · generate
+- 2026-10-15 insights/insight-case-build-rests-on-an-unchecked-fact-of-a-tool created · raw/2026-10-15/1959/ledger.md#L73 · generate
+- 2026-10-15 lessons/lesson-case-build-recommended-an-unchecked-github-fact updated: clustered under insight-case-build-rests-on-an-unchecked-fact-of-a-tool (synthesis) · raw/2026-10-15/1959/ledger.md#L73 · generate
+- 2026-10-15 lessons/lesson-case-build-names-a-pytest-config-the-root-run-does-not-read updated: clustered under insight-case-build-rests-on-an-unchecked-fact-of-a-tool (synthesis) · raw/2026-10-15/1959/ledger.md#L73 · generate
+- 2026-10-15 rules/rule-claude-md status: draft → built · cascade · generate
+- 2026-10-15 rules/rule-guppi-config status: draft → built · cascade · generate
+- 2026-10-15 rules/rule-lint status: draft → built · cascade · generate
+- 2026-10-15 rules/rule-page-generation status: draft → built · cascade · generate
+- 2026-10-15 rules/rule-ratification status: built → draft · cascade · generate
+- 2026-10-15 tags.md registers retro, box · generate
+- 2026-10-16 estimates/estimate-clean-branch-ships-estimates-with-pointers-only-in-brackets status: pending → passed · raw/2026-10-16/0104/ledger.md#L1 · generate
+- 2026-10-16 decisions/decision-case-840 created · raw/2026-10-16/0104/ledger.md#case-840 · generate
+- 2026-10-16 decisions/decision-case-840.1 created · raw/2026-10-16/0104/ledger.md#case-840.1 · generate
+- 2026-10-16 rules/rule-page-generation updated: the example of a path pair is docs/, a folder that names no path of GUPPI · [[decision-case-840.1]] · generate
+- 2026-10-16 estimates/estimate-generate-rewords updated: the Criterion replaced whole — the example of a path pair is docs/ → site/docs/; the method keeps the test alone · [[decision-case-840.1]] · generate
+- 2026-10-16 decisions/decision-case-840.2 created · raw/2026-10-16/0104/ledger.md#case-840.2 · generate
+- 2026-10-16 decisions/decision-case-837 superseded by decision-case-840.2 · [[decision-case-840.2]] · generate
+- 2026-10-16 estimates/estimate-guppi-package-runs-from-its-own-folder defer by decision-case-837 superseded · [[decision-case-840.2]] · generate
+- 2026-10-16 estimates/estimate-guppi-package-runs-from-its-own-folder updated: read again after the example of a path pair changes in rule-page-generation and estimate-generate-rewords; the Criterion stands, the method waits for the librarian's run that writes the new example · [[decision-case-840.2]] · generate
+- 2026-10-16 decisions/decision-case-841 created · raw/2026-10-16/0104/ledger.md#case-841 · generate
+- 2026-10-16 estimates/estimate-sprint-plugin-ci-writes-a-clean-branch updated: the tag prod-0.2.0 placed on plugin, local; its push is a stop: task of case 850; the Criterion stands, and the reading waits for a run that writes prod · [[decision-case-841]] · generate
+- 2026-10-16 decisions/decision-case-842 created · raw/2026-10-16/0104/ledger.md#case-842 · generate
+- 2026-10-16 decisions/decision-case-831 superseded by decision-case-842 · [[decision-case-842]] · generate
+- 2026-10-16 estimates/estimate-clean-branch-installs-as-a-plugin defer by decision-case-831 superseded · [[decision-case-842]] · generate
+- 2026-10-16 estimates/estimate-clean-branch-installs-as-a-plugin updated: read again once a tag prod-x.y.z stands; the Criterion stands, the method waits for the tag and names the person's install · [[decision-case-842]] · generate
+- 2026-10-16 decisions/decision-case-843 created · raw/2026-10-16/0104/ledger.md#case-843 · generate
+- 2026-10-16 decisions/decision-case-831 superseded by decision-case-843 · [[decision-case-843]] · generate
+- 2026-10-16 estimates/estimate-plugin-install-writes-guppi-into-an-empty-project defer by decision-case-831 superseded · [[decision-case-843]] · generate
+- 2026-10-16 estimates/estimate-plugin-install-writes-guppi-into-an-empty-project updated: set to pending with its Criterion unchanged, for a reading once a tag prod-x.y.z stands · [[decision-case-843]] · generate
+- 2026-10-16 decisions/decision-case-844 created · raw/2026-10-16/0104/ledger.md#case-844 · generate
+- 2026-10-16 estimates/estimate-clean-branch-ships-the-tests updated: the method waits for a tag prod-x.y.z in the history of HEAD, which guppi ship needs; the Criterion stands · [[decision-case-844]] · generate
+- 2026-10-16 decisions/decision-case-845 created · raw/2026-10-16/0104/ledger.md#case-845 · generate
+- 2026-10-16 estimates/estimate-clean-branch-writes-the-session-files updated: the method waits for a tag prod-x.y.z in the history of HEAD, without which guppi ship writes nothing; the Criterion stands · [[decision-case-845]] · generate
+- 2026-10-16 decisions/decision-case-846 created · raw/2026-10-16/0104/ledger.md#case-846 · generate
+- 2026-10-16 decisions/decision-case-831 superseded by decision-case-846 · [[decision-case-846]] · generate
+- 2026-10-16 estimates/estimate-guppi-package-is-ready-after-the-install defer by decision-case-831 superseded · [[decision-case-846]] · generate
+- 2026-10-16 decisions/decision-case-832 superseded by decision-case-846 · [[decision-case-846]] · generate
+- 2026-10-16 estimates/estimate-guppi-package-is-ready-after-the-install defer by decision-case-832 superseded · [[decision-case-846]] · generate
+- 2026-10-16 estimates/estimate-guppi-package-is-ready-after-the-install updated: the Criterion replaced whole — the install comes from a local copy that guppi ship --allow-draft writes, not from the branch prod; the method makes uv missing by the PATH of a terminal, makes uv sync fail offline and reads the person's answer · [[decision-case-846]] · generate
+- 2026-10-16 decisions/decision-case-847 created · raw/2026-10-16/0104/ledger.md#case-847 · generate
+- 2026-10-16 decisions/decision-case-830 superseded by decision-case-847 · [[decision-case-847]] · generate
+- 2026-10-16 entities/entity-sprint-plugin defer by decision-case-830 superseded · [[decision-case-847]] · generate
+- 2026-10-16 entities/entity-sprint-plugin updated: the milestone The clean branch names the tag form prod-x.y.z and the draft core pages that stop the run; the defer of decision-case-830 taken up · [[decision-case-847]] · generate
+- 2026-10-16 decisions/decision-case-848 created · raw/2026-10-16/0104/ledger.md#case-848 · generate
+- 2026-10-16 rules/rule-guppi-package deferred · [[decision-case-848]] · generate
+- 2026-10-16 decisions/decision-case-849 created · raw/2026-10-16/0104/ledger.md#case-849 · generate
+- 2026-10-16 estimates/estimate-harness-pipeline deferred · [[decision-case-849]] · generate
+- 2026-10-16 decisions/decision-case-850 created · raw/2026-10-16/0104/ledger.md#case-850 · generate
+- 2026-10-16 estimates/estimate-sprint-plugin-ci-writes-a-clean-branch updated: the push of the tag prod-0.2.0 runs after the install readings, on the person's word; the Criterion stands, and the reading waits for a run that writes prod · [[decision-case-850]] · generate
+- 2026-10-16 estimates/estimate-generate-rewords status: pending → passed · raw/2026-10-16/0104/ledger.md#L15 · generate
+- 2026-10-16 estimates/estimate-plugin-install-writes-guppi-into-an-empty-project status: pending → passed · raw/2026-10-16/0104/ledger.md#L16 · generate
+- 2026-10-16 estimates/estimate-clean-branch-ships-the-tests status: pending → failed · raw/2026-10-16/0104/ledger.md#L17 · generate
+- 2026-10-16 estimates/estimate-clean-branch-writes-the-session-files status: pending → failed · raw/2026-10-16/0104/ledger.md#L18 · generate
+- 2026-10-16 lessons/lesson-hi-fails-outside-a-git-repository created · raw/2026-10-16/0104/ledger.md#L19 · generate
+- 2026-10-16 lessons/lesson-case-build-opens-a-new-case-for-a-task-asked-into-its-own created · raw/2026-10-16/0104/ledger.md#L20 · generate
+- 2026-10-16 lessons/lesson-case-build-reads-a-sibling-case-file-mid-rebuild created · raw/2026-10-16/0104/ledger.md#L21 · generate
+- 2026-10-16 insights/insight-subagents-read-a-sibling-mid-flight created · raw/2026-10-16/0104/ledger.md#L21 · generate
+- 2026-10-16 lessons/lesson-subagents-parallel-on-one-tree-red-mid-flight updated: clustered under insight-subagents-read-a-sibling-mid-flight (synthesis) · raw/2026-10-16/0104/ledger.md#L21 · generate
+- 2026-10-16 lessons/lesson-case-build-reads-a-sibling-case-file-mid-rebuild updated: clustered under insight-subagents-read-a-sibling-mid-flight (synthesis) · raw/2026-10-16/0104/ledger.md#L21 · generate
+- 2026-10-16 rules/rule-plugin-install status: draft → built · cascade · generate
+- 2026-10-16 decisions/decision-case-830 archived · superseded · generate
+- 2026-10-16 decisions/decision-case-831 archived · superseded · generate
+- 2026-10-16 decisions/decision-case-832 archived · superseded · generate
+- 2026-10-16 decisions/decision-case-837 archived · superseded · generate
+- 2026-10-16 decisions/decision-case-830 archived · cleanup
+- 2026-10-16 decisions/decision-case-831 archived · cleanup
+- 2026-10-16 decisions/decision-case-832 archived · cleanup
+- 2026-10-16 decisions/decision-case-837 archived · cleanup
+- 2026-10-16 estimates/estimate-guppi-package-runs-from-its-own-folder status: pending → passed · raw/2026-10-16/0342/ledger.md#L1 · generate
+- 2026-10-16 estimates/estimate-clean-branch-ships-neutral-texts status: pending → failed · raw/2026-10-16/0342/ledger.md#L2 · generate
+- 2026-10-16 estimates/estimate-clean-branch-installs-as-a-plugin status: pending → passed · raw/2026-10-16/0342/ledger.md#L3 · generate
+- 2026-10-16 estimates/estimate-guppi-package-is-ready-after-the-install status: pending → failed · raw/2026-10-16/0342/ledger.md#L4 · generate
+- 2026-10-16 decisions/decision-case-851 created · raw/2026-10-16/0342/ledger.md#case-851 · generate
+- 2026-10-16 decisions/decision-case-851.1 created · raw/2026-10-16/0342/ledger.md#case-851.1 · generate
+- 2026-10-16 rules/rule-git-context updated: the branch and the status come from guppi gitstate, and outside a git repository /hi asks to run git init -b main and ends · [[decision-case-851.1]] · generate
+- 2026-10-16 rules/rule-skill-hi updated: allowed-tools names guppi gitstate in place of the two git commands, and /sprint-open waits for the git step · [[decision-case-851.1]] · generate
+- 2026-10-16 estimates/estimate-git-context-offers-git-init created · [[decision-case-851.1]] · generate
+- 2026-10-16 rules/rule-git-context estimate estimate-git-context-offers-git-init added · [[decision-case-851.1]] · generate
+- 2026-10-16 decisions/decision-case-851.2 created · raw/2026-10-16/0342/ledger.md#case-851.2 · generate
+- 2026-10-16 estimates/estimate-hi-no-read-calls updated: the Criterion replaced whole — allowed-tools names guppi gitstate in place of the two git commands · [[decision-case-851.2]] · generate
+- 2026-10-16 decisions/decision-case-852 created · raw/2026-10-16/0342/ledger.md#case-852 · generate
+- 2026-10-16 decisions/decision-case-852.1 created · raw/2026-10-16/0342/ledger.md#case-852.1 · generate
+- 2026-10-16 rules/rule-plugin-install updated: when uv is missing, /guppi:install asks to install it by the standalone installer of uv and goes on once uv --version passes · [[decision-case-852.1]] · generate
+- 2026-10-16 estimates/estimate-plugin-install-offers-to-install-uv created · [[decision-case-852.1]] · generate
+- 2026-10-16 rules/rule-plugin-install estimate estimate-plugin-install-offers-to-install-uv added · [[decision-case-852.1]] · generate
+- 2026-10-16 decisions/decision-case-852.2 created · raw/2026-10-16/0342/ledger.md#case-852.2 · generate
+- 2026-10-16 estimates/estimate-guppi-package-is-ready-after-the-install updated: the Criterion replaced whole — the missing uv is left to estimate-plugin-install-offers-to-install-uv and the failed uv sync to the Estimate of case 853, and the method drops the project with no uv and the offline project · [[decision-case-852.2]] · generate
+- 2026-10-16 decisions/decision-case-853 created · raw/2026-10-16/0342/ledger.md#case-853 · generate
+- 2026-10-16 rules/rule-plugin-install updated: when uv sync fails, /guppi:install deletes what it copied, says the install did not finish and sends the person to /guppi:install, not to /hi · [[decision-case-853]] · generate
+- 2026-10-16 estimates/estimate-plugin-install-undoes-the-copy-when-uv-sync-fails created · [[decision-case-853]] · generate
+- 2026-10-16 rules/rule-plugin-install estimate estimate-plugin-install-undoes-the-copy-when-uv-sync-fails added · [[decision-case-853]] · generate
+- 2026-10-16 estimates/estimate-clean-branch-ships-the-tests status: failed → passed · raw/2026-10-16/0342/ledger.md#L14 · generate
+- 2026-10-16 decisions/decision-case-855 created · raw/2026-10-16/0342/ledger.md#case-855 · generate
+- 2026-10-16 estimates/estimate-clean-branch-writes-the-session-files deferred · [[decision-case-855]] · generate
+- 2026-10-16 estimates/estimate-harness-pipeline status: failed → passed · raw/2026-10-16/0342/ledger.md#L16 · generate
+- 2026-10-16 rules/rule-default-mode updated: one exception: git init -b main at /hi on the person's yes · [[decision-case-851.1]] · generate
+- 2026-10-16 decisions/decision-case-851.3 created · raw/2026-10-16/0342/ledger.md#case-851.3 · generate
+- 2026-10-16 estimates/estimate-git-context-gitstate-exits-zero created · [[decision-case-851.3]] · generate
+- 2026-10-16 estimates/estimate-git-context-gitstate-exits-zero status: pending → passed · raw/2026-10-16/0342/ledger.md#L19 · generate
+- 2026-10-16 rules/rule-git-context estimate estimate-git-context-gitstate-exits-zero added · [[decision-case-851.3]] · generate
+- 2026-10-16 lessons/lesson-case-build-rebuilds-a-ratified-case-under-a-new-number-in-plan-mode created · raw/2026-10-16/0342/ledger.md#L20 · generate
+- 2026-10-16 lessons/lesson-case-build-claims-a-page-stands-without-reading-the-path-it-changes created · raw/2026-10-16/0342/ledger.md#L21 · generate
+- 2026-10-16 insights/insight-case-build-opens-a-new-case-where-one-was-named created · raw/2026-10-16/0342/ledger.md#L20 · generate
+- 2026-10-16 lessons/lesson-case-build-opens-a-new-case-for-a-task-asked-into-its-own updated: clustered under insight-case-build-opens-a-new-case-where-one-was-named (synthesis) · raw/2026-10-16/0342/ledger.md#L20 · generate
+- 2026-10-16 lessons/lesson-case-build-rebuilds-a-ratified-case-under-a-new-number-in-plan-mode updated: clustered under insight-case-build-opens-a-new-case-where-one-was-named (synthesis) · raw/2026-10-16/0342/ledger.md#L20 · generate
+- 2026-10-16 rules/rule-git-context status: built → draft · cascade · generate
+- 2026-10-16 rules/rule-harness status: draft → built · cascade · generate
+- 2026-10-16 rules/rule-plugin-install status: built → draft · cascade · generate
+- 2026-10-16 estimates/estimate-hi-no-read-calls status: pending → passed · raw/2026-10-16/1712/ledger.md#L1 · generate
+- 2026-10-16 decisions/decision-case-856 created · raw/2026-10-16/1712/ledger.md#case-856 · generate
+- 2026-10-16 decisions/decision-case-856.1 created · raw/2026-10-16/1712/ledger.md#case-856.1 · generate
+- 2026-10-16 rules/rule-rules-schema updated: the description of core names the repository of GUPPI and says that a page without it is a page of the project that holds it · [[decision-case-856.1]] · generate
+- 2026-10-16 rules/rule-entities-schema updated: the description of core names the repository of GUPPI and says that a page without it is a page of the project that holds it · [[decision-case-856.1]] · generate
+- 2026-10-16 rules/rule-ratification updated: the sentence on plain Case ids names the list PLAIN_SPRINTS, and the sprints migration and plugin stand in the bracket of its pointer · [[decision-case-856.1]] · generate
+- 2026-10-16 estimates/estimate-clean-branch-ships-neutral-texts updated: read again after the three sentences are rewritten; the method waits for the librarian's run of this session and reads each sentence whole · [[decision-case-856.1]] · generate
+- 2026-10-16 decisions/decision-case-856.2 created · raw/2026-10-16/1712/ledger.md#case-856.2 · generate
+- 2026-10-16 estimates/estimate-skill-sprint-close-migration-merged-into-main deleted · [[decision-case-856.2]] · generate
+- 2026-10-16 rules/rule-skill-sprint-close updated: estimate-skill-sprint-close-migration-merged-into-main removed from estimates · [[decision-case-856.2]] · generate
+- 2026-10-16 estimates/estimate-sprint-close-archives-done-insights-and-lone-lessons updated: the hand step previews the open sprint, not migration · [[decision-case-856.2]] · generate
+- 2026-10-16 estimates/estimate-sprint-close-archives-the-decisions updated: the hand step previews the open sprint, not migration · [[decision-case-856.2]] · generate
+- 2026-10-16 estimates/estimate-sprint-close-archives-the-sprint-page-and-keeps-the-rest updated: the hand step previews the open sprint, not migration · [[decision-case-856.2]] · generate
+- 2026-10-16 decisions/decision-case-856.3 created · raw/2026-10-16/1712/ledger.md#case-856.3 · generate
+- 2026-10-16 decisions/decision-case-828 superseded by decision-case-856.3 · [[decision-case-856.3]] · generate
+- 2026-10-16 rules/rule-rules-schema defer by decision-case-828 superseded · [[decision-case-856.3]] · generate
+- 2026-10-16 rules/rule-rules-schema updated: a page with core: true comes into a new project with its passed Estimates · [[decision-case-856.3]] · generate
+- 2026-10-16 estimates/estimate-rules-schema-checked updated: the Criterion replaced whole — the description says that a page with core: true comes into a new project with its passed Estimates · [[decision-case-856.3]] · generate
+- 2026-10-16 decisions/decision-case-857 created · raw/2026-10-16/1712/ledger.md#case-857 · generate
+- 2026-10-16 rules/rule-close updated: the commit takes vault and each file that guppi render --paths prints, in place of four fixed paths · [[decision-case-857]] · generate
+- 2026-10-16 estimates/estimate-close-commits updated: the Criterion replaced whole — the commit takes vault and each file that guppi render --paths prints · [[decision-case-857]] · generate
+- 2026-10-16 decisions/decision-case-858 created · raw/2026-10-16/1712/ledger.md#case-858 · generate
+- 2026-10-16 decisions/decision-case-859 created · raw/2026-10-16/1712/ledger.md#case-859 · generate
+- 2026-10-16 decisions/decision-case-855 superseded by decision-case-859 · [[decision-case-859]] · generate
+- 2026-10-16 estimates/estimate-clean-branch-writes-the-session-files defer by decision-case-855 superseded · [[decision-case-859]] · generate
+- 2026-10-16 estimates/estimate-clean-branch-writes-the-session-files updated: the Criterion replaced whole — the first /hi whose Branch: line names a branch starts /sprint-open, and the /hi of the git step is no part of the promise; the defer of case 855 retired · [[decision-case-859]] · generate
+- 2026-10-16 decisions/decision-case-860 created · raw/2026-10-16/1712/ledger.md#case-860 · generate
+- 2026-10-16 decisions/decision-case-833 superseded by decision-case-860 · [[decision-case-860]] · generate
+- 2026-10-16 estimates/estimate-harness-pipeline defer by decision-case-833 superseded · [[decision-case-860]] · generate
+- 2026-10-16 decisions/decision-case-849 superseded by decision-case-860 · [[decision-case-860]] · generate
+- 2026-10-16 estimates/estimate-harness-pipeline defer by decision-case-849 superseded · [[decision-case-860]] · generate
+- 2026-10-16 estimates/estimate-harness-pipeline updated: the defers of case 833 and case 849 retired — the Estimate passed at the /hi of session 0342 · [[decision-case-860]] · generate
+- 2026-10-16 decisions/decision-case-861 created · raw/2026-10-16/1712/ledger.md#case-861 · generate
+- 2026-10-16 decisions/decision-case-829 superseded by decision-case-861 · [[decision-case-861]] · generate
+- 2026-10-16 estimates/estimate-guppi-tests-green defer by decision-case-829 superseded · [[decision-case-861]] · generate
+- 2026-10-16 estimates/estimate-guppi-tests-green updated: the method a reading by hand of guppi test, a form that fits a MOC; the defer of case 829 retired · [[decision-case-861]] · generate
+- 2026-10-16 decisions/decision-case-862 created · raw/2026-10-16/1712/ledger.md#case-862 · generate
+- 2026-10-16 estimates/estimate-git-context-offers-git-init deferred · [[decision-case-862]] · generate
+- 2026-10-16 estimates/estimate-plugin-install-offers-to-install-uv deferred · [[decision-case-862]] · generate
+- 2026-10-16 estimates/estimate-plugin-install-undoes-the-copy-when-uv-sync-fails deferred · [[decision-case-862]] · generate
+- 2026-10-16 estimates/estimate-guppi-package-is-ready-after-the-install deferred · [[decision-case-862]] · generate
+- 2026-10-16 decisions/decision-case-863 created · raw/2026-10-16/1712/ledger.md#case-863 · generate
+- 2026-10-16 decisions/decision-case-858 superseded by decision-case-863 · [[decision-case-863]] · generate
+- 2026-10-16 decisions/decision-case-855 deferred · [[decision-case-863]] · generate
+- 2026-10-16 lessons/lesson-case-build-leans-on-a-precedent-it-did-not-read created · raw/2026-10-16/1712/ledger.md#L24 · generate
+- 2026-10-16 lessons/lesson-case-build-states-a-predicate-wider-than-the-code created · raw/2026-10-16/1712/ledger.md#L25 · generate
+- 2026-10-16 lessons/lesson-case-build-states-what-a-past-decision-did-from-its-effect-on-one-page created · raw/2026-10-16/1712/ledger.md#L26 · generate
+- 2026-10-16 insights/insight-case-build-claims-what-code-does-without-reading-it updated: child lesson-case-build-states-a-predicate-wider-than-the-code added (synthesis) · raw/2026-10-16/1712/ledger.md#L25 · generate
+- 2026-10-16 lessons/lesson-case-build-states-a-predicate-wider-than-the-code updated: clustered under insight-case-build-claims-what-code-does-without-reading-it (synthesis) · raw/2026-10-16/1712/ledger.md#L25 · generate
+- 2026-10-16 rules/rule-close status: built → draft · cascade · generate
+- 2026-10-16 rules/rule-rules-schema status: built → draft · cascade · generate
+- 2026-10-16 decisions/decision-case-828 archived · superseded · generate
+- 2026-10-16 decisions/decision-case-829 archived · superseded · generate
+- 2026-10-16 decisions/decision-case-833 archived · superseded · generate
+- 2026-10-16 decisions/decision-case-849 archived · superseded · generate
+- 2026-10-16 decisions/decision-case-855 archived · superseded · generate
+- 2026-10-16 decisions/decision-case-858 archived · superseded · generate
+- 2026-10-16 estimates/estimate-skill-sprint-close-migration-merged-into-main archived · cleanup
+- 2026-10-16 decisions/decision-case-828 archived · cleanup
+- 2026-10-16 decisions/decision-case-829 archived · cleanup
+- 2026-10-16 decisions/decision-case-833 archived · cleanup
+- 2026-10-16 decisions/decision-case-849 archived · cleanup
+- 2026-10-16 decisions/decision-case-855 archived · cleanup
+- 2026-10-16 decisions/decision-case-858 archived · cleanup
+- 2026-10-17 estimates/estimate-rules-schema-checked status: pending → passed · raw/2026-10-16/2104/ledger.md#L1 · generate
+- 2026-10-17 estimates/estimate-clean-branch-ships-neutral-texts status: pending → failed · raw/2026-10-16/2104/ledger.md#L2 · generate
+- 2026-10-17 decisions/decision-case-865 created · raw/2026-10-16/2104/ledger.md#case-865 · generate
+- 2026-10-17 decisions/decision-case-865.1 created · raw/2026-10-16/2104/ledger.md#case-865.1 · generate
+- 2026-10-17 rules/rule-page-generation updated: a defer of a Lesson or a Decision page fails as an entry, whether the page stands or not (case 865) · [[decision-case-865.1]] · generate
+- 2026-10-17 estimates/estimate-generate-writes updated: the Criterion replaced whole — a defer of a Lesson or a Decision page fails alone, whether the page stands or not · [[decision-case-865.1]] · generate
+- 2026-10-17 decisions/decision-case-865.2 created · raw/2026-10-16/2104/ledger.md#case-865.2 · generate
+- 2026-10-17 estimates/estimate-prespec-checks-the-form-of-an-item updated: the Criterion replaced whole — a defer of a Lesson or a Decision page is a finding, whether the page stands or not · [[decision-case-865.2]] · generate
+- 2026-10-17 decisions/decision-case-865.3 created · raw/2026-10-16/2104/ledger.md#case-865.3 · generate
+- 2026-10-17 rules/rule-spec-write updated: the hook refuses a short defer of a Lesson or a Decision page (case 865) · [[decision-case-865.3]] · generate
+- 2026-10-17 rules/rule-orchestration updated: a defer never names a Lesson or a Decision page; the hooks refuse it at the reply that carries it (case 865) · [[decision-case-865.3]] · generate
+- 2026-10-17 estimates/estimate-spec-write-writes-a-defer updated: the Criterion replaced whole — a short defer of a Lesson or a Decision page is refused and not written · [[decision-case-865.3]] · generate
+- 2026-10-17 decisions/decision-case-865.4 created · raw/2026-10-16/2104/ledger.md#case-865.4 · generate
+- 2026-10-17 estimates/estimate-ledger-write-refuses-a-defer-of-a-record created · [[decision-case-865.4]] · generate
+- 2026-10-17 estimates/estimate-ledger-write-refuses-a-defer-of-a-record status: pending → passed · raw/2026-10-16/2104/ledger.md#L44 · generate
+- 2026-10-17 rules/rule-ledger-write estimate estimate-ledger-write-refuses-a-defer-of-a-record added · [[decision-case-865.4]] · generate
+- 2026-10-17 rules/rule-ledger-write updated: the hook refuses a defer line of a Lesson or a Decision page (case 865) · [[decision-case-865.4]] · generate
+- 2026-10-17 decisions/decision-case-866 created · raw/2026-10-16/2104/ledger.md#case-866 · generate
+- 2026-10-17 rules/rule-close updated: the close command is run by the Bash tool · [[decision-case-866]] · generate
+- 2026-10-17 decisions/decision-case-867 created · raw/2026-10-16/2104/ledger.md#case-867 · generate
+- 2026-10-17 decisions/decision-case-829 superseded by decision-case-867 · [[decision-case-867]] · generate
+- 2026-10-17 estimates/estimate-page-schemas-one-file-per-rule defer by decision-case-829 superseded · [[decision-case-867]] · generate
+- 2026-10-17 estimates/estimate-page-schemas-one-file-per-rule updated: the method names pytest with the test files of the MOC; the reading by hand after the first render is gone · [[decision-case-867]] · generate
+- 2026-10-17 decisions/decision-case-868 created · raw/2026-10-16/2104/ledger.md#case-868 · generate
+- 2026-10-17 rules/rule-case-build updated: a test over a live file that the same session changes passes on the old text and the new until the text lands; its red is no note for the handoff (case 868) · [[decision-case-868]] · generate
+- 2026-10-17 estimates/estimate-case-build-keeps-the-old-form-until-the-writer-is-live updated: the Criterion replaced whole — a test over a live file that the same session changes passes on the old text and the new until the text lands · [[decision-case-868]] · generate
+- 2026-10-17 insights/insight-workflow-code-live-before-the-page-it-reads updated: actioned: a test over a live file that the same session changes passes on the old text and the new until the text lands, in rule-case-build (case 868) · [[decision-case-868]] · generate
+- 2026-10-17 decisions/decision-case-869 created · raw/2026-10-16/2104/ledger.md#case-869 · generate
+- 2026-10-17 decisions/decision-case-835 superseded by decision-case-869 · [[decision-case-869]] · generate
+- 2026-10-17 insights/insight-case-build-claims-what-code-does-without-reading-it defer by decision-case-835 superseded · [[decision-case-869]] · generate
+- 2026-10-17 rules/rule-case-build updated: case-guppi reads whole the function that decides a claim it states about code, and names it in context (case 869) · [[decision-case-869]] · generate
+- 2026-10-17 estimates/estimate-case-build-reads-the-code-it-states created · [[decision-case-869]] · generate
+- 2026-10-17 rules/rule-case-build estimate estimate-case-build-reads-the-code-it-states added · [[decision-case-869]] · generate
+- 2026-10-17 insights/insight-case-build-claims-what-code-does-without-reading-it updated: actioned: case-guppi reads whole the function that decides a claim it states about code, and names it in context (case 869) · [[decision-case-869]] · generate
+- 2026-10-17 decisions/decision-case-870 created · raw/2026-10-16/2104/ledger.md#case-870 · generate
+- 2026-10-17 rules/rule-case-build updated: case-guppi builds a change under the number of the Case a message names, and asks in a round before it puts a second behaviour of a ratified Case into a new Case beside it (case 870) · [[decision-case-870]] · generate
+- 2026-10-17 estimates/estimate-case-build-writes-the-case updated: the Criterion replaced whole — a change goes under the number of the named Case, and a round comes before a new Case beside a ratified one · [[decision-case-870]] · generate
+- 2026-10-17 insights/insight-case-build-opens-a-new-case-where-one-was-named updated: actioned: case-guppi builds a change under the number of the Case a message names, and asks in a round before a new Case beside a ratified one, in rule-case-build (case 870) · [[decision-case-870]] · generate
+- 2026-10-17 decisions/decision-case-871 created · raw/2026-10-16/2104/ledger.md#case-871 · generate
+- 2026-10-17 rules/rule-case-build updated: case-guppi gains WebFetch and reads the documentation of an outside tool before it recommends an option that rests on how that tool behaves; an unsettled fact is said and its option not recommended (case 871) · [[decision-case-871]] · generate
+- 2026-10-17 estimates/estimate-case-build-checks-a-fact-of-an-outside-tool created · [[decision-case-871]] · generate
+- 2026-10-17 estimates/estimate-case-build-checks-a-fact-of-an-outside-tool status: pending → passed · raw/2026-10-16/2104/ledger.md#L46 · generate
+- 2026-10-17 rules/rule-case-build estimate estimate-case-build-checks-a-fact-of-an-outside-tool added · [[decision-case-871]] · generate
+- 2026-10-17 insights/insight-case-build-rests-on-an-unchecked-fact-of-a-tool updated: actioned: case-guppi gains WebFetch and reads the documentation of an outside tool before it recommends on it, in rule-case-build (case 871) · [[decision-case-871]] · generate
+- 2026-10-17 decisions/decision-case-872 created · raw/2026-10-16/2104/ledger.md#case-872 · generate
+- 2026-10-17 decisions/decision-case-872.1 created · raw/2026-10-16/2104/ledger.md#case-872.1 · generate
+- 2026-10-17 rules/rule-case-build updated: case-guppi reads no file of a Case built at the same time, names the Cases its Case rests on in a Sibling line, and reads their finished files when their build has ended (case 872.1) · [[decision-case-872.1]] · generate
+- 2026-10-17 estimates/estimate-case-build-reads-no-sibling-file-mid-send created · [[decision-case-872.1]] · generate
+- 2026-10-17 rules/rule-case-build estimate estimate-case-build-reads-no-sibling-file-mid-send added · [[decision-case-872.1]] · generate
+- 2026-10-17 insights/insight-subagents-read-a-sibling-mid-flight updated: actioned: Cases built at the same time read no sibling file mid-build, and a second pass reads the finished files, in rule-case-build, rule-orchestration and rule-prespec (case 872) · [[decision-case-872.1]] · generate
+- 2026-10-17 decisions/decision-case-872.4 created · raw/2026-10-16/2104/ledger.md#case-872.4 · generate
+- 2026-10-17 estimates/estimate-case-build-reads-by-need-and-in-parts updated: the Criterion replaced whole — the case file of a Case built at the same time is read only after its build has ended · [[decision-case-872.4]] · generate
+- 2026-10-17 decisions/decision-case-872.2 created · raw/2026-10-16/2104/ledger.md#case-872.2 · generate
+- 2026-10-17 rules/rule-orchestration updated: Cases sent at the same time name each other as built at the same time, and a second pass, one Case at a time, sends back each Case whose summary carries a Sibling line (case 872.2) · [[decision-case-872.2]] · generate
+- 2026-10-17 rules/rule-prespec updated: the Cases sent back after the findings and with the answers name each other as built at the same time, and the second pass of orchestration.md comes before the confirmation of ask-guppi (case 872.2) · [[decision-case-872.2]] · generate
+- 2026-10-17 estimates/estimate-orchestration-rechecks-a-sibling-after-a-joint-send created · [[decision-case-872.2]] · generate
+- 2026-10-17 rules/rule-orchestration estimate estimate-orchestration-rechecks-a-sibling-after-a-joint-send added · [[decision-case-872.2]] · generate
+- 2026-10-17 decisions/decision-case-872.3 created · raw/2026-10-16/2104/ledger.md#case-872.3 · generate
+- 2026-10-17 rules/rule-orchestration updated: in Plan Mode an Other Case line raises no question: the main agent sends the other Case back by itself, and the person agrees or not at its showing (case 872.3) · [[decision-case-872.3]] · generate
+- 2026-10-17 rules/rule-case-build updated: in Plan Mode the main agent sends the Case an Other Case line names back with no question to the person (case 872.3) · [[decision-case-872.3]] · generate
+- 2026-10-17 estimates/estimate-orchestration-shows-the-built-case updated: the Criterion replaced whole — in Plan Mode an Other Case line raises no question, and the main agent sends the other Case back by itself · [[decision-case-872.3]] · generate
+- 2026-10-17 decisions/decision-case-872.5 created · raw/2026-10-16/2104/ledger.md#case-872.5 · generate
+- 2026-10-17 rules/rule-orchestration updated: an Other Case line of a batch raises no question: the other Case joins the batch by itself (case 872.5) · [[decision-case-872.5]] · generate
+- 2026-10-17 estimates/estimate-orchestration-signs-items-taken-together updated: the Criterion replaced whole — an Other Case line of a batch raises no question, and the other Case joins the batch by itself · [[decision-case-872.5]] · generate
+- 2026-10-17 decisions/decision-case-873 created · raw/2026-10-16/2104/ledger.md#case-873 · generate
+- 2026-10-17 rules/rule-estimates-schema deferred · [[decision-case-873]] · generate
+- 2026-10-17 decisions/decision-case-874 created · raw/2026-10-16/2104/ledger.md#case-874 · generate
+- 2026-10-17 estimates/estimate-clean-branch-ships-neutral-texts deferred · [[decision-case-874]] · generate
+- 2026-10-17 decisions/decision-case-872.6 created · raw/2026-10-16/2104/ledger.md#case-872.6 · generate
+- 2026-10-17 estimates/estimate-orchestration-asks-in-the-grill-me-shape updated: the Criterion replaced whole — the question on another Case after a clash stands in Work Mode only · [[decision-case-872.6]] · generate
+- 2026-10-17 decisions/decision-case-872.7 created · raw/2026-10-16/2104/ledger.md#case-872.7 · generate
+- 2026-10-17 estimates/estimate-case-build-checks-the-finished-case updated: the Criterion replaced whole — the finished Case is held against a Case built at the same time only after its build has ended · [[decision-case-872.7]] · generate
+- 2026-10-17 decisions/decision-case-872.8 created · raw/2026-10-16/2104/ledger.md#case-872.8 · generate
+- 2026-10-17 estimates/estimate-orchestration-signs-a-batch-together updated: the Criterion replaced whole — the batch takes the second pass before its Cases are shown · [[decision-case-872.8]] · generate
+- 2026-10-17 estimates/estimate-generate-writes status: pending → passed · raw/2026-10-16/2104/ledger.md#L42 · generate
+- 2026-10-17 estimates/estimate-spec-write-writes-a-defer status: pending → passed · raw/2026-10-16/2104/ledger.md#L43 · generate
+- 2026-10-17 estimates/estimate-case-build-writes-the-case status: pending → passed · raw/2026-10-16/2104/ledger.md#L45 · generate
+- 2026-10-17 estimates/estimate-case-build-reads-by-need-and-in-parts status: pending → passed · raw/2026-10-16/2104/ledger.md#L47 · generate
+- 2026-10-17 estimates/estimate-case-build-checks-the-finished-case status: pending → passed · raw/2026-10-16/2104/ledger.md#L48 · generate
+- 2026-10-17 estimates/estimate-orchestration-asks-in-the-grill-me-shape status: pending → passed · raw/2026-10-16/2104/ledger.md#L49 · generate
+- 2026-10-17 estimates/estimate-orchestration-signs-a-batch-together status: pending → passed · raw/2026-10-16/2104/ledger.md#L50 · generate
+- 2026-10-17 lessons/lesson-case-build-parallel-cases-clash-on-one-page created · raw/2026-10-16/2104/ledger.md#L51 · generate
+- 2026-10-17 estimates/estimate-prespec-checks-the-form-of-an-item status: pending → passed · raw/2026-10-16/2104/ledger.md#L52 · generate
+- 2026-10-17 insights/insight-case-build-sibling-texts-unchecked-before-the-showing created · raw/2026-10-16/2104/ledger.md#L51 · generate
+- 2026-10-17 insights/insight-case-build-sibling-texts-unchecked-before-the-showing updated: born actioned, its cause closed by case 872.1 (synthesis) · raw/2026-10-16/2104/ledger.md#L51 · generate
+- 2026-10-17 lessons/lesson-case-build-sub-cases-contradicted-each-other updated: clustered under insight-case-build-sibling-texts-unchecked-before-the-showing (synthesis) · raw/2026-10-16/2104/ledger.md#L51 · generate
+- 2026-10-17 lessons/lesson-case-build-parallel-cases-clash-on-one-page updated: clustered under insight-case-build-sibling-texts-unchecked-before-the-showing (synthesis) · raw/2026-10-16/2104/ledger.md#L51 · generate
+- 2026-10-17 rules/rule-case-build status: built → draft · cascade · generate
+- 2026-10-17 rules/rule-orchestration status: built → draft · cascade · generate
+- 2026-10-17 rules/rule-rules-schema status: draft → built · cascade · generate
+- 2026-10-17 decisions/decision-case-835 archived · superseded · generate
+- 2026-10-17 lessons/lesson-case-build-reused-judgment-not-checked-against-the-other-side archived · insight actioned · generate
+- 2026-10-17 lessons/lesson-case-build-recommended-on-a-claim-about-code-it-did-not-read archived · insight actioned · generate
+- 2026-10-17 lessons/lesson-case-build-states-a-predicate-wider-than-the-code archived · insight actioned · generate
+- 2026-10-17 lessons/lesson-case-build-opens-a-new-case-for-a-task-asked-into-its-own archived · insight actioned · generate
+- 2026-10-17 lessons/lesson-case-build-rebuilds-a-ratified-case-under-a-new-number-in-plan-mode archived · insight actioned · generate
+- 2026-10-17 lessons/lesson-case-build-recommended-an-unchecked-github-fact archived · insight actioned · generate
+- 2026-10-17 lessons/lesson-case-build-names-a-pytest-config-the-root-run-does-not-read archived · insight actioned · generate
+- 2026-10-17 lessons/lesson-case-build-sub-cases-contradicted-each-other archived · insight actioned · generate
+- 2026-10-17 lessons/lesson-case-build-parallel-cases-clash-on-one-page archived · insight actioned · generate
+- 2026-10-17 lessons/lesson-subagents-parallel-on-one-tree-red-mid-flight archived · insight actioned · generate
+- 2026-10-17 lessons/lesson-case-build-reads-a-sibling-case-file-mid-rebuild archived · insight actioned · generate
+- 2026-10-17 lessons/lesson-prespec-preview-expected-before-generate-applies-the-readings archived · insight actioned · generate
+- 2026-10-17 lessons/lesson-case-reading-moment-before-the-render-it-reads archived · insight actioned · generate
+- 2026-10-17 lessons/lesson-case-build-chose-a-key-its-own-session-adds archived · insight actioned · generate
+- 2026-10-17 lessons/lesson-retro-red-test-that-a-case-ratified-to-wait-for-the-librarian archived · insight actioned · generate
+- 2026-10-17 lessons/lesson-case-build-chose-a-key-its-own-session-adds archived · cleanup
+- 2026-10-17 lessons/lesson-case-build-names-a-pytest-config-the-root-run-does-not-read archived · cleanup
+- 2026-10-17 lessons/lesson-case-build-opens-a-new-case-for-a-task-asked-into-its-own archived · cleanup
+- 2026-10-17 lessons/lesson-case-build-parallel-cases-clash-on-one-page archived · cleanup
+- 2026-10-17 lessons/lesson-case-build-reads-a-sibling-case-file-mid-rebuild archived · cleanup
+- 2026-10-17 lessons/lesson-case-build-rebuilds-a-ratified-case-under-a-new-number-in-plan-mode archived · cleanup
+- 2026-10-17 lessons/lesson-case-build-recommended-an-unchecked-github-fact archived · cleanup
+- 2026-10-17 lessons/lesson-case-build-recommended-on-a-claim-about-code-it-did-not-read archived · cleanup
+- 2026-10-17 lessons/lesson-case-build-reused-judgment-not-checked-against-the-other-side archived · cleanup
+- 2026-10-17 lessons/lesson-case-build-states-a-predicate-wider-than-the-code archived · cleanup
+- 2026-10-17 lessons/lesson-case-build-sub-cases-contradicted-each-other archived · cleanup
+- 2026-10-17 lessons/lesson-case-reading-moment-before-the-render-it-reads archived · cleanup
+- 2026-10-17 lessons/lesson-prespec-preview-expected-before-generate-applies-the-readings archived · cleanup
+- 2026-10-17 lessons/lesson-retro-red-test-that-a-case-ratified-to-wait-for-the-librarian archived · cleanup
+- 2026-10-17 lessons/lesson-subagents-parallel-on-one-tree-red-mid-flight archived · cleanup
+- 2026-10-17 decisions/decision-case-835 archived · cleanup
+- 2026-10-17 decisions/decision-case-875 created · raw/2026-10-17/0027/ledger.md#case-875 · generate
+- 2026-10-17 decisions/decision-case-874 superseded by decision-case-875 · [[decision-case-875]] · generate
+- 2026-10-17 estimates/estimate-clean-branch-ships-neutral-texts defer by decision-case-874 superseded · [[decision-case-875]] · generate
+- 2026-10-17 estimates/estimate-clean-branch-ships-neutral-texts updated: the Criterion replaced whole — the purpose and the method of the shipped Estimates hold no sentence true only in the repository of GUPPI, and the read rules of rule-permissions are exempt · [[decision-case-875]] · generate
+- 2026-10-17 rules/rule-clean-branch deferred · [[decision-case-875]] · generate
+- 2026-10-17 rules/rule-spec-box updated: the sprint line of the Purpose moves into the bracket of its pointer · [[decision-case-875]] · generate
+- 2026-10-17 rules/rule-vault-layout updated: the Purpose names the live sprint page as the source of sprint.md · [[decision-case-875]] · generate
+- 2026-10-17 rules/rule-morph updated: the sprint lines of the Purpose move into the brackets of their pointers · [[decision-case-875]] · generate
+- 2026-10-17 rules/rule-guppi-config updated: the sprint line of the Purpose moves into the bracket of its pointer · [[decision-case-875]] · generate
+- 2026-10-17 rules/rule-documentation updated: the Render no longer names the Makefile, which the clean version does not hold · [[decision-case-875]] · generate
+- 2026-10-17 rules/rule-bash-guard updated: the machine and the sessions of the Purpose move into the brackets of their pointers · [[decision-case-875]] · generate
+- 2026-10-17 rules/rule-claude-md updated: how the file was written before the page moves into the bracket of its pointer · [[decision-case-875]] · generate
+- 2026-10-17 rules/rule-tests-clock-pinned updated: the dated lessons of the Purpose move into the bracket of their pointer · [[decision-case-875]] · generate
+- 2026-10-17 rules/rule-shell-write-check updated: the lessons of the Purpose move into the bracket of their pointer · [[decision-case-875]] · generate
+- 2026-10-17 rules/rule-python-utf8 updated: the measured code page and the reading of the Purpose move into the bracket of their pointer · [[decision-case-875]] · generate
+- 2026-10-17 rules/rule-powershell-guard updated: the sessions of the Purpose move into the bracket of their pointer · [[decision-case-875]] · generate
+- 2026-10-17 rules/rule-page-read updated: the event of the Purpose moves into the bracket of its pointer · [[decision-case-875]] · generate
+- 2026-10-17 rules/rule-skill-hi updated: How it works loses the plan of the renderer, and its sessions move into the brackets of their pointers · [[decision-case-875]] · generate
+- 2026-10-17 rules/rule-retro updated: the Render no longer says that gh is not available · [[decision-case-875]] · generate
+- 2026-10-17 estimates/estimate-ratification-case-id-carries-the-sprint updated: the method reads the Renders where they live, with no past moment · [[decision-case-875]] · generate
+- 2026-10-17 estimates/estimate-skill-sprint-close-leads-the-closing-session updated: the method reads the Render where it lives and the closed sprint page, with no past moment · [[decision-case-875]] · generate
+- 2026-10-17 estimates/estimate-sprint-close-takes-the-readings-in-groups updated: the method names no dated session folder · [[decision-case-875]] · generate
+- 2026-10-17 estimates/estimate-guppi-config-fills-the-languages updated: the method names the languages by the codes of guppi.toml, not as English and Russian · [[decision-case-875]] · generate
+- 2026-10-17 estimates/estimate-claude-md-rendered updated: the method waits for a render, with no past moment · [[decision-case-875]] · generate
+- 2026-10-17 estimates/estimate-git-context-current updated: the method waits for a /hi, not for the first push to GitHub · [[decision-case-875]] · generate
+- 2026-10-17 estimates/estimate-guppi-package-runs-from-its-own-folder updated: the purpose names no Makefile, and the method waits for a render, with no past moment · [[decision-case-875]] · generate
+- 2026-10-17 estimates/estimate-permissions updated: the method names the folder of the project's saved transcripts by its role · [[decision-case-875]] · generate
+- 2026-10-17 estimates/estimate-hi-no-read-calls updated: the method waits for a /hi, with no past moment · [[decision-case-875]] · generate
+- 2026-10-17 estimates/estimate-orchestration-acknowledges-the-opening-with-the-frontier updated: the method reads the Render where it lives, with no past moment · [[decision-case-875]] · generate
+- 2026-10-17 estimates/estimate-orchestration-marks-each-round-of-a-batch updated: the method reads the Render where it lives, with no past moment · [[decision-case-875]] · generate
+- 2026-10-17 estimates/estimate-orchestration-sets-off-each-reply-of-case-guppi updated: the method reads the Render where it lives, with no past moment · [[decision-case-875]] · generate
+- 2026-10-17 estimates/estimate-powershell-guard-refuses-a-here-string-piped-into-an-interpreter updated: the method waits for a render, with no past moment · [[decision-case-875]] · generate
+- 2026-10-17 estimates/estimate-prespec-catches-a-command-line-off-form updated: the method waits for a /pre-spec, with no past moment · [[decision-case-875]] · generate
+- 2026-10-17 estimates/estimate-prespec-catches-a-superseded-case updated: the method waits for such a /pre-spec, with no past moment · [[decision-case-875]] · generate
+- 2026-10-17 estimates/estimate-prespec-gathers-the-answers-after-findings updated: the method reads the Render where it lives, with no past moment · [[decision-case-875]] · generate
+- 2026-10-17 estimates/estimate-render-harness-ticks-the-spec updated: the method waits for a librarian's run, with no past moment · [[decision-case-875]] · generate
+- 2026-10-17 estimates/estimate-glossary-ticks-the-spec updated: the method waits for a librarian's run, with no past moment · [[decision-case-875]] · generate
+- 2026-10-17 estimates/estimate-rules-schema-checked updated: the method waits for a librarian's run, with no past moment · [[decision-case-875]] · generate
+- 2026-10-17 estimates/estimate-skill-sprint-open-asks-the-opening-questions updated: the method reads the Render where it lives, with no past moment · [[decision-case-875]] · generate
+- 2026-10-17 estimates/estimate-skill-sprint-open-refuses-a-taken-sprint-id updated: the method reads the Render where it lives, with no past moment · [[decision-case-875]] · generate
+- 2026-10-17 estimates/estimate-skill-sprint-open-merges-the-closed-sprint-branch updated: the method reads the Render where it lives, with no past moment · [[decision-case-875]] · generate
+- 2026-10-17 estimates/estimate-sprint-close-next-session-opens-the-sprint updated: the method reads the Renders where they live, with no past moment · [[decision-case-875]] · generate
+- 2026-10-17 estimates/estimate-case-build-answers-what-done-means updated: the method reads the Render where it lives, with no past moment · [[decision-case-875]] · generate
+- 2026-10-17 estimates/estimate-case-build-finds-an-existing-judgment updated: the method reads the Render where it lives, with no past moment · [[decision-case-875]] · generate
+- 2026-10-17 estimates/estimate-case-build-judges-options-against-the-broken-rule updated: the method reads the Render where it lives, with no past moment · [[decision-case-875]] · generate
+- 2026-10-17 estimates/estimate-case-build-offers-a-page-for-code-no-page-covers updated: the method reads the Render where it lives, with no past moment · [[decision-case-875]] · generate
+- 2026-10-17 estimates/estimate-case-build-reads-the-last-output-of-a-check updated: the method reads the Render where it lives, with no past moment · [[decision-case-875]] · generate
+- 2026-10-17 estimates/estimate-case-build-checks-a-fact-of-an-outside-tool updated: the method reads the Render where it lives, with no past moment · [[decision-case-875]] · generate
+- 2026-10-17 estimates/estimate-case-example-passes-the-check updated: the method reads the Renders where they live, with no past moment · [[decision-case-875]] · generate
+- 2026-10-17 estimates/estimate-generate-writes-rules-from-applies-to updated: the method waits for a run of guppi generate, with no past moment · [[decision-case-875]] · generate
+- 2026-10-17 decisions/decision-case-876 created · raw/2026-10-17/0027/ledger.md#case-876 · generate
+- 2026-10-17 decisions/decision-case-836 superseded by decision-case-876 · [[decision-case-876]] · generate
+- 2026-10-17 decisions/decision-case-863 superseded by decision-case-876 · [[decision-case-876]] · generate
+- 2026-10-17 rules/rule-ledger-write deferred · [[decision-case-876]] · generate
+- 2026-10-17 rules/rule-orchestration deferred · [[decision-case-876]] · generate
+- 2026-10-17 decisions/decision-case-877 created · raw/2026-10-17/0027/ledger.md#case-877 · generate
+- 2026-10-17 decisions/decision-case-877.1 created · raw/2026-10-17/0027/ledger.md#case-877.1 · generate
+- 2026-10-17 decisions/decision-case-873 superseded by decision-case-877.1 · [[decision-case-877.1]] · generate
+- 2026-10-17 rules/rule-estimates-schema defer by decision-case-873 superseded · [[decision-case-877.1]] · generate
+- 2026-10-17 rules/rule-estimates-schema updated: the Estimate of a MOC with no parent may name guppi test alone; the defer of case 873 retired · [[decision-case-877.1]] · generate
+- 2026-10-17 estimates/estimate-lint-checks-the-method updated: the Criterion replaced whole — on a MOC with no parent, guppi test passes · [[decision-case-877.1]] · generate
+- 2026-10-17 decisions/decision-case-877.2 created · raw/2026-10-17/0027/ledger.md#case-877.2 · generate
+- 2026-10-17 estimates/estimate-prespec-catches-a-method-without-a-form updated: the Criterion replaced whole — on a MOC with no parent, guppi test is a form · [[decision-case-877.2]] · generate
+- 2026-10-17 rules/rule-harness updated: the Makefile of the repository of GUPPI moves into the bracket of its pointer · [[decision-case-875]] · generate
+- 2026-10-17 rules/rule-guppi-package updated: the root files and the Makefile of the repository of GUPPI move into the bracket of their pointer · [[decision-case-875]] · generate
+- 2026-10-17 estimates/estimate-case-build-records-the-rounds-in-recommend updated: the purpose names the language of the repository by its role, and the method waits for a render · [[decision-case-875]] · generate
+- 2026-10-17 estimates/estimate-python-utf8-output-intact updated: the purpose and the method name the code page of the locale, not cp1252 · [[decision-case-875]] · generate
+- 2026-10-17 estimates/estimate-lint-checks-the-method status: pending → passed · raw/2026-10-17/0027/ledger.md#L57 · generate
+- 2026-10-17 estimates/estimate-prespec-catches-a-method-without-a-form status: pending → passed · raw/2026-10-17/0027/ledger.md#L58 · generate
+- 2026-10-17 lessons/lesson-ratified-defer-only-case-wants-its-fence-in-the-reply created · raw/2026-10-17/0027/ledger.md#L59 · generate
+- 2026-10-17 decisions/decision-case-836 archived · superseded · generate
+- 2026-10-17 decisions/decision-case-863 archived · superseded · generate
+- 2026-10-17 decisions/decision-case-873 archived · superseded · generate
+- 2026-10-17 decisions/decision-case-874 archived · superseded · generate
+- 2026-10-17 decisions/decision-case-836 archived · cleanup
+- 2026-10-17 decisions/decision-case-863 archived · cleanup
+- 2026-10-17 decisions/decision-case-873 archived · cleanup
+- 2026-10-17 decisions/decision-case-874 archived · cleanup
+- 2026-10-17 estimates/estimate-clean-branch-ships-neutral-texts status: pending → failed · raw/2026-10-17/1805/ledger.md#L1 · generate
+- 2026-10-17 decisions/decision-case-878 created · raw/2026-10-17/1805/ledger.md#case-878 · generate
+- 2026-10-17 decisions/decision-case-878.1 created · raw/2026-10-17/1805/ledger.md#case-878.1 · generate
+- 2026-10-17 decisions/decision-case-878.2 created · raw/2026-10-17/1805/ledger.md#case-878.2 · generate
+- 2026-10-17 decisions/decision-case-878.3 created · raw/2026-10-17/1805/ledger.md#case-878.3 · generate
+- 2026-10-17 decisions/decision-case-878.4 created · raw/2026-10-17/1805/ledger.md#case-878.4 · generate
+- 2026-10-17 decisions/decision-case-878.5 created · raw/2026-10-17/1805/ledger.md#case-878.5 · generate
+- 2026-10-17 decisions/decision-case-878.6 created · raw/2026-10-17/1805/ledger.md#case-878.6 · generate
+- 2026-10-17 decisions/decision-case-878.7 created · raw/2026-10-17/1805/ledger.md#case-878.7 · generate
+- 2026-10-17 decisions/decision-case-878.8 created · raw/2026-10-17/1805/ledger.md#case-878.8 · generate
+- 2026-10-17 decisions/decision-case-878.9 created · raw/2026-10-17/1805/ledger.md#case-878.9 · generate
+- 2026-10-17 decisions/decision-case-878.10 created · raw/2026-10-17/1805/ledger.md#case-878.10 · generate
+- 2026-10-17 decisions/decision-case-878.11 created · raw/2026-10-17/1805/ledger.md#case-878.11 · generate
+- 2026-10-17 decisions/decision-case-878.12 created · raw/2026-10-17/1805/ledger.md#case-878.12 · generate
+- 2026-10-17 decisions/decision-case-878.13 created · raw/2026-10-17/1805/ledger.md#case-878.13 · generate
+- 2026-10-17 decisions/decision-case-878.14 created · raw/2026-10-17/1805/ledger.md#case-878.14 · generate
+- 2026-10-17 decisions/decision-case-878.15 created · raw/2026-10-17/1805/ledger.md#case-878.15 · generate
+- 2026-10-17 decisions/decision-case-878.16 created · raw/2026-10-17/1805/ledger.md#case-878.16 · generate
+- 2026-10-17 decisions/decision-case-878.17 created · raw/2026-10-17/1805/ledger.md#case-878.17 · generate
+- 2026-10-17 decisions/decision-case-878.18 created · raw/2026-10-17/1805/ledger.md#case-878.18 · generate
+- 2026-10-17 decisions/decision-case-878.19 created · raw/2026-10-17/1805/ledger.md#case-878.19 · generate
+- 2026-10-17 decisions/decision-case-878.20 created · raw/2026-10-17/1805/ledger.md#case-878.20 · generate
+- 2026-10-17 decisions/decision-case-878.21 created · raw/2026-10-17/1805/ledger.md#case-878.21 · generate
+- 2026-10-17 decisions/decision-case-878.22 created · raw/2026-10-17/1805/ledger.md#case-878.22 · generate
+- 2026-10-17 decisions/decision-case-875 superseded by decision-case-878.22 · [[decision-case-878.22]] · generate
+- 2026-10-17 rules/rule-clean-branch defer by decision-case-875 superseded · [[decision-case-878.22]] · generate
+- 2026-10-17 decisions/decision-case-879 created · raw/2026-10-17/1805/ledger.md#case-879 · generate
+- 2026-10-17 decisions/decision-case-879.1 created · raw/2026-10-17/1805/ledger.md#case-879.1 · generate
+- 2026-10-17 estimates/estimate-spec-write-copies-a-built-defer-only-case created · [[decision-case-879.1]] · generate
+- 2026-10-17 estimates/estimate-spec-write-copies-a-built-defer-only-case status: pending → passed · raw/2026-10-17/1805/ledger.md#L54 · generate
+- 2026-10-17 rules/rule-spec-write estimate estimate-spec-write-copies-a-built-defer-only-case added · [[decision-case-879.1]] · generate
+- 2026-10-17 rules/rule-spec-write updated: a Case built by case-guppi with only defer lines is copied from its stored file; only a Case the reply shows in the short form goes under ## Deferred · [[decision-case-879.1]] · generate
+- 2026-10-17 rules/rule-spec-capture updated: the Spec hook writes under ## Deferred only a Case the reply shows in the short form · [[decision-case-879.1]] · generate
+- 2026-10-17 decisions/decision-case-879.2 created · raw/2026-10-17/1805/ledger.md#case-879.2 · generate
+- 2026-10-17 estimates/estimate-spec-write-writes-a-defer updated: the Criterion replaced whole — the short form judged by is_short_form; a reply with no short form is no short put-off · [[decision-case-879.2]] · generate
+- 2026-10-17 decisions/decision-case-879.3 created · raw/2026-10-17/1805/ledger.md#case-879.3 · generate
+- 2026-10-17 estimates/estimate-spec-write-refuses-a-changed-case-file updated: the Criterion replaced whole — a built Case with only defer lines is compared with its file; only a Case shown in the short form is not · [[decision-case-879.3]] · generate
+- 2026-10-17 decisions/decision-case-879.4 created · raw/2026-10-17/1805/ledger.md#case-879.4 · generate
+- 2026-10-17 estimates/estimate-spec-write-checks-the-written-case updated: the Criterion replaced whole — a built Case with only defer lines is checked after the write; only a Case shown in the short form is not · [[decision-case-879.4]] · generate
+- 2026-10-17 decisions/decision-case-880 created · raw/2026-10-17/1805/ledger.md#case-880 · generate
+- 2026-10-17 decisions/decision-case-880.1 created · raw/2026-10-17/1805/ledger.md#case-880.1 · generate
+- 2026-10-17 decisions/decision-case-878.1 superseded by decision-case-880.1 · [[decision-case-880.1]] · generate
+- 2026-10-17 estimates/estimate-claude-md-rendered updated: the Criterion replaced whole — the heading and the description of the project said by their role, not as those of GUPPI · [[decision-case-880.1]] · generate
+- 2026-10-17 decisions/decision-case-880.2 created · raw/2026-10-17/1805/ledger.md#case-880.2 · generate
+- 2026-10-17 decisions/decision-case-878.2 superseded by decision-case-880.2 · [[decision-case-880.2]] · generate
+- 2026-10-17 estimates/estimate-case-build-reads-the-test-code-over-a-changed-text updated: the Criterion replaced whole — the line on an Insight of the repository of GUPPI dropped · [[decision-case-880.2]] · generate
+- 2026-10-17 decisions/decision-case-880.3 created · raw/2026-10-17/1805/ledger.md#case-880.3 · generate
+- 2026-10-17 decisions/decision-case-878.3 superseded by decision-case-880.3 · [[decision-case-880.3]] · generate
+- 2026-10-17 estimates/estimate-case-build-reads-the-texts-a-test-runs-through-a-changed-check updated: the Criterion replaced whole — the line on an Insight of the repository of GUPPI dropped · [[decision-case-880.3]] · generate
+- 2026-10-17 decisions/decision-case-880.4 created · raw/2026-10-17/1805/ledger.md#case-880.4 · generate
+- 2026-10-17 decisions/decision-case-878.4 superseded by decision-case-880.4 · [[decision-case-880.4]] · generate
+- 2026-10-17 estimates/estimate-case-check-requires-each-question-of-the-rounds updated: the Criterion replaced whole — the function that judges the form of a round named by its role, its case number in a bracket · [[decision-case-880.4]] · generate
+- 2026-10-17 decisions/decision-case-880.5 created · raw/2026-10-17/1805/ledger.md#case-880.5 · generate
+- 2026-10-17 decisions/decision-case-878.5 superseded by decision-case-880.5 · [[decision-case-880.5]] · generate
+- 2026-10-17 estimates/estimate-case-check-sends-back-a-case-number-held-by-another-agent updated: the Criterion replaced whole — an entry with no agent_id named by what holds it, the entries from before the change in a bracket at the end of the sentence · [[decision-case-880.5]] · generate
+- 2026-10-17 decisions/decision-case-880.6 created · raw/2026-10-17/1805/ledger.md#case-880.6 · generate
+- 2026-10-17 decisions/decision-case-878.6 superseded by decision-case-880.6 · [[decision-case-880.6]] · generate
+- 2026-10-17 estimates/estimate-git-context-current updated: the Criterion replaced whole — the line on the remote of the repository of GUPPI moved to estimate-guppi-repository-remote-on-github; the method reads no git remote · [[decision-case-880.6]] · generate
+- 2026-10-17 decisions/decision-case-880.7 created · raw/2026-10-17/1805/ledger.md#case-880.7 · generate
+- 2026-10-17 decisions/decision-case-878.7 superseded by decision-case-880.7 · [[decision-case-880.7]] · generate
+- 2026-10-17 estimates/estimate-guppi-repository-remote-on-github created · [[decision-case-880.7]] · generate
+- 2026-10-17 estimates/estimate-guppi-repository-remote-on-github status: pending → passed · raw/2026-10-17/1805/ledger.md#L64 · generate
+- 2026-10-17 entities/entity-guppi-repository estimate estimate-guppi-repository-remote-on-github added · [[decision-case-880.7]] · generate
+- 2026-10-17 decisions/decision-case-880.8 created · raw/2026-10-17/1805/ledger.md#case-880.8 · generate
+- 2026-10-17 decisions/decision-case-878.8 superseded by decision-case-880.8 · [[decision-case-880.8]] · generate
+- 2026-10-17 estimates/estimate-guppi-package-runs-from-its-own-folder updated: the Criterion replaced whole — the Makefile, prod.yml, the root pyproject.toml, the clean version and the records of the repository of GUPPI moved to estimate-guppi-repository-keeps-the-development-project · [[decision-case-880.8]] · generate
+- 2026-10-17 decisions/decision-case-880.9 created · raw/2026-10-17/1805/ledger.md#case-880.9 · generate
+- 2026-10-17 decisions/decision-case-878.9 superseded by decision-case-880.9 · [[decision-case-880.9]] · generate
+- 2026-10-17 estimates/estimate-guppi-repository-keeps-the-development-project created · [[decision-case-880.9]] · generate
+- 2026-10-17 estimates/estimate-guppi-repository-keeps-the-development-project status: pending → passed · raw/2026-10-17/1805/ledger.md#L66 · generate
+- 2026-10-17 entities/entity-guppi-repository estimate estimate-guppi-repository-keeps-the-development-project added · [[decision-case-880.9]] · generate
+- 2026-10-17 decisions/decision-case-880.10 created · raw/2026-10-17/1805/ledger.md#case-880.10 · generate
+- 2026-10-17 decisions/decision-case-878.11 superseded by decision-case-880.10 · [[decision-case-880.10]] · generate
+- 2026-10-17 estimates/estimate-orchestration-defer-example-passes-the-hook updated: the Criterion replaced whole — the line on an Insight of the repository of GUPPI dropped; the hook runs over a short put-off, the term of case 879.1 · [[decision-case-880.10]] · generate
+- 2026-10-17 decisions/decision-case-880.11 created · raw/2026-10-17/1805/ledger.md#case-880.11 · generate
+- 2026-10-17 decisions/decision-case-878.12 superseded by decision-case-880.11 · [[decision-case-880.11]] · generate
+- 2026-10-17 estimates/estimate-prespec-hook-reports-a-pointer-outside-a-bracket updated: the Criterion replaced whole — the clause on guppi ship, which the clean version does not hold, dropped · [[decision-case-880.11]] · generate
+- 2026-10-17 decisions/decision-case-880.12 created · raw/2026-10-17/1805/ledger.md#case-880.12 · generate
+- 2026-10-17 decisions/decision-case-878.13 superseded by decision-case-880.12 · [[decision-case-880.12]] · generate
+- 2026-10-17 estimates/estimate-materialize-marks-exists updated: the Criterion replaced whole — the writer that fills a placeholder named by its command, its case number in a bracket · [[decision-case-880.12]] · generate
+- 2026-10-17 decisions/decision-case-880.13 created · raw/2026-10-17/1805/ledger.md#case-880.13 · generate
+- 2026-10-17 decisions/decision-case-878.14 superseded by decision-case-880.13 · [[decision-case-880.13]] · generate
+- 2026-10-17 estimates/estimate-prespec-catches-a-command-line-off-form updated: the Criterion replaced whole — the bare case number written in a bracket with the word case · [[decision-case-880.13]] · generate
+- 2026-10-17 decisions/decision-case-880.14 created · raw/2026-10-17/1805/ledger.md#case-880.14 · generate
+- 2026-10-17 decisions/decision-case-878.15 superseded by decision-case-880.14 · [[decision-case-880.14]] · generate
+- 2026-10-17 estimates/estimate-one-judgment-one-implementation-followed updated: the Criterion replaced whole — the code that judges a text is any code, not only that of the package of GUPPI · [[decision-case-880.14]] · generate
+- 2026-10-17 decisions/decision-case-880.15 created · raw/2026-10-17/1805/ledger.md#case-880.15 · generate
+- 2026-10-17 decisions/decision-case-878.16 superseded by decision-case-880.15 · [[decision-case-880.15]] · generate
+- 2026-10-17 estimates/estimate-ratification-case-id-carries-the-sprint updated: the Criterion replaced whole — the sprints with plain ids named by the fixed list PLAIN_SPRINTS, not as migration and plugin, the pointers kept in brackets · [[decision-case-880.15]] · generate
+- 2026-10-17 decisions/decision-case-880.16 created · raw/2026-10-17/1805/ledger.md#case-880.16 · generate
+- 2026-10-17 decisions/decision-case-878.17 superseded by decision-case-880.16 · [[decision-case-880.16]] · generate
+- 2026-10-17 estimates/estimate-skill-sprint-close-leads-the-closing-session updated: the Criterion replaced whole — the step before the close said without the skill merge-main, and no line on the close line of a closed sprint of the repository of GUPPI; the method reads no archived sprint page · [[decision-case-880.16]] · generate
+- 2026-10-17 decisions/decision-case-880.17 created · raw/2026-10-17/1805/ledger.md#case-880.17 · generate
+- 2026-10-17 decisions/decision-case-878.18 superseded by decision-case-880.17 · [[decision-case-880.17]] · generate
+- 2026-10-17 estimates/estimate-sprint-checks-the-file updated: the Criterion replaced whole — the check runs within guppi check, not by a target of the Makefile · [[decision-case-880.17]] · generate
+- 2026-10-17 decisions/decision-case-880.18 created · raw/2026-10-17/1805/ledger.md#case-880.18 · generate
+- 2026-10-17 decisions/decision-case-878.19 superseded by decision-case-880.18 · [[decision-case-880.18]] · generate
+- 2026-10-17 estimates/estimate-tests-clock-pinned updated: the Criterion replaced whole — every run of the tests is under the fixture, not the targets of the Makefile · [[decision-case-880.18]] · generate
+- 2026-10-17 decisions/decision-case-880.19 created · raw/2026-10-17/1805/ledger.md#case-880.19 · generate
+- 2026-10-17 decisions/decision-case-878.20 superseded by decision-case-880.19 · [[decision-case-880.19]] · generate
+- 2026-10-17 estimates/estimate-where-to-stop-stops-only-on-its-conditions updated: the Criterion replaced whole — the stops in the merge tasks of the skills pr-review and merge-main, which the clean version does not hold, moved to estimate-guppi-repository-stops-in-the-merge-tasks; a stop that a skill of the project sets for its own tasks is left room · [[decision-case-880.19]] · generate
+- 2026-10-17 decisions/decision-case-880.20 created · raw/2026-10-17/1805/ledger.md#case-880.20 · generate
+- 2026-10-17 decisions/decision-case-878.21 superseded by decision-case-880.20 · [[decision-case-880.20]] · generate
+- 2026-10-17 estimates/estimate-guppi-repository-stops-in-the-merge-tasks created · [[decision-case-880.20]] · generate
+- 2026-10-17 estimates/estimate-guppi-repository-stops-in-the-merge-tasks status: pending → passed · raw/2026-10-17/1805/ledger.md#L77 · generate
+- 2026-10-17 entities/entity-guppi-repository estimate estimate-guppi-repository-stops-in-the-merge-tasks added · [[decision-case-880.20]] · generate
+- 2026-10-17 decisions/decision-case-880.21 created · raw/2026-10-17/1805/ledger.md#case-880.21 · generate
+- 2026-10-17 decisions/decision-case-875 superseded by decision-case-880.21 · [[decision-case-880.21]] · generate
+- 2026-10-17 decisions/decision-case-878 superseded by decision-case-880.21 · [[decision-case-880.21]] · generate
+- 2026-10-17 decisions/decision-case-878.10 superseded by decision-case-880.21 · [[decision-case-880.21]] · generate
+- 2026-10-17 decisions/decision-case-878.22 superseded by decision-case-880.21 · [[decision-case-880.21]] · generate
+- 2026-10-17 rules/rule-clean-branch updated: the put-off of case 875 taken up and put off again with the rest of the Criterion sentences named · [[decision-case-880.21]] · generate
+- 2026-10-17 rules/rule-clean-branch deferred · [[decision-case-880.21]] · generate
+- 2026-10-17 estimates/estimate-case-build-reads-the-code-it-states status: pending → passed · raw/2026-10-17/1805/ledger.md#L53 · generate
+- 2026-10-17 estimates/estimate-spec-write-writes-a-defer status: pending → failed · raw/2026-10-17/1805/ledger.md#L55 · generate
+- 2026-10-17 estimates/estimate-spec-write-refuses-a-changed-case-file status: pending → passed · raw/2026-10-17/1805/ledger.md#L56 · generate
+- 2026-10-17 estimates/estimate-spec-write-checks-the-written-case status: pending → passed · raw/2026-10-17/1805/ledger.md#L57 · generate
+- 2026-10-17 estimates/estimate-claude-md-rendered status: pending → passed · raw/2026-10-17/1805/ledger.md#L58 · generate
+- 2026-10-17 estimates/estimate-case-build-reads-the-test-code-over-a-changed-text status: pending → passed · raw/2026-10-17/1805/ledger.md#L59 · generate
+- 2026-10-17 estimates/estimate-case-build-reads-the-texts-a-test-runs-through-a-changed-check status: pending → passed · raw/2026-10-17/1805/ledger.md#L60 · generate
+- 2026-10-17 estimates/estimate-case-check-requires-each-question-of-the-rounds status: pending → passed · raw/2026-10-17/1805/ledger.md#L61 · generate
+- 2026-10-17 estimates/estimate-case-check-sends-back-a-case-number-held-by-another-agent status: pending → passed · raw/2026-10-17/1805/ledger.md#L62 · generate
+- 2026-10-17 estimates/estimate-git-context-current status: pending → passed · raw/2026-10-17/1805/ledger.md#L63 · generate
+- 2026-10-17 estimates/estimate-guppi-package-runs-from-its-own-folder status: pending → passed · raw/2026-10-17/1805/ledger.md#L65 · generate
+- 2026-10-17 estimates/estimate-orchestration-defer-example-passes-the-hook status: pending → passed · raw/2026-10-17/1805/ledger.md#L67 · generate
+- 2026-10-17 estimates/estimate-prespec-hook-reports-a-pointer-outside-a-bracket status: pending → passed · raw/2026-10-17/1805/ledger.md#L68 · generate
+- 2026-10-17 estimates/estimate-materialize-marks-exists status: pending → passed · raw/2026-10-17/1805/ledger.md#L69 · generate
+- 2026-10-17 estimates/estimate-prespec-catches-a-command-line-off-form status: pending → passed · raw/2026-10-17/1805/ledger.md#L70 · generate
+- 2026-10-17 estimates/estimate-one-judgment-one-implementation-followed status: pending → passed · raw/2026-10-17/1805/ledger.md#L71 · generate
+- 2026-10-17 estimates/estimate-ratification-case-id-carries-the-sprint status: pending → passed · raw/2026-10-17/1805/ledger.md#L72 · generate
+- 2026-10-17 estimates/estimate-skill-sprint-close-leads-the-closing-session status: pending → passed · raw/2026-10-17/1805/ledger.md#L73 · generate
+- 2026-10-17 estimates/estimate-sprint-checks-the-file status: pending → passed · raw/2026-10-17/1805/ledger.md#L74 · generate
+- 2026-10-17 estimates/estimate-tests-clock-pinned status: pending → passed · raw/2026-10-17/1805/ledger.md#L75 · generate
+- 2026-10-17 estimates/estimate-where-to-stop-stops-only-on-its-conditions status: pending → passed · raw/2026-10-17/1805/ledger.md#L76 · generate
+- 2026-10-17 lessons/lesson-brief-lists-transcript-readings-under-work created · raw/2026-10-17/1805/ledger.md#L78 · generate
+- 2026-10-17 entities/entity-guppi-repository status: draft → built · cascade · generate
+- 2026-10-17 rules/rule-spec-write status: built → draft · cascade · generate
+- 2026-10-17 decisions/decision-case-875 archived · superseded · generate
+- 2026-10-17 decisions/decision-case-878.1 archived · superseded · generate
+- 2026-10-17 decisions/decision-case-878.10 archived · superseded · generate
+- 2026-10-17 decisions/decision-case-878.11 archived · superseded · generate
+- 2026-10-17 decisions/decision-case-878.12 archived · superseded · generate
+- 2026-10-17 decisions/decision-case-878.13 archived · superseded · generate
+- 2026-10-17 decisions/decision-case-878.14 archived · superseded · generate
+- 2026-10-17 decisions/decision-case-878.15 archived · superseded · generate
+- 2026-10-17 decisions/decision-case-878.16 archived · superseded · generate
+- 2026-10-17 decisions/decision-case-878.17 archived · superseded · generate
+- 2026-10-17 decisions/decision-case-878.18 archived · superseded · generate
+- 2026-10-17 decisions/decision-case-878.19 archived · superseded · generate
+- 2026-10-17 decisions/decision-case-878.2 archived · superseded · generate
+- 2026-10-17 decisions/decision-case-878.20 archived · superseded · generate
+- 2026-10-17 decisions/decision-case-878.21 archived · superseded · generate
+- 2026-10-17 decisions/decision-case-878.22 archived · superseded · generate
+- 2026-10-17 decisions/decision-case-878.3 archived · superseded · generate
+- 2026-10-17 decisions/decision-case-878.4 archived · superseded · generate
+- 2026-10-17 decisions/decision-case-878.5 archived · superseded · generate
+- 2026-10-17 decisions/decision-case-878.6 archived · superseded · generate
+- 2026-10-17 decisions/decision-case-878.7 archived · superseded · generate
+- 2026-10-17 decisions/decision-case-878.8 archived · superseded · generate
+- 2026-10-17 decisions/decision-case-878.9 archived · superseded · generate
+- 2026-10-17 decisions/decision-case-878 archived · superseded · generate
+- 2026-10-17 decisions/decision-case-875 archived · cleanup
+- 2026-10-17 decisions/decision-case-878.1 archived · cleanup
+- 2026-10-17 decisions/decision-case-878.10 archived · cleanup
+- 2026-10-17 decisions/decision-case-878.11 archived · cleanup
+- 2026-10-17 decisions/decision-case-878.12 archived · cleanup
+- 2026-10-17 decisions/decision-case-878.13 archived · cleanup
+- 2026-10-17 decisions/decision-case-878.14 archived · cleanup
+- 2026-10-17 decisions/decision-case-878.15 archived · cleanup
+- 2026-10-17 decisions/decision-case-878.16 archived · cleanup
+- 2026-10-17 decisions/decision-case-878.17 archived · cleanup
+- 2026-10-17 decisions/decision-case-878.18 archived · cleanup
+- 2026-10-17 decisions/decision-case-878.19 archived · cleanup
+- 2026-10-17 decisions/decision-case-878.2 archived · cleanup
+- 2026-10-17 decisions/decision-case-878.20 archived · cleanup
+- 2026-10-17 decisions/decision-case-878.21 archived · cleanup
+- 2026-10-17 decisions/decision-case-878.22 archived · cleanup
+- 2026-10-17 decisions/decision-case-878.3 archived · cleanup
+- 2026-10-17 decisions/decision-case-878.4 archived · cleanup
+- 2026-10-17 decisions/decision-case-878.5 archived · cleanup
+- 2026-10-17 decisions/decision-case-878.6 archived · cleanup
+- 2026-10-17 decisions/decision-case-878.7 archived · cleanup
+- 2026-10-17 decisions/decision-case-878.8 archived · cleanup
+- 2026-10-17 decisions/decision-case-878.9 archived · cleanup
+- 2026-10-17 decisions/decision-case-878 archived · cleanup
+- 2026-10-26 decisions/decision-case-881 created · raw/2026-10-17/2307/ledger.md#case-881 · generate
+- 2026-10-26 decisions/decision-case-881.1 created · raw/2026-10-17/2307/ledger.md#case-881.1 · generate
+- 2026-10-26 rules/rule-git-context updated: the history of the git commands and the merge by /merge-main stand in brackets with their case · [[decision-case-881.1]] · generate
+- 2026-10-26 decisions/decision-case-881.2 created · raw/2026-10-17/2307/ledger.md#case-881.2 · generate
+- 2026-10-26 rules/rule-harness updated: the skill of the plugin stands in the bracket as a rule of the repository of GUPPI, and the count of the rules leaves · [[decision-case-881.2]] · generate
+- 2026-10-26 decisions/decision-case-881.3 created · raw/2026-10-17/2307/ledger.md#case-881.3 · generate
+- 2026-10-26 rules/rule-morph updated: the Purpose names no rule page that stays in the repository of GUPPI · [[decision-case-881.3]] · generate
+- 2026-10-26 decisions/decision-case-881.4 created · raw/2026-10-17/2307/ledger.md#case-881.4 · generate
+- 2026-10-26 rules/rule-one-judgment-one-implementation updated: the Insight it actions stands in the bracket of its case · [[decision-case-881.4]] · generate
+- 2026-10-26 decisions/decision-case-881.5 created · raw/2026-10-17/2307/ledger.md#case-881.5 · generate
+- 2026-10-26 rules/rule-page-generation updated: the merge by /merge-main stands in the bracket as a fact of the repository of GUPPI · [[decision-case-881.5]] · generate
+- 2026-10-26 decisions/decision-case-881.6 created · raw/2026-10-17/2307/ledger.md#case-881.6 · generate
+- 2026-10-26 rules/rule-permissions updated: the folder of the saved transcripts said by its role, the folder of the repository of GUPPI in brackets · [[decision-case-881.6]] · generate
+- 2026-10-26 decisions/decision-case-881.7 created · raw/2026-10-17/2307/ledger.md#case-881.7 · generate
+- 2026-10-26 rules/rule-ratification updated: a Case id with no sprint part said as the form of the sprints PLAIN_SPRINTS lists · [[decision-case-881.7]] · generate
+- 2026-10-26 decisions/decision-case-881.8 created · raw/2026-10-17/2307/ledger.md#case-881.8 · generate
+- 2026-10-26 rules/rule-decisions-schema updated: the old forms said by what lint accepts, their dates in brackets · [[decision-case-881.8]] · generate
+- 2026-10-26 decisions/decision-case-881.9 created · raw/2026-10-17/2307/ledger.md#case-881.9 · generate
+- 2026-10-26 rules/rule-lessons-schema updated: the old forms said by what lint accepts, their dates in brackets · [[decision-case-881.9]] · generate
+- 2026-10-26 decisions/decision-case-881.10 created · raw/2026-10-17/2307/ledger.md#case-881.10 · generate
+- 2026-10-26 rules/rule-search-leaves-out-decisions updated: the Purpose gives the reasons of the rule, its trials in brackets, and names no lesson · [[decision-case-881.10]] · generate
+- 2026-10-26 decisions/decision-case-881.11 created · raw/2026-10-17/2307/ledger.md#case-881.11 · generate
+- 2026-10-26 estimates/estimate-generate-writes-rules-from-applies-to updated: the method reads the rules of each live Entity, and names no page of the repository of GUPPI · [[decision-case-881.11]] · generate
+- 2026-10-26 decisions/decision-case-881.12 created · raw/2026-10-17/2307/ledger.md#case-881.12 · generate
+- 2026-10-26 rules/rule-skill-hi updated: the second plan file stands in the bracket of its case · [[decision-case-881.12]] · generate
+- 2026-10-26 decisions/decision-case-881.13 created · raw/2026-10-17/2307/ledger.md#case-881.13 · generate
+- 2026-10-26 rules/rule-retro-onward updated: the stopped run stands in the bracket of its case · [[decision-case-881.13]] · generate
+- 2026-10-26 decisions/decision-case-881.14 created · raw/2026-10-17/2307/ledger.md#case-881.14 · generate
+- 2026-10-26 rules/rule-spec-reconcile updated: the old comparison stands in the bracket of its cases · [[decision-case-881.14]] · generate
+- 2026-10-26 decisions/decision-case-881.15 created · raw/2026-10-17/2307/ledger.md#case-881.15 · generate
+- 2026-10-26 rules/rule-skill-grill-me updated: the past of the skill stands in the bracket of its case · [[decision-case-881.15]] · generate
+- 2026-10-26 decisions/decision-case-881.16 created · raw/2026-10-17/2307/ledger.md#case-881.16 · generate
+- 2026-10-26 rules/rule-ledger-write updated: the past of the hook stands in the bracket of its case · [[decision-case-881.16]] · generate
+- 2026-10-26 decisions/decision-case-881.17 created · raw/2026-10-17/2307/ledger.md#case-881.17 · generate
+- 2026-10-26 rules/rule-page-read updated: the reason for a hook given without the old doubt, the weighing in the bracket of its case · [[decision-case-881.17]] · generate
+- 2026-10-26 decisions/decision-case-881.18 created · raw/2026-10-17/2307/ledger.md#case-881.18 · generate
+- 2026-10-26 rules/rule-event-log updated: the label of the stamp paragraph says what holds, not what was lifted · [[decision-case-881.18]] · generate
+- 2026-10-26 decisions/decision-case-881.19 created · raw/2026-10-17/2307/ledger.md#case-881.19 · generate
+- 2026-10-26 rules/rule-rules-schema updated: the old forms said by what lint accepts, their dates in brackets · [[decision-case-881.19]] · generate
+- 2026-10-26 decisions/decision-case-881.20 created · raw/2026-10-17/2307/ledger.md#case-881.20 · generate
+- 2026-10-26 rules/rule-estimates-schema updated: the old forms said by what lint accepts, their dates in brackets · [[decision-case-881.20]] · generate
+- 2026-10-26 decisions/decision-case-881.21 created · raw/2026-10-17/2307/ledger.md#case-881.21 · generate
+- 2026-10-26 rules/rule-entities-schema updated: the old forms said by what lint accepts, their dates in brackets · [[decision-case-881.21]] · generate
+- 2026-10-26 decisions/decision-case-881.22 created · raw/2026-10-17/2307/ledger.md#case-881.22 · generate
+- 2026-10-26 rules/rule-insights-schema updated: the Purpose names no former file · [[decision-case-881.22]] · generate
+- 2026-10-26 decisions/decision-case-881.23 created · raw/2026-10-17/2307/ledger.md#case-881.23 · generate
+- 2026-10-26 rules/rule-page-schemas updated: the Purpose names no former file · [[decision-case-881.23]] · generate
+- 2026-10-26 decisions/decision-case-881.24 created · raw/2026-10-17/2307/ledger.md#case-881.24 · generate
+- 2026-10-26 entities/entity-glossary updated: the retired terms, the merge by /merge-main and the date of the old origin form stand in brackets with their case · [[decision-case-881.24]] · generate
+- 2026-10-26 decisions/decision-case-881.25 created · raw/2026-10-17/2307/ledger.md#case-881.25 · generate
+- 2026-10-26 estimates/estimate-spec-capture-appends updated: the part by hand of the method names its moment by its kind · [[decision-case-881.25]] · generate
+- 2026-10-26 lessons/lesson-session-window-cut-by-a-resume-on-a-later-date created · raw/2026-10-17/2307/ledger.md#L26 · generate
+- 2026-10-26 decisions/decision-case-882 created · raw/2026-10-17/2307/ledger.md#case-882 · generate
+- 2026-10-26 decisions/decision-case-882.1 created · raw/2026-10-17/2307/ledger.md#case-882.1 · generate
+- 2026-10-26 estimates/estimate-glossary-checks-the-file updated: the Criterion replaced whole — the check runs as guppi check runs it, not as a target of the Makefile; the method reads at Retro · [[decision-case-882.1]] · generate
+- 2026-10-26 decisions/decision-case-882.2 created · raw/2026-10-17/2307/ledger.md#case-882.2 · generate
+- 2026-10-26 estimates/estimate-orchestration-asks-in-the-grill-me-shape updated: the Criterion replaced whole — the question stands in the language of the chat, not in Russian; the method reads at the Retro of a session that changes the Criterion too · [[decision-case-882.2]] · generate
+- 2026-10-26 decisions/decision-case-882.3 created · raw/2026-10-17/2307/ledger.md#case-882.3 · generate
+- 2026-10-26 decisions/decision-case-880.21 superseded by decision-case-882.3 · [[decision-case-882.3]] · generate
+- 2026-10-26 rules/rule-clean-branch defer by decision-case-880.21 superseded · [[decision-case-882.3]] · generate
+- 2026-10-26 rules/rule-clean-branch updated: the put-off of case 880.21 taken up and put off again, two Criteria of its list rewritten by case 882 · [[decision-case-882.3]] · generate
+- 2026-10-26 rules/rule-clean-branch deferred · [[decision-case-882.3]] · generate
+- 2026-10-26 decisions/decision-case-883 created · raw/2026-10-17/2307/ledger.md#case-883 · generate
+- 2026-10-26 rules/rule-page-generation updated: a Case that a later Case retired carries out none of its supersedes · [[decision-case-883]] · generate
+- 2026-10-26 estimates/estimate-generate-writes-the-decision-page updated: the Criterion replaced whole — the supersedes of a retired Case changes no other page · [[decision-case-883]] · generate
+- 2026-10-26 rules/rule-decisions-schema updated: a Decision page does not go superseded by a later Case that another Case retired before its entries applied · [[decision-case-883]] · generate
+- 2026-10-26 entities/entity-glossary updated: a Decision page does not go superseded by a later Case that another Case retired before its entries applied · [[decision-case-883]] · generate
+- 2026-10-26 decisions/decision-case-884 created · raw/2026-10-17/2307/ledger.md#case-884 · generate
+- 2026-10-26 decisions/decision-case-876 superseded by decision-case-884 · [[decision-case-884]] · generate
+- 2026-10-26 rules/rule-ledger-write defer by decision-case-876 superseded · [[decision-case-884]] · generate
+- 2026-10-26 rules/rule-orchestration defer by decision-case-876 superseded · [[decision-case-884]] · generate
+- 2026-10-26 rules/rule-ledger-write updated: the window of a session reaches back past a resume or a compaction on a later date to its startup or fork start line, read by its form, so a tool line that names the start ends no walk · [[decision-case-884]] · generate
+- 2026-10-26 estimates/estimate-ledger-write-keeps-the-window-past-a-later-resume created · [[decision-case-884]] · generate
+- 2026-10-26 estimates/estimate-ledger-write-keeps-the-window-past-a-later-resume status: pending → passed · raw/2026-10-17/2307/ledger.md#L53 · generate
+- 2026-10-26 rules/rule-ledger-write estimate estimate-ledger-write-keeps-the-window-past-a-later-resume added · [[decision-case-884]] · generate
+- 2026-10-26 decisions/decision-case-885 created · raw/2026-10-17/2307/ledger.md#case-885 · generate
+- 2026-10-26 estimates/estimate-spec-write-writes-a-defer deferred · [[decision-case-885]] · generate
+- 2026-10-26 estimates/estimate-close-commits deferred · [[decision-case-885]] · generate
+- 2026-10-26 estimates/estimate-clean-branch-writes-the-session-files deferred · [[decision-case-885]] · generate
+- 2026-10-26 lessons/lesson-session-window-cut-by-a-tool-line-that-names-the-start created · raw/2026-10-17/2307/ledger.md#L40 · generate
+- 2026-10-26 rules/rule-orchestration updated: the put-off of decision-case-876 carried over unchanged by case 884, which takes up the other put-off of that Decision · [[decision-case-884]] · generate
+- 2026-10-26 rules/rule-orchestration deferred · [[decision-case-884]] · generate
+- 2026-10-26 decisions/decision-case-886 created · raw/2026-10-17/2307/ledger.md#case-886 · generate
+- 2026-10-26 estimates/estimate-sprint-close-moves-old-event-logs updated: the Criterion replaced whole — the close keeps the event logs from the start date of the open session, found by the window of the hooks · [[decision-case-886]] · generate
+- 2026-10-26 rules/rule-raw-archive updated: the close of a sprint keeps the event logs from the start date of the open session · [[decision-case-886]] · generate
+- 2026-10-26 decisions/decision-case-887 created · raw/2026-10-17/2307/ledger.md#case-887 · generate
+- 2026-10-26 rules/rule-case-check deferred · [[decision-case-887]] · generate
+- 2026-10-26 rules/rule-orchestration deferred · [[decision-case-887]] · generate
+- 2026-10-26 lessons/lesson-casecheck-reads-a-sibling-from-the-plan-as-last-ratified created · raw/2026-10-17/2307/ledger.md#L48 · generate
+- 2026-10-26 decisions/decision-case-881.26 created · raw/2026-10-17/2307/ledger.md#case-881.26 · generate
+- 2026-10-26 rules/rule-vault-layout updated: the merge by /merge-main stands in the bracket as a fact of the repository of GUPPI · [[decision-case-881.26]] · generate
+- 2026-10-26 estimates/estimate-glossary-checks-the-file status: pending → passed · raw/2026-10-17/2307/ledger.md#L50 · generate
+- 2026-10-26 estimates/estimate-orchestration-asks-in-the-grill-me-shape status: pending → passed · raw/2026-10-17/2307/ledger.md#L51 · generate
+- 2026-10-26 estimates/estimate-generate-writes-the-decision-page status: pending → passed · raw/2026-10-17/2307/ledger.md#L52 · generate
+- 2026-10-26 estimates/estimate-sprint-close-moves-old-event-logs status: pending → passed · raw/2026-10-17/2307/ledger.md#L54 · generate
+- 2026-10-26 lessons/lesson-prespec-loop-stalls-when-one-case-waits-after-a-partial-ratification created · raw/2026-10-17/2307/ledger.md#L55 · generate
+- 2026-10-26 insights/insight-ledger-window-ends-at-any-start-text-of-the-stamp created · raw/2026-10-17/2307/ledger.md#L26 · generate
+- 2026-10-26 insights/insight-ledger-window-ends-at-any-start-text-of-the-stamp updated: born actioned, its cause closed by case 884 (synthesis) · raw/2026-10-17/2307/ledger.md#L26 · generate
+- 2026-10-26 lessons/lesson-ledger-window-stops-at-a-resume-on-the-next-day updated: clustered under insight-ledger-window-ends-at-any-start-text-of-the-stamp (synthesis) · raw/2026-10-17/2307/ledger.md#L26 · generate
+- 2026-10-26 lessons/lesson-session-window-cut-by-a-resume-on-a-later-date updated: clustered under insight-ledger-window-ends-at-any-start-text-of-the-stamp (synthesis) · raw/2026-10-17/2307/ledger.md#L26 · generate
+- 2026-10-26 insights/insight-ledger-window-ends-at-any-start-text-of-the-stamp updated: child lesson-session-window-cut-by-a-tool-line-that-names-the-start added (synthesis) · raw/2026-10-17/2307/ledger.md#L40 · generate
+- 2026-10-26 lessons/lesson-session-window-cut-by-a-tool-line-that-names-the-start updated: clustered under insight-ledger-window-ends-at-any-start-text-of-the-stamp (synthesis) · raw/2026-10-17/2307/ledger.md#L40 · generate
+- 2026-10-26 decisions/decision-case-876 archived · superseded · generate
+- 2026-10-26 decisions/decision-case-880.21 archived · superseded · generate
+- 2026-10-26 lessons/lesson-ledger-window-stops-at-a-resume-on-the-next-day archived · insight actioned · generate
+- 2026-10-26 lessons/lesson-session-window-cut-by-a-resume-on-a-later-date archived · insight actioned · generate
+- 2026-10-26 lessons/lesson-session-window-cut-by-a-tool-line-that-names-the-start archived · insight actioned · generate
+- 2026-10-26 lessons/lesson-ledger-window-stops-at-a-resume-on-the-next-day archived · cleanup
+- 2026-10-26 lessons/lesson-session-window-cut-by-a-resume-on-a-later-date archived · cleanup
+- 2026-10-26 lessons/lesson-session-window-cut-by-a-tool-line-that-names-the-start archived · cleanup
+- 2026-10-26 decisions/decision-case-876 archived · cleanup
+- 2026-10-26 decisions/decision-case-880.21 archived · cleanup
+- 2026-10-26 decisions/decision-case-880 child decision-case-880.21 archived · cleanup
+- 2026-10-26 decisions/decision-case-888 created · raw/2026-10-26/0118/ledger.md#case-888 · generate
+- 2026-10-26 rules/rule-page-generation updated: a Case replaced before its entries applied gets its Decision page superseded at once, naming the Case its record names · [[decision-case-888]] · generate
+- 2026-10-26 estimates/estimate-generate-writes-the-decision-page updated: the Criterion replaced whole — the new page of a record with superseded_by is written superseded · [[decision-case-888]] · generate
+- 2026-10-26 rules/rule-decisions-schema updated: a Decision page whose own entries never applied is written superseded, naming the Case that replaced it · [[decision-case-888]] · generate
+- 2026-10-26 entities/entity-glossary updated: the row Decision (status): a page whose own entries never applied is written superseded, naming the Case that replaced it · [[decision-case-888]] · generate
+- 2026-10-26 decisions/decision-case-889 created · raw/2026-10-26/0118/ledger.md#case-889 · generate
+- 2026-10-26 decisions/decision-case-889.1 created · raw/2026-10-26/0118/ledger.md#case-889.1 · generate
+- 2026-10-26 estimates/estimate-prespec-onward-sends-the-agent-on updated: the Criterion replaced whole — a Case still out no longer keeps the hook silent; it changes only its reason · [[decision-case-889.1]] · generate
+- 2026-10-26 decisions/decision-case-889.2 created · raw/2026-10-26/0118/ledger.md#case-889.2 · generate
+- 2026-10-26 rules/rule-prespec-onward updated: a Case still out no longer keeps the hook silent after /pre-spec: a third reason names each such Case and says what to do · [[decision-case-889.2]] · generate
+- 2026-10-26 estimates/estimate-prespec-onward-tells-the-loop-from-its-end updated: the Criterion replaced whole — a third reason names each Case still out in place of the silence · [[decision-case-889.2]] · generate
+- 2026-10-26 decisions/decision-case-890 created · raw/2026-10-26/0118/ledger.md#case-890 · generate
+- 2026-10-26 decisions/decision-case-890.1 created · raw/2026-10-26/0118/ledger.md#case-890.1 · generate
+- 2026-10-26 decisions/decision-case-887 superseded by decision-case-890.1 · [[decision-case-890.1]] · generate
+- 2026-10-26 rules/rule-case-check defer by decision-case-887 superseded · [[decision-case-890.1]] · generate
+- 2026-10-26 estimates/estimate-case-check-takes-a-case-built-again-from-its-file created · [[decision-case-890.1]] · generate
+- 2026-10-26 estimates/estimate-case-check-takes-a-case-built-again-from-its-file status: pending → passed · raw/2026-10-26/0118/ledger.md#L20 · generate
+- 2026-10-26 rules/rule-case-check estimate estimate-case-check-takes-a-case-built-again-from-its-file added · [[decision-case-890.1]] · generate
+- 2026-10-26 rules/rule-case-check updated: a Case built again after its ratification counts as its stored text holds it, not as the plan holds it · [[decision-case-890.1]] · generate
+- 2026-10-26 decisions/decision-case-890.2 created · raw/2026-10-26/0118/ledger.md#case-890.2 · generate
+- 2026-10-26 estimates/estimate-case-check-sends-back-a-clash-with-another-case updated: the Criterion replaced whole — a Case of the plan built again after its ratification is compared as its stored text holds it · [[decision-case-890.2]] · generate
+- 2026-10-26 decisions/decision-case-890.3 created · raw/2026-10-26/0118/ledger.md#case-890.3 · generate
+- 2026-10-26 decisions/decision-case-887 superseded by decision-case-890.3 · [[decision-case-890.3]] · generate
+- 2026-10-26 rules/rule-orchestration defer by decision-case-887 superseded · [[decision-case-890.3]] · generate
+- 2026-10-26 estimates/estimate-orchestration-shows-the-clean-cases-of-a-batch-first created · [[decision-case-890.3]] · generate
+- 2026-10-26 estimates/estimate-orchestration-shows-the-clean-cases-of-a-batch-first status: pending → passed · raw/2026-10-26/0118/ledger.md#L22 · generate
+- 2026-10-26 rules/rule-orchestration estimate estimate-orchestration-shows-the-clean-cases-of-a-batch-first added · [[decision-case-890.3]] · generate
+- 2026-10-26 rules/rule-orchestration updated: a Case of a batch with a stored finding goes back to its case-guppi and the other Cases are shown for ratification · [[decision-case-890.3]] · generate
+- 2026-10-26 decisions/decision-case-890.4 created · raw/2026-10-26/0118/ledger.md#case-890.4 · generate
+- 2026-10-26 rules/rule-prespec updated: step 7 sends a Case built again with a stored finding back and shows the others for ratification; step 3 makes that reply its one exception · [[decision-case-890.4]] · generate
+- 2026-10-26 estimates/estimate-prespec-gathers-the-answers-after-findings updated: the Criterion replaced whole — after a refusal for a stored finding, step 7 sends that Case back and shows the others · [[decision-case-890.4]] · generate
+- 2026-10-26 decisions/decision-case-891 created · raw/2026-10-26/0118/ledger.md#case-891 · generate
+- 2026-10-26 estimates/estimate-clean-branch-ships-neutral-texts deferred · [[decision-case-891]] · generate
+- 2026-10-26 estimates/estimate-spec-write-writes-a-defer deferred · [[decision-case-891]] · generate
+- 2026-10-26 estimates/estimate-generate-writes-the-decision-page status: pending → passed · raw/2026-10-26/0118/ledger.md#L17 · generate
+- 2026-10-26 estimates/estimate-prespec-onward-sends-the-agent-on status: pending → passed · raw/2026-10-26/0118/ledger.md#L18 · generate
+- 2026-10-26 estimates/estimate-prespec-onward-tells-the-loop-from-its-end status: pending → passed · raw/2026-10-26/0118/ledger.md#L19 · generate
+- 2026-10-26 estimates/estimate-case-check-sends-back-a-clash-with-another-case status: pending → passed · raw/2026-10-26/0118/ledger.md#L21 · generate
+- 2026-10-26 estimates/estimate-prespec-gathers-the-answers-after-findings status: pending → passed · raw/2026-10-26/0118/ledger.md#L23 · generate
+- 2026-10-26 estimates/estimate-spec-write-writes-a-defer status: failed → passed · raw/2026-10-26/0118/ledger.md#L24 · generate
+- 2026-10-26 rules/rule-spec-write status: draft → built · cascade · generate
+- 2026-10-26 decisions/decision-case-887 archived · superseded · generate
+- 2026-10-26 decisions/decision-case-887 archived · cleanup
+- 2026-10-28 decisions/decision-case-892 created · raw/2026-10-28/1907/ledger.md#case-892 · generate
+- 2026-10-28 estimates/estimate-clean-branch-code-holds-pointers-only-in-brackets updated: the Criterion replaced whole — the tests under .guppi/tests/ hold pointers only in brackets too · [[decision-case-892]] · generate
+- 2026-10-28 decisions/decision-case-893 created · raw/2026-10-28/1907/ledger.md#case-893 · generate
+- 2026-10-28 decisions/decision-case-893.1 created · raw/2026-10-28/1907/ledger.md#case-893.1 · generate
+- 2026-10-28 decisions/decision-case-882.3 superseded by decision-case-893.1 · [[decision-case-893.1]] · generate
+- 2026-10-28 rules/rule-clean-branch defer by decision-case-882.3 superseded · [[decision-case-893.1]] · generate
+- 2026-10-28 rules/rule-clean-branch updated: the clean version writes vault/.gitignore, which keeps the event logs out of git · [[decision-case-893.1]] · generate
+- 2026-10-28 rules/rule-clean-branch deferred · [[decision-case-893.1]] · generate
+- 2026-10-28 estimates/estimate-clean-branch-writes-a-clean-copy updated: the Criterion replaced whole — the copy writes vault/.gitignore, which keeps the event logs out of git · [[decision-case-893.1]] · generate
+- 2026-10-28 decisions/decision-case-893.2 created · raw/2026-10-28/1907/ledger.md#case-893.2 · generate
+- 2026-10-28 decisions/decision-case-891 superseded by decision-case-893.2 · [[decision-case-893.2]] · generate
+- 2026-10-28 estimates/estimate-clean-branch-ships-neutral-texts defer by decision-case-891 superseded · [[decision-case-893.2]] · generate
+- 2026-10-28 estimates/estimate-clean-branch-ships-neutral-texts updated: put-off taken up — the clean version keeps the event logs out of git by vault/.gitignore; the method waits for the librarian's run of session 1907 · [[decision-case-893.2]] · generate
+- 2026-10-28 decisions/decision-case-894 created · raw/2026-10-28/1907/ledger.md#case-894 · generate
+- 2026-10-28 decisions/decision-case-894.1 created · raw/2026-10-28/1907/ledger.md#case-894.1 · generate
+- 2026-10-28 rules/rule-spec-reconcile updated: the guard writes the file of case-guppi itself and stops the call, so no permission prompt comes in Plan Mode (case 894.1) · [[decision-case-894.1]] · generate
+- 2026-10-28 estimates/estimate-spec-reconcile-refuses-an-edit-of-the-plan updated: the Criterion replaced whole — the guard writes the file of case-guppi itself and stops the call; the purpose and the method follow (case 894.1) · [[decision-case-894.1]] · generate
+- 2026-10-28 decisions/decision-case-894.2 created · raw/2026-10-28/1907/ledger.md#case-894.2 · generate
+- 2026-10-28 rules/rule-permissions updated: case-guppi stays in plan mode in Plan Mode whatever its permissionMode; the guard of rule-spec-reconcile writes its Case file, and a read outside the project that no rule names may ask (case 894.2) · [[decision-case-894.2]] · generate
+- 2026-10-28 estimates/estimate-permissions updated: the Criterion replaced whole — case-guppi writes its Case file with no prompt in Plan Mode by the guard of rule-spec-reconcile, and a read outside the project that no rule names is not bound; the method follows (case 894.2) · [[decision-case-894.2]] · generate
+- 2026-10-28 decisions/decision-case-894.3 created · raw/2026-10-28/1907/ledger.md#case-894.3 · generate
+- 2026-10-28 rules/rule-case-build updated: the guard writes the Case file for case-guppi and stops the call; case-guppi takes that line as the write done (case 894.3) · [[decision-case-894.3]] · generate
+- 2026-10-28 estimates/estimate-case-build-writes-the-case updated: the Criterion replaced whole — permissionMode auto applies only in default or dontAsk mode; in Plan Mode the guard writes the Case file, and case-guppi takes its line as the write done and reads the file before its next Edit (case 894.3) · [[decision-case-894.3]] · generate
+- 2026-10-28 decisions/decision-case-895 created · raw/2026-10-28/1907/ledger.md#case-895 · generate
+- 2026-10-28 estimates/estimate-case-build-goes-on-after-a-compaction created · [[decision-case-895]] · generate
+- 2026-10-28 estimates/estimate-case-build-goes-on-after-a-compaction status: pending → failed · raw/2026-10-28/1907/ledger.md#L19 · generate
+- 2026-10-28 rules/rule-case-build estimate estimate-case-build-goes-on-after-a-compaction added · [[decision-case-895]] · generate
+- 2026-10-28 estimates/estimate-case-build-reads-no-sibling-file-mid-send status: pending → passed · raw/2026-10-28/1907/ledger.md#L13 · generate
+- 2026-10-28 estimates/estimate-orchestration-rechecks-a-sibling-after-a-joint-send status: pending → passed · raw/2026-10-28/1907/ledger.md#L14 · generate
+- 2026-10-28 estimates/estimate-clean-branch-code-holds-pointers-only-in-brackets status: pending → passed · raw/2026-10-28/1907/ledger.md#L15 · generate
+- 2026-10-28 estimates/estimate-clean-branch-writes-a-clean-copy status: pending → passed · raw/2026-10-28/1907/ledger.md#L16 · generate
+- 2026-10-28 estimates/estimate-spec-reconcile-refuses-an-edit-of-the-plan status: pending → passed · raw/2026-10-28/1907/ledger.md#L17 · generate
+- 2026-10-28 estimates/estimate-case-build-writes-the-case status: pending → passed · raw/2026-10-28/1907/ledger.md#L18 · generate
+- 2026-10-28 lessons/lesson-case-build-subagent-compaction-fires-below-its-window created · raw/2026-10-28/1907/ledger.md#L20 · generate
+- 2026-10-28 lessons/lesson-hooks-guard-broken-mid-edit-of-its-own-contract created · raw/2026-10-28/1907/ledger.md#L21 · generate
+- 2026-10-28 lessons/lesson-prespec-ask-guppi-opened-a-decision-outside-its-frame created · raw/2026-10-28/1907/ledger.md#L22 · generate
+- 2026-10-28 insights/insight-ask-guppi-reads-a-decision-outside-its-frame created · raw/2026-10-28/1907/ledger.md#L22 · generate
+- 2026-10-28 lessons/lesson-ask-guppi-read-a-decision-page-without-a-reason updated: clustered under insight-ask-guppi-reads-a-decision-outside-its-frame (synthesis) · raw/2026-10-28/1907/ledger.md#L22 · generate
+- 2026-10-28 lessons/lesson-prespec-ask-guppi-opened-a-decision-outside-its-frame updated: clustered under insight-ask-guppi-reads-a-decision-outside-its-frame (synthesis) · raw/2026-10-28/1907/ledger.md#L22 · generate
+- 2026-10-28 rules/rule-permissions status: built → draft · cascade · generate
+- 2026-10-28 decisions/decision-case-882.3 archived · superseded · generate
+- 2026-10-28 decisions/decision-case-891 archived · superseded · generate
+- 2026-10-28 decisions/decision-case-882.3 archived · cleanup
+- 2026-10-28 decisions/decision-case-891 archived · cleanup
+- 2026-10-28 decisions/decision-case-882 child decision-case-882.3 archived · cleanup
+- 2026-10-29 decisions/decision-case-896 created · raw/2026-10-28/2312/ledger.md#case-896 · generate
+- 2026-10-29 decisions/decision-case-896.1 created · raw/2026-10-28/2312/ledger.md#case-896.1 · generate
+- 2026-10-29 estimates/estimate-case-build-goes-on-after-a-compaction updated: the Criterion replaced whole — the compaction comes below the set size, as the test showed · [[decision-case-896.1]] · generate
+- 2026-10-29 decisions/decision-case-896.2 created · raw/2026-10-28/2312/ledger.md#case-896.2 · generate
+- 2026-10-29 decisions/decision-case-884 superseded by decision-case-896.2 · [[decision-case-896.2]] · generate
+- 2026-10-29 rules/rule-orchestration defer by decision-case-884 superseded · [[decision-case-896.2]] · generate
+- 2026-10-29 rules/rule-case-build updated: case-guppi compacts before 400 000 tokens and keeps a working note it reads again after a compaction (case 896.2) · [[decision-case-896.2]] · generate
+- 2026-10-29 estimates/estimate-case-build-writes-the-case updated: the Criterion replaced whole — case-guppi compacts before 400 000 tokens and keeps a working note it reads again after a compaction · [[decision-case-896.2]] · generate
+- 2026-10-29 rules/rule-orchestration updated: the put-off on the growing context of case-guppi taken up: it compacts before 400 000 tokens and keeps a working note (case 896.2) · [[decision-case-896.2]] · generate
+- 2026-10-29 decisions/decision-case-896.3 created · raw/2026-10-28/2312/ledger.md#case-896.3 · generate
+- 2026-10-29 estimates/estimate-case-build-goes-on-after-a-live-compaction created · [[decision-case-896.3]] · generate
+- 2026-10-29 rules/rule-case-build estimate estimate-case-build-goes-on-after-a-live-compaction added · [[decision-case-896.3]] · generate
+- 2026-10-29 decisions/decision-case-896.4 created · raw/2026-10-28/2312/ledger.md#case-896.4 · generate
+- 2026-10-29 rules/rule-case-check updated: the check takes only a file case-<N>.md under cases/ as a file of a Case, so the working note of case-guppi is no Case (case 896.4) · [[decision-case-896.4]] · generate
+- 2026-10-29 estimates/estimate-case-check-sends-back-a-faulty-case updated: the Criterion replaced whole — only a file case-<N>.md under cases/ is a file of a Case, so the working note of case-guppi is no Case; the method is the tests alone · [[decision-case-896.4]] · generate
+- 2026-10-29 estimates/estimate-clean-branch-ships-neutral-texts status: failed → failed · raw/2026-10-28/2312/ledger.md#L8 · generate
+- 2026-10-29 decisions/decision-case-897 created · raw/2026-10-28/2312/ledger.md#case-897 · generate
+- 2026-10-29 decisions/decision-case-897.1 created · raw/2026-10-28/2312/ledger.md#case-897.1 · generate
+- 2026-10-29 rules/rule-skill-sprint-open updated: the opening Case writes the merge line of /merge-main and names /pr-review only where the skill stands in the project (case 897.1) · [[decision-case-897.1]] · generate
+- 2026-10-29 estimates/estimate-skill-sprint-open-merges-the-closed-sprint-branch updated: the Criterion replaced whole — the /merge-main line only where the project holds that skill, and /pr-review named the same way · [[decision-case-897.1]] · generate
+- 2026-10-29 decisions/decision-case-897.2 created · raw/2026-10-28/2312/ledger.md#case-897.2 · generate
+- 2026-10-29 rules/rule-skill-sprint-close updated: step 1 names /merge-main only where the project holds that skill (case 897.2) · [[decision-case-897.2]] · generate
+- 2026-10-29 rules/rule-where-to-stop updated: condition 6 names the merge tasks of /pr-review and /merge-main only where the project holds the skill (case 897.2) · [[decision-case-897.2]] · generate
+- 2026-10-29 decisions/decision-case-897.3 created · raw/2026-10-28/2312/ledger.md#case-897.3 · generate
+- 2026-10-29 decisions/decision-case-839 superseded by decision-case-897.3 · [[decision-case-897.3]] · generate
+- 2026-10-29 rules/rule-documentation defer by decision-case-839 superseded · [[decision-case-897.3]] · generate
+- 2026-10-29 decisions/decision-case-793 superseded by decision-case-897.3 · [[decision-case-897.3]] · generate
+- 2026-10-29 rules/rule-page-generation defer by decision-case-793 superseded · [[decision-case-897.3]] · generate
+- 2026-10-29 rules/rule-documentation updated: the merge exception covers any merge of main into a branch, with no skill named; the put-off on the commit of the rendered files taken up and closed, since the close commits each file the render writes (case 897.3) · [[decision-case-897.3]] · generate
+- 2026-10-29 decisions/decision-case-897.4 created · raw/2026-10-28/2312/ledger.md#case-897.4 · generate
+- 2026-10-29 rules/rule-case-protocol updated: the reason of the bracket rule says that guppi ship runs in the repository of GUPPI (case 897.4) · [[decision-case-897.4]] · generate
+- 2026-10-29 decisions/decision-case-897.5 created · raw/2026-10-28/2312/ledger.md#case-897.5 · generate
+- 2026-10-29 estimates/estimate-ledger-write-keeps-the-window-past-a-later-resume updated: the method keeps the tests alone; the check by hand on a past session of GUPPI is gone · [[decision-case-897.5]] · generate
+- 2026-10-29 estimates/estimate-case-build-reads-the-code-it-states updated: the method waits for the first /pre-spec after the Render; the reading at the Retro of a past session is gone · [[decision-case-897.5]] · generate
+- 2026-10-29 decisions/decision-case-897.6 created · raw/2026-10-28/2312/ledger.md#case-897.6 · generate
+- 2026-10-29 estimates/estimate-clean-branch-ships-neutral-texts updated: read again after the texts of case 897 land; the method waits for the librarian's run of session 2312 · [[decision-case-897.6]] · generate
+- 2026-10-29 estimates/estimate-permissions status: pending → passed · raw/2026-10-28/2312/ledger.md#L18 · generate
+- 2026-10-29 rules/rule-spec-reconcile updated: the hook writes any file of case-guppi under cases/, its working note included (case 896.2) · [[decision-case-896.2]] · generate
+- 2026-10-29 rules/rule-vault-layout updated: the merge exception covers any merge of main into a branch, with no skill named (case 897.3) · [[decision-case-897.3]] · generate
+- 2026-10-29 rules/rule-page-generation updated: the merge exception covers any merge of main into a branch, with no skill named; the put-off on the removal of a section taken up and put off again (case 897.3) · [[decision-case-897.3]] · generate
+- 2026-10-29 rules/rule-page-generation deferred · [[decision-case-897.3]] · generate
+- 2026-10-29 entities/entity-glossary updated: Librarian: the merge exception covers any merge of main into a branch, with no skill named (case 897.3) · [[decision-case-897.3]] · generate
+- 2026-10-29 estimates/estimate-case-build-goes-on-after-a-compaction status: pending → passed · raw/2026-10-28/2312/ledger.md#L24 · generate
+- 2026-10-29 estimates/estimate-case-build-writes-the-case status: pending → passed · raw/2026-10-28/2312/ledger.md#L25 · generate
+- 2026-10-29 estimates/estimate-case-check-sends-back-a-faulty-case status: pending → passed · raw/2026-10-28/2312/ledger.md#L26 · generate
+- 2026-10-29 estimates/estimate-skill-sprint-open-merges-the-closed-sprint-branch status: pending → passed · raw/2026-10-28/2312/ledger.md#L27 · generate
+- 2026-10-29 lessons/lesson-orchestration-claimed-a-reading-before-taking-it created · raw/2026-10-28/2312/ledger.md#L28 · generate
+- 2026-10-29 lessons/lesson-case-build-judged-a-check-by-the-last-stretch-of-the-transcript created · raw/2026-10-28/2312/ledger.md#L29 · generate
+- 2026-10-29 insights/insight-case-build-claims-what-code-does-without-reading-it updated: child lesson-case-build-judged-a-check-by-the-last-stretch-of-the-transcript added, reopened from actioned (synthesis) · raw/2026-10-28/2312/ledger.md#L29 · generate
+- 2026-10-29 lessons/lesson-case-build-judged-a-check-by-the-last-stretch-of-the-transcript updated: clustered under insight-case-build-claims-what-code-does-without-reading-it (synthesis) · raw/2026-10-28/2312/ledger.md#L29 · generate
+- 2026-10-29 rules/rule-permissions status: draft → built · cascade · generate
+- 2026-10-29 decisions/decision-case-793 archived · superseded · generate
+- 2026-10-29 decisions/decision-case-839 archived · superseded · generate
+- 2026-10-29 decisions/decision-case-884 archived · superseded · generate
+- 2026-10-29 decisions/decision-case-793 archived · cleanup
+- 2026-10-29 decisions/decision-case-839 archived · cleanup
+- 2026-10-29 decisions/decision-case-884 archived · cleanup
+- 2026-10-29 estimates/estimate-clean-branch-ships-neutral-texts status: failed → failed · raw/2026-10-29/0327/ledger.md#L1 · generate
+- 2026-10-29 decisions/decision-case-898 created · raw/2026-10-29/0327/ledger.md#case-898 · generate
+- 2026-10-29 decisions/decision-case-898.1 created · raw/2026-10-29/0327/ledger.md#case-898.1 · generate
+- 2026-10-29 estimates/estimate-clean-branch-ships-neutral-texts updated: the Criterion replaced whole — a sentence that holds as it reads in an installed project passes, and a method may wait for a kind of moment that comes again in any project · [[decision-case-898.1]] · generate
+- 2026-10-29 decisions/decision-case-898.2 created · raw/2026-10-29/0327/ledger.md#case-898.2 · generate
+- 2026-10-29 estimates/estimate-case-build-reads-no-sibling-file-mid-send updated: method names a kind of moment, not the first send under the new Render · [[decision-case-898.2]] · generate
+- 2026-10-29 estimates/estimate-orchestration-rechecks-a-sibling-after-a-joint-send updated: method names a kind of moment, not the first send under the new Render · [[decision-case-898.2]] · generate
+- 2026-10-29 estimates/estimate-case-build-reads-the-code-it-states updated: method names a kind of moment, not the first /pre-spec under the Render that set this Criterion · [[decision-case-898.2]] · generate
+- 2026-10-29 estimates/estimate-permissions updated: method names a kind of moment, not the first Case file after a past change of the guard · [[decision-case-898.2]] · generate
+- 2026-10-29 decisions/decision-case-898.3 created · raw/2026-10-29/0327/ledger.md#case-898.3 · generate
+- 2026-10-29 estimates/estimate-brief-carries-the-run-facts updated: method names a kind of moment, not the first librarian run under this Render · [[decision-case-898.3]] · generate
+- 2026-10-29 estimates/estimate-language-followed updated: method names a kind of moment, not the next session · [[decision-case-898.3]] · generate
+- 2026-10-29 estimates/estimate-ledger-tail updated: method names a kind of moment, not the /hi of the next session · [[decision-case-898.3]] · generate
+- 2026-10-29 estimates/estimate-context-size-shown-after-each-reply updated: method names the chat, not the VS Code chat · [[decision-case-898.3]] · generate
+- 2026-10-29 estimates/estimate-one-judgment-one-implementation-followed updated: method names a kind of moment, not the next Work Mode session · [[decision-case-898.3]] · generate
+- 2026-10-29 decisions/decision-case-899 created · raw/2026-10-29/0327/ledger.md#case-899 · generate
+- 2026-10-29 decisions/decision-case-899 superseded by decision-case-901.1 · [[decision-case-901.1]] · generate
+- 2026-10-29 decisions/decision-case-899.1 created · raw/2026-10-29/0327/ledger.md#case-899.1 · generate
+- 2026-10-29 decisions/decision-case-899.1 superseded by decision-case-901.1 · [[decision-case-901.1]] · generate
+- 2026-10-29 decisions/decision-case-899.2 created · raw/2026-10-29/0327/ledger.md#case-899.2 · generate
+- 2026-10-29 decisions/decision-case-899.2 superseded by decision-case-901.1 · [[decision-case-901.1]] · generate
+- 2026-10-29 decisions/decision-case-899.3 created · raw/2026-10-29/0327/ledger.md#case-899.3 · generate
+- 2026-10-29 decisions/decision-case-899.3 superseded by decision-case-901.1 · [[decision-case-901.1]] · generate
+- 2026-10-29 decisions/decision-case-899.4 created · raw/2026-10-29/0327/ledger.md#case-899.4 · generate
+- 2026-10-29 decisions/decision-case-899.4 superseded by decision-case-901.1 · [[decision-case-901.1]] · generate
+- 2026-10-29 decisions/decision-case-899.4 superseded by decision-case-901.2 · [[decision-case-901.2]] · generate
+- 2026-10-29 decisions/decision-case-899.5 created · raw/2026-10-29/0327/ledger.md#case-899.5 · generate
+- 2026-10-29 decisions/decision-case-899.5 superseded by decision-case-901.1 · [[decision-case-901.1]] · generate
+- 2026-10-29 decisions/decision-case-899.5 superseded by decision-case-901.3 · [[decision-case-901.3]] · generate
+- 2026-10-29 decisions/decision-case-899.6 created · raw/2026-10-29/0327/ledger.md#case-899.6 · generate
+- 2026-10-29 decisions/decision-case-899.6 superseded by decision-case-901.1 · [[decision-case-901.1]] · generate
+- 2026-10-29 decisions/decision-case-899.6 superseded by decision-case-901.2 · [[decision-case-901.2]] · generate
+- 2026-10-29 decisions/decision-case-899.7 created · raw/2026-10-29/0327/ledger.md#case-899.7 · generate
+- 2026-10-29 decisions/decision-case-899.7 superseded by decision-case-901.1 · [[decision-case-901.1]] · generate
+- 2026-10-29 decisions/decision-case-899.7 superseded by decision-case-901.3 · [[decision-case-901.3]] · generate
+- 2026-10-29 decisions/decision-case-899.8 created · raw/2026-10-29/0327/ledger.md#case-899.8 · generate
+- 2026-10-29 decisions/decision-case-899.8 superseded by decision-case-901.1 · [[decision-case-901.1]] · generate
+- 2026-10-29 decisions/decision-case-899.8 superseded by decision-case-901.4 · [[decision-case-901.4]] · generate
+- 2026-10-29 decisions/decision-case-899.9 created · raw/2026-10-29/0327/ledger.md#case-899.9 · generate
+- 2026-10-29 decisions/decision-case-899.9 superseded by decision-case-901.1 · [[decision-case-901.1]] · generate
+- 2026-10-29 decisions/decision-case-899.9 superseded by decision-case-901.5 · [[decision-case-901.5]] · generate
+- 2026-10-29 decisions/decision-case-899.10 created · raw/2026-10-29/0327/ledger.md#case-899.10 · generate
+- 2026-10-29 decisions/decision-case-899.10 superseded by decision-case-901.1 · [[decision-case-901.1]] · generate
+- 2026-10-29 decisions/decision-case-899.10 superseded by decision-case-901.4 · [[decision-case-901.4]] · generate
+- 2026-10-29 decisions/decision-case-900 created · raw/2026-10-29/0327/ledger.md#case-900 · generate
+- 2026-10-29 decisions/decision-case-900.1 created · raw/2026-10-29/0327/ledger.md#case-900.1 · generate
+- 2026-10-29 decisions/decision-case-862 superseded by decision-case-900.1 · [[decision-case-900.1]] · generate
+- 2026-10-29 estimates/estimate-git-context-offers-git-init defer by decision-case-862 superseded · [[decision-case-900.1]] · generate
+- 2026-10-29 estimates/estimate-git-context-offers-git-init updated: the defer retired, the reading taken at the install stop of Work Mode; the method states that it runs where the command ship stands · [[decision-case-900.1]] · generate
+- 2026-10-29 decisions/decision-case-900.2 created · raw/2026-10-29/0327/ledger.md#case-900.2 · generate
+- 2026-10-29 decisions/decision-case-885 superseded by decision-case-900.2 · [[decision-case-900.2]] · generate
+- 2026-10-29 estimates/estimate-clean-branch-writes-the-session-files defer by decision-case-885 superseded · [[decision-case-900.2]] · generate
+- 2026-10-29 estimates/estimate-clean-branch-writes-the-session-files updated: the defer retired, the reading taken at the install stop of Work Mode · [[decision-case-900.2]] · generate
+- 2026-10-29 decisions/decision-case-900.3 created · raw/2026-10-29/0327/ledger.md#case-900.3 · generate
+- 2026-10-29 decisions/decision-case-862 superseded by decision-case-900.3 · [[decision-case-900.3]] · generate
+- 2026-10-29 estimates/estimate-guppi-package-is-ready-after-the-install defer by decision-case-862 superseded · [[decision-case-900.3]] · generate
+- 2026-10-29 estimates/estimate-guppi-package-is-ready-after-the-install updated: the defer retired, the reading taken at the install stop of Work Mode; the method states that it runs where the command ship stands and names no Estimate the clean version leaves out · [[decision-case-900.3]] · generate
+- 2026-10-29 decisions/decision-case-900.4 created · raw/2026-10-29/0327/ledger.md#case-900.4 · generate
+- 2026-10-29 decisions/decision-case-862 superseded by decision-case-900.4 · [[decision-case-900.4]] · generate
+- 2026-10-29 estimates/estimate-plugin-install-offers-to-install-uv defer by decision-case-862 superseded · [[decision-case-900.4]] · generate
+- 2026-10-29 estimates/estimate-plugin-install-offers-to-install-uv updated: the defer retired, the reading taken at the install stop of Work Mode · [[decision-case-900.4]] · generate
+- 2026-10-29 decisions/decision-case-900.5 created · raw/2026-10-29/0327/ledger.md#case-900.5 · generate
+- 2026-10-29 decisions/decision-case-862 superseded by decision-case-900.5 · [[decision-case-900.5]] · generate
+- 2026-10-29 estimates/estimate-plugin-install-undoes-the-copy-when-uv-sync-fails defer by decision-case-862 superseded · [[decision-case-900.5]] · generate
+- 2026-10-29 estimates/estimate-plugin-install-undoes-the-copy-when-uv-sync-fails updated: the defer retired, the reading taken at the install stop of Work Mode · [[decision-case-900.5]] · generate
+- 2026-10-29 decisions/decision-case-901 created · raw/2026-10-29/0327/ledger.md#case-901 · generate
+- 2026-10-29 decisions/decision-case-901.1 created · raw/2026-10-29/0327/ledger.md#case-901.1 · generate
+- 2026-10-29 estimates/estimate-sprint-close-next-session-opens-the-sprint updated: the Criterion replaced whole — it names no Estimate that the clean version does not hold · [[decision-case-901.1]] · generate
+- 2026-10-29 decisions/decision-case-901.2 created · raw/2026-10-29/0327/ledger.md#case-901.2 · generate
+- 2026-10-29 estimates/estimate-orchestration-batches-cases-out-at-once updated: the Criterion replaced whole — it names no Estimate that the clean version does not hold; the method reads the Render as it stands · [[decision-case-901.2]] · generate
+- 2026-10-29 decisions/decision-case-901.3 created · raw/2026-10-29/0327/ledger.md#case-901.3 · generate
+- 2026-10-29 estimates/estimate-case-protocol-case-form updated: the Criterion replaced whole — it names no Estimate that the clean version does not hold · [[decision-case-901.3]] · generate
+- 2026-10-29 decisions/decision-case-901.4 created · raw/2026-10-29/0327/ledger.md#case-901.4 · generate
+- 2026-10-29 estimates/estimate-materialize-lifts-a-lesson updated: the Criterion replaced whole — the yamls of earlier sessions, not a past day of GUPPI · [[decision-case-901.4]] · generate
+- 2026-10-29 decisions/decision-case-901.5 created · raw/2026-10-29/0327/ledger.md#case-901.5 · generate
+- 2026-10-29 estimates/estimate-materialize-judges-a-fence updated: the Criterion replaced whole — no list of the code names a past change of GUPPI removed · [[decision-case-901.5]] · generate
+- 2026-10-29 estimates/estimate-git-context-offers-git-init status: pending → passed · raw/2026-10-29/0327/ledger.md#L32 · generate
+- 2026-10-29 estimates/estimate-clean-branch-writes-the-session-files status: pending → passed · raw/2026-10-29/0327/ledger.md#L33 · generate
+- 2026-10-29 estimates/estimate-guppi-package-is-ready-after-the-install status: pending → passed · raw/2026-10-29/0327/ledger.md#L34 · generate
+- 2026-10-29 estimates/estimate-plugin-install-offers-to-install-uv status: pending → passed · raw/2026-10-29/0327/ledger.md#L35 · generate
+- 2026-10-29 estimates/estimate-plugin-install-undoes-the-copy-when-uv-sync-fails status: pending → passed · raw/2026-10-29/0327/ledger.md#L36 · generate
+- 2026-10-29 estimates/estimate-sprint-close-next-session-opens-the-sprint status: pending → passed · raw/2026-10-29/0327/ledger.md#L37 · generate
+- 2026-10-29 estimates/estimate-orchestration-batches-cases-out-at-once status: pending → passed · raw/2026-10-29/0327/ledger.md#L38 · generate
+- 2026-10-29 estimates/estimate-case-protocol-case-form status: pending → passed · raw/2026-10-29/0327/ledger.md#L39 · generate
+- 2026-10-29 estimates/estimate-materialize-lifts-a-lesson status: pending → passed · raw/2026-10-29/0327/ledger.md#L40 · generate
+- 2026-10-29 estimates/estimate-materialize-judges-a-fence status: pending → passed · raw/2026-10-29/0327/ledger.md#L41 · generate
+- 2026-10-29 lessons/lesson-plugin-cli-withholds-approval-of-a-long-plan created · raw/2026-10-29/0327/ledger.md#L42 · generate
+- 2026-10-29 lessons/lesson-sprint-open-asks-no-goal-of-a-new-project created · raw/2026-10-29/0327/ledger.md#L43 · generate
+- 2026-10-29 lessons/lesson-plugin-install-hooks-of-the-copy-run-at-once created · raw/2026-10-29/0327/ledger.md#L44 · generate
+- 2026-10-29 lessons/lesson-orchestration-retyped-a-ratification-line created · raw/2026-10-29/0327/ledger.md#L45 · generate
+- 2026-10-29 insights/insight-orchestration-writes-from-its-own-reading created · raw/2026-10-29/0327/ledger.md#L45 · generate
+- 2026-10-29 lessons/lesson-orchestration-claimed-a-reading-before-taking-it updated: clustered under insight-orchestration-writes-from-its-own-reading (synthesis) · raw/2026-10-29/0327/ledger.md#L45 · generate
+- 2026-10-29 lessons/lesson-orchestration-retyped-a-ratification-line updated: clustered under insight-orchestration-writes-from-its-own-reading (synthesis) · raw/2026-10-29/0327/ledger.md#L45 · generate
+- 2026-10-29 rules/rule-git-context status: draft → built · cascade · generate
+- 2026-10-29 rules/rule-guppi-package status: draft → built · cascade · generate
+- 2026-10-29 rules/rule-plugin-install status: draft → built · cascade · generate
+- 2026-10-29 decisions/decision-case-862 archived · superseded · generate
+- 2026-10-29 decisions/decision-case-885 archived · superseded · generate
+- 2026-10-29 decisions/decision-case-899.1 archived · superseded · generate
+- 2026-10-29 decisions/decision-case-899.10 archived · superseded · generate
+- 2026-10-29 decisions/decision-case-899.2 archived · superseded · generate
+- 2026-10-29 decisions/decision-case-899.3 archived · superseded · generate
+- 2026-10-29 decisions/decision-case-899.4 archived · superseded · generate
+- 2026-10-29 decisions/decision-case-899.5 archived · superseded · generate
+- 2026-10-29 decisions/decision-case-899.6 archived · superseded · generate
+- 2026-10-29 decisions/decision-case-899.7 archived · superseded · generate
+- 2026-10-29 decisions/decision-case-899.8 archived · superseded · generate
+- 2026-10-29 decisions/decision-case-899.9 archived · superseded · generate
+- 2026-10-29 decisions/decision-case-899 archived · superseded · generate
+- 2026-10-29 decisions/decision-case-862 archived · cleanup
+- 2026-10-29 decisions/decision-case-885 archived · cleanup
+- 2026-10-29 decisions/decision-case-899.1 archived · cleanup
+- 2026-10-29 decisions/decision-case-899.10 archived · cleanup
+- 2026-10-29 decisions/decision-case-899.2 archived · cleanup
+- 2026-10-29 decisions/decision-case-899.3 archived · cleanup
+- 2026-10-29 decisions/decision-case-899.4 archived · cleanup
+- 2026-10-29 decisions/decision-case-899.5 archived · cleanup
+- 2026-10-29 decisions/decision-case-899.6 archived · cleanup
+- 2026-10-29 decisions/decision-case-899.7 archived · cleanup
+- 2026-10-29 decisions/decision-case-899.8 archived · cleanup
+- 2026-10-29 decisions/decision-case-899.9 archived · cleanup
+- 2026-10-29 decisions/decision-case-899 archived · cleanup
+- 2026-10-29 estimates/estimate-clean-branch-ships-neutral-texts status: pending → passed · raw/2026-10-29/1930/ledger.md#L1 · generate
+- 2026-10-29 decisions/decision-case-902 created · raw/2026-10-29/1930/ledger.md#case-902 · generate
+- 2026-10-29 decisions/decision-case-885 superseded by decision-case-902 · [[decision-case-902]] · generate
+- 2026-10-29 estimates/estimate-spec-write-writes-a-defer defer by decision-case-885 superseded · [[decision-case-902]] · generate
+- 2026-10-29 decisions/decision-case-891 superseded by decision-case-902 · [[decision-case-902]] · generate
+- 2026-10-29 estimates/estimate-spec-write-writes-a-defer defer by decision-case-891 superseded · [[decision-case-902]] · generate
+- 2026-10-29 estimates/estimate-spec-write-writes-a-defer updated: the defers of decision-case-885 and decision-case-891 taken up: the by-hand reading they waited for passed on 2026-10-26 · [[decision-case-902]] · generate
+- 2026-10-29 decisions/decision-case-903 created · raw/2026-10-29/1930/ledger.md#case-903 · generate
+- 2026-10-29 decisions/decision-case-903.1 created · raw/2026-10-29/1930/ledger.md#case-903.1 · generate
+- 2026-10-29 decisions/decision-case-885 superseded by decision-case-903.1 · [[decision-case-903.1]] · generate
+- 2026-10-29 estimates/estimate-close-commits defer by decision-case-885 superseded · [[decision-case-903.1]] · generate
+- 2026-10-29 estimates/estimate-close-commits updated: the Criterion replaced whole without the report, which estimate-close-reports-in-twenty-lines checks; the method waits for a librarian's run that holds the Render of rule-close, and reads no transcript · [[decision-case-903.1]] · generate
+- 2026-10-29 decisions/decision-case-903.2 created · raw/2026-10-29/1930/ledger.md#case-903.2 · generate
+- 2026-10-29 estimates/estimate-close-reports-in-twenty-lines created · [[decision-case-903.2]] · generate
+- 2026-10-29 rules/rule-close estimate estimate-close-reports-in-twenty-lines added · [[decision-case-903.2]] · generate
+- 2026-10-29 decisions/decision-case-904 created · raw/2026-10-29/1930/ledger.md#case-904 · generate
+- 2026-10-29 decisions/decision-case-904.1 created · raw/2026-10-29/1930/ledger.md#case-904.1 · generate
+- 2026-10-29 estimates/estimate-case-check-sends-back-a-faulty-case updated: the Criterion replaced whole — the check reads only the files case-<N>.md that case-guppi wrote; the old path of the answer text is gone · [[decision-case-904.1]] · generate
+- 2026-10-29 rules/rule-spec-reconcile updated: How it works removed by hand, a one-off, its facts in the docstring of .guppi/guppi/ratified.py; the clause on the old path of rule-case-check dropped · [[decision-case-904.1]] · generate
+- 2026-10-29 decisions/decision-case-904.2 created · raw/2026-10-29/1930/ledger.md#case-904.2 · generate
+- 2026-10-29 estimates/estimate-case-check-sends-back-a-ratified-case-in-another-shape updated: the Criterion replaced whole — a file of sub-cases alone gets no finding, in place of an answer on the old path · [[decision-case-904.2]] · generate
+- 2026-10-29 decisions/decision-case-904.3 created · raw/2026-10-29/1930/ledger.md#case-904.3 · generate
+- 2026-10-29 estimates/estimate-case-example-passes-the-check updated: the Criterion replaced whole — the test reads case-example.md alone, and a missing file fails both tests with its name · [[decision-case-904.3]] · generate
+- 2026-10-29 rules/rule-case-example updated: implementation_ref names the test of the example · [[decision-case-904.3]] · generate
+- 2026-10-29 decisions/decision-case-905 created · raw/2026-10-29/1930/ledger.md#case-905 · generate
+- 2026-10-29 decisions/decision-case-905 superseded by decision-case-912.1 · [[decision-case-912.1]] · generate
+- 2026-10-29 decisions/decision-case-907 created · raw/2026-10-29/1930/ledger.md#case-907 · generate
+- 2026-10-29 rules/rule-ratification deferred · [[decision-case-907]] · generate
+- 2026-10-29 decisions/decision-case-908 created · raw/2026-10-29/1930/ledger.md#case-908 · generate
+- 2026-10-29 decisions/decision-case-908.1 created · raw/2026-10-29/1930/ledger.md#case-908.1 · generate
+- 2026-10-29 estimates/estimate-permissions updated: the Criterion replaced whole — the transcripts folder is named as the one the Render of rule-permissions names, not by the folder name of the repository of GUPPI · [[decision-case-908.1]] · generate
+- 2026-10-29 decisions/decision-case-908.2 created · raw/2026-10-29/1930/ledger.md#case-908.2 · generate
+- 2026-10-29 estimates/estimate-orchestration-forwards-a-discussion-question updated: the Criterion replaced whole — the answer is shown in the language of the chat, not named as Russian; the method is read at the Retro of a session that holds such a question, from its own tool calls, not in the transcript of a later session · [[decision-case-908.2]] · generate
+- 2026-10-29 decisions/decision-case-909 created · raw/2026-10-29/1930/ledger.md#case-909 · generate
+- 2026-10-29 rules/rule-spec-capture deferred · [[decision-case-909]] · generate
+- 2026-10-29 decisions/decision-case-910 created · raw/2026-10-29/1930/ledger.md#case-910 · generate
+- 2026-10-29 rules/rule-skill-sprint-open deferred · [[decision-case-910]] · generate
+- 2026-10-29 decisions/decision-case-911 created · raw/2026-10-29/1930/ledger.md#case-911 · generate
+- 2026-10-29 rules/rule-plugin-install deferred · [[decision-case-911]] · generate
+- 2026-10-29 decisions/decision-case-912 created · raw/2026-10-29/1930/ledger.md#case-912 · generate
+- 2026-10-29 decisions/decision-case-912.1 created · raw/2026-10-29/1930/ledger.md#case-912.1 · generate
+- 2026-10-29 rules/rule-plugin-install updated: the install copies .claude/settings.json only after uv sync passes, so no hook of the copy runs before uv sync or after a rollback · [[decision-case-912.1]] · generate
+- 2026-10-29 estimates/estimate-plugin-install-runs-no-hook-before-uv-sync created · [[decision-case-912.1]] · generate
+- 2026-10-29 rules/rule-plugin-install estimate estimate-plugin-install-runs-no-hook-before-uv-sync added · [[decision-case-912.1]] · generate
+- 2026-10-29 decisions/decision-case-912.2 created · raw/2026-10-29/1930/ledger.md#case-912.2 · generate
+- 2026-10-29 estimates/estimate-guppi-package-is-ready-after-the-install updated: the Criterion replaced whole — the install copies every file but .claude/settings.json before uv sync, and that file after uv sync passes · [[decision-case-912.2]] · generate
+- 2026-10-29 decisions/decision-case-908.3 created · raw/2026-10-29/1930/ledger.md#case-908.3 · generate
+- 2026-10-29 estimates/estimate-orchestration-shows-the-built-case updated: the Criterion replaced whole — the round, the name of a Case and its short text are shown in the language of the chat, not named as Russian · [[decision-case-908.3]] · generate
+- 2026-10-29 estimates/estimate-case-check-sends-back-a-faulty-case status: pending → passed · raw/2026-10-29/1930/ledger.md#L22 · generate
+- 2026-10-29 estimates/estimate-case-check-sends-back-a-ratified-case-in-another-shape status: pending → passed · raw/2026-10-29/1930/ledger.md#L23 · generate
+- 2026-10-29 estimates/estimate-case-example-passes-the-check status: pending → passed · raw/2026-10-29/1930/ledger.md#L24 · generate
+- 2026-10-29 estimates/estimate-orchestration-forwards-a-discussion-question status: pending → passed · raw/2026-10-29/1930/ledger.md#L25 · generate
+- 2026-10-29 lessons/lesson-case-build-changes-a-step-without-reading-what-reads-it created · raw/2026-10-29/1930/ledger.md#L26 · generate
+- 2026-10-29 insights/insight-case-build-changes-a-step-without-reading-its-readers created · raw/2026-10-29/1930/ledger.md#L26 · generate
+- 2026-10-29 lessons/lesson-case-build-claims-a-page-stands-without-reading-the-path-it-changes updated: clustered under insight-case-build-changes-a-step-without-reading-its-readers (synthesis) · raw/2026-10-29/1930/ledger.md#L26 · generate
+- 2026-10-29 lessons/lesson-case-build-changes-a-step-without-reading-what-reads-it updated: clustered under insight-case-build-changes-a-step-without-reading-its-readers (synthesis) · raw/2026-10-29/1930/ledger.md#L26 · generate
+- 2026-10-29 rules/rule-clean-branch status: draft → built · cascade · generate
+- 2026-10-29 rules/rule-guppi-package status: built → draft · cascade · generate
+- 2026-10-29 rules/rule-permissions status: built → draft · cascade · generate
+- 2026-10-29 rules/rule-plugin-install status: built → draft · cascade · generate
+- 2026-10-29 decisions/decision-case-905 archived · superseded · generate
+- 2026-10-29 decisions/decision-case-905 archived · cleanup
+- 2026-10-30 estimates/estimate-close-commits status: pending → passed · raw/2026-10-29/2341/ledger.md#L1 · generate
+- 2026-10-30 estimates/estimate-permissions status: pending → passed · raw/2026-10-29/2341/ledger.md#L2 · generate
+- 2026-10-30 estimates/estimate-close-reports-in-twenty-lines status: pending → failed · raw/2026-10-29/2341/ledger.md#L3 · generate
+- 2026-10-30 lessons/lesson-librarian-writes-a-total-no-count-printed created · raw/2026-10-29/2341/ledger.md#L4 · generate
+- 2026-10-30 estimates/estimate-close-reports-in-twenty-lines status: failed → passed · raw/2026-10-29/2341/ledger.md#L5 · generate
+- 2026-10-30 decisions/decision-case-913 created · raw/2026-10-29/2341/ledger.md#case-913 · generate
+- 2026-10-30 rules/rule-close updated: the report gives each part another step of the frame sends to it, no test result and no list of files, and has no limit of lines · [[decision-case-913]] · generate
+- 2026-10-30 estimates/estimate-close-reports-the-run renamed from `estimate-close-reports-in-twenty-lines` · [[decision-case-913]] · generate
+- 2026-10-30 rules/rule-close ref `estimate-close-reports-in-twenty-lines` → `estimate-close-reports-the-run` · [[decision-case-913]] · generate
+- 2026-10-30 estimates/estimate-close-reports-the-run updated: the Criterion replaced whole — the report gives each part its frame sends to it, no test result and no list of files, and has no limit of lines; renamed from estimate-close-reports-in-twenty-lines · [[decision-case-913]] · generate
+- 2026-10-30 estimates/estimate-close-commits status: passed → failed · raw/2026-10-29/2341/ledger.md#L8 · generate
+- 2026-10-30 decisions/decision-case-914 created · raw/2026-10-29/2341/ledger.md#case-914 · generate
+- 2026-10-30 estimates/estimate-close-commits updated: the Criterion replaced whole — guppi render --paths ends each line with a bare line feed, on Windows too, and the close command passes each path to git add as it stands · [[decision-case-914]] · generate
+- 2026-10-30 decisions/decision-case-915 created · raw/2026-10-29/2341/ledger.md#case-915 · generate
+- 2026-10-30 decisions/decision-case-915.1 created · raw/2026-10-29/2341/ledger.md#case-915.1 · generate
+- 2026-10-30 rules/rule-ledger-write updated: the hook no longer reminds the agent of a lesson with no mark; the Case carries the mark · [[decision-case-915.1]] · generate
+- 2026-10-30 estimates/estimate-ledger-write-reminds-of-the-mark-on-a-decision-line updated: the Criterion replaced whole — no reminder of a lesson with no mark · [[decision-case-915.1]] · generate
+- 2026-10-30 rules/rule-orchestration updated: no reply answers a reminder of a lesson with no mark; the reply that acknowledges a ratification carries the mark the summary holds · [[decision-case-915.1]] · generate
+- 2026-10-30 rules/rule-prespec-onward updated: the reminder of a lesson with no mark is gone from the refusals it follows · [[decision-case-915.1]] · generate
+- 2026-10-30 decisions/decision-case-915.2 created · raw/2026-10-29/2341/ledger.md#case-915.2 · generate
+- 2026-10-30 rules/rule-case-build updated: case-guppi weighs each error lesson of the session with no mark and writes the addresses mark on the Case that fixes it · [[decision-case-915.2]] · generate
+- 2026-10-30 estimates/estimate-case-build-marks-the-lesson-its-case-fixes created · [[decision-case-915.2]] · generate
+- 2026-10-30 estimates/estimate-case-build-marks-the-lesson-its-case-fixes status: pending → passed · raw/2026-10-29/2341/ledger.md#L31 · generate
+- 2026-10-30 rules/rule-case-build estimate estimate-case-build-marks-the-lesson-its-case-fixes added · [[decision-case-915.2]] · generate
+- 2026-10-30 decisions/decision-case-915.3 created · raw/2026-10-29/2341/ledger.md#case-915.3 · generate
+- 2026-10-30 rules/rule-ledger-write updated: the hold of a lesson written after a Case covers only an error lesson · [[decision-case-915.3]] · generate
+- 2026-10-30 estimates/estimate-ledger-write-asks-for-the-mark-of-a-lesson updated: the Criterion replaced whole — only an error lesson is held for its mark · [[decision-case-915.3]] · generate
+- 2026-10-30 decisions/decision-case-916 created · raw/2026-10-29/2341/ledger.md#case-916 · generate
+- 2026-10-30 decisions/decision-case-916.1 created · raw/2026-10-29/2341/ledger.md#case-916.1 · generate
+- 2026-10-30 rules/rule-orchestration updated: an Other Case line that names a Frontier item with no Case yet keeps its change for that item's Case, sends it to that item's case-guppi when the item is in the same batch, or sends it back to the Case that wrote it when the item ends with no Case · [[decision-case-916.1]] · generate
+- 2026-10-30 estimates/estimate-orchestration-passes-a-change-to-an-item-not-built created · [[decision-case-916.1]] · generate
+- 2026-10-30 estimates/estimate-orchestration-passes-a-change-to-an-item-not-built status: pending → passed · raw/2026-10-29/2341/ledger.md#L33 · generate
+- 2026-10-30 rules/rule-orchestration estimate estimate-orchestration-passes-a-change-to-an-item-not-built added · [[decision-case-916.1]] · generate
+- 2026-10-30 estimates/estimate-orchestration-shows-the-built-case updated: the method waits for a line Other Case that names a Case of the session · [[decision-case-916.1]] · generate
+- 2026-10-30 estimates/estimate-orchestration-signs-items-taken-together updated: the method waits for a line Other Case that names a Case of the session · [[decision-case-916.1]] · generate
+- 2026-10-30 decisions/decision-case-916.2 created · raw/2026-10-29/2341/ledger.md#case-916.2 · generate
+- 2026-10-30 rules/rule-case-build updated: case-guppi names a Frontier item with no Case yet on the Other Case line, and the Case of that item takes the change its prompt carries · [[decision-case-916.2]] · generate
+- 2026-10-30 estimates/estimate-case-build-names-an-item-not-built-on-the-other-case-line created · [[decision-case-916.2]] · generate
+- 2026-10-30 estimates/estimate-case-build-names-an-item-not-built-on-the-other-case-line status: pending → passed · raw/2026-10-29/2341/ledger.md#L34 · generate
+- 2026-10-30 rules/rule-case-build estimate estimate-case-build-names-an-item-not-built-on-the-other-case-line added · [[decision-case-916.2]] · generate
+- 2026-10-30 decisions/decision-case-917 created · raw/2026-10-29/2341/ledger.md#case-917 · generate
+- 2026-10-30 decisions/decision-case-917.1 created · raw/2026-10-29/2341/ledger.md#case-917.1 · generate
+- 2026-10-30 estimates/estimate-sprint-close-moves-old-event-logs updated: the Criterion replaced whole — the moved logs are left out of git by vault/.gitignore, and the method reads that file · [[decision-case-917.1]] · generate
+- 2026-10-30 decisions/decision-case-917.2 created · raw/2026-10-29/2341/ledger.md#case-917.2 · generate
+- 2026-10-30 estimates/estimate-event-log-records updated: the Criterion replaced whole — git check-ignore reports the log ignored by vault/.gitignore; the method drops the /hi readings by hand · [[decision-case-917.2]] · generate
+- 2026-10-30 decisions/decision-case-918 created · raw/2026-10-29/2341/ledger.md#case-918 · generate
+- 2026-10-30 decisions/decision-case-918.1 created · raw/2026-10-29/2341/ledger.md#case-918.1 · generate
+- 2026-10-30 estimates/estimate-case-build-records-the-rounds-in-recommend updated: the Criterion replaced whole — the answer stands in the language of the repository, named by its role · [[decision-case-918.1]] · generate
+- 2026-10-30 decisions/decision-case-918.2 created · raw/2026-10-29/2341/ledger.md#case-918.2 · generate
+- 2026-10-30 estimates/estimate-case-build-writes-the-case updated: the Criterion replaced whole — the round and the Case stand in the language of the repository, named by its role · [[decision-case-918.2]] · generate
+- 2026-10-30 decisions/decision-case-918.3 created · raw/2026-10-29/2341/ledger.md#case-918.3 · generate
+- 2026-10-30 estimates/estimate-python-utf8-output-intact updated: the Criterion replaced whole — the character lies outside the code page of the locale, not cp1252 · [[decision-case-918.3]] · generate
+- 2026-10-30 decisions/decision-case-918.4 created · raw/2026-10-29/2341/ledger.md#case-918.4 · generate
+- 2026-10-30 estimates/estimate-guppi-package-is-ready-after-the-install updated: the Criterion replaced whole and the method set — both state that the install starts in the repository of GUPPI · [[decision-case-918.4]] · generate
+- 2026-10-30 estimates/estimate-ledger-write-reminds-of-the-mark-on-a-decision-line status: pending → passed · raw/2026-10-29/2341/ledger.md#L30 · generate
+- 2026-10-30 estimates/estimate-ledger-write-asks-for-the-mark-of-a-lesson status: pending → passed · raw/2026-10-29/2341/ledger.md#L32 · generate
+- 2026-10-30 estimates/estimate-sprint-close-moves-old-event-logs status: pending → passed · raw/2026-10-29/2341/ledger.md#L35 · generate
+- 2026-10-30 estimates/estimate-event-log-records status: pending → passed · raw/2026-10-29/2341/ledger.md#L36 · generate
+- 2026-10-30 estimates/estimate-case-build-records-the-rounds-in-recommend status: pending → passed · raw/2026-10-29/2341/ledger.md#L37 · generate
+- 2026-10-30 estimates/estimate-case-build-writes-the-case status: pending → passed · raw/2026-10-29/2341/ledger.md#L38 · generate
+- 2026-10-30 estimates/estimate-python-utf8-output-intact status: pending → passed · raw/2026-10-29/2341/ledger.md#L39 · generate
+- 2026-10-30 lessons/lesson-hi-reads-the-end-state-of-a-command-that-failed-first created · raw/2026-10-29/2341/ledger.md#L40 · generate
+- 2026-10-30 lessons/lesson-hi-asks-a-reading-of-a-text-it-names-no-place-of created · raw/2026-10-29/2341/ledger.md#L41 · generate
+- 2026-10-30 rules/rule-permissions status: draft → built · cascade · generate
+- 2026-10-30 estimates/estimate-close-commits status: pending → passed · raw/2026-10-30/0304/ledger.md#L1 · generate
+- 2026-10-30 estimates/estimate-plugin-install-runs-no-hook-before-uv-sync status: pending → passed · raw/2026-10-30/0304/ledger.md#L2 · generate
+- 2026-10-30 decisions/decision-case-919 created · raw/2026-10-30/0304/ledger.md#case-919 · generate
+- 2026-10-30 decisions/decision-case-919.1 created · raw/2026-10-30/0304/ledger.md#case-919.1 · generate
+- 2026-10-30 estimates/estimate-clean-branch-code-holds-pointers-only-in-brackets updated: pending again: guppi ship --check printed a line on .guppi/tests/test_render.py; the Criterion stands · [[decision-case-919.1]] · generate
+- 2026-10-30 decisions/decision-case-919.2 created · raw/2026-10-30/0304/ledger.md#case-919.2 · generate
+- 2026-10-30 estimates/estimate-clean-branch-tests-judge-the-live-code created · [[decision-case-919.2]] · generate
+- 2026-10-30 estimates/estimate-clean-branch-tests-judge-the-live-code status: pending → passed · raw/2026-10-30/0304/ledger.md#L34 · generate
+- 2026-10-30 rules/rule-clean-branch estimate estimate-clean-branch-tests-judge-the-live-code added · [[decision-case-919.2]] · generate
+- 2026-10-30 rules/rule-clean-branch updated: a test of guppi test judges the code and the tests under .guppi/ for a pointer outside its bracket · [[decision-case-919.2]] · generate
+- 2026-10-30 decisions/decision-case-920 created · raw/2026-10-30/0304/ledger.md#case-920 · generate
+- 2026-10-30 decisions/decision-case-920.1 created · raw/2026-10-30/0304/ledger.md#case-920.1 · generate
+- 2026-10-30 estimates/estimate-compact-recall-reloads updated: the Criterion replaced whole — the example session folder is a pattern, not a folder of this repository · [[decision-case-920.1]] · generate
+- 2026-10-30 decisions/decision-case-920.2 created · raw/2026-10-30/0304/ledger.md#case-920.2 · generate
+- 2026-10-30 estimates/estimate-ask-query-before-a-create updated: the Criterion replaced whole — the languages are named by their role · [[decision-case-920.2]] · generate
+- 2026-10-30 decisions/decision-case-920.3 created · raw/2026-10-30/0304/ledger.md#case-920.3 · generate
+- 2026-10-30 estimates/estimate-synthesis-keeps-actioned-by-the-mark updated: the Criterion replaced whole — the case number stands in a pointer bracket; the method names its event · [[decision-case-920.3]] · generate
+- 2026-10-30 decisions/decision-case-920.4 created · raw/2026-10-30/0304/ledger.md#case-920.4 · generate
+- 2026-10-30 estimates/estimate-synthesis-clusters updated: the Criterion replaced whole — the flag of a read is named in the repository of GUPPI only; the method names its event · [[decision-case-920.4]] · generate
+- 2026-10-30 decisions/decision-case-920.5 created · raw/2026-10-30/0304/ledger.md#case-920.5 · generate
+- 2026-10-30 decisions/decision-case-893.1 superseded by decision-case-920.5 · [[decision-case-920.5]] · generate
+- 2026-10-30 rules/rule-clean-branch defer by decision-case-893.1 superseded · [[decision-case-920.5]] · generate
+- 2026-10-30 rules/rule-clean-branch updated: the defer of case 893.1 taken up: its four Criteria rewritten by case 920, its other checks held by a Frontier item or passed · [[decision-case-920.5]] · generate
+- 2026-10-30 decisions/decision-case-921 created · raw/2026-10-30/0304/ledger.md#case-921 · generate
+- 2026-10-30 rules/rule-skill-hi updated: an Ask question that asks the person to judge a text names its place and quotes it when it stands in a file; the reading line names that place as its source · [[decision-case-921]] · generate
+- 2026-10-30 estimates/estimate-hi-takes-its-readings updated: the Criterion replaced whole — an Ask question that asks the person to judge a text names its place and quotes it when it stands in a file, and the reading line names that place · [[decision-case-921]] · generate
+- 2026-10-30 decisions/decision-case-922 created · raw/2026-10-30/0304/ledger.md#case-922 · generate
+- 2026-10-30 estimates/estimate-ratification-case-id-carries-the-sprint updated: the Criterion replaced whole — a sentence states that, in the repository of GUPPI, PLAIN_SPRINTS names the sprints opened before sprint ids came in · [[decision-case-922]] · generate
+- 2026-10-30 decisions/decision-case-923 created · raw/2026-10-30/0304/ledger.md#case-923 · generate
+- 2026-10-30 rules/rule-orchestration updated: the main agent states what a subagent did only after it reads the fact in its transcript (case 923) · [[decision-case-923]] · generate
+- 2026-10-30 estimates/estimate-orchestration-states-a-subagent-fact-from-its-transcript created · [[decision-case-923]] · generate
+- 2026-10-30 rules/rule-orchestration estimate estimate-orchestration-states-a-subagent-fact-from-its-transcript added · [[decision-case-923]] · generate
+- 2026-10-30 insights/insight-orchestration-writes-from-its-own-reading updated: actioned: the main agent states what a subagent did only after it reads the fact in its transcript, in rule-orchestration; the ratification lines of a showing were already copied from the summary and checked by rule-case-check (case 923) · [[decision-case-923]] · generate
+- 2026-10-30 decisions/decision-case-924 created · raw/2026-10-30/0304/ledger.md#case-924 · generate
+- 2026-10-30 rules/rule-case-build updated: case-guppi reads the steps and skills that read or repeat the output of a step its Case changes, and the new path its Case adds · [[decision-case-924]] · generate
+- 2026-10-30 estimates/estimate-case-build-reads-the-readers-of-a-changed-step created · [[decision-case-924]] · generate
+- 2026-10-30 rules/rule-case-build estimate estimate-case-build-reads-the-readers-of-a-changed-step added · [[decision-case-924]] · generate
+- 2026-10-30 insights/insight-case-build-changes-a-step-without-reading-its-readers updated: actioned: case-guppi reads the steps that read or repeat a step its Case changes · [[decision-case-924]] · generate
+- 2026-10-30 decisions/decision-case-925 created · raw/2026-10-30/0304/ledger.md#case-925 · generate
+- 2026-10-30 decisions/decision-case-925.1 created · raw/2026-10-30/0304/ledger.md#case-925.1 · generate
+- 2026-10-30 rules/rule-search-leaves-out-decisions updated: the hook refuses a Read of a Decision page and a Grep inside vault/wiki/decisions/ by ask-guppi (case 925.1) · [[decision-case-925.1]] · generate
+- 2026-10-30 rules/rule-hook-registry updated: the hook grepguard registered on PreToolUse of Read beside pageread (case 925.1) · [[decision-case-925.1]] · generate
+- 2026-10-30 estimates/estimate-search-leaves-out-decisions-refuses-ask-guppi created · [[decision-case-925.1]] · generate
+- 2026-10-30 rules/rule-search-leaves-out-decisions estimate estimate-search-leaves-out-decisions-refuses-ask-guppi added · [[decision-case-925.1]] · generate
+- 2026-10-30 decisions/decision-case-925.2 created · raw/2026-10-30/0304/ledger.md#case-925.2 · generate
+- 2026-10-30 estimates/estimate-search-leaves-out-decisions-by-the-grep-hook updated: the Criterion replaced whole — the hook refuses the Decision reads of ask-guppi alone (case 925.2) · [[decision-case-925.2]] · generate
+- 2026-10-30 decisions/decision-case-925.3 created · raw/2026-10-30/0304/ledger.md#case-925.3 · generate
+- 2026-10-30 estimates/estimate-search-leaves-out-decisions-in-every-agent updated: the Criterion replaced whole — ask-guppi reads no Decision page, case-guppi keeps the reasons of its frame (case 925.3) · [[decision-case-925.3]] · generate
+- 2026-10-30 decisions/decision-case-925.4 created · raw/2026-10-30/0304/ledger.md#case-925.4 · generate
+- 2026-10-30 rules/rule-ask updated: ask-guppi opens no Decision page and names the Decision of a page with deferred_by by its slug; case-guppi, running the recipe itself, keeps the two reasons (case 925.4) · [[decision-case-925.4]] · generate
+- 2026-10-30 estimates/estimate-ask-opens-a-decision-only-for-a-finding updated: the Criterion replaced whole — ask-guppi reads no Decision page at /pre-spec (case 925.4) · [[decision-case-925.4]] · generate
+- 2026-10-30 decisions/decision-case-925.5 created · raw/2026-10-30/0304/ledger.md#case-925.5 · generate
+- 2026-10-30 estimates/estimate-ask-finds updated: the Criterion replaced whole — a finding on a page with deferred_by names its Decision by slug, with none of its text (case 925.5) · [[decision-case-925.5]] · generate
+- 2026-10-30 decisions/decision-case-926 created · raw/2026-10-30/0304/ledger.md#case-926 · generate
+- 2026-10-30 rules/rule-case-build updated: case-guppi reads, for a claim about code, each function called on the way and where the caller takes the input, and takes no name or docstring for a reading (case 926) · [[decision-case-926]] · generate
+- 2026-10-30 estimates/estimate-case-build-reads-the-code-it-states updated: the Criterion replaced whole — the functions called on the way and the source of the input are read too, and a name or a docstring is no reading · [[decision-case-926]] · generate
+- 2026-10-30 insights/insight-case-build-claims-what-code-does-without-reading-it updated: actioned again: case-guppi reads each function called on the way and where the caller takes the input, and takes no name or docstring for a reading (case 926) · [[decision-case-926]] · generate
+- 2026-10-30 insights/insight-ask-guppi-reads-a-decision-outside-its-frame updated: actioned: a hook refuses every Decision read of ask-guppi (case 925.1) · [[decision-case-925.1]] · generate
+- 2026-10-30 decisions/decision-case-925.6 created · raw/2026-10-30/0304/ledger.md#case-925.6 · generate
+- 2026-10-30 estimates/estimate-page-read-cuts-the-history updated: the Criterion replaced whole — a Read that another hook refuses is outside the promise (case 925.6) · [[decision-case-925.6]] · generate
+- 2026-10-30 estimates/estimate-clean-branch-code-holds-pointers-only-in-brackets status: pending → passed · raw/2026-10-30/0304/ledger.md#L33 · generate
+- 2026-10-30 estimates/estimate-compact-recall-reloads status: pending → passed · raw/2026-10-30/0304/ledger.md#L35 · generate
+- 2026-10-30 estimates/estimate-hi-takes-its-readings status: pending → passed · raw/2026-10-30/0304/ledger.md#L36 · generate
+- 2026-10-30 estimates/estimate-ratification-case-id-carries-the-sprint status: pending → passed · raw/2026-10-30/0304/ledger.md#L37 · generate
+- 2026-10-30 estimates/estimate-search-leaves-out-decisions-by-the-grep-hook status: pending → passed · raw/2026-10-30/0304/ledger.md#L38 · generate
+- 2026-10-30 estimates/estimate-page-read-cuts-the-history status: pending → passed · raw/2026-10-30/0304/ledger.md#L39 · generate
+- 2026-10-30 rules/rule-ask status: built → draft · cascade · generate
+- 2026-10-30 rules/rule-plugin-install status: draft → built · cascade · generate
+- 2026-10-30 rules/rule-search-leaves-out-decisions status: built → draft · cascade · generate
+- 2026-10-30 rules/rule-synthesis status: built → draft · cascade · generate
+- 2026-10-30 decisions/decision-case-893.1 archived · superseded · generate
+- 2026-10-30 lessons/lesson-ask-guppi-read-a-decision-page-without-a-reason archived · insight actioned · generate
+- 2026-10-30 lessons/lesson-prespec-ask-guppi-opened-a-decision-outside-its-frame archived · insight actioned · generate
+- 2026-10-30 lessons/lesson-case-build-claims-a-page-stands-without-reading-the-path-it-changes archived · insight actioned · generate
+- 2026-10-30 lessons/lesson-case-build-changes-a-step-without-reading-what-reads-it archived · insight actioned · generate
+- 2026-10-30 lessons/lesson-case-build-judged-a-check-by-the-last-stretch-of-the-transcript archived · insight actioned · generate
+- 2026-10-30 lessons/lesson-orchestration-claimed-a-reading-before-taking-it archived · insight actioned · generate
+- 2026-10-30 lessons/lesson-orchestration-retyped-a-ratification-line archived · insight actioned · generate
+- 2026-10-30 lessons/lesson-ask-guppi-read-a-decision-page-without-a-reason archived · cleanup
+- 2026-10-30 lessons/lesson-case-build-changes-a-step-without-reading-what-reads-it archived · cleanup
+- 2026-10-30 lessons/lesson-case-build-claims-a-page-stands-without-reading-the-path-it-changes archived · cleanup
+- 2026-10-30 lessons/lesson-case-build-judged-a-check-by-the-last-stretch-of-the-transcript archived · cleanup
+- 2026-10-30 lessons/lesson-orchestration-claimed-a-reading-before-taking-it archived · cleanup
+- 2026-10-30 lessons/lesson-orchestration-retyped-a-ratification-line archived · cleanup
+- 2026-10-30 lessons/lesson-prespec-ask-guppi-opened-a-decision-outside-its-frame archived · cleanup
+- 2026-10-30 decisions/decision-case-893.1 archived · cleanup
+- 2026-10-30 decisions/decision-case-893 child decision-case-893.1 archived · cleanup
+- 2026-10-30 decisions/decision-case-927 created · raw/2026-10-30/1713/ledger.md#case-927 · generate
+- 2026-10-30 decisions/decision-case-838 superseded by decision-case-927 · [[decision-case-927]] · generate
+- 2026-10-30 rules/rule-lint defer by decision-case-838 superseded · [[decision-case-927]] · generate
+- 2026-10-30 estimates/estimate-harness-make-runs-in-both-shells updated: the method names the targets as make help, make style, make test and make lint, so lint reads no target with · [[decision-case-927]] · generate
+- 2026-10-30 rules/rule-lint updated: the defer of case 838 is taken up: the method of estimate-harness-make-runs-in-both-shells names real targets, and the check stands · [[decision-case-927]] · generate
+- 2026-10-30 decisions/decision-case-928 created · raw/2026-10-30/1713/ledger.md#case-928 · generate
+- 2026-10-30 estimates/estimate-clean-branch-code-holds-pointers-only-in-brackets updated: the Criterion replaced whole — the reading runs by guppi ship --check --review, which no draft page with core: true stops · [[decision-case-928]] · generate
+- 2026-10-30 decisions/decision-case-929 created · raw/2026-10-30/1713/ledger.md#case-929 · generate
+- 2026-10-30 decisions/decision-case-834 superseded by decision-case-929 · [[decision-case-929]] · generate
+- 2026-10-30 rules/rule-guppi-package defer by decision-case-834 superseded · [[decision-case-929]] · generate
+- 2026-10-30 decisions/decision-case-848 superseded by decision-case-929 · [[decision-case-929]] · generate
+- 2026-10-30 rules/rule-guppi-package defer by decision-case-848 superseded · [[decision-case-929]] · generate
+- 2026-10-30 rules/rule-guppi-config updated: the key test names the folder .guppi/tests, so pytest reads the settings of .guppi/pyproject.toml in any project · [[decision-case-929]] · generate
+- 2026-10-30 rules/rule-guppi-package updated: taken up: the test command names .guppi/tests, so pytest finds the tests of GUPPI with no root pyproject.toml; the root pyproject.toml of the repository of GUPPI keeps its pytest settings until the Case that removes it · [[decision-case-929]] · generate
+- 2026-10-30 estimates/estimate-guppi-config-runs-the-test-and-style-commands updated: the Criterion replaced whole — the key test names .guppi/tests, and its command runs those tests with the settings of .guppi/pyproject.toml whatever the root holds · [[decision-case-929]] · generate
+- 2026-10-30 decisions/decision-case-931 created · raw/2026-10-30/1713/ledger.md#case-931 · generate
+- 2026-10-30 decisions/decision-case-897.3 superseded by decision-case-931 · [[decision-case-931]] · generate
+- 2026-10-30 rules/rule-page-generation defer by decision-case-897.3 superseded · [[decision-case-931]] · generate
+- 2026-10-30 rules/rule-page-generation updated: an update drops a named section, heading and text; a section the page lacks or its schema requires fails the entry; the put-off of case 897.3 taken up · [[decision-case-931]] · generate
+- 2026-10-30 estimates/estimate-generate-writes updated: the Criterion replaced whole — an update drops a named section, and a section the page lacks or its schema requires fails the entry · [[decision-case-931]] · generate
+- 2026-10-30 rules/rule-case-protocol updated: an update holds drop, a list of sections to remove, and the hook of rule-spec-write reads it as a sub-point · [[decision-case-931]] · generate
+- 2026-10-30 decisions/decision-case-932 created · raw/2026-10-30/1713/ledger.md#case-932 · generate
+- 2026-10-30 decisions/decision-case-932.1 created · raw/2026-10-30/1713/ledger.md#case-932.1 · generate
+- 2026-10-30 decisions/decision-case-911 superseded by decision-case-932.1 · [[decision-case-932.1]] · generate
+- 2026-10-30 rules/rule-plugin-install defer by decision-case-911 superseded · [[decision-case-932.1]] · generate
+- 2026-10-30 rules/rule-plugin-install updated: taken up: the install sets aside a CLAUDE.md, a file under .claude/, a .gitattributes or a .github/workflows/checks.yml of the project in guppi-set-aside/, the settings file only after uv sync passes, and stops only on a clash elsewhere · [[decision-case-932.1]] · generate
+- 2026-10-30 estimates/estimate-plugin-install-sets-aside-the-files-of-the-project created · [[decision-case-932.1]] · generate
+- 2026-10-30 rules/rule-plugin-install estimate estimate-plugin-install-sets-aside-the-files-of-the-project added · [[decision-case-932.1]] · generate
+- 2026-10-30 decisions/decision-case-932.2 created · raw/2026-10-30/1713/ledger.md#case-932.2 · generate
+- 2026-10-30 rules/rule-morph updated: the setup Case shows what the files that /guppi:install set aside hold; the person keeps or drops each part, a kept part goes into the page that writes its file or, where none does, into the file by a task, and guppi-set-aside/ is deleted · [[decision-case-932.2]] · generate
+- 2026-10-30 estimates/estimate-morph-takes-in-the-set-aside-files created · [[decision-case-932.2]] · generate
+- 2026-10-30 rules/rule-morph estimate estimate-morph-takes-in-the-set-aside-files added · [[decision-case-932.2]] · generate
+- 2026-10-30 decisions/decision-case-932.3 created · raw/2026-10-30/1713/ledger.md#case-932.3 · generate
+- 2026-10-30 estimates/estimate-plugin-install-writes-guppi-into-an-empty-project updated: the Criterion replaced whole — the refusal of a project that holds a file of the install leaves it, since the install now sets such files aside · [[decision-case-932.3]] · generate
+- 2026-10-30 decisions/decision-case-932.4 created · raw/2026-10-30/1713/ledger.md#case-932.4 · generate
+- 2026-10-30 estimates/estimate-plugin-install-runs-no-hook-before-uv-sync updated: the Criterion replaced whole — the refusal of a project that holds a file of the install leaves it, since the install now sets such files aside · [[decision-case-932.4]] · generate
+- 2026-10-30 decisions/decision-case-934 created · raw/2026-10-30/1713/ledger.md#case-934 · generate
+- 2026-10-30 decisions/decision-case-909 superseded by decision-case-934 · [[decision-case-934]] · generate
+- 2026-10-30 rules/rule-spec-capture defer by decision-case-909 superseded · [[decision-case-934]] · generate
+- 2026-10-30 rules/rule-spec-capture deferred · [[decision-case-934]] · generate
+- 2026-10-30 decisions/decision-case-932.5 created · raw/2026-10-30/1713/ledger.md#case-932.5 · generate
+- 2026-10-30 estimates/estimate-morph-sets-up-the-project-at-the-first-hi updated: the Criterion replaced whole — the files that /guppi:install sets aside count beside its copy among the changes before the setup Case · [[decision-case-932.5]] · generate
+- 2026-10-30 decisions/decision-case-935 created · raw/2026-10-30/1713/ledger.md#case-935 · generate
+- 2026-10-30 decisions/decision-case-935.1 created · raw/2026-10-30/1713/ledger.md#case-935.1 · generate
+- 2026-10-30 rules/rule-materialize updated: the lift carries drop, a list of section names, when the item carries it · [[decision-case-935.1]] · generate
+- 2026-10-30 estimates/estimate-materialize-assembles updated: the Criterion replaced whole — an entry takes drop from its then item · [[decision-case-935.1]] · generate
+- 2026-10-30 decisions/decision-case-935.2 created · raw/2026-10-30/1713/ledger.md#case-935.2 · generate
+- 2026-10-30 rules/rule-materialize updated: a drop is a named part, and a drop of the Criterion of an Estimate is incomplete: [criterion] · [[decision-case-935.2]] · generate
+- 2026-10-30 estimates/estimate-materialize-changes-a-named-part-alone updated: the Criterion replaced whole — drop is a named part, and a drop of the Criterion is incomplete · [[decision-case-935.2]] · generate
+- 2026-10-30 estimates/estimate-clean-branch-code-holds-pointers-only-in-brackets status: pending → passed · raw/2026-10-30/1713/ledger.md#L22 · generate
+- 2026-10-30 estimates/estimate-generate-writes status: pending → passed · raw/2026-10-30/1713/ledger.md#L23 · generate
+- 2026-10-30 estimates/estimate-materialize-assembles status: pending → passed · raw/2026-10-30/1713/ledger.md#L24 · generate
+- 2026-10-30 estimates/estimate-materialize-changes-a-named-part-alone status: pending → passed · raw/2026-10-30/1713/ledger.md#L25 · generate
+- 2026-10-30 estimates/estimate-ask-opens-a-decision-only-for-a-finding status: pending → passed · raw/2026-10-30/1713/ledger.md#L26 · generate
+- 2026-10-30 estimates/estimate-ask-finds status: pending → passed · raw/2026-10-30/1713/ledger.md#L27 · generate
+- 2026-10-30 estimates/estimate-search-leaves-out-decisions-in-every-agent status: pending → passed · raw/2026-10-30/1713/ledger.md#L28 · generate
+- 2026-10-30 lessons/lesson-orchestration-dispatch-named-a-case-of-the-same-wording-not-related created · raw/2026-10-30/1713/ledger.md#L29 · generate
+- 2026-10-30 lessons/lesson-frontier-closed-a-backlog-item-deferred-again-as-a-case created · raw/2026-10-30/1713/ledger.md#L30 · generate
+- 2026-10-30 rules/rule-guppi-config status: built → draft · cascade · generate
+- 2026-10-30 rules/rule-plugin-install status: built → draft · cascade · generate
+- 2026-10-30 decisions/decision-case-834 archived · superseded · generate
+- 2026-10-30 decisions/decision-case-838 archived · superseded · generate
+- 2026-10-30 decisions/decision-case-848 archived · superseded · generate
+- 2026-10-30 decisions/decision-case-897.3 archived · superseded · generate
+- 2026-10-30 decisions/decision-case-909 archived · superseded · generate
+- 2026-10-30 decisions/decision-case-911 archived · superseded · generate
+- 2026-10-30 decisions/decision-case-834 archived · cleanup
+- 2026-10-30 decisions/decision-case-838 archived · cleanup
+- 2026-10-30 decisions/decision-case-848 archived · cleanup
+- 2026-10-30 decisions/decision-case-897.3 archived · cleanup
+- 2026-10-30 decisions/decision-case-909 archived · cleanup
+- 2026-10-30 decisions/decision-case-911 archived · cleanup
+- 2026-10-30 decisions/decision-case-897 child decision-case-897.3 archived · cleanup
+- 2026-10-30 estimates/estimate-guppi-config-runs-the-test-and-style-commands status: pending → passed · raw/2026-10-30/2005/ledger.md#L1 · generate
+- 2026-10-30 decisions/decision-case-936 created · raw/2026-10-30/2005/ledger.md#case-936 · generate
+- 2026-10-30 estimates/estimate-search-leaves-out-decisions-refuses-ask-guppi deferred · [[decision-case-936]] · generate
+- 2026-10-30 decisions/decision-case-937 created · raw/2026-10-30/2005/ledger.md#case-937 · generate
+- 2026-10-30 decisions/decision-case-937.1 created · raw/2026-10-30/2005/ledger.md#case-937.1 · generate
+- 2026-10-30 estimates/estimate-prespec-checks-the-frontier updated: the Criterion replaced whole — a backlog item that a Case defers again closes defer case N, checked against the defer lines of that Case and the marks of each Case of the page's deferred_by · [[decision-case-937.1]] · generate
+- 2026-10-30 decisions/decision-case-937.2 created · raw/2026-10-30/2005/ledger.md#case-937.2 · generate
+- 2026-10-30 rules/rule-orchestration updated: the Frontier closer of a backlog item that a Case defers again with a new wording: [-] … · backlog · defer case N · [[decision-case-937.2]] · generate
+- 2026-10-30 rules/rule-skill-hi updated: the closer [-] … · backlog · defer case N for a backlog item that a Case defers again · [[decision-case-937.2]] · generate
+- 2026-10-30 estimates/estimate-orchestration-closes-a-backlog-item-deferred-again created · [[decision-case-937.2]] · generate
+- 2026-10-30 estimates/estimate-orchestration-closes-a-backlog-item-deferred-again status: pending → passed · raw/2026-10-30/2005/ledger.md#L46 · generate
+- 2026-10-30 rules/rule-orchestration estimate estimate-orchestration-closes-a-backlog-item-deferred-again added · [[decision-case-937.2]] · generate
+- 2026-10-30 decisions/decision-case-938 created · raw/2026-10-30/2005/ledger.md#case-938 · generate
+- 2026-10-30 rules/rule-orchestration updated: a Case that sets the form of a text a check reads, or how the check reads it, is related to an item whose Case may write text of that kind · [[decision-case-938]] · generate
+- 2026-10-30 estimates/estimate-orchestration-names-related-cases-in-the-dispatch updated: the Criterion replaced whole — a Case that sets the form of a text a check reads is related to an item whose Case may write text of that kind; purpose and method set anew · [[decision-case-938]] · generate
+- 2026-10-30 decisions/decision-case-939 created · raw/2026-10-30/2005/ledger.md#case-939 · generate
+- 2026-10-30 estimates/estimate-clean-branch-pages-hold-pointers-only-in-brackets updated: the Criterion replaced whole — the reading passes --allow-draft, so no draft page with core: true stops it · [[decision-case-939]] · generate
+- 2026-10-30 decisions/decision-case-940 created · raw/2026-10-30/2005/ledger.md#case-940 · generate
+- 2026-10-30 decisions/decision-case-940 superseded by decision-case-942.1 · [[decision-case-942.1]] · generate
+- 2026-10-30 decisions/decision-case-940 superseded by decision-case-942.2 · [[decision-case-942.2]] · generate
+- 2026-10-30 decisions/decision-case-941 created · raw/2026-10-30/2005/ledger.md#case-941 · generate
+- 2026-10-30 decisions/decision-case-941 superseded by decision-case-943.1 · [[decision-case-943.1]] · generate
+- 2026-10-30 decisions/decision-case-941 superseded by decision-case-943.2 · [[decision-case-943.2]] · generate
+- 2026-10-30 decisions/decision-case-941 superseded by decision-case-943.3 · [[decision-case-943.3]] · generate
+- 2026-10-30 decisions/decision-case-937.3 created · raw/2026-10-30/2005/ledger.md#case-937.3 · generate
+- 2026-10-30 estimates/estimate-case-check-requires-a-backlog-item-decided-on-its-page updated: the Criterion replaced whole — a Case that names the page of an open backlog line only on defer lines needs the mark of each Case of its deferred_by too; the method is the test alone · [[decision-case-937.3]] · generate
+- 2026-10-30 rules/rule-clean-branch updated: --allow-draft also serves the reading of the pages by --review · [[decision-case-939]] · generate
+- 2026-10-30 decisions/decision-case-942 created · raw/2026-10-30/2005/ledger.md#case-942 · generate
+- 2026-10-30 decisions/decision-case-942.1 created · raw/2026-10-30/2005/ledger.md#case-942.1 · generate
+- 2026-10-30 rules/rule-tests-clock-pinned updated: ## How it works left the Leaf, its mechanism in the docstring of .guppi/tests/conftest.py · [[decision-case-942.1]] · generate
+- 2026-10-30 rules/rule-spec-write updated: ## How it works left the Leaf, its mechanism in the docstring of .guppi/guppi/ratified.py · [[decision-case-942.1]] · generate
+- 2026-10-30 rules/rule-compact-recall updated: ## How it works left the Leaf, its mechanism in the docstring of .guppi/guppi/recall.py · [[decision-case-942.1]] · generate
+- 2026-10-30 rules/rule-event-log updated: ## How it works left the Leaf, its mechanism in the docstrings of .guppi/guppi/event.py and .guppi/guppi/gate.py · [[decision-case-942.1]] · generate
+- 2026-10-30 rules/rule-retro-commit updated: ## How it works left the Leaf, its mechanism in the docstring of .guppi/guppi/gate.py · [[decision-case-942.1]] · generate
+- 2026-10-30 rules/rule-raw-archive updated: ## How it works left the Leaf, its mechanism in the docstring of .guppi/guppi/archive.py · [[decision-case-942.1]] · generate
+- 2026-10-30 rules/rule-git-context updated: ## How it works left the Leaf, its mechanism in the docstring of .guppi/guppi/gitstate.py · [[decision-case-942.1]] · generate
+- 2026-10-30 rules/rule-ledger-tail updated: ## How it works left the Leaf, its mechanism in the docstring of .guppi/guppi/tail.py · [[decision-case-942.1]] · generate
+- 2026-10-30 rules/rule-page-read updated: ## How it works left the Leaf, its mechanism in the docstring of .guppi/guppi/pageread.py · [[decision-case-942.1]] · generate
+- 2026-10-30 rules/rule-governed-files-hook updated: ## How it works left the Leaf, its mechanism in the docstring of .guppi/guppi/guard.py · [[decision-case-942.1]] · generate
+- 2026-10-30 rules/rule-internal-context updated: ## How it works left the Leaf, its reasons in the Purpose as the failures each line of the list prevents · [[decision-case-942.1]] · generate
+- 2026-10-30 estimates/estimate-rules-schema-leaf-carries-no-how-it-works created · [[decision-case-942.1]] · generate
+- 2026-10-30 rules/rule-rules-schema estimate estimate-rules-schema-leaf-carries-no-how-it-works added · [[decision-case-942.1]] · generate
+- 2026-10-30 decisions/decision-case-942.2 created · raw/2026-10-30/2005/ledger.md#case-942.2 · generate
+- 2026-10-30 rules/rule-rules-schema updated: a Leaf carries no How it works; the section leaves the three examples of a Leaf · [[decision-case-942.2]] · generate
+- 2026-10-30 estimates/estimate-rules-schema-checked updated: the Criterion replaced whole — the description of How it works says a Leaf carries none, and no example of a Leaf carries it · [[decision-case-942.2]] · generate
+- 2026-10-30 decisions/decision-case-943 created · raw/2026-10-30/2005/ledger.md#case-943 · generate
+- 2026-10-30 decisions/decision-case-943.1 created · raw/2026-10-30/2005/ledger.md#case-943.1 · generate
+- 2026-10-30 rules/rule-plugin-install updated: the install by hand of its readings taken at a stop of Work Mode of session 2005 · [[decision-case-943.1]] · generate
+- 2026-10-30 rules/rule-guppi-package updated: the install by hand of its reading taken at a stop of Work Mode of session 2005 · [[decision-case-943.1]] · generate
+- 2026-10-30 decisions/decision-case-943.2 created · raw/2026-10-30/2005/ledger.md#case-943.2 · generate
+- 2026-10-30 estimates/estimate-plugin-install-writes-guppi-into-an-empty-project updated: the Criterion replaced whole — the agent writes the clean copy; the reading at Retro of the session that sets it · [[decision-case-943.2]] · generate
+- 2026-10-30 decisions/decision-case-943.3 created · raw/2026-10-30/2005/ledger.md#case-943.3 · generate
+- 2026-10-30 estimates/estimate-guppi-package-is-ready-after-the-install updated: the Criterion replaced whole — the agent writes the clean copy; the reading at Retro of the session that sets it · [[decision-case-943.3]] · generate
+- 2026-10-30 estimates/estimate-prespec-checks-the-frontier status: pending → passed · raw/2026-10-30/2005/ledger.md#L45 · generate
+- 2026-10-30 estimates/estimate-case-check-requires-a-backlog-item-decided-on-its-page status: pending → passed · raw/2026-10-30/2005/ledger.md#L47 · generate
+- 2026-10-30 estimates/estimate-clean-branch-pages-hold-pointers-only-in-brackets status: pending → passed · raw/2026-10-30/2005/ledger.md#L48 · generate
+- 2026-10-30 estimates/estimate-plugin-install-writes-guppi-into-an-empty-project status: pending → passed · raw/2026-10-30/2005/ledger.md#L49 · generate
+- 2026-10-30 estimates/estimate-guppi-package-is-ready-after-the-install status: pending → passed · raw/2026-10-30/2005/ledger.md#L50 · generate
+- 2026-10-30 estimates/estimate-plugin-install-runs-no-hook-before-uv-sync status: pending → passed · raw/2026-10-30/2005/ledger.md#L51 · generate
+- 2026-10-30 estimates/estimate-synthesis-clusters status: pending → passed · raw/2026-10-30/2005/ledger.md#L52 · generate
+- 2026-10-30 estimates/estimate-orchestration-states-a-subagent-fact-from-its-transcript status: pending → passed · raw/2026-10-30/2005/ledger.md#L53 · generate
+- 2026-10-30 estimates/estimate-case-build-reads-the-readers-of-a-changed-step status: pending → failed · raw/2026-10-30/2005/ledger.md#L54 · generate
+- 2026-10-30 estimates/estimate-case-build-reads-the-code-it-states status: pending → passed · raw/2026-10-30/2005/ledger.md#L55 · generate
+- 2026-10-30 lessons/lesson-plugin-install-steps-named-the-offline-variables-by-reference created · raw/2026-10-30/2005/ledger.md#L56 · generate
+- 2026-10-30 rules/rule-guppi-config status: draft → built · cascade · generate
+- 2026-10-30 rules/rule-guppi-package status: draft → built · cascade · generate
+- 2026-10-30 rules/rule-rules-schema status: built → draft · cascade · generate
+- 2026-10-30 decisions/decision-case-940 archived · superseded · generate
+- 2026-10-30 decisions/decision-case-941 archived · superseded · generate
+- 2026-10-30 decisions/decision-case-940 archived · cleanup
+- 2026-10-30 decisions/decision-case-941 archived · cleanup
+- 2026-10-31 estimates/estimate-rules-schema-leaf-carries-no-how-it-works status: pending → failed · raw/2026-10-30/2345/ledger.md#L1 · generate
+- 2026-10-31 estimates/estimate-rules-schema-checked status: pending → passed · raw/2026-10-30/2345/ledger.md#L2 · generate
+- 2026-10-31 estimates/estimate-close-reports-the-run status: pending → passed · raw/2026-10-30/2345/ledger.md#L3 · generate
+- 2026-10-31 decisions/decision-case-944 created · raw/2026-10-30/2345/ledger.md#case-944 · generate
+- 2026-10-31 rules/rule-close updated: the librarian writes its report into report.md of the session folder before its commit and returns that text · [[decision-case-944]] · generate
+- 2026-10-31 estimates/estimate-close-reports-the-run updated: the Criterion replaced whole — the report is written into report.md of the session folder and the agent reads that file · [[decision-case-944]] · generate
+- 2026-10-31 decisions/decision-case-945 created · raw/2026-10-30/2345/ledger.md#case-945 · generate
+- 2026-10-31 rules/rule-where-to-stop updated: a stop reply writes each command it asks the person to run whole · [[decision-case-945]] · generate
+- 2026-10-31 estimates/estimate-where-to-stop-writes-each-step-whole created · [[decision-case-945]] · generate
+- 2026-10-31 rules/rule-where-to-stop estimate estimate-where-to-stop-writes-each-step-whole added · [[decision-case-945]] · generate
+- 2026-10-31 decisions/decision-case-946 created · raw/2026-10-30/2345/ledger.md#case-946 · generate
+- 2026-10-31 decisions/decision-case-946.1 created · raw/2026-10-30/2345/ledger.md#case-946.1 · generate
+- 2026-10-31 estimates/estimate-rules-schema-leaf-carries-no-how-it-works updated: the Criterion replaced whole — a fact the code does not bear out stands corrected in the docstring · [[decision-case-946.1]] · generate
+- 2026-10-31 decisions/decision-case-946.2 created · raw/2026-10-30/2345/ledger.md#case-946.2 · generate
+- 2026-10-31 rules/rule-shell-write-check updated: a shell call of a subagent is checked, since Claude Code runs the project's hooks inside a subagent · [[decision-case-946.2]] · generate
+- 2026-10-31 rules/rule-documentation updated: How it works drops the false reason that a subagent does not get the project's hooks · [[decision-case-946.2]] · generate
+- 2026-10-31 estimates/estimate-shell-write-check-repairs-and-reports updated: the Criterion replaced whole — the line that a shell call of a subagent is not checked removed · [[decision-case-946.2]] · generate
+- 2026-10-31 decisions/decision-case-947 created · raw/2026-10-30/2345/ledger.md#case-947 · generate
+- 2026-10-31 estimates/estimate-prespec-checks-the-frontier updated: the Criterion replaced whole — a backlog line closed defer case N by a Case of the conserved Spec is judged against the ledger of that Spec's folder too · [[decision-case-947]] · generate
+- 2026-10-31 decisions/decision-case-948 created · raw/2026-10-30/2345/ledger.md#case-948 · generate
+- 2026-10-31 decisions/decision-case-948.1 created · raw/2026-10-30/2345/ledger.md#case-948.1 · generate
+- 2026-10-31 rules/rule-case-build updated: case-guppi searches for a member already in a list its Case adds to, and reads each text that lists the members · [[decision-case-948.1]] · generate
+- 2026-10-31 estimates/estimate-case-build-reads-each-list-of-a-new-member created · [[decision-case-948.1]] · generate
+- 2026-10-31 rules/rule-case-build estimate estimate-case-build-reads-each-list-of-a-new-member added · [[decision-case-948.1]] · generate
+- 2026-10-31 decisions/decision-case-948.2 created · raw/2026-10-30/2345/ledger.md#case-948.2 · generate
+- 2026-10-31 estimates/estimate-case-build-reads-the-readers-of-a-changed-step updated: pending again after the failed reading of session 2005, the Criterion written back unchanged; the method waits for the /pre-spec of the first session on the Render with the sentence on a new member of a list · [[decision-case-948.2]] · generate
+- 2026-10-31 decisions/decision-case-949 created · raw/2026-10-30/2345/ledger.md#case-949 · generate
+- 2026-10-31 estimates/estimate-plugin-install-sets-aside-the-files-of-the-project deferred · [[decision-case-949]] · generate
+- 2026-10-31 rules/rule-documentation updated: a run that stops at step 1 returns its report as text and writes no report.md · [[decision-case-944]] · generate
+- 2026-10-31 estimates/estimate-rules-schema-leaf-carries-no-how-it-works status: pending → passed · raw/2026-10-30/2345/ledger.md#L18 · generate
+- 2026-10-31 estimates/estimate-shell-write-check-repairs-and-reports status: pending → passed · raw/2026-10-30/2345/ledger.md#L19 · generate
+- 2026-10-31 estimates/estimate-prespec-checks-the-frontier status: pending → passed · raw/2026-10-30/2345/ledger.md#L20 · generate
+- 2026-10-31 rules/rule-rules-schema status: draft → built · cascade · generate
+- 2026-10-31 rules/rule-where-to-stop status: built → draft · cascade · generate
+- 2026-10-31 decisions/decision-case-950 created · raw/2026-10-31/0128/ledger.md#case-950 · generate
+- 2026-10-31 decisions/decision-case-950.1 created · raw/2026-10-31/0128/ledger.md#case-950.1 · generate
+- 2026-10-31 estimates/estimate-case-build-reads-each-list-of-a-new-member updated: the Criterion written back unchanged; the method reads the live Render with the findings of the first /pre-spec whose plan holds a Case that adds a member to a list, in one estimate line, with no Retro part · [[decision-case-950.1]] · generate
+- 2026-10-31 decisions/decision-case-950.2 created · raw/2026-10-31/0128/ledger.md#case-950.2 · generate
+- 2026-10-31 estimates/estimate-orchestration-shows-the-built-case updated: the Criterion replaced whole — the line on ask-guppi at pre-spec takes the exception of the start that estimate-orchestration-starts-ask-guppi-for-a-hook-test reads, and one line leaves that start out of this promise; the method reads the live Render with the replies after the first summary with a line Other Case in a session on the Render that lets the main agent start ask-guppi for a hook test, in one estimate line, with no Retro part · [[decision-case-950.2]] · generate
+- 2026-10-31 decisions/decision-case-952 created · raw/2026-10-31/0128/ledger.md#case-952 · generate
+- 2026-10-31 decisions/decision-case-910 superseded by decision-case-952 · [[decision-case-952]] · generate
+- 2026-10-31 rules/rule-skill-sprint-open defer by decision-case-910 superseded · [[decision-case-952]] · generate
+- 2026-10-31 rules/rule-skill-sprint-open updated: the opening Case asks the goal of the sprint by options taken only from the description of the project and an option in the person's own words, which it recommends, and offers no goal made up from the vault · [[decision-case-952]] · generate
+- 2026-10-31 estimates/estimate-skill-sprint-open-asks-the-goal-as-an-open-question created · [[decision-case-952]] · generate
+- 2026-10-31 estimates/estimate-skill-sprint-open-asks-the-goal-as-an-open-question status: pending → passed · raw/2026-10-31/0128/ledger.md#L14 · generate
+- 2026-10-31 rules/rule-skill-sprint-open estimate estimate-skill-sprint-open-asks-the-goal-as-an-open-question added · [[decision-case-952]] · generate
+- 2026-10-31 decisions/decision-case-953 created · raw/2026-10-31/0128/ledger.md#case-953 · generate
+- 2026-10-31 decisions/decision-case-934 superseded by decision-case-953 · [[decision-case-953]] · generate
+- 2026-10-31 rules/rule-spec-capture defer by decision-case-934 superseded · [[decision-case-953]] · generate
+- 2026-10-31 rules/rule-spec-capture updated: the deferred test of the approval of a long plan taken up and run by hand · [[decision-case-953]] · generate
+- 2026-10-31 decisions/decision-case-954 created · raw/2026-10-31/0128/ledger.md#case-954 · generate
+- 2026-10-31 decisions/decision-case-954.1 created · raw/2026-10-31/0128/ledger.md#case-954.1 · generate
+- 2026-10-31 decisions/decision-case-936 superseded by decision-case-954.1 · [[decision-case-954.1]] · generate
+- 2026-10-31 estimates/estimate-search-leaves-out-decisions-refuses-ask-guppi defer by decision-case-936 superseded · [[decision-case-954.1]] · generate
+- 2026-10-31 estimates/estimate-search-leaves-out-decisions-refuses-ask-guppi updated: the Criterion written back unchanged; the method reads the refusal from a deliberate start of ask-guppi after the render of the hook trial; the defer retired (case 954.1) · [[decision-case-954.1]] · generate
+- 2026-10-31 decisions/decision-case-954.2 created · raw/2026-10-31/0128/ledger.md#case-954.2 · generate
+- 2026-10-31 rules/rule-orchestration updated: the main agent may start ask-guppi in Work Mode for a test by hand of a hook that judges its calls, named by a task or a Work reading (case 954.2) · [[decision-case-954.2]] · generate
+- 2026-10-31 estimates/estimate-orchestration-starts-ask-guppi-for-a-hook-test created · [[decision-case-954.2]] · generate
+- 2026-10-31 rules/rule-orchestration estimate estimate-orchestration-starts-ask-guppi-for-a-hook-test added · [[decision-case-954.2]] · generate
+- 2026-10-31 decisions/decision-case-955 created · raw/2026-10-31/0128/ledger.md#case-955 · generate
+- 2026-10-31 decisions/decision-case-616 superseded by decision-case-955 · [[decision-case-955]] · generate
+- 2026-10-31 entities/entity-guppi defer by decision-case-616 superseded · [[decision-case-955]] · generate
+- 2026-10-31 entities/entity-guppi updated: the question of the future shape of GUPPI is settled by the sprint plugin: GUPPI goes on as a harness and ships as a Claude Code plugin · [[decision-case-955]] · generate
+- 2026-10-31 estimates/estimate-guppi-keeps-no-defer-of-its-shape created · [[decision-case-955]] · generate
+- 2026-10-31 entities/entity-guppi estimate estimate-guppi-keeps-no-defer-of-its-shape added · [[decision-case-955]] · generate
+- 2026-10-31 decisions/decision-case-954.3 created · raw/2026-10-31/0128/ledger.md#case-954.3 · generate
+- 2026-10-31 rules/rule-ask updated: the frame of ask-guppi names one call on vault/wiki/decisions/, the hook trial a ratified Case names, made to be refused, and its answer (case 954.3) · [[decision-case-954.3]] · generate
+- 2026-10-31 rules/rule-search-leaves-out-decisions updated: the frame of ask-guppi names the hook trial as its one reason to try a call on a Decision page (case 954.3) · [[decision-case-954.3]] · generate
+- 2026-10-31 estimates/estimate-ask-tries-a-decision-call-only-for-a-hook-trial created · [[decision-case-954.3]] · generate
+- 2026-10-31 rules/rule-ask estimate estimate-ask-tries-a-decision-call-only-for-a-hook-trial added · [[decision-case-954.3]] · generate
+- 2026-10-31 estimates/estimate-backlog-renders status: passed → passed · raw/2026-10-31/0128/ledger.md#L15 · generate
+- 2026-10-31 lessons/lesson-plugin-cli-withholds-approval-in-every-window created · raw/2026-10-31/0128/ledger.md#L16 · generate
+- 2026-10-31 insights/insight-plugin-cli-withholds-approval-of-a-long-plan created · raw/2026-10-31/0128/ledger.md#L16 · generate
+- 2026-10-31 lessons/lesson-plugin-cli-withholds-approval-of-a-long-plan updated: clustered under insight-plugin-cli-withholds-approval-of-a-long-plan (synthesis) · raw/2026-10-31/0128/ledger.md#L16 · generate
+- 2026-10-31 lessons/lesson-plugin-cli-withholds-approval-in-every-window updated: clustered under insight-plugin-cli-withholds-approval-of-a-long-plan (synthesis) · raw/2026-10-31/0128/ledger.md#L16 · generate
+- 2026-10-31 entities/entity-guppi status: built → draft · cascade · generate
+- 2026-10-31 decisions/decision-case-616 archived · superseded · generate
+- 2026-10-31 decisions/decision-case-910 archived · superseded · generate
+- 2026-10-31 decisions/decision-case-934 archived · superseded · generate
+- 2026-10-31 decisions/decision-case-936 archived · superseded · generate
+- 2026-10-31 decisions/decision-case-616 archived · cleanup
+- 2026-10-31 decisions/decision-case-910 archived · cleanup
+- 2026-10-31 decisions/decision-case-934 archived · cleanup
+- 2026-10-31 decisions/decision-case-936 archived · cleanup
+- 2026-10-31 estimates/estimate-guppi-keeps-no-defer-of-its-shape status: pending → passed · raw/2026-10-31/0431/ledger.md#L1 · generate
+- 2026-10-31 estimates/estimate-close-reports-the-run status: pending → failed · raw/2026-10-31/0431/ledger.md#L2 · generate
+- 2026-10-31 decisions/decision-case-956 created · raw/2026-10-31/0431/ledger.md#case-956 · generate
+- 2026-10-31 decisions/decision-case-956.1 created · raw/2026-10-31/0431/ledger.md#case-956.1 · generate
+- 2026-10-31 decisions/decision-case-956.1 superseded by decision-case-965 · [[decision-case-965]] · generate
+- 2026-10-31 decisions/decision-case-956.2 created · raw/2026-10-31/0431/ledger.md#case-956.2 · generate
+- 2026-10-31 rules/rule-close updated: the librarian returns its report as text and writes no report.md; a hook copies the text into the file · [[decision-case-956.2]] · generate
+- 2026-10-31 rules/rule-documentation updated: step 1 no longer says that a stopped run writes no report.md, since the hook copies every returned report · [[decision-case-956.2]] · generate
+- 2026-10-31 estimates/estimate-close-reports-the-run updated: the Criterion replaced whole — the hook writes report.md from the report the librarian returns · [[decision-case-956.2]] · generate
+- 2026-10-31 decisions/decision-case-956.3 created · raw/2026-10-31/0431/ledger.md#case-956.3 · generate
+- 2026-10-31 rules/rule-handoff updated: /handoff shows report.md and commits it alone after the librarian's commit · [[decision-case-956.3]] · generate
+- 2026-10-31 estimates/estimate-handoff-dispatches updated: the Criterion replaced whole — /handoff shows report.md and commits it alone · [[decision-case-956.3]] · generate
+- 2026-10-31 decisions/decision-case-956.4 created · raw/2026-10-31/0431/ledger.md#case-956.4 · generate
+- 2026-10-31 rules/rule-spec-box updated: /box shows report.md and commits it alone after the librarian's commit · [[decision-case-956.4]] · generate
+- 2026-10-31 estimates/estimate-spec-box-runs-a-conserved-spec updated: the Criterion replaced whole — /box shows report.md and commits it alone · [[decision-case-956.4]] · generate
+- 2026-10-31 decisions/decision-case-957 created · raw/2026-10-31/0431/ledger.md#case-957 · generate
+- 2026-10-31 insights/insight-plugin-cli-withholds-approval-of-a-long-plan deferred · [[decision-case-957]] · generate
+- 2026-10-31 decisions/decision-case-959 created · raw/2026-10-31/0431/ledger.md#case-959 · generate
+- 2026-10-31 estimates/estimate-sprint-keeps-one-live-page created · [[decision-case-959]] · generate
+- 2026-10-31 estimates/estimate-sprint-keeps-one-live-page status: pending → passed · raw/2026-10-31/0431/ledger.md#L40 · generate
+- 2026-10-31 entities/entity-sprint estimate estimate-sprint-keeps-one-live-page added · [[decision-case-959]] · generate
+- 2026-10-31 entities/entity-sprint updated: the sprint as a kind gets its Estimate over all sprints · [[decision-case-959]] · generate
+- 2026-10-31 decisions/decision-case-960 created · raw/2026-10-31/0431/ledger.md#case-960 · generate
+- 2026-10-31 decisions/decision-case-960.1 created · raw/2026-10-31/0431/ledger.md#case-960.1 · generate
+- 2026-10-31 rules/rule-estimates-schema updated: a reading by hand names the place where its evidence is saved, a transcript included · [[decision-case-960.1]] · generate
+- 2026-10-31 rules/rule-case-protocol updated: a method names the place where the evidence of its reading by hand is saved · [[decision-case-960.1]] · generate
+- 2026-10-31 estimates/estimate-estimates-schema-method-names-its-evidence created · [[decision-case-960.1]] · generate
+- 2026-10-31 estimates/estimate-estimates-schema-method-names-its-evidence status: pending → passed · raw/2026-10-31/0431/ledger.md#L41 · generate
+- 2026-10-31 rules/rule-estimates-schema estimate estimate-estimates-schema-method-names-its-evidence added · [[decision-case-960.1]] · generate
+- 2026-10-31 decisions/decision-case-960.2 created · raw/2026-10-31/0431/ledger.md#case-960.2 · generate
+- 2026-10-31 estimates/estimate-where-to-stop-writes-each-step-whole updated: the method reads the reply of any such stop in the transcript of its session, the Criterion written back unchanged · [[decision-case-960.2]] · generate
+- 2026-10-31 decisions/decision-case-960.3 created · raw/2026-10-31/0431/ledger.md#case-960.3 · generate
+- 2026-10-31 estimates/estimate-case-build-reads-the-readers-of-a-changed-step updated: the method reads the findings of any such /pre-spec in the agent transcript of ask-guppi, the Criterion written back unchanged · [[decision-case-960.3]] · generate
+- 2026-10-31 decisions/decision-case-961 created · raw/2026-10-31/0431/ledger.md#case-961 · generate
+- 2026-10-31 decisions/decision-case-961.1 created · raw/2026-10-31/0431/ledger.md#case-961.1 · generate
+- 2026-10-31 estimates/estimate-orchestration-shows-the-built-case updated: the method reads the showing of Cases 960 and 956 in the transcript of session 0431, the Criterion written back unchanged · [[decision-case-961.1]] · generate
+- 2026-10-31 decisions/decision-case-961.2 created · raw/2026-10-31/0431/ledger.md#case-961.2 · generate
+- 2026-10-31 estimates/estimate-orchestration-names-related-cases-in-the-dispatch updated: the method reads the dispatch of Case 961 in the transcript of session 0431, the Criterion written back unchanged · [[decision-case-961.2]] · generate
+- 2026-10-31 decisions/decision-case-961.3 created · raw/2026-10-31/0431/ledger.md#case-961.3 · generate
+- 2026-10-31 estimates/estimate-case-build-reads-each-list-of-a-new-member updated: the method reads the build of Case 956 and the /pre-spec of session 0431 in their transcripts, the Criterion written back unchanged · [[decision-case-961.3]] · generate
+- 2026-10-31 decisions/decision-case-961.4 created · raw/2026-10-31/0431/ledger.md#case-961.4 · generate
+- 2026-10-31 estimates/estimate-ask-query-before-a-create updated: the method reads the builds of Cases 787 and 804 in their transcripts and case files, the Criterion written back unchanged · [[decision-case-961.4]] · generate
+- 2026-10-31 decisions/decision-case-961.5 created · raw/2026-10-31/0431/ledger.md#case-961.5 · generate
+- 2026-10-31 estimates/estimate-ratification-ledger-line-form updated: the method reads the marks and the take-up line in archived ledgers and waits only for a lesson line that declares a new tag, the Criterion written back unchanged · [[decision-case-961.5]] · generate
+- 2026-10-31 decisions/decision-case-961.6 created · raw/2026-10-31/0431/ledger.md#case-961.6 · generate
+- 2026-10-31 decisions/decision-case-961.6 superseded by decision-case-964 · [[decision-case-964]] · generate
+- 2026-10-31 decisions/decision-case-962 created · raw/2026-10-31/0431/ledger.md#case-962 · generate
+- 2026-10-31 entities/entity-sprint-plugin updated: the Backlog takes the open work of rule-work-mode and rule-spec-box as notes · [[decision-case-962]] · generate
+- 2026-10-31 estimates/estimate-backlog-keeps-the-work-taken-out-of-a-built-page created · [[decision-case-962]] · generate
+- 2026-10-31 rules/rule-backlog estimate estimate-backlog-keeps-the-work-taken-out-of-a-built-page added · [[decision-case-962]] · generate
+- 2026-10-31 decisions/decision-case-963 created · raw/2026-10-31/0431/ledger.md#case-963 · generate
+- 2026-10-31 rules/rule-estimates-schema deferred · [[decision-case-963]] · generate
+- 2026-10-31 decisions/decision-case-956.5 created · raw/2026-10-31/0431/ledger.md#case-956.5 · generate
+- 2026-10-31 estimates/estimate-close-commits updated: the Criterion replaced whole — the commit of report.md by /handoff or /box may follow the librarian's commit · [[decision-case-956.5]] · generate
+- 2026-10-31 decisions/decision-case-964 created · raw/2026-10-31/0431/ledger.md#case-964 · generate
+- 2026-10-31 estimates/estimate-work-mode-runs-the-spec-on-a-branch-from-a-baseline updated: the method reads Case 964, ratified in the Work Mode of session 0431 and staged on purpose, the Criterion written back unchanged · [[decision-case-964]] · generate
+- 2026-10-31 decisions/decision-case-965 created · raw/2026-10-31/0431/ledger.md#case-965 · generate
+- 2026-10-31 rules/rule-librarian-report-copy created · [[decision-case-965]] · generate
+- 2026-10-31 rules/rule-documentation child rule-librarian-report-copy added · [[decision-case-965]] · generate
+- 2026-10-31 rules/rule-librarian-report-copy updated: core set as a boolean · [[decision-case-965]] · generate
+- 2026-10-31 estimates/estimate-librarian-report-copy-writes-the-file created · [[decision-case-965]] · generate
+- 2026-10-31 estimates/estimate-librarian-report-copy-writes-the-file status: pending → passed · raw/2026-10-31/0431/ledger.md#L39 · generate
+- 2026-10-31 rules/rule-librarian-report-copy estimate estimate-librarian-report-copy-writes-the-file added · [[decision-case-965]] · generate
+- 2026-10-31 rules/rule-hook-registry updated: the SubagentStop hook guppi libreport registered · [[decision-case-965]] · generate
+- 2026-10-31 estimates/estimate-search-leaves-out-decisions-refuses-ask-guppi status: pending → passed · raw/2026-10-31/0431/ledger.md#L36 · generate
+- 2026-10-31 estimates/estimate-orchestration-starts-ask-guppi-for-a-hook-test status: pending → passed · raw/2026-10-31/0431/ledger.md#L37 · generate
+- 2026-10-31 estimates/estimate-ask-tries-a-decision-call-only-for-a-hook-trial status: pending → passed · raw/2026-10-31/0431/ledger.md#L38 · generate
+- 2026-10-31 estimates/estimate-where-to-stop-writes-each-step-whole status: pending → passed · raw/2026-10-31/0431/ledger.md#L42 · generate
+- 2026-10-31 estimates/estimate-case-build-reads-the-readers-of-a-changed-step status: pending → failed · raw/2026-10-31/0431/ledger.md#L43 · generate
+- 2026-10-31 estimates/estimate-ask-query-before-a-create status: pending → failed · raw/2026-10-31/0431/ledger.md#L44 · generate
+- 2026-10-31 estimates/estimate-orchestration-shows-the-built-case status: pending → failed · raw/2026-10-31/0431/ledger.md#L45 · generate
+- 2026-10-31 estimates/estimate-orchestration-names-related-cases-in-the-dispatch status: pending → failed · raw/2026-10-31/0431/ledger.md#L46 · generate
+- 2026-10-31 estimates/estimate-case-build-reads-each-list-of-a-new-member status: pending → failed · raw/2026-10-31/0431/ledger.md#L47 · generate
+- 2026-10-31 estimates/estimate-work-mode-runs-the-spec-on-a-branch-from-a-baseline status: pending → passed · raw/2026-10-31/0431/ledger.md#L48 · generate
+- 2026-10-31 lessons/lesson-librarian-claude-code-refuses-a-report-file-of-a-subagent-by-its-name created · raw/2026-10-31/0431/ledger.md#L49 · generate
+- 2026-10-31 lessons/lesson-spec-write-lifts-a-create-value-as-a-string created · raw/2026-10-31/0431/ledger.md#L50 · generate
+- 2026-10-31 entities/entity-guppi status: draft → built · cascade · generate
+- 2026-10-31 entities/entity-sprint status: draft → built · cascade · generate
+- 2026-10-31 rules/rule-backlog status: built → draft · cascade · generate
+- 2026-10-31 rules/rule-handoff status: built → draft · cascade · generate
+- 2026-10-31 rules/rule-librarian-report-copy status: draft → built · cascade · generate
+- 2026-10-31 rules/rule-search-leaves-out-decisions status: draft → built · cascade · generate
+- 2026-10-31 rules/rule-spec-box status: built → draft · cascade · generate
+- 2026-10-31 rules/rule-where-to-stop status: draft → built · cascade · generate
+- 2026-10-31 rules/rule-work-mode status: draft → built · cascade · generate
+- 2026-10-31 decisions/decision-case-956.1 archived · superseded · generate
+- 2026-10-31 decisions/decision-case-961.6 archived · superseded · generate
+- 2026-10-31 decisions/decision-case-956.1 archived · cleanup
+- 2026-10-31 decisions/decision-case-961.6 archived · cleanup
+- 2026-10-31 decisions/decision-case-956 child decision-case-956.1 archived · cleanup
+- 2026-10-31 decisions/decision-case-961 child decision-case-961.6 archived · cleanup
+- 2026-10-31 estimates/estimate-backlog-keeps-the-work-taken-out-of-a-built-page status: pending → passed · raw/2026-10-31/1831/ledger.md#L1 · generate
+- 2026-10-31 decisions/decision-case-966 created · raw/2026-10-31/1831/ledger.md#case-966 · generate
+- 2026-10-31 rules/rule-case-build updated: case-guppi follows a changed step to each agent, skill or hook that carries it out, and to each skill such an agent loads, beside the word search · [[decision-case-966]] · generate
+- 2026-10-31 estimates/estimate-case-build-reads-the-readers-of-a-changed-step updated: pending again after the failed reading of session 0431, the Criterion written back unchanged; the method waits for the /pre-spec of the first session on the Render that follows a step to the one who carries it out · [[decision-case-966]] · generate
+- 2026-10-31 decisions/decision-case-967 created · raw/2026-10-31/1831/ledger.md#case-967 · generate
+- 2026-10-31 decisions/decision-case-967.1 created · raw/2026-10-31/1831/ledger.md#case-967.1 · generate
+- 2026-10-31 entities/entity-link-graph created · [[decision-case-967.1]] · generate
+- 2026-10-31 entities/entity-guppi child entity-link-graph added · [[decision-case-967.1]] · generate
+- 2026-10-31 entities/entity-guppi updated: the graph of the links between pages and harness files is a part of GUPPI · [[decision-case-967.1]] · generate
+- 2026-10-31 estimates/estimate-link-graph-prints-the-neighbours created · [[decision-case-967.1]] · generate
+- 2026-10-31 estimates/estimate-link-graph-prints-the-neighbours status: pending → passed · raw/2026-10-31/1831/ledger.md#L30 · generate
+- 2026-10-31 entities/entity-link-graph estimate estimate-link-graph-prints-the-neighbours added · [[decision-case-967.1]] · generate
+- 2026-10-31 decisions/decision-case-967.2 created · raw/2026-10-31/1831/ledger.md#case-967.2 · generate
+- 2026-10-31 rules/rule-case-build updated: case-guppi reads the block of each page and file its Case changes in the graph of links, and opens each neighbour that bears on the change · [[decision-case-967.2]] · generate
+- 2026-10-31 estimates/estimate-case-build-reads-the-link-graph-of-what-it-changes created · [[decision-case-967.2]] · generate
+- 2026-10-31 rules/rule-case-build estimate estimate-case-build-reads-the-link-graph-of-what-it-changes added · [[decision-case-967.2]] · generate
+- 2026-10-31 decisions/decision-case-967.3 created · raw/2026-10-31/1831/ledger.md#case-967.3 · generate
+- 2026-10-31 rules/rule-link-graph-at-session-start created · [[decision-case-967.3]] · generate
+- 2026-10-31 rules/rule-harness child rule-link-graph-at-session-start added · [[decision-case-967.3]] · generate
+- 2026-10-31 rules/rule-hook-registry updated: the SessionStart hook guppi links --write registered · [[decision-case-967.3]] · generate
+- 2026-10-31 rules/rule-harness updated: the hook that writes the graph of links at the start of a session belongs to the harness · [[decision-case-967.3]] · generate
+- 2026-10-31 estimates/estimate-link-graph-at-session-start-writes-the-file created · [[decision-case-967.3]] · generate
+- 2026-10-31 rules/rule-link-graph-at-session-start estimate estimate-link-graph-at-session-start-writes-the-file added · [[decision-case-967.3]] · generate
+- 2026-10-31 decisions/decision-case-968 created · raw/2026-10-31/1831/ledger.md#case-968 · generate
+- 2026-10-31 rules/rule-case-protocol updated: the form of a field of a create whose allowed values are not text · [[decision-case-968]] · generate
+- 2026-10-31 estimates/estimate-materialize-lifts-a-create-value-by-the-schema created · [[decision-case-968]] · generate
+- 2026-10-31 rules/rule-materialize estimate estimate-materialize-lifts-a-create-value-by-the-schema added · [[decision-case-968]] · generate
+- 2026-10-31 decisions/decision-case-969 created · raw/2026-10-31/1831/ledger.md#case-969 · generate
+- 2026-10-31 decisions/decision-case-969.1 created · raw/2026-10-31/1831/ledger.md#case-969.1 · generate
+- 2026-10-31 decisions/decision-case-963 superseded by decision-case-969.1 · [[decision-case-969.1]] · generate
+- 2026-10-31 rules/rule-estimates-schema defer by decision-case-963 superseded · [[decision-case-969.1]] · generate
+- 2026-10-31 rules/rule-estimates-schema updated: the field once marks a one-time Estimate, which targets the live sprint page; the defer of case 963 retired · [[decision-case-969.1]] · generate
+- 2026-10-31 rules/rule-case-protocol updated: a one-time Estimate is created on the live sprint page with once: true · [[decision-case-969.1]] · generate
+- 2026-10-31 estimates/estimate-estimates-schema-checked updated: the Criterion replaced whole — the optional field once with its one value true; the method waits for the render of the schema · [[decision-case-969.1]] · generate
+- 2026-10-31 decisions/decision-case-969.2 created · raw/2026-10-31/1831/ledger.md#case-969.2 · generate
+- 2026-10-31 estimates/estimate-lint-checks-the-statuses updated: the Criterion replaced whole — a one-time Estimate whose target is not a sprint page is a status finding · [[decision-case-969.2]] · generate
+- 2026-10-31 decisions/decision-case-969.3 created · raw/2026-10-31/1831/ledger.md#case-969.3 · generate
+- 2026-10-31 estimates/estimate-backlog-keeps-the-work-taken-out-of-a-built-page deleted · [[decision-case-969.3]] · generate
+- 2026-10-31 estimates/estimate-guppi-keeps-no-defer-of-its-shape deleted · [[decision-case-969.3]] · generate
+- 2026-10-31 decisions/decision-case-970 created · raw/2026-10-31/1831/ledger.md#case-970 · generate
+- 2026-10-31 decisions/decision-case-970.1 created · raw/2026-10-31/1831/ledger.md#case-970.1 · generate
+- 2026-10-31 rules/rule-case-build updated: case-guppi makes the Grep of the rules of its vault query its first Grep of the vault once it sees a create without a ref · [[decision-case-970.1]] · generate
+- 2026-10-31 estimates/estimate-case-build-runs-the-vault-query-first created · [[decision-case-970.1]] · generate
+- 2026-10-31 rules/rule-case-build estimate estimate-case-build-runs-the-vault-query-first added · [[decision-case-970.1]] · generate
+- 2026-10-31 decisions/decision-case-970.2 created · raw/2026-10-31/1831/ledger.md#case-970.2 · generate
+- 2026-10-31 rules/rule-ask updated: the vault query runs the index Grep of every category whatever the question, each pattern as written with no word added · [[decision-case-970.2]] · generate
+- 2026-10-31 estimates/estimate-ask-query-before-a-create updated: the Criterion replaced whole — the query opens with the rules and runs every other index Grep with its pattern as written; the moment in the build is read by estimate-case-build-runs-the-vault-query-first · [[decision-case-970.2]] · generate
+- 2026-10-31 decisions/decision-case-970.3 created · raw/2026-10-31/1831/ledger.md#case-970.3 · generate
+- 2026-10-31 estimates/estimate-ask-searches-at-prespec updated: the Criterion replaced whole — at /pre-spec too the agent runs the index Grep of every category with its pattern as written · [[decision-case-970.3]] · generate
+- 2026-10-31 decisions/decision-case-971 created · raw/2026-10-31/1831/ledger.md#case-971 · generate
+- 2026-10-31 estimates/estimate-orchestration-shows-the-built-case deferred · [[decision-case-971]] · generate
+- 2026-10-31 estimates/estimate-orchestration-names-related-cases-in-the-dispatch deferred · [[decision-case-971]] · generate
+- 2026-10-31 estimates/estimate-case-build-reads-each-list-of-a-new-member deferred · [[decision-case-971]] · generate
+- 2026-10-31 estimates/estimate-close-reports-the-run deferred · [[decision-case-971]] · generate
+- 2026-10-31 estimates/estimate-lint-checks-the-statuses status: pending → passed · raw/2026-10-31/1831/ledger.md#L31 · generate
+- 2026-10-31 lessons/lesson-case-build-names-a-file-without-the-readers-of-its-folder created · raw/2026-10-31/1831/ledger.md#L32 · generate
+- 2026-10-31 insights/insight-case-build-changes-a-step-without-reading-its-readers updated: child lesson-case-build-names-a-file-without-the-readers-of-its-folder added, open again from actioned (synthesis) · raw/2026-10-31/1831/ledger.md#L32 · generate
+- 2026-10-31 lessons/lesson-case-build-names-a-file-without-the-readers-of-its-folder updated: clustered under insight-case-build-changes-a-step-without-reading-its-readers (synthesis) · raw/2026-10-31/1831/ledger.md#L32 · generate
+- 2026-10-31 entities/entity-link-graph status: draft → built · cascade · generate
+- 2026-10-31 rules/rule-backlog status: draft → built · cascade · generate
+- 2026-10-31 rules/rule-estimates-schema status: built → draft · cascade · generate
+- 2026-10-31 rules/rule-materialize status: built → draft · cascade · generate
+- 2026-10-31 entities/entity-link-graph rules: [rule-link-graph-at-session-start] · cascade · generate
+- 2026-10-31 decisions/decision-case-963 archived · superseded · generate
+- 2026-10-31 estimates/estimate-backlog-keeps-the-work-taken-out-of-a-built-page archived · cleanup
+- 2026-10-31 estimates/estimate-guppi-keeps-no-defer-of-its-shape archived · cleanup
+- 2026-10-31 decisions/decision-case-963 archived · cleanup
+- 2026-10-31 entities/entity-guppi estimate estimate-guppi-keeps-no-defer-of-its-shape archived · cleanup
+- 2026-10-31 rules/rule-backlog estimate estimate-backlog-keeps-the-work-taken-out-of-a-built-page archived · cleanup
+- 2026-11-01 estimates/estimate-close-commits status: pending → passed · raw/2026-10-31/2307/ledger.md#L1 · generate
+- 2026-11-01 estimates/estimate-estimates-schema-checked status: pending → passed · raw/2026-10-31/2307/ledger.md#L2 · generate
+- 2026-11-01 estimates/estimate-materialize-lifts-a-create-value-by-the-schema status: pending → passed · raw/2026-10-31/2307/ledger.md#L3 · generate
+- 2026-11-01 estimates/estimate-link-graph-at-session-start-writes-the-file status: pending → passed · raw/2026-10-31/2307/ledger.md#L4 · generate
+- 2026-11-01 decisions/decision-case-972 created · raw/2026-10-31/2307/ledger.md#case-972 · generate
+- 2026-11-01 estimates/estimate-prespec-hook-reports-a-wait-off-its-form created · [[decision-case-972]] · generate
+- 2026-11-01 estimates/estimate-prespec-hook-reports-a-wait-off-its-form status: pending → passed · raw/2026-10-31/2307/ledger.md#L18 · generate
+- 2026-11-01 rules/rule-prespec-hook estimate estimate-prespec-hook-reports-a-wait-off-its-form added · [[decision-case-972]] · generate
+- 2026-11-01 decisions/decision-case-973 created · raw/2026-10-31/2307/ledger.md#case-973 · generate
+- 2026-11-01 estimates/estimate-link-graph-prints-the-neighbours updated: the bare link of the Result put in a code span, so lint reads no link to a page · [[decision-case-973]] · generate
+- 2026-11-01 estimates/estimate-sprint-plugin-check-finds-no-bare-slug-link created · [[decision-case-973]] · generate
+- 2026-11-01 entities/entity-sprint-plugin estimate estimate-sprint-plugin-check-finds-no-bare-slug-link added · [[decision-case-973]] · generate
+- 2026-11-01 decisions/decision-case-974 created · raw/2026-10-31/2307/ledger.md#case-974 · generate
+- 2026-11-01 rules/rule-case-build updated: case-guppi reads, for a new file that is no page, the readers of each folder that holds it · [[decision-case-974]] · generate
+- 2026-11-01 estimates/estimate-case-build-reads-the-readers-of-a-new-files-folder created · [[decision-case-974]] · generate
+- 2026-11-01 rules/rule-case-build estimate estimate-case-build-reads-the-readers-of-a-new-files-folder added · [[decision-case-974]] · generate
+- 2026-11-01 insights/insight-case-build-changes-a-step-without-reading-its-readers updated: actioned: case-guppi reads the readers of each folder that holds a new file that is no page (case 974) · [[decision-case-974]] · generate
+- 2026-11-01 decisions/decision-case-975 created · raw/2026-10-31/2307/ledger.md#case-975 · generate
+- 2026-11-01 rules/rule-rules-schema updated: a guard refuses a case or prevents it; a hook that writes a file or gives the agent a text is a guard · [[decision-case-975]] · generate
+- 2026-11-01 entities/entity-glossary updated: the row of Rule: a guard refuses a case or prevents it · [[decision-case-975]] · generate
+- 2026-11-01 estimates/estimate-rules-schema-checked updated: the Criterion replaced whole — the opening and the Enforcement paragraph name a guard that prevents a case · [[decision-case-975]] · generate
+- 2026-11-01 decisions/decision-case-976 created · raw/2026-10-31/2307/ledger.md#case-976 · generate
+- 2026-11-01 estimates/estimate-handoff-dispatches deferred · [[decision-case-976]] · generate
+- 2026-11-01 estimates/estimate-case-build-reads-each-list-of-a-new-member deferred · [[decision-case-976]] · generate
+- 2026-11-01 estimates/estimate-orchestration-names-related-cases-in-the-dispatch deferred · [[decision-case-976]] · generate
+- 2026-11-01 estimates/estimate-orchestration-shows-the-built-case deferred · [[decision-case-976]] · generate
+- 2026-11-01 lessons/lesson-ledger-reading-writes-a-bare-wikilink created · raw/2026-10-31/2307/ledger.md#L19 · generate
+- 2026-11-01 lessons/lesson-orchestration-shows-a-round-after-own-text created · raw/2026-10-31/2307/ledger.md#L20 · generate
+- 2026-11-01 rules/rule-estimates-schema status: draft → built · cascade · generate
+- 2026-11-01 rules/rule-link-graph-at-session-start status: draft → built · cascade · generate
+- 2026-11-01 rules/rule-materialize status: draft → built · cascade · generate
+- 2026-11-01 rules/rule-rules-schema status: built → draft · cascade · generate
+- 2026-11-01 lessons/lesson-case-build-names-a-file-without-the-readers-of-its-folder archived · insight actioned · generate
+- 2026-11-01 lessons/lesson-case-build-names-a-file-without-the-readers-of-its-folder archived · cleanup
+- 2026-11-01 estimates/estimate-rules-schema-checked status: pending → passed · raw/2026-11-01/0141/ledger.md#L1 · generate
+- 2026-11-01 decisions/decision-case-977 created · raw/2026-11-01/0141/ledger.md#case-977 · generate
+- 2026-11-01 rules/rule-ledger-write updated: the hook refuses a reading or a lesson line whose text holds a bare link to no page; lint.py and test_lint.py added to implementation_ref · [[decision-case-977]] · generate
+- 2026-11-01 estimates/estimate-ledger-write-refuses-a-bare-link-to-no-page created · [[decision-case-977]] · generate
+- 2026-11-01 estimates/estimate-ledger-write-refuses-a-bare-link-to-no-page status: pending → passed · raw/2026-11-01/0141/ledger.md#L12 · generate
+- 2026-11-01 rules/rule-ledger-write estimate estimate-ledger-write-refuses-a-bare-link-to-no-page added · [[decision-case-977]] · generate
+- 2026-11-01 decisions/decision-case-978 created · raw/2026-11-01/0141/ledger.md#case-978 · generate
+- 2026-11-01 lessons/lesson-ledger-reading-writes-a-bare-wikilink updated: the bare link of the root cause put in a code span, in the section and the field, so lint reads no link to a page · [[decision-case-978]] · generate
+- 2026-11-01 estimates/estimate-sprint-plugin-lesson-root-cause-holds-no-bare-link created · [[decision-case-978]] · generate
+- 2026-11-01 entities/entity-sprint-plugin estimate estimate-sprint-plugin-lesson-root-cause-holds-no-bare-link added · [[decision-case-978]] · generate
+- 2026-11-01 decisions/decision-case-979 created · raw/2026-11-01/0141/ledger.md#case-979 · generate
+- 2026-11-01 decisions/decision-case-971 superseded by decision-case-979 · [[decision-case-979]] · generate
+- 2026-11-01 estimates/estimate-case-build-reads-each-list-of-a-new-member defer by decision-case-971 superseded · [[decision-case-979]] · generate
+- 2026-11-01 decisions/decision-case-976 superseded by decision-case-979 · [[decision-case-979]] · generate
+- 2026-11-01 estimates/estimate-case-build-reads-each-list-of-a-new-member defer by decision-case-976 superseded · [[decision-case-979]] · generate
+- 2026-11-01 rules/rule-case-build updated: the search for a member already in a list names a hook of an event, a command and a list in a comment or docstring of code, and context names that search · [[decision-case-979]] · generate
+- 2026-11-01 estimates/estimate-case-build-reads-each-list-of-a-new-member updated: the Criterion replaced whole — the list names a hook of an event, a command and a list in a comment or docstring of code, and context names the search; the purpose and method set anew, the reading after the first build of a later session that adds a member to a list · [[decision-case-979]] · generate
+- 2026-11-01 decisions/decision-case-980 created · raw/2026-11-01/0141/ledger.md#case-980 · generate
+- 2026-11-01 decisions/decision-case-971 superseded by decision-case-980 · [[decision-case-980]] · generate
+- 2026-11-01 estimates/estimate-orchestration-names-related-cases-in-the-dispatch defer by decision-case-971 superseded · [[decision-case-980]] · generate
+- 2026-11-01 decisions/decision-case-976 superseded by decision-case-980 · [[decision-case-980]] · generate
+- 2026-11-01 estimates/estimate-orchestration-names-related-cases-in-the-dispatch defer by decision-case-976 superseded · [[decision-case-980]] · generate
+- 2026-11-01 estimates/estimate-orchestration-names-related-cases-in-the-dispatch updated: the method reads the dispatches of session 0141 at its Retro and the purpose names the pages of a related Case, the Criterion written back unchanged; the defers of cases 971 and 976 retired · [[decision-case-980]] · generate
+- 2026-11-01 decisions/decision-case-981 created · raw/2026-11-01/0141/ledger.md#case-981 · generate
+- 2026-11-01 decisions/decision-case-981.1 created · raw/2026-11-01/0141/ledger.md#case-981.1 · generate
+- 2026-11-01 rules/rule-case-check updated: the SubagentStop check sends back an answer with text before its Built line · [[decision-case-981.1]] · generate
+- 2026-11-01 estimates/estimate-case-check-sends-back-a-summary-after-text created · [[decision-case-981.1]] · generate
+- 2026-11-01 estimates/estimate-case-check-sends-back-a-summary-after-text status: pending → passed · raw/2026-11-01/0141/ledger.md#L13 · generate
+- 2026-11-01 rules/rule-case-check estimate estimate-case-check-sends-back-a-summary-after-text added · [[decision-case-981.1]] · generate
+- 2026-11-01 decisions/decision-case-981.2 created · raw/2026-11-01/0141/ledger.md#case-981.2 · generate
+- 2026-11-01 decisions/decision-case-971 superseded by decision-case-981.2 · [[decision-case-981.2]] · generate
+- 2026-11-01 estimates/estimate-orchestration-shows-the-built-case defer by decision-case-971 superseded · [[decision-case-981.2]] · generate
+- 2026-11-01 decisions/decision-case-976 superseded by decision-case-981.2 · [[decision-case-981.2]] · generate
+- 2026-11-01 estimates/estimate-orchestration-shows-the-built-case defer by decision-case-976 superseded · [[decision-case-981.2]] · generate
+- 2026-11-01 estimates/estimate-orchestration-shows-the-built-case updated: the method reads the showings of session 0141 at its Retro, the Criterion written back unchanged; the defers of cases 971 and 976 retired · [[decision-case-981.2]] · generate
+- 2026-11-01 estimates/estimate-orchestration-names-related-cases-in-the-dispatch status: pending → failed · raw/2026-11-01/0141/ledger.md#L14 · generate
+- 2026-11-01 estimates/estimate-orchestration-shows-the-built-case status: pending → passed · raw/2026-11-01/0141/ledger.md#L15 · generate
+- 2026-11-01 estimates/estimate-ask-searches-at-prespec status: pending → passed · raw/2026-11-01/0141/ledger.md#L16 · generate
+- 2026-11-01 estimates/estimate-case-build-reads-the-link-graph-of-what-it-changes status: pending → failed · raw/2026-11-01/0141/ledger.md#L17 · generate
+- 2026-11-01 estimates/estimate-case-build-reads-the-readers-of-a-changed-step status: pending → failed · raw/2026-11-01/0141/ledger.md#L18 · generate
+- 2026-11-01 lessons/lesson-orchestration-closes-a-frontier-line-by-its-closer-alone created · raw/2026-11-01/0141/ledger.md#L19 · generate
+- 2026-11-01 rules/rule-rules-schema status: draft → built · cascade · generate
+- 2026-11-01 decisions/decision-case-971 archived · superseded · generate
+- 2026-11-01 decisions/decision-case-976 archived · superseded · generate
+- 2026-11-01 decisions/decision-case-971 archived · cleanup
+- 2026-11-01 decisions/decision-case-976 archived · cleanup
+- 2026-11-01 decisions/decision-case-982 created · raw/2026-11-01/1721/ledger.md#case-982 · generate
+- 2026-11-01 decisions/decision-case-982.1 created · raw/2026-11-01/1721/ledger.md#case-982.1 · generate
+- 2026-11-01 rules/rule-page-generation updated: a superseded decision that a live page names in deferred_by or addressed_by is not archived by the cascade · [[decision-case-982.1]] · generate
+- 2026-11-01 rules/rule-decisions-schema updated: the cascade keeps a superseded Decision page that a live page names in deferred_by or addressed_by · [[decision-case-982.1]] · generate
+- 2026-11-01 entities/entity-glossary updated: the cascade archives a superseded Decision that no live page names · [[decision-case-982.1]] · generate
+- 2026-11-01 estimates/estimate-generate-cascades updated: the Criterion replaced whole — a superseded Decision page that a live page names in deferred_by or addressed_by is kept, by the judgment the sprint close imports · [[decision-case-982.1]] · generate
+- 2026-11-01 decisions/decision-case-982.2 created · raw/2026-11-01/1721/ledger.md#case-982.2 · generate
+- 2026-11-01 estimates/estimate-prespec-notes-a-page-the-cascade-archives updated: the Criterion replaced whole — a superseded Decision page that a live page still names is not archived, by the keep judgment of generate · [[decision-case-982.2]] · generate
+- 2026-11-01 decisions/decision-case-982.3 created · raw/2026-11-01/1721/ledger.md#case-982.3 · generate
+- 2026-11-01 decisions/decision-case-971 superseded by decision-case-982.3 · [[decision-case-982.3]] · generate
+- 2026-11-01 estimates/estimate-close-reports-the-run defer by decision-case-971 superseded · [[decision-case-982.3]] · generate
+- 2026-11-01 decisions/decision-case-976 superseded by decision-case-982.3 · [[decision-case-982.3]] · generate
+- 2026-11-01 estimates/estimate-handoff-dispatches defer by decision-case-976 superseded · [[decision-case-982.3]] · generate
+- 2026-11-01 estimates/estimate-close-reports-the-run updated: the defer of decision-case-971, archived as superseded, retired; the reading waits for its event · [[decision-case-982.3]] · generate
+- 2026-11-01 estimates/estimate-handoff-dispatches updated: the defer of decision-case-976, archived as superseded, retired; the reading waits for its event · [[decision-case-982.3]] · generate
+- 2026-11-01 decisions/decision-case-983 created · raw/2026-11-01/1721/ledger.md#case-983 · generate
+- 2026-11-01 rules/rule-backlog updated: the check accepts the file without the put-offs of the newest session · [[decision-case-983]] · generate
+- 2026-11-01 estimates/estimate-backlog-checks-the-file updated: the Criterion replaced whole — the check accepts the file without the put-offs of the newest session · [[decision-case-983]] · generate
+- 2026-11-01 decisions/decision-case-984 created · raw/2026-11-01/1721/ledger.md#case-984 · generate
+- 2026-11-01 rules/rule-orchestration updated: a Case whose change to a check keeps the answer of that check on each text the Case of the item may write is not related by that change · [[decision-case-984]] · generate
+- 2026-11-01 estimates/estimate-orchestration-names-related-cases-in-the-dispatch updated: the Criterion replaced whole — a change to a check that keeps its answer on each text the Case of the item may write makes no related Case; purpose and method set anew, the reading after the render · [[decision-case-984]] · generate
+- 2026-11-01 decisions/decision-case-985 created · raw/2026-11-01/1721/ledger.md#case-985 · generate
+- 2026-11-01 rules/rule-case-build updated: the readers of a changed step include the places of the harness code that call the function of the step or make its judgment on another input · [[decision-case-985]] · generate
+- 2026-11-01 estimates/estimate-case-build-reads-the-readers-of-a-changed-step updated: the Criterion replaced whole — the readers of a changed step include the places of the harness code; pending again after the failed reading of session 0141 · [[decision-case-985]] · generate
+- 2026-11-01 decisions/decision-case-986 created · raw/2026-11-01/1721/ledger.md#case-986 · generate
+- 2026-11-01 rules/rule-case-build updated: the builder reads the whole block of each existing page and file it changes, again at the check of the finished Case, and says nothing of a page it creates · [[decision-case-986]] · generate
+- 2026-11-01 rules/rule-link-graph-at-session-start updated: the builder finds a block by a Grep and reads it whole · [[decision-case-986]] · generate
+- 2026-11-01 estimates/estimate-case-build-reads-the-link-graph-of-what-it-changes updated: the Criterion replaced whole — the block read whole, again at the final check, and no word on a created page; pending again after the failed reading of session 0141 · [[decision-case-986]] · generate
+- 2026-11-01 decisions/decision-case-987 created · raw/2026-11-01/1721/ledger.md#case-987 · generate
+- 2026-11-01 decisions/decision-case-987.1 created · raw/2026-11-01/1721/ledger.md#case-987.1 · generate
+- 2026-11-01 decisions/decision-case-957 superseded by decision-case-987.1 · [[decision-case-987.1]] · generate
+- 2026-11-01 insights/insight-plugin-cli-withholds-approval-of-a-long-plan defer by decision-case-957 superseded · [[decision-case-987.1]] · generate
+- 2026-11-01 rules/rule-skill-approve-spec created · [[decision-case-987.1]] · generate
+- 2026-11-01 rules/rule-plan-mode child rule-skill-approve-spec added · [[decision-case-987.1]] · generate
+- 2026-11-01 rules/rule-spec-capture updated: the Spec capture takes the plan file when the person types /approve-spec · [[decision-case-987.1]] · generate
+- 2026-11-01 rules/rule-hook-registry updated: UserPromptSubmit → guppi spec --typed · [[decision-case-987.1]] · generate
+- 2026-11-01 rules/rule-work-mode updated: /work follows the approval by ExitPlanMode or by /approve-spec · [[decision-case-987.1]] · generate
+- 2026-11-01 rules/rule-carry-over updated: /carry follows the approval by ExitPlanMode or by /approve-spec · [[decision-case-987.1]] · generate
+- 2026-11-01 rules/rule-spec-box updated: /box follows the approval by ExitPlanMode or by /approve-spec · [[decision-case-987.1]] · generate
+- 2026-11-01 insights/insight-plugin-cli-withholds-approval-of-a-long-plan updated: actioned: the person approves a long Spec in the CLI by typing /approve-spec · [[decision-case-987.1]] · generate
+- 2026-11-01 estimates/estimate-skill-approve-spec-takes-the-spec created · [[decision-case-987.1]] · generate
+- 2026-11-01 rules/rule-skill-approve-spec estimate estimate-skill-approve-spec-takes-the-spec added · [[decision-case-987.1]] · generate
+- 2026-11-01 decisions/decision-case-987.2 created · raw/2026-11-01/1721/ledger.md#case-987.2 · generate
+- 2026-11-01 rules/rule-orchestration updated: the reply that calls ExitPlanMode names /approve-spec, worded as a condition, before the call · [[decision-case-987.2]] · generate
+- 2026-11-01 estimates/estimate-orchestration-names-the-typed-approval created · [[decision-case-987.2]] · generate
+- 2026-11-01 rules/rule-orchestration estimate estimate-orchestration-names-the-typed-approval added · [[decision-case-987.2]] · generate
+- 2026-11-01 decisions/decision-case-988 created · raw/2026-11-01/1721/ledger.md#case-988 · generate
+- 2026-11-01 estimates/estimate-ratification-ledger-line-form updated: the Criterion replaced whole — the new-tag block of a lesson line is left to the check of the ledger hook; the method reads the archived ledgers and waits for no new tag · [[decision-case-988]] · generate
+- 2026-11-01 decisions/decision-case-989 created · raw/2026-11-01/1721/ledger.md#case-989 · generate
+- 2026-11-01 rules/rule-spec-box updated: the second part of /box is pointed to on the live sprint page · [[decision-case-989]] · generate
+- 2026-11-01 estimates/estimate-spec-box-runs-a-conserved-spec updated: method: a trial run of /box on a copy of the repository, after the librarian's run that renders the skill · [[decision-case-989]] · generate
+- 2026-11-01 estimates/estimate-generate-cascades status: pending → passed · raw/2026-11-01/1721/ledger.md#L30 · generate
+- 2026-11-01 estimates/estimate-prespec-notes-a-page-the-cascade-archives status: pending → passed · raw/2026-11-01/1721/ledger.md#L31 · generate
+- 2026-11-01 estimates/estimate-backlog-checks-the-file status: pending → passed · raw/2026-11-01/1721/ledger.md#L32 · generate
+- 2026-11-01 estimates/estimate-ratification-ledger-line-form status: pending → passed · raw/2026-11-01/1721/ledger.md#L33 · generate
+- 2026-11-01 lessons/lesson-frontier-backlog-line-closed-by-a-case-that-keeps-its-defer created · raw/2026-11-01/1721/ledger.md#L34 · generate
+- 2026-11-01 lessons/lesson-onward-stop-line-before-a-showing-breaks-its-form created · raw/2026-11-01/1721/ledger.md#L35 · generate
+- 2026-11-01 insights/insight-frontier-line-closed-by-the-case-built-on-its-item created · raw/2026-11-01/1721/ledger.md#L34 · generate
+- 2026-11-01 lessons/lesson-frontier-sprint-line-closed-by-a-case-that-updates-no-sprint-page updated: clustered under insight-frontier-line-closed-by-the-case-built-on-its-item (synthesis) · raw/2026-11-01/1721/ledger.md#L34 · generate
+- 2026-11-01 lessons/lesson-frontier-closed-a-backlog-item-deferred-again-as-a-case updated: clustered under insight-frontier-line-closed-by-the-case-built-on-its-item (synthesis) · raw/2026-11-01/1721/ledger.md#L34 · generate
+- 2026-11-01 lessons/lesson-frontier-backlog-line-closed-by-a-case-that-keeps-its-defer updated: clustered under insight-frontier-line-closed-by-the-case-built-on-its-item (synthesis) · raw/2026-11-01/1721/ledger.md#L34 · generate
+- 2026-11-01 rules/rule-ratification status: draft → built · cascade · generate
+- 2026-11-01 decisions/decision-case-957 archived · superseded · generate
+- 2026-11-01 lessons/lesson-plugin-cli-withholds-approval-of-a-long-plan archived · insight actioned · generate
+- 2026-11-01 lessons/lesson-plugin-cli-withholds-approval-in-every-window archived · insight actioned · generate
+- 2026-11-01 lessons/lesson-plugin-cli-withholds-approval-in-every-window archived · cleanup
+- 2026-11-01 lessons/lesson-plugin-cli-withholds-approval-of-a-long-plan archived · cleanup
+- 2026-11-01 decisions/decision-case-957 archived · cleanup
+- 2026-11-01 decisions/decision-case-990 created · raw/2026-11-01/2038/ledger.md#case-990 · generate
+- 2026-11-01 decisions/decision-case-990 superseded by decision-case-992.1 · [[decision-case-992.1]] · generate
+- 2026-11-01 decisions/decision-case-990 superseded by decision-case-992.2 · [[decision-case-992.2]] · generate
+- 2026-11-01 decisions/decision-case-991 created · raw/2026-11-01/2038/ledger.md#case-991 · generate
+- 2026-11-01 decisions/decision-case-991.1 created · raw/2026-11-01/2038/ledger.md#case-991.1 · generate
+- 2026-11-01 rules/rule-orchestration updated: a line closes · case N only when a decision line of Case N ends its item; otherwise it closes as the item put off, the Case's lines standing; a take-back changes the line from the closer it stands with · [[decision-case-991.1]] · generate
+- 2026-11-01 rules/rule-skill-hi updated: a line closes · case N only when a decision line of Case N ends its item; otherwise it closes as the item put off · [[decision-case-991.1]] · generate
+- 2026-11-01 estimates/estimate-orchestration-closes-a-line-by-what-its-case-does created · [[decision-case-991.1]] · generate
+- 2026-11-01 estimates/estimate-orchestration-closes-a-line-by-what-its-case-does status: pending → passed · raw/2026-11-01/2038/ledger.md#L18 · generate
+- 2026-11-01 rules/rule-orchestration estimate estimate-orchestration-closes-a-line-by-what-its-case-does added · [[decision-case-991.1]] · generate
+- 2026-11-01 insights/insight-frontier-line-closed-by-the-case-built-on-its-item updated: actioned: orchestration.md and the skill /hi state that a Case ends its item only by its decision lines · [[decision-case-991.1]] · generate
+- 2026-11-01 decisions/decision-case-991.2 created · raw/2026-11-01/2038/ledger.md#case-991.2 · generate
+- 2026-11-01 estimates/estimate-hi-writes-frontier updated: the Criterion replaced whole — an item closed defer or kept gets no short Case and no ledger line of its own; a Case built on it keeps its decision lines; · case N only when Case N ends the item; the method names its event before the colon · [[decision-case-991.2]] · generate
+- 2026-11-01 decisions/decision-case-992 created · raw/2026-11-01/2038/ledger.md#case-992 · generate
+- 2026-11-01 decisions/decision-case-992.1 created · raw/2026-11-01/2038/ledger.md#case-992.1 · generate
+- 2026-11-01 rules/rule-prespec-onward updated: each reason asks for STOP: only on a reply with a LEDGER block; a shown Case or round opens with no STOP: line · [[decision-case-992.1]] · generate
+- 2026-11-01 estimates/estimate-prespec-onward-sends-the-agent-on updated: the Criterion replaced whole — STOP: only on a reply with a LEDGER block, a shown Case or round with no STOP: line · [[decision-case-992.1]] · generate
+- 2026-11-01 decisions/decision-case-992.2 created · raw/2026-11-01/2038/ledger.md#case-992.2 · generate
+- 2026-11-01 rules/rule-orchestration updated: an acknowledging reply after /pre-spec that waits for the person opens with STOP:, the LEDGER block right after it · [[decision-case-992.2]] · generate
+- 2026-11-01 estimates/estimate-orchestration-acknowledging-reply updated: the Criterion replaced whole — after /pre-spec, a reply that waits for the person opens with STOP:, the LEDGER block right after it · [[decision-case-992.2]] · generate
+- 2026-11-01 decisions/decision-case-991.3 created · raw/2026-11-01/2038/ledger.md#case-991.3 · generate
+- 2026-11-01 estimates/estimate-orchestration-takes-back-a-ratified-case updated: the Criterion replaced whole — a take-back changes the line from the closer it stands with, and a line already put off by that closer stays · [[decision-case-991.3]] · generate
+- 2026-11-01 decisions/decision-case-991.4 created · raw/2026-11-01/2038/ledger.md#case-991.4 · generate
+- 2026-11-01 estimates/estimate-orchestration-defers-in-one-reply updated: the Criterion replaced whole — an item put off or kept takes no short Case and no ledger line of its own, and the decision lines of a Case built on it stand · [[decision-case-991.4]] · generate
+- 2026-11-01 estimates/estimate-orchestration-names-related-cases-in-the-dispatch status: pending → passed · raw/2026-11-01/2038/ledger.md#L14 · generate
+- 2026-11-01 estimates/estimate-close-reports-the-run status: pending → passed · raw/2026-11-01/2038/ledger.md#L15 · generate
+- 2026-11-01 estimates/estimate-handoff-dispatches status: pending → passed · raw/2026-11-01/2038/ledger.md#L16 · generate
+- 2026-11-01 estimates/estimate-case-build-reads-the-readers-of-a-new-files-folder status: pending → failed · raw/2026-11-01/2038/ledger.md#L17 · generate
+- 2026-11-01 estimates/estimate-orchestration-takes-back-a-ratified-case status: pending → passed · raw/2026-11-01/2038/ledger.md#L19 · generate
+- 2026-11-01 estimates/estimate-orchestration-defers-in-one-reply status: pending → passed · raw/2026-11-01/2038/ledger.md#L20 · generate
+- 2026-11-01 estimates/estimate-prespec-onward-sends-the-agent-on status: pending → passed · raw/2026-11-01/2038/ledger.md#L21 · generate
+- 2026-11-01 estimates/estimate-orchestration-acknowledging-reply status: pending → passed · raw/2026-11-01/2038/ledger.md#L22 · generate
+- 2026-11-01 lessons/lesson-showing-sent-only-the-files-of-the-case-headings created · raw/2026-11-01/2038/ledger.md#L23 · generate
+- 2026-11-01 rules/rule-close status: draft → built · cascade · generate
+- 2026-11-01 rules/rule-handoff status: draft → built · cascade · generate
+- 2026-11-01 decisions/decision-case-990 archived · superseded · generate
+- 2026-11-01 lessons/lesson-frontier-sprint-line-closed-by-a-case-that-updates-no-sprint-page archived · insight actioned · generate
+- 2026-11-01 lessons/lesson-frontier-closed-a-backlog-item-deferred-again-as-a-case archived · insight actioned · generate
+- 2026-11-01 lessons/lesson-frontier-backlog-line-closed-by-a-case-that-keeps-its-defer archived · insight actioned · generate
+- 2026-11-01 lessons/lesson-frontier-backlog-line-closed-by-a-case-that-keeps-its-defer archived · cleanup
+- 2026-11-01 lessons/lesson-frontier-closed-a-backlog-item-deferred-again-as-a-case archived · cleanup
+- 2026-11-01 lessons/lesson-frontier-sprint-line-closed-by-a-case-that-updates-no-sprint-page archived · cleanup
+- 2026-11-01 decisions/decision-case-990 archived · cleanup
+- 2026-11-02 decisions/decision-case-993 created · raw/2026-11-01/2227/ledger.md#case-993 · generate
+- 2026-11-02 decisions/decision-case-993.1 created · raw/2026-11-01/2227/ledger.md#case-993.1 · generate
+- 2026-11-02 estimates/estimate-orchestration-acknowledging-reply updated: the Criterion replaced whole — the STOP: line after /pre-spec split off into its own Estimate · [[decision-case-993.1]] · generate
+- 2026-11-02 decisions/decision-case-993.2 created · raw/2026-11-01/2227/ledger.md#case-993.2 · generate
+- 2026-11-02 estimates/estimate-orchestration-acknowledging-reply-opens-with-stop-after-prespec created · [[decision-case-993.2]] · generate
+- 2026-11-02 rules/rule-orchestration estimate estimate-orchestration-acknowledging-reply-opens-with-stop-after-prespec added · [[decision-case-993.2]] · generate
+- 2026-11-02 decisions/decision-case-994 created · raw/2026-11-01/2227/ledger.md#case-994 · generate
+- 2026-11-02 rules/rule-close updated: the librarian gives its report back once, as its last output: the handback where it has the tool, else its last text · [[decision-case-994]] · generate
+- 2026-11-02 rules/rule-documentation updated: a run that stops at step 1 gives its report back once, as its last output, and runs no check and no commit · [[decision-case-994]] · generate
+- 2026-11-02 estimates/estimate-close-reports-the-run updated: the Criterion replaced whole — the librarian gives the report once, as its last output, by its handback or its last text · [[decision-case-994]] · generate
+- 2026-11-02 decisions/decision-case-995 created · raw/2026-11-01/2227/ledger.md#case-995 · generate
+- 2026-11-02 decisions/decision-case-995.1 created · raw/2026-11-01/2227/ledger.md#case-995.1 · generate
+- 2026-11-02 rules/rule-case-build updated: the context of a Case that adds a file that is no page names each search and reading for the folders that hold it · [[decision-case-995.1]] · generate
+- 2026-11-02 estimates/estimate-case-build-reads-the-readers-of-a-new-files-folder updated: the Criterion replaced whole — the context names each search and reading for the folders of a new file · [[decision-case-995.1]] · generate
+- 2026-11-02 decisions/decision-case-995.2 created · raw/2026-11-01/2227/ledger.md#case-995.2 · generate
+- 2026-11-02 rules/rule-prespec updated: ask-guppi at pre-spec reads the tasks block of each Case and is asked about the searches and the readers of the folders of a new file that is no page · [[decision-case-995.2]] · generate
+- 2026-11-02 rules/rule-ask updated: at pre-spec, ask-guppi greps the code and the tests for the folder walks that read a new file of a Case · [[decision-case-995.2]] · generate
+- 2026-11-02 estimates/estimate-prespec-finds-a-reader-of-a-new-files-folder created · [[decision-case-995.2]] · generate
+- 2026-11-02 rules/rule-prespec estimate estimate-prespec-finds-a-reader-of-a-new-files-folder added · [[decision-case-995.2]] · generate
+- 2026-11-02 decisions/decision-case-995.3 created · raw/2026-11-01/2227/ledger.md#case-995.3 · generate
+- 2026-11-02 estimates/estimate-prespec-reconciles updated: the Criterion replaced whole — the questions of /pre-spec hold the one on the readers of the folders of a new file · [[decision-case-995.3]] · generate
+- 2026-11-02 decisions/decision-case-996 created · raw/2026-11-01/2227/ledger.md#case-996 · generate
+- 2026-11-02 decisions/decision-case-996.1 created · raw/2026-11-01/2227/ledger.md#case-996.1 · generate
+- 2026-11-02 rules/rule-clean-branch updated: the build is blocked only by a draft page with core: true that was never built or has a failed Estimate; a page shipped as draft draws no lint finding in an installed project · [[decision-case-996.1]] · generate
+- 2026-11-02 rules/rule-lint updated: lint reports only the draft pages with core: true that block the clean build, and none shipped as draft in an installed project · [[decision-case-996.1]] · generate
+- 2026-11-02 estimates/estimate-lint-checks-the-statuses updated: the purpose names the draft pages with core: true that block the clean build, and the draft page that is no finding in an installed project · [[decision-case-996.1]] · generate
+- 2026-11-02 estimates/estimate-clean-branch-refuses-a-draft-core-page updated: the Criterion replaced whole — only a draft page with core: true that was never built or has a failed Estimate blocks the build · [[decision-case-996.1]] · generate
+- 2026-11-02 decisions/decision-case-996.2 created · raw/2026-11-01/2227/ledger.md#case-996.2 · generate
+- 2026-11-02 entities/entity-sprint-plugin updated: the milestone The clean branch names the pages that block the build · [[decision-case-996.2]] · generate
+- 2026-11-02 estimates/estimate-sprint-plugin-ci-writes-a-clean-branch updated: the Criterion replaced whole — a run fails while a page that blocks the build stands · [[decision-case-996.2]] · generate
+- 2026-11-02 decisions/decision-case-996.3 created · raw/2026-11-01/2227/ledger.md#case-996.3 · generate
+- 2026-11-02 estimates/estimate-lint-checks-the-statuses updated: the Criterion replaced whole — lint reports only the draft pages with core: true that block the clean build, and none shipped as draft in an installed project · [[decision-case-996.3]] · generate
+- 2026-11-02 estimates/estimate-case-build-reads-the-readers-of-a-changed-step status: pending → failed · raw/2026-11-01/2227/ledger.md#L19 · generate
+- 2026-11-02 estimates/estimate-case-build-reads-the-link-graph-of-what-it-changes status: pending → failed · raw/2026-11-01/2227/ledger.md#L20 · generate
+- 2026-11-02 estimates/estimate-orchestration-acknowledging-reply status: pending → failed · raw/2026-11-01/2227/ledger.md#L21 · generate
+- 2026-11-02 estimates/estimate-prespec-reconciles status: pending → passed · raw/2026-11-01/2227/ledger.md#L22 · generate
+- 2026-11-02 estimates/estimate-clean-branch-refuses-a-draft-core-page status: pending → passed · raw/2026-11-01/2227/ledger.md#L23 · generate
+- 2026-11-02 estimates/estimate-lint-checks-the-statuses status: pending → passed · raw/2026-11-01/2227/ledger.md#L24 · generate
+- 2026-11-02 lessons/lesson-acknowledging-reply-labels-left-in-english created · raw/2026-11-01/2227/ledger.md#L25 · generate
+- 2026-11-02 rules/rule-close status: built → draft · cascade · generate
+- 2026-11-02 rules/rule-prespec status: built → draft · cascade · generate
+- 2026-11-02 decisions/decision-case-997 created · raw/2026-11-02/0039/ledger.md#case-997 · generate
+- 2026-11-02 rules/rule-orchestration updated: the acknowledging reply and each reply that shows the Frontier write their headings and labels translated into the language of the chat, the English words named as the names of the parts · [[decision-case-997]] · generate
+- 2026-11-02 estimates/estimate-orchestration-acknowledging-reply updated: the Criterion replaced whole — each heading and label of the reply stands translated into the language of the chat; the reading waits for the render · [[decision-case-997]] · generate
+- 2026-11-02 decisions/decision-case-998 created · raw/2026-11-02/0039/ledger.md#case-998 · generate
+- 2026-11-02 estimates/estimate-case-build-reads-the-readers-of-a-changed-step updated: the Criterion replaced whole — a missed reader of a changed step counts only when it gets past the approved Spec and comes to light in that session or the session after it; pending again after the failed reading of session 2227 · [[decision-case-998]] · generate
+- 2026-11-02 decisions/decision-case-999 created · raw/2026-11-02/0039/ledger.md#case-999 · generate
+- 2026-11-02 decisions/decision-case-999.1 created · raw/2026-11-02/0039/ledger.md#case-999.1 · generate
+- 2026-11-02 entities/entity-link-graph deleted · [[decision-case-999.1]] · generate
+- 2026-11-02 rules/rule-link-graph-at-session-start deleted · [[decision-case-999.1]] · generate
+- 2026-11-02 estimates/estimate-link-graph-prints-the-neighbours deleted · [[decision-case-999.1]] · generate
+- 2026-11-02 estimates/estimate-link-graph-at-session-start-writes-the-file deleted · [[decision-case-999.1]] · generate
+- 2026-11-02 rules/rule-hook-registry updated: the SessionStart hook guppi links --write removed with the graph of links · [[decision-case-999.1]] · generate
+- 2026-11-02 entities/entity-guppi updated: the graph of links is no longer a part of GUPPI · [[decision-case-999.1]] · generate
+- 2026-11-02 estimates/estimate-sprint-plugin-link-graph-is-gone created · [[decision-case-999.1]] · generate
+- 2026-11-02 entities/entity-sprint-plugin estimate estimate-sprint-plugin-link-graph-is-gone added · [[decision-case-999.1]] · generate
+- 2026-11-02 decisions/decision-case-999.2 created · raw/2026-11-02/0039/ledger.md#case-999.2 · generate
+- 2026-11-02 rules/rule-case-build updated: case-guppi finds what points to a page or file it changes by one Grep for all its names and the purpose lines of the pages it lists, instead of the block of .guppi/links.md · [[decision-case-999.2]] · generate
+- 2026-11-02 estimates/estimate-case-build-searches-the-names-of-what-it-changes renamed from `estimate-case-build-reads-the-link-graph-of-what-it-changes` · [[decision-case-999.2]] · generate
+- 2026-11-02 rules/rule-case-build ref `estimate-case-build-reads-the-link-graph-of-what-it-changes` → `estimate-case-build-searches-the-names-of-what-it-changes` · [[decision-case-999.2]] · generate
+- 2026-11-02 estimates/estimate-case-build-searches-the-names-of-what-it-changes updated: renamed and the Criterion replaced whole — case-guppi searches the names of what it changes, since the graph of links is dropped; pending again after the failed reading of session 2227 · [[decision-case-999.2]] · generate
+- 2026-11-02 rules/rule-harness updated: the hook that writes the graph of links at the start of a session is no longer a part of the harness · [[decision-case-999.1]] · generate
+- 2026-11-02 estimates/estimate-sprint-plugin-check-finds-no-bare-slug-link status: pending → passed · raw/2026-11-02/0039/ledger.md#L14 · generate
+- 2026-11-02 lessons/lesson-grep-glob-brace-list-of-paths-matches-nothing created · raw/2026-11-02/0039/ledger.md#L15 · generate
+- 2026-11-02 entities/entity-link-graph archived · cleanup
+- 2026-11-02 rules/rule-link-graph-at-session-start archived · cleanup
+- 2026-11-02 estimates/estimate-link-graph-at-session-start-writes-the-file archived · cleanup
+- 2026-11-02 estimates/estimate-link-graph-prints-the-neighbours archived · cleanup
+- 2026-11-02 entities/entity-guppi child entity-link-graph archived · cleanup
+- 2026-11-02 rules/rule-harness child rule-link-graph-at-session-start archived · cleanup
+- 2026-11-02 decisions/decision-case-1001 created · raw/2026-11-02/0254/ledger.md#case-1001 · generate
+- 2026-11-02 rules/rule-morph updated: core taken off while the page is draft and never built; the Case that builds it gives it back · [[decision-case-1001]] · generate
+- 2026-11-02 entities/entity-sprint-plugin updated: the milestone item of rule-morph says that it carries no core until it is built · [[decision-case-1001]] · generate
+- 2026-11-02 estimates/estimate-clean-branch-refuses-a-draft-core-page updated: the Criterion replaced whole — rule-morph carries no core until it is built · [[decision-case-1001]] · generate
+- 2026-11-02 estimates/estimate-orchestration-acknowledging-reply status: pending → failed · raw/2026-11-02/0254/ledger.md#L4 · generate
+- 2026-11-02 lessons/lesson-orchestration-acknowledging-reply-leaves-the-frontier-heading-untranslated created · raw/2026-11-02/0254/ledger.md#L5 · generate
+- 2026-11-02 rules/rule-permissions updated: the Purpose names the setup Case of a project, not rule-morph, which ships only once it is built · [[decision-case-1001]] · generate
+- 2026-11-02 rules/rule-guppi-config updated: the Purpose names the setup Case of a project, not rule-morph, which ships only once it is built · [[decision-case-1001]] · generate
+- 2026-11-02 estimates/estimate-close-reports-the-run status: pending → passed · raw/2026-11-02/0254/ledger.md#L8 · generate
+- 2026-11-02 lessons/lesson-hook-block-reason-is-not-shown-in-the-phone-app created · raw/2026-11-02/0254/ledger.md#L9 · generate
+- 2026-11-02 insights/insight-orchestration-acknowledging-reply-keeps-headings-in-english created · raw/2026-11-02/0254/ledger.md#L5 · generate
+- 2026-11-02 lessons/lesson-acknowledging-reply-labels-left-in-english updated: clustered under insight-orchestration-acknowledging-reply-keeps-headings-in-english (synthesis) · raw/2026-11-02/0254/ledger.md#L5 · generate
+- 2026-11-02 lessons/lesson-orchestration-acknowledging-reply-leaves-the-frontier-heading-untranslated updated: clustered under insight-orchestration-acknowledging-reply-keeps-headings-in-english (synthesis) · raw/2026-11-02/0254/ledger.md#L5 · generate
+- 2026-11-02 rules/rule-clean-branch status: built → draft · cascade · generate
+- 2026-11-02 rules/rule-close status: draft → built · cascade · generate
+- 2026-11-02 estimates/estimate-clean-branch-refuses-a-draft-core-page status: pending → passed · raw/2026-11-02/1337/ledger.md#L1 · generate
+- 2026-11-02 decisions/decision-case-1002 created · raw/2026-11-02/1337/ledger.md#case-1002 · generate
+- 2026-11-02 rules/rule-orchestration updated: the acknowledging reply and each reply that shows the Frontier name their headings and labels by what they say, with no English word to copy · [[decision-case-1002]] · generate
+- 2026-11-02 estimates/estimate-orchestration-acknowledging-reply updated: the reading waits for the render of the text that names each heading and label by what it says · [[decision-case-1002]] · generate
+- 2026-11-02 estimates/estimate-skill-approve-spec-takes-the-spec status: pending → passed · raw/2026-11-02/1337/ledger.md#L4 · generate
+- 2026-11-02 estimates/estimate-orchestration-names-the-typed-approval status: pending → passed · raw/2026-11-02/1337/ledger.md#L5 · generate
+- 2026-11-02 estimates/estimate-spec-box-runs-a-conserved-spec status: pending → passed · raw/2026-11-02/1337/ledger.md#L6 · generate
+- 2026-11-02 lessons/lesson-work-skill-fails-to-load-on-a-red-check created · raw/2026-11-02/1337/ledger.md#L7 · generate
+- 2026-11-02 decisions/decision-case-1003 created · raw/2026-11-02/1337/ledger.md#case-1003 · generate
+- 2026-11-02 decisions/decision-case-1003.1 created · raw/2026-11-02/1337/ledger.md#case-1003.1 · generate
+- 2026-11-02 rules/rule-guppi-config updated: guppi test and guppi style take --exit-zero, which prints the exit code on a last line and exits 0 · [[decision-case-1003.1]] · generate
+- 2026-11-02 estimates/estimate-guppi-config-runs-the-test-and-style-commands updated: the Criterion replaced whole — guppi test and guppi style take --exit-zero; purpose and method name it · [[decision-case-1003.1]] · generate
+- 2026-11-02 decisions/decision-case-1003.2 created · raw/2026-11-02/1337/ledger.md#case-1003.2 · generate
+- 2026-11-02 rules/rule-lint updated: guppi check takes --exit-zero, which prints the exit code on a last line and exits 0 · [[decision-case-1003.2]] · generate
+- 2026-11-02 estimates/estimate-lint-runs-every-step updated: the Criterion replaced whole — guppi check takes --exit-zero; purpose and method name it · [[decision-case-1003.2]] · generate
+- 2026-11-02 decisions/decision-case-1003.3 created · raw/2026-11-02/1337/ledger.md#case-1003.3 · generate
+- 2026-11-02 rules/rule-work-mode updated: the preamble of /work runs guppi test and guppi check with --exit-zero, so the skill loads while a check is red · [[decision-case-1003.3]] · generate
+- 2026-11-02 estimates/estimate-work-mode-runs-the-spec-on-a-branch-from-a-baseline updated: the Criterion replaced whole — /work loads while guppi check is red, its preamble running guppi test and guppi check with --exit-zero; purpose and method name it · [[decision-case-1003.3]] · generate
+- 2026-11-02 decisions/decision-case-1003.4 created · raw/2026-11-02/1337/ledger.md#case-1003.4 · generate
+- 2026-11-02 rules/rule-retro updated: the preamble of /retro runs guppi test and guppi style with --exit-zero, so the skill loads while a test is red · [[decision-case-1003.4]] · generate
+- 2026-11-02 estimates/estimate-retro-loads-on-a-red-command created · [[decision-case-1003.4]] · generate
+- 2026-11-02 rules/rule-retro estimate estimate-retro-loads-on-a-red-command added · [[decision-case-1003.4]] · generate
+- 2026-11-02 estimates/estimate-case-build-reads-the-readers-of-a-changed-step status: pending → passed · raw/2026-11-02/1337/ledger.md#L16 · generate
+- 2026-11-02 estimates/estimate-case-build-searches-the-names-of-what-it-changes status: pending → failed · raw/2026-11-02/1337/ledger.md#L17 · generate
+- 2026-11-02 estimates/estimate-case-build-reads-each-list-of-a-new-member status: pending → failed · raw/2026-11-02/1337/ledger.md#L18 · generate
+- 2026-11-02 estimates/estimate-guppi-config-runs-the-test-and-style-commands status: pending → passed · raw/2026-11-02/1337/ledger.md#L19 · generate
+- 2026-11-02 estimates/estimate-lint-runs-every-step status: pending → passed · raw/2026-11-02/1337/ledger.md#L20 · generate
+- 2026-11-02 lessons/lesson-vs-code-extension-hands-the-skill-preamble-to-the-agent created · raw/2026-11-02/1337/ledger.md#L21 · generate
+- 2026-11-02 insights/insight-harness-skill-refused-when-a-preamble-command-exits-non-zero created · raw/2026-11-02/1337/ledger.md#L7 · generate
+- 2026-11-02 insights/insight-harness-skill-refused-when-a-preamble-command-exits-non-zero updated: born actioned, its cause closed by case 1003.3 (synthesis) · raw/2026-11-02/1337/ledger.md#L7 · generate
+- 2026-11-02 lessons/lesson-work-skill-fails-to-load-on-a-red-check updated: clustered under insight-harness-skill-refused-when-a-preamble-command-exits-non-zero (synthesis) · raw/2026-11-02/1337/ledger.md#L7 · generate
+- 2026-11-02 lessons/lesson-hi-fails-outside-a-git-repository updated: clustered under insight-harness-skill-refused-when-a-preamble-command-exits-non-zero (synthesis) · raw/2026-11-02/1337/ledger.md#L7 · generate
+- 2026-11-02 rules/rule-clean-branch status: draft → built · cascade · generate
+- 2026-11-02 rules/rule-retro status: built → draft · cascade · generate
+- 2026-11-02 rules/rule-skill-approve-spec status: draft → built · cascade · generate
+- 2026-11-02 rules/rule-spec-box status: draft → built · cascade · generate
+- 2026-11-02 rules/rule-work-mode status: built → draft · cascade · generate
+- 2026-11-02 lessons/lesson-work-skill-fails-to-load-on-a-red-check archived · insight actioned · generate
+- 2026-11-02 lessons/lesson-hi-fails-outside-a-git-repository archived · insight actioned · generate
+- 2026-11-02 lessons/lesson-hi-fails-outside-a-git-repository archived · cleanup
+- 2026-11-02 lessons/lesson-work-skill-fails-to-load-on-a-red-check archived · cleanup
+- 2026-11-02 decisions/decision-case-1005 created · raw/2026-11-02/1548/ledger.md#case-1005 · generate
+- 2026-11-02 decisions/decision-case-1005.1 created · raw/2026-11-02/1548/ledger.md#case-1005.1 · generate
+- 2026-11-02 rules/rule-case-check updated: the check of the file of a Case sends a note once for each unread file that names a page or a file the Case changes · [[decision-case-1005.1]] · generate
+- 2026-11-02 estimates/estimate-case-check-notes-the-files-that-name-what-a-case-changes created · [[decision-case-1005.1]] · generate
+- 2026-11-02 estimates/estimate-case-check-notes-the-files-that-name-what-a-case-changes status: pending → passed · raw/2026-11-02/1548/ledger.md#L10 · generate
+- 2026-11-02 rules/rule-case-check estimate estimate-case-check-notes-the-files-that-name-what-a-case-changes added · [[decision-case-1005.1]] · generate
+- 2026-11-02 decisions/decision-case-1005.2 created · raw/2026-11-02/1548/ledger.md#case-1005.2 · generate
+- 2026-11-02 rules/rule-case-build updated: case-guppi answers the note of the hook on each file that names what its Case changes, in place of its own search for the names · [[decision-case-1005.2]] · generate
+- 2026-11-02 estimates/estimate-case-build-searches-the-names-of-what-it-changes updated: the Criterion replaced whole — case-guppi answers the note of the hook on each file that names what its Case changes; purpose and method set anew · [[decision-case-1005.2]] · generate
+- 2026-11-02 decisions/decision-case-1005.3 created · raw/2026-11-02/1548/ledger.md#case-1005.3 · generate
+- 2026-11-02 rules/rule-case-build updated: case-guppi searches for a member already in a list by one Grep from the root over a fixed glob · [[decision-case-1005.3]] · generate
+- 2026-11-02 estimates/estimate-case-build-reads-each-list-of-a-new-member updated: the Criterion replaced whole — the search for a member already in the list is one Grep from the root over the glob {vault/wiki,.claude,.guppi/guppi}/** · [[decision-case-1005.3]] · generate
+- 2026-11-02 estimates/estimate-orchestration-acknowledging-reply status: failed → passed · raw/2026-11-02/1548/ledger.md#L7 · generate
+- 2026-11-02 decisions/decision-case-1006 created · raw/2026-11-02/1548/ledger.md#case-1006 · generate
+- 2026-11-02 insights/insight-orchestration-acknowledging-reply-keeps-headings-in-english updated: actioned: orchestration.md names each heading and label of the acknowledging reply by what it says, and the first reply after its render wrote them all in the language of the chat (case 1002) · [[decision-case-1006]] · generate
+- 2026-11-02 estimates/estimate-orchestration-acknowledging-reply status: passed → passed · raw/2026-11-02/1548/ledger.md#L9 · generate
+- 2026-11-02 lessons/lesson-case-check-names-note-lists-hundreds-of-files created · raw/2026-11-02/1548/ledger.md#L11 · generate
+- 2026-11-02 lessons/lesson-frontier-closer-appended-without-ticking-the-box created · raw/2026-11-02/1548/ledger.md#L12 · generate
+- 2026-11-02 insights/insight-orchestration-frontier-closer-leaves-the-box-open created · raw/2026-11-02/1548/ledger.md#L12 · generate
+- 2026-11-02 lessons/lesson-orchestration-closes-a-frontier-line-by-its-closer-alone updated: clustered under insight-orchestration-frontier-closer-leaves-the-box-open (synthesis) · raw/2026-11-02/1548/ledger.md#L12 · generate
+- 2026-11-02 lessons/lesson-frontier-closer-appended-without-ticking-the-box updated: clustered under insight-orchestration-frontier-closer-leaves-the-box-open (synthesis) · raw/2026-11-02/1548/ledger.md#L12 · generate
+- 2026-11-02 lessons/lesson-acknowledging-reply-labels-left-in-english archived · insight actioned · generate
+- 2026-11-02 lessons/lesson-orchestration-acknowledging-reply-leaves-the-frontier-heading-untranslated archived · insight actioned · generate
+- 2026-11-02 lessons/lesson-acknowledging-reply-labels-left-in-english archived · cleanup
+- 2026-11-02 lessons/lesson-orchestration-acknowledging-reply-leaves-the-frontier-heading-untranslated archived · cleanup
+- 2026-11-02 decisions/decision-case-1007 created · raw/2026-11-02/2035/ledger.md#case-1007 · generate
+- 2026-11-02 estimates/estimate-retro-loads-on-a-red-command deferred · [[decision-case-1007]] · generate
+- 2026-11-02 decisions/decision-case-1008 created · raw/2026-11-02/2035/ledger.md#case-1008 · generate
+- 2026-11-02 estimates/estimate-work-mode-runs-the-spec-on-a-branch-from-a-baseline deferred · [[decision-case-1008]] · generate
+- 2026-11-02 decisions/decision-case-1009 created · raw/2026-11-02/2035/ledger.md#case-1009 · generate
+- 2026-11-02 estimates/estimate-synthesis-keeps-actioned-by-the-mark deferred · [[decision-case-1009]] · generate
+- 2026-11-02 decisions/decision-case-1010 created · raw/2026-11-02/2035/ledger.md#case-1010 · generate
+- 2026-11-02 decisions/decision-case-1010.1 created · raw/2026-11-02/2035/ledger.md#case-1010.1 · generate
+- 2026-11-02 rules/rule-case-check updated: the note of names takes only the first code span of a task line as a changed file · [[decision-case-1010.1]] · generate
+- 2026-11-02 estimates/estimate-case-check-notes-the-files-that-name-what-a-case-changes updated: the Criterion replaced whole — only the first code span of a task line names a changed file · [[decision-case-1010.1]] · generate
+- 2026-11-02 decisions/decision-case-1010.2 created · raw/2026-11-02/2035/ledger.md#case-1010.2 · generate
+- 2026-11-02 rules/rule-case-check updated: a name that more than 20 of the searched files hold gives one note with its count · [[decision-case-1010.2]] · generate
+- 2026-11-02 estimates/estimate-case-check-sends-one-note-for-a-broad-name created · [[decision-case-1010.2]] · generate
+- 2026-11-02 estimates/estimate-case-check-sends-one-note-for-a-broad-name status: pending → passed · raw/2026-11-02/2035/ledger.md#L11 · generate
+- 2026-11-02 rules/rule-case-check estimate estimate-case-check-sends-one-note-for-a-broad-name added · [[decision-case-1010.2]] · generate
+- 2026-11-02 decisions/decision-case-1010.3 created · raw/2026-11-02/2035/ledger.md#case-1010.3 · generate
+- 2026-11-02 rules/rule-case-build updated: case-guppi answers the note of a broad name by a search and writes each changed file in the first code span of a task line of its own · [[decision-case-1010.3]] · generate
+- 2026-11-02 estimates/estimate-case-build-searches-the-names-of-what-it-changes updated: the Criterion replaced whole — the note of a name, and one changed file per task line · [[decision-case-1010.3]] · generate
+- 2026-11-02 estimates/estimate-case-check-notes-the-files-that-name-what-a-case-changes status: pending → passed · raw/2026-11-02/2035/ledger.md#L10 · generate
+- 2026-11-02 lessons/lesson-orchestration-defer-reply-frontier-heading-in-english created · raw/2026-11-02/2035/ledger.md#L12 · generate
+- 2026-11-02 lessons/lesson-ship-test-comment-writes-a-bare-case-reference created · raw/2026-11-02/2035/ledger.md#L13 · generate
+- 2026-11-02 insights/insight-orchestration-acknowledging-reply-keeps-headings-in-english updated: child lesson-orchestration-defer-reply-frontier-heading-in-english added, reopened from actioned (synthesis) · raw/2026-11-02/2035/ledger.md#L12 · generate
+- 2026-11-02 lessons/lesson-orchestration-defer-reply-frontier-heading-in-english updated: clustered under insight-orchestration-acknowledging-reply-keeps-headings-in-english (synthesis) · raw/2026-11-02/2035/ledger.md#L12 · generate
+- 2026-11-03 decisions/decision-case-1011 created · raw/2026-11-02/2155/ledger.md#case-1011 · generate
+- 2026-11-03 decisions/decision-case-1011.1 created · raw/2026-11-02/2155/ledger.md#case-1011.1 · generate
+- 2026-11-03 rules/rule-case-check updated: the note of names lists every unread file in one note per Case, with no limit of files · [[decision-case-1011.1]] · generate
+- 2026-11-03 estimates/estimate-case-check-notes-the-files-that-name-what-a-case-changes updated: the Criterion replaced whole — one note lists every unread file, with no limit of files · [[decision-case-1011.1]] · generate
+- 2026-11-03 estimates/estimate-case-check-sends-one-note-for-a-broad-name deleted · [[decision-case-1011.1]] · generate
+- 2026-11-03 decisions/decision-case-1011.2 created · raw/2026-11-02/2155/ledger.md#case-1011.2 · generate
+- 2026-11-03 rules/rule-case-build updated: case-guppi answers the note of names by the purpose line or the path of each listed file · [[decision-case-1011.2]] · generate
+- 2026-11-03 estimates/estimate-case-build-searches-the-names-of-what-it-changes updated: the Criterion replaced whole — case-guppi answers the list by the purpose line or the path of each file · [[decision-case-1011.2]] · generate
+- 2026-11-03 decisions/decision-case-1011.3 created · raw/2026-11-02/2155/ledger.md#case-1011.3 · generate
+- 2026-11-03 rules/rule-case-build updated: case-guppi reads the purpose of each Estimate of a changed page first, and its Criterion only where the purpose speaks of the change · [[decision-case-1011.3]] · generate
+- 2026-11-03 estimates/estimate-case-build-reads-by-need-and-in-parts updated: the Criterion replaced whole — the Estimates of a changed page are read by their purpose first · [[decision-case-1011.3]] · generate
+- 2026-11-03 decisions/decision-case-1012 created · raw/2026-11-02/2155/ledger.md#case-1012 · generate
+- 2026-11-03 rules/rule-frontier-hook created · [[decision-case-1012]] · generate
+- 2026-11-03 rules/rule-plan-mode child rule-frontier-hook added · [[decision-case-1012]] · generate
+- 2026-11-03 estimates/estimate-frontier-hook-refuses-an-open-box-with-a-closer created · [[decision-case-1012]] · generate
+- 2026-11-03 estimates/estimate-frontier-hook-refuses-an-open-box-with-a-closer status: pending → passed · raw/2026-11-02/2155/ledger.md#L19 · generate
+- 2026-11-03 rules/rule-frontier-hook estimate estimate-frontier-hook-refuses-an-open-box-with-a-closer added · [[decision-case-1012]] · generate
+- 2026-11-03 rules/rule-hook-registry updated: the PreToolUse hook guppi frontierguard registered on Edit, Write and MultiEdit · [[decision-case-1012]] · generate
+- 2026-11-03 insights/insight-orchestration-frontier-closer-leaves-the-box-open updated: actioned: a PreToolUse hook refuses an edit of the Frontier that leaves an open box beside a closer (case 1012) · [[decision-case-1012]] · generate
+- 2026-11-03 decisions/decision-case-1013 created · raw/2026-11-02/2155/ledger.md#case-1013 · generate
+- 2026-11-03 rules/rule-orchestration updated: a heading or a label of the acknowledging reply may keep a term of the harness in the documentation language · [[decision-case-1013]] · generate
+- 2026-11-03 estimates/estimate-orchestration-acknowledging-reply updated: the Criterion replaced whole — a heading or a label may keep a term of the harness in English, the heading of the Frontier that term alone included · [[decision-case-1013]] · generate
+- 2026-11-03 insights/insight-orchestration-acknowledging-reply-keeps-headings-in-english updated: actioned: the person rejected the pattern as a failure; a heading may keep a term of the harness in English (case 1013) · [[decision-case-1013]] · generate
+- 2026-11-03 estimates/estimate-sprint-plugin-ci-writes-a-clean-branch status: pending → passed · raw/2026-11-02/2155/ledger.md#L15 · generate
+- 2026-11-03 rules/rule-case-protocol updated: a Case finds the Estimates it updates by their purpose first, with /pre-spec behind it · [[decision-case-1011.3]] · generate
+- 2026-11-03 decisions/decision-case-1011.4 created · raw/2026-11-02/2155/ledger.md#case-1011.4 · generate
+- 2026-11-03 estimates/estimate-case-build-writes-the-case updated: the Criterion written whole — case-guppi reads the purpose of each Estimate of a page the given names, and its Criterion only where that purpose speaks of the change · [[decision-case-1011.4]] · generate
+- 2026-11-03 estimates/estimate-case-check-notes-the-files-that-name-what-a-case-changes status: pending → passed · raw/2026-11-02/2155/ledger.md#L18 · generate
+- 2026-11-03 estimates/estimate-case-build-reads-by-need-and-in-parts status: pending → passed · raw/2026-11-02/2155/ledger.md#L20 · generate
+- 2026-11-03 estimates/estimate-case-build-writes-the-case status: pending → passed · raw/2026-11-02/2155/ledger.md#L21 · generate
+- 2026-11-03 lessons/lesson-ship-docstring-sample-writes-a-real-case-number created · raw/2026-11-02/2155/ledger.md#L22 · generate
+- 2026-11-03 lessons/lesson-caseid-session-option-takes-the-hhmm created · raw/2026-11-02/2155/ledger.md#L23 · generate
+- 2026-11-03 insights/insight-ship-live-code-writes-a-case-number-outside-a-bracket created · raw/2026-11-02/2155/ledger.md#L22 · generate
+- 2026-11-03 lessons/lesson-ship-test-comment-writes-a-bare-case-reference updated: clustered under insight-ship-live-code-writes-a-case-number-outside-a-bracket (synthesis) · raw/2026-11-02/2155/ledger.md#L22 · generate
+- 2026-11-03 lessons/lesson-ship-docstring-sample-writes-a-real-case-number updated: clustered under insight-ship-live-code-writes-a-case-number-outside-a-bracket (synthesis) · raw/2026-11-02/2155/ledger.md#L22 · generate
+- 2026-11-03 rules/rule-frontier-hook status: draft → built · cascade · generate
+- 2026-11-03 lessons/lesson-orchestration-defer-reply-frontier-heading-in-english archived · insight actioned · generate
+- 2026-11-03 lessons/lesson-orchestration-closes-a-frontier-line-by-its-closer-alone archived · insight actioned · generate
+- 2026-11-03 lessons/lesson-frontier-closer-appended-without-ticking-the-box archived · insight actioned · generate
+- 2026-11-03 estimates/estimate-case-check-sends-one-note-for-a-broad-name archived · cleanup
+- 2026-11-03 lessons/lesson-frontier-closer-appended-without-ticking-the-box archived · cleanup
+- 2026-11-03 lessons/lesson-orchestration-closes-a-frontier-line-by-its-closer-alone archived · cleanup
+- 2026-11-03 lessons/lesson-orchestration-defer-reply-frontier-heading-in-english archived · cleanup
+- 2026-11-03 rules/rule-case-check estimate estimate-case-check-sends-one-note-for-a-broad-name archived · cleanup
+- 2026-11-03 decisions/decision-case-1014 created · raw/2026-11-03/0316/ledger.md#case-1014 · generate
+- 2026-11-03 estimates/estimate-orchestration-acknowledging-reply deferred · [[decision-case-1014]] · generate
+- 2026-11-03 decisions/decision-case-1015 created · raw/2026-11-03/0316/ledger.md#case-1015 · generate
+- 2026-11-03 decisions/decision-case-1015.1 created · raw/2026-11-03/0316/ledger.md#case-1015.1 · generate
+- 2026-11-03 rules/rule-ask updated: at pre-spec, ask-guppi greps and reads the code, the tests and the harness files as a finding needs, never reaching vault/archive/; the folder-walk Grep is no longer its one search of the code · [[decision-case-1015.1]] · generate
+- 2026-11-03 estimates/estimate-ask-searches-at-prespec updated: the Criterion replaced whole — the searches a finding needs may cover the code, the tests and the harness files, and none is reported as a broken rule · [[decision-case-1015.1]] · generate
+- 2026-11-03 decisions/decision-case-1015.2 created · raw/2026-11-03/0316/ledger.md#case-1015.2 · generate
+- 2026-11-03 estimates/estimate-prespec-finds-a-reader-of-a-new-files-folder updated: the Criterion replaced whole — a plan with no Case that adds a new file starts no folder-walk Grep, and the other searches of the code stand outside this promise · [[decision-case-1015.2]] · generate
+- 2026-11-03 decisions/decision-case-1016 created · raw/2026-11-03/0316/ledger.md#case-1016 · generate
+- 2026-11-03 rules/rule-clean-branch updated: the clean version carries the icon of the plugin in .guppi/, named by the manifest · [[decision-case-1016]] · generate
+- 2026-11-03 estimates/estimate-clean-branch-ships-the-plugin-icon created · [[decision-case-1016]] · generate
+- 2026-11-03 estimates/estimate-clean-branch-ships-the-plugin-icon status: pending → passed · raw/2026-11-03/0316/ledger.md#L27 · generate
+- 2026-11-03 rules/rule-clean-branch estimate estimate-clean-branch-ships-the-plugin-icon added · [[decision-case-1016]] · generate
+- 2026-11-03 decisions/decision-case-1017 created · raw/2026-11-03/0316/ledger.md#case-1017 · generate
+- 2026-11-03 decisions/decision-case-1017.1 created · raw/2026-11-03/0316/ledger.md#case-1017.1 · generate
+- 2026-11-03 rules/rule-guppi-config updated: guppi.toml gains the key setup_done, which marks the setup Case of rule-morph as done · [[decision-case-1017.1]] · generate
+- 2026-11-03 rules/rule-clean-branch updated: the clean version ships setup_done = false in the Render of rule-guppi-config · [[decision-case-1017.1]] · generate
+- 2026-11-03 estimates/estimate-clean-branch-ships-the-setup-not-done created · [[decision-case-1017.1]] · generate
+- 2026-11-03 estimates/estimate-clean-branch-ships-the-setup-not-done status: pending → passed · raw/2026-11-03/0316/ledger.md#L28 · generate
+- 2026-11-03 rules/rule-clean-branch estimate estimate-clean-branch-ships-the-setup-not-done added · [[decision-case-1017.1]] · generate
+- 2026-11-03 decisions/decision-case-1017.2 created · raw/2026-11-03/0316/ledger.md#case-1017.2 · generate
+- 2026-11-03 rules/rule-ledger-write updated: the ledger hook writes every decision line while guppi.toml holds setup_done = false · [[decision-case-1017.2]] · generate
+- 2026-11-03 estimates/estimate-ledger-write-passes-every-line-before-the-setup created · [[decision-case-1017.2]] · generate
+- 2026-11-03 estimates/estimate-ledger-write-passes-every-line-before-the-setup status: pending → passed · raw/2026-11-03/0316/ledger.md#L29 · generate
+- 2026-11-03 rules/rule-ledger-write estimate estimate-ledger-write-passes-every-line-before-the-setup added · [[decision-case-1017.2]] · generate
+- 2026-11-03 decisions/decision-case-1017.3 created · raw/2026-11-03/0316/ledger.md#case-1017.3 · generate
+- 2026-11-03 rules/rule-skill-setup created · [[decision-case-1017.3]] · generate
+- 2026-11-03 rules/rule-session-start child rule-skill-setup added · [[decision-case-1017.3]] · generate
+- 2026-11-03 rules/rule-skill-hi updated: /hi starts /setup before /sprint-open while guppi.toml holds setup_done = false · [[decision-case-1017.3]] · generate
+- 2026-11-03 estimates/estimate-skill-setup-starts-at-hi created · [[decision-case-1017.3]] · generate
+- 2026-11-03 estimates/estimate-skill-setup-starts-at-hi status: pending → passed · raw/2026-11-03/0316/ledger.md#L30 · generate
+- 2026-11-03 rules/rule-skill-setup estimate estimate-skill-setup-starts-at-hi added · [[decision-case-1017.3]] · generate
+- 2026-11-03 decisions/decision-case-1017.4 created · raw/2026-11-03/0316/ledger.md#case-1017.4 · generate
+- 2026-11-03 rules/rule-morph updated: built: the key setup_done, the skill /setup, its step in /hi and in /sprint-open and the pass of the ledger hook; core: true given back; no name of the main branch and no git remote · [[decision-case-1017.4]] · generate
+- 2026-11-03 entities/entity-sprint-plugin updated: the item of rule-morph built but for its readings; the name of the main branch joins the backlog · [[decision-case-1017.4]] · generate
+- 2026-11-03 estimates/estimate-morph-sets-up-the-project-at-the-first-hi updated: the Criterion replaced whole — /setup builds the setup Case, the reply that acknowledges it asks what the first sprint is to build, the settings land at the librarian's run, and no main branch or git remote is taken · [[decision-case-1017.4]] · generate
+- 2026-11-03 decisions/decision-case-1017.5 created · raw/2026-11-03/0316/ledger.md#case-1017.5 · generate
+- 2026-11-03 estimates/estimate-morph-takes-in-the-set-aside-files updated: the Criterion replaced whole — the setup Case is built by /setup, and a kept part reaches its file at the render of the librarian's run · [[decision-case-1017.5]] · generate
+- 2026-11-03 decisions/decision-case-1017.6 created · raw/2026-11-03/0316/ledger.md#case-1017.6 · generate
+- 2026-11-03 rules/rule-skill-sprint-open updated: the setup Case comes before the opening Case, and its acknowledging reply asks what the sprint is to build · [[decision-case-1017.6]] · generate
+- 2026-11-03 estimates/estimate-skill-sprint-open-asks-the-opening-questions updated: the Criterion replaced whole — the open question on what the sprint is to build comes first, in the reply that acknowledges the setup Case where one stands, and the main agent proposes the id after it · [[decision-case-1017.6]] · generate
+- 2026-11-03 decisions/decision-case-1017.7 created · raw/2026-11-03/0316/ledger.md#case-1017.7 · generate
+- 2026-11-03 rules/rule-orchestration updated: the reply that acknowledges the setup Case shows no Frontier and asks what the first sprint is to build · [[decision-case-1017.7]] · generate
+- 2026-11-03 estimates/estimate-orchestration-acknowledging-reply updated: the Criterion replaced whole — the reply that acknowledges the setup Case of rule-morph shows no Frontier and asks what the first sprint is to build · [[decision-case-1017.7]] · generate
+- 2026-11-03 decisions/decision-case-1017.8 created · raw/2026-11-03/0316/ledger.md#case-1017.8 · generate
+- 2026-11-03 estimates/estimate-clean-branch-refuses-a-draft-core-page updated: the Criterion replaced whole — rule-morph and rule-skill-setup carry core: true and block the build while they are draft · [[decision-case-1017.8]] · generate
+- 2026-11-03 decisions/decision-case-1018 created · raw/2026-11-03/0316/ledger.md#case-1018 · generate
+- 2026-11-03 decisions/decision-case-1018.1 created · raw/2026-11-03/0316/ledger.md#case-1018.1 · generate
+- 2026-11-03 rules/rule-skill-sprint-open updated: the opening asks the person first what to build in the sprint, the main agent proposes the id from the answer, and the opening Case is built from it · [[decision-case-1018.1]] · generate
+- 2026-11-03 decisions/decision-case-1018.2 created · raw/2026-11-03/0316/ledger.md#case-1018.2 · generate
+- 2026-11-03 estimates/estimate-skill-sprint-open-asks-the-goal-as-an-open-question updated: the Criterion replaced whole — the goal is worded from the person's answer, with no goal question and nothing from the description; the reading takes the new Render in the Spec at Retro · [[decision-case-1018.2]] · generate
+- 2026-11-03 decisions/decision-case-1017.9 created · raw/2026-11-03/0316/ledger.md#case-1017.9 · generate
+- 2026-11-03 estimates/estimate-git-context-offers-git-init updated: the Criterion replaced whole — the /hi after git init -b main starts /setup first in a project whose setup is not done · [[decision-case-1017.9]] · generate
+- 2026-11-03 estimates/estimate-skill-sprint-open-asks-the-goal-as-an-open-question status: pending → passed · raw/2026-11-03/0316/ledger.md#L31 · generate
+- 2026-11-03 lessons/lesson-case-build-crop-spec-ignores-the-alpha-channel created · raw/2026-11-03/0316/ledger.md#L32 · generate
+- 2026-11-03 lessons/lesson-orchestration-batch-asks-one-fork-twice-with-opposite-answers created · raw/2026-11-03/0316/ledger.md#L33 · generate
+- 2026-11-03 insights/insight-case-build-sibling-texts-unchecked-before-the-showing updated: child lesson-orchestration-batch-asks-one-fork-twice-with-opposite-answers added, reopened from actioned (synthesis) · raw/2026-11-03/0316/ledger.md#L33 · generate
+- 2026-11-03 lessons/lesson-orchestration-batch-asks-one-fork-twice-with-opposite-answers updated: clustered under insight-case-build-sibling-texts-unchecked-before-the-showing (synthesis) · raw/2026-11-03/0316/ledger.md#L33 · generate
+- 2026-11-03 rules/rule-clean-branch status: built → draft · cascade · generate
+- 2026-11-03 rules/rule-git-context status: built → draft · cascade · generate
+- 2026-11-03 rules/rule-skill-setup status: draft → built · cascade · generate
+- 2026-11-03 rules/rule-skill-sprint-open status: built → draft · cascade · generate
+- 2026-11-03 estimates/estimate-skill-sprint-open-asks-the-opening-questions status: pending → passed · raw/2026-11-03/1825/ledger.md#L1 · generate
+- 2026-11-03 estimates/estimate-clean-branch-refuses-a-draft-core-page status: pending → passed · raw/2026-11-03/1825/ledger.md#L2 · generate
+- 2026-11-03 decisions/decision-case-1019 created · raw/2026-11-03/1825/ledger.md#case-1019 · generate
+- 2026-11-03 decisions/decision-case-1019.1 created · raw/2026-11-03/1825/ledger.md#case-1019.1 · generate
+- 2026-11-03 rules/rule-skill-hi updated: /hi reads the transcript that the method of an open Work line names, found by the stamp in the first line of that session's spec.md, live or archived, and read in parts, once its event came in an earlier session; an Ask line still opens no saved chat · [[decision-case-1019.1]] · generate
+- 2026-11-03 estimates/estimate-hi-takes-its-readings updated: the Criterion replaced whole — /hi reads the transcript that a method names, found by the stamp of its session and read in parts; the purpose set anew · [[decision-case-1019.1]] · generate
+- 2026-11-03 decisions/decision-case-1019.2 created · raw/2026-11-03/1825/ledger.md#case-1019.2 · generate
+- 2026-11-03 estimates/estimate-case-build-reads-the-readers-of-a-new-files-folder updated: the method reads the Render of rule-case-build and no transcript; the Criterion written again as it stood; the build of session 2155 is read once by an Estimate of entity-sprint-plugin · [[decision-case-1019.2]] · generate
+- 2026-11-03 decisions/decision-case-1019.3 created · raw/2026-11-03/1825/ledger.md#case-1019.3 · generate
+- 2026-11-03 estimates/estimate-sprint-plugin-frontierguard-build-read-its-folders-readers created · [[decision-case-1019.3]] · generate
+- 2026-11-03 estimates/estimate-sprint-plugin-frontierguard-build-read-its-folders-readers status: pending → passed · raw/2026-11-03/1825/ledger.md#L14 · generate
+- 2026-11-03 entities/entity-sprint-plugin estimate estimate-sprint-plugin-frontierguard-build-read-its-folders-readers added · [[decision-case-1019.3]] · generate
+- 2026-11-03 decisions/decision-case-1019.4 created · raw/2026-11-03/1825/ledger.md#case-1019.4 · generate
+- 2026-11-03 entities/entity-sprint-plugin updated: the Backlog asks whether every Estimate that reads a transcript is split into a one-off Estimate and a lasting one · [[decision-case-1019.4]] · generate
+- 2026-11-03 decisions/decision-case-1020 created · raw/2026-11-03/1825/ledger.md#case-1020 · generate
+- 2026-11-03 rules/rule-clean-branch updated: the source pictures of the icon live in plugin/assets/, which the clean version does not take · [[decision-case-1020]] · generate
+- 2026-11-03 estimates/estimate-clean-branch-leaves-out-the-source-pictures created · [[decision-case-1020]] · generate
+- 2026-11-03 estimates/estimate-clean-branch-leaves-out-the-source-pictures status: pending → passed · raw/2026-11-03/1825/ledger.md#L15 · generate
+- 2026-11-03 rules/rule-clean-branch estimate estimate-clean-branch-leaves-out-the-source-pictures added · [[decision-case-1020]] · generate
+- 2026-11-03 decisions/decision-case-1021 created · raw/2026-11-03/1825/ledger.md#case-1021 · generate
+- 2026-11-03 entities/entity-sprint-plugin deferred · [[decision-case-1021]] · generate
+- 2026-11-03 rules/rule-raw-archive updated: nothing changes an archived session, and /hi may read the first line of its spec.md · [[decision-case-1019.1]] · generate
+- 2026-11-03 estimates/estimate-hi-takes-its-readings status: pending → passed · raw/2026-11-03/1825/ledger.md#L12 · generate
+- 2026-11-03 estimates/estimate-case-build-reads-the-readers-of-a-new-files-folder status: pending → passed · raw/2026-11-03/1825/ledger.md#L13 · generate
+- 2026-11-03 rules/rule-clean-branch status: draft → built · cascade · generate
+- 2026-11-03 rules/rule-skill-sprint-open status: draft → built · cascade · generate
+- 2026-11-04 estimates/estimate-ask-searches-at-prespec status: pending → failed · raw/2026-11-04/0358/ledger.md#L1 · generate
+- 2026-11-04 estimates/estimate-prespec-finds-a-reader-of-a-new-files-folder status: pending → passed · raw/2026-11-04/0358/ledger.md#L2 · generate
+- 2026-11-04 estimates/estimate-case-build-searches-the-names-of-what-it-changes status: pending → failed · raw/2026-11-04/0358/ledger.md#L3 · generate
+- 2026-11-04 decisions/decision-case-1022 created · raw/2026-11-04/0358/ledger.md#case-1022 · generate
+- 2026-11-04 decisions/decision-case-1022 superseded by decision-case-1026.1 · [[decision-case-1026.1]] · generate
+- 2026-11-04 decisions/decision-case-1023 created · raw/2026-11-04/0358/ledger.md#case-1023 · generate
+- 2026-11-04 decisions/decision-case-1023 superseded by decision-case-1026.2 · [[decision-case-1026.2]] · generate
+- 2026-11-04 decisions/decision-case-1024 created · raw/2026-11-04/0358/ledger.md#case-1024 · generate
+- 2026-11-04 decisions/decision-case-1024 superseded by decision-case-1026.3 · [[decision-case-1026.3]] · generate
+- 2026-11-04 decisions/decision-case-1025 created · raw/2026-11-04/0358/ledger.md#case-1025 · generate
+- 2026-11-04 decisions/decision-case-1025.1 created · raw/2026-11-04/0358/ledger.md#case-1025.1 · generate
+- 2026-11-04 estimates/estimate-sprint-plugin-frontierguard-build-read-its-folders-readers updated: failed by the person's decision: the root .gitignore is an ignore file of a folder that holds the new files, and the build did not read it · [[decision-case-1025.1]] · generate
+- 2026-11-04 decisions/decision-case-1025.2 created · raw/2026-11-04/0358/ledger.md#case-1025.2 · generate
+- 2026-11-04 rules/rule-case-build updated: case-guppi searches and reads for each folder from the folder of a new file up to the root of the repository, the root left out of the path search · [[decision-case-1025.2]] · generate
+- 2026-11-04 estimates/estimate-case-build-reads-the-readers-of-a-new-files-folder updated: the Criterion replaced whole — the searches and readings for the folders of a new file go up to the root of the repository, the root left out of the path search · [[decision-case-1025.2]] · generate
+- 2026-11-04 decisions/decision-case-1026 created · raw/2026-11-04/0358/ledger.md#case-1026 · generate
+- 2026-11-04 decisions/decision-case-1026.1 created · raw/2026-11-04/0358/ledger.md#case-1026.1 · generate
+- 2026-11-04 estimates/estimate-morph-sets-up-the-project-at-the-first-hi updated: the put-off retired before it was applied; the reading taken at the install stop of Work Mode · [[decision-case-1026.1]] · generate
+- 2026-11-04 decisions/decision-case-1026.2 created · raw/2026-11-04/0358/ledger.md#case-1026.2 · generate
+- 2026-11-04 estimates/estimate-morph-takes-in-the-set-aside-files updated: the put-off retired before it was applied; the reading taken at the install stop of Work Mode · [[decision-case-1026.2]] · generate
+- 2026-11-04 decisions/decision-case-1026.3 created · raw/2026-11-04/0358/ledger.md#case-1026.3 · generate
+- 2026-11-04 estimates/estimate-git-context-offers-git-init updated: the put-off retired before it was applied; the reading taken at the install stop of Work Mode · [[decision-case-1026.3]] · generate
+- 2026-11-04 decisions/decision-case-1026.4 created · raw/2026-11-04/0358/ledger.md#case-1026.4 · generate
+- 2026-11-04 estimates/estimate-sprint-plugin-installs-as-a-plugin updated: the reading taken at the install stop of Work Mode, in the empty git project · [[decision-case-1026.4]] · generate
+- 2026-11-04 decisions/decision-case-1026.5 created · raw/2026-11-04/0358/ledger.md#case-1026.5 · generate
+- 2026-11-04 decisions/decision-case-1014 superseded by decision-case-1026.5 · [[decision-case-1026.5]] · generate
+- 2026-11-04 estimates/estimate-orchestration-acknowledging-reply defer by decision-case-1014 superseded · [[decision-case-1026.5]] · generate
+- 2026-11-04 estimates/estimate-orchestration-acknowledging-reply updated: the put-off retired; the reading taken from the acknowledging replies of this session and the reply that acknowledges the setup Case in the empty git project of the install stop · [[decision-case-1026.5]] · generate
+- 2026-11-04 decisions/decision-case-1027 created · raw/2026-11-04/0358/ledger.md#case-1027 · generate
+- 2026-11-04 decisions/decision-case-1027 superseded by decision-case-1028.1 · [[decision-case-1028.1]] · generate
+- 2026-11-04 decisions/decision-case-1028 created · raw/2026-11-04/0358/ledger.md#case-1028 · generate
+- 2026-11-04 decisions/decision-case-1028.1 created · raw/2026-11-04/0358/ledger.md#case-1028.1 · generate
+- 2026-11-04 estimates/estimate-clean-branch-names-a-pointer-at-the-write created · [[decision-case-1028.1]] · generate
+- 2026-11-04 estimates/estimate-clean-branch-names-a-pointer-at-the-write status: pending → passed · raw/2026-11-04/0358/ledger.md#L31 · generate
+- 2026-11-04 rules/rule-clean-branch estimate estimate-clean-branch-names-a-pointer-at-the-write added · [[decision-case-1028.1]] · generate
+- 2026-11-04 rules/rule-clean-branch updated: the hook guppi codewrite names a pointer outside its bracket under .guppi/ at the write · [[decision-case-1028.1]] · generate
+- 2026-11-04 rules/rule-hook-registry updated: guppi codewrite registered on PostToolUse of Edit, Write and MultiEdit · [[decision-case-1028.1]] · generate
+- 2026-11-04 insights/insight-ship-live-code-writes-a-case-number-outside-a-bracket updated: actioned: the hook guppi codewrite names a bare case number at the write · [[decision-case-1028.1]] · generate
+- 2026-11-04 decisions/decision-case-1028.2 created · raw/2026-11-04/0358/ledger.md#case-1028.2 · generate
+- 2026-11-04 estimates/estimate-clean-branch-ships-no-code-write-hook created · [[decision-case-1028.2]] · generate
+- 2026-11-04 estimates/estimate-clean-branch-ships-no-code-write-hook status: pending → passed · raw/2026-11-04/0358/ledger.md#L32 · generate
+- 2026-11-04 rules/rule-clean-branch estimate estimate-clean-branch-ships-no-code-write-hook added · [[decision-case-1028.2]] · generate
+- 2026-11-04 rules/rule-clean-branch updated: the clean version leaves out the hook guppi codewrite and its registration · [[decision-case-1028.2]] · generate
+- 2026-11-04 estimates/estimate-morph-sets-up-the-project-at-the-first-hi status: pending → failed · raw/2026-11-04/0358/ledger.md#L25 · generate
+- 2026-11-04 estimates/estimate-morph-takes-in-the-set-aside-files status: pending → passed · raw/2026-11-04/0358/ledger.md#L26 · generate
+- 2026-11-04 estimates/estimate-git-context-offers-git-init status: pending → failed · raw/2026-11-04/0358/ledger.md#L27 · generate
+- 2026-11-04 estimates/estimate-sprint-plugin-installs-as-a-plugin status: pending → passed · raw/2026-11-04/0358/ledger.md#L28 · generate
+- 2026-11-04 estimates/estimate-orchestration-acknowledging-reply status: pending → passed · raw/2026-11-04/0358/ledger.md#L29 · generate
+- 2026-11-04 estimates/estimate-case-build-reads-the-readers-of-a-new-files-folder status: pending → passed · raw/2026-11-04/0358/ledger.md#L30 · generate
+- 2026-11-04 lessons/lesson-hooks-relative-project-path-fails-after-a-cd created · raw/2026-11-04/0358/ledger.md#L33 · generate
+- 2026-11-04 lessons/lesson-ship-leaves-an-empty-comment-after-a-removed-pointer created · raw/2026-11-04/0358/ledger.md#L34 · generate
+- 2026-11-04 lessons/lesson-plugin-install-leaves-pycache-untracked created · raw/2026-11-04/0358/ledger.md#L35 · generate
+- 2026-11-04 lessons/lesson-git-context-plan-mode-blocks-git-init created · raw/2026-11-04/0358/ledger.md#L36 · generate
+- 2026-11-04 rules/rule-prespec status: draft → built · cascade · generate
+- 2026-11-04 decisions/decision-case-1014 archived · superseded · generate
+- 2026-11-04 decisions/decision-case-1022 archived · superseded · generate
+- 2026-11-04 decisions/decision-case-1023 archived · superseded · generate
+- 2026-11-04 decisions/decision-case-1024 archived · superseded · generate
+- 2026-11-04 decisions/decision-case-1027 archived · superseded · generate
+- 2026-11-04 lessons/lesson-ship-test-comment-writes-a-bare-case-reference archived · insight actioned · generate
+- 2026-11-04 lessons/lesson-ship-docstring-sample-writes-a-real-case-number archived · insight actioned · generate
+- 2026-11-04 lessons/lesson-ship-docstring-sample-writes-a-real-case-number archived · cleanup
+- 2026-11-04 lessons/lesson-ship-test-comment-writes-a-bare-case-reference archived · cleanup
+- 2026-11-04 decisions/decision-case-1014 archived · cleanup
+- 2026-11-04 decisions/decision-case-1022 archived · cleanup
+- 2026-11-04 decisions/decision-case-1023 archived · cleanup
+- 2026-11-04 decisions/decision-case-1024 archived · cleanup
+- 2026-11-04 decisions/decision-case-1027 archived · cleanup
+- 2026-11-20 decisions/decision-case-1029 created · raw/2026-11-04/0807/ledger.md#case-1029 · generate
+- 2026-11-20 decisions/decision-case-1029.1 created · raw/2026-11-04/0807/ledger.md#case-1029.1 · generate
+- 2026-11-20 estimates/estimate-orchestration-dispatches-case-guppi-at-a-level created · [[decision-case-1029.1]] · generate
+- 2026-11-20 rules/rule-orchestration estimate estimate-orchestration-dispatches-case-guppi-at-a-level added · [[decision-case-1029.1]] · generate
+- 2026-11-20 rules/rule-orchestration updated: the dispatch of case-guppi passes an effort by the kind of the Case · [[decision-case-1029.1]] · generate
+- 2026-11-20 decisions/decision-case-1029.2 created · raw/2026-11-04/0807/ledger.md#case-1029.2 · generate
+- 2026-11-20 estimates/estimate-case-build-writes-the-case updated: the Criterion replaced whole — the frontmatter is the level of a call that passes none · [[decision-case-1029.2]] · generate
+- 2026-11-20 decisions/decision-case-1029.3 created · raw/2026-11-04/0807/ledger.md#case-1029.3 · generate
+- 2026-11-20 rules/rule-context-size updated: guppi agents counts the cost of each agent of a session · [[decision-case-1029.3]] · generate
+- 2026-11-20 estimates/estimate-context-size-agents-counts-each-agent created · [[decision-case-1029.3]] · generate
+- 2026-11-20 estimates/estimate-context-size-agents-counts-each-agent status: pending → passed · raw/2026-11-04/0807/ledger.md#L45 · generate
+- 2026-11-20 rules/rule-context-size estimate estimate-context-size-agents-counts-each-agent added · [[decision-case-1029.3]] · generate
+- 2026-11-20 decisions/decision-case-1029.4 created · raw/2026-11-04/0807/ledger.md#case-1029.4 · generate
+- 2026-11-20 estimates/estimate-sprint-plugin-case-guppi-level-trial-decided created · [[decision-case-1029.4]] · generate
+- 2026-11-20 entities/entity-sprint-plugin estimate estimate-sprint-plugin-case-guppi-level-trial-decided added · [[decision-case-1029.4]] · generate
+- 2026-11-20 decisions/decision-case-1030 created · raw/2026-11-04/0807/ledger.md#case-1030 · generate
+- 2026-11-20 decisions/decision-case-1030.1 created · raw/2026-11-04/0807/ledger.md#case-1030.1 · generate
+- 2026-11-20 estimates/estimate-clean-branch-copy-passes-its-style-and-tests created · [[decision-case-1030.1]] · generate
+- 2026-11-20 estimates/estimate-clean-branch-copy-passes-its-style-and-tests status: pending → passed · raw/2026-11-04/0807/ledger.md#L46 · generate
+- 2026-11-20 rules/rule-clean-branch estimate estimate-clean-branch-copy-passes-its-style-and-tests added · [[decision-case-1030.1]] · generate
+- 2026-11-20 rules/rule-clean-branch updated: the clean version passes its own style and tests, and a test runs them over it · [[decision-case-1030.1]] · generate
+- 2026-11-20 decisions/decision-case-1030.2 created · raw/2026-11-04/0807/ledger.md#case-1030.2 · generate
+- 2026-11-20 estimates/estimate-clean-branch-ships-the-tests updated: the promise that the tests pass in the clean version moves to estimate-clean-branch-copy-passes-its-style-and-tests · [[decision-case-1030.2]] · generate
+- 2026-11-20 decisions/decision-case-1031 created · raw/2026-11-04/0807/ledger.md#case-1031 · generate
+- 2026-11-20 decisions/decision-case-1031.1 created · raw/2026-11-04/0807/ledger.md#case-1031.1 · generate
+- 2026-11-20 estimates/estimate-case-build-settles-form-by-itself created · [[decision-case-1031.1]] · generate
+- 2026-11-20 rules/rule-case-build estimate estimate-case-build-settles-form-by-itself added · [[decision-case-1031.1]] · generate
+- 2026-11-20 rules/rule-case-build updated: case-guppi settles a choice of form itself and asks only where its options differ in behaviour, in cost or in what they block · [[decision-case-1031.1]] · generate
+- 2026-11-20 decisions/decision-case-1031.2 created · raw/2026-11-04/0807/ledger.md#case-1031.2 · generate
+- 2026-11-20 estimates/estimate-case-build-offers-a-page-for-code-no-page-covers updated: the Criterion replaced whole — the agent settles the page, and a round comes only where the options differ · [[decision-case-1031.2]] · generate
+- 2026-11-20 rules/rule-case-build updated: case-guppi settles the page of code that no page covers · [[decision-case-1031.2]] · generate
+- 2026-11-20 decisions/decision-case-1031.3 created · raw/2026-11-04/0807/ledger.md#case-1031.3 · generate
+- 2026-11-20 rules/rule-morph updated: the setup asks on tests and style only where the project holds code of its own · [[decision-case-1031.3]] · generate
+- 2026-11-20 rules/rule-skill-setup updated: the prompt of the setup Case asks on tests and style only where the project holds code of its own · [[decision-case-1031.3]] · generate
+- 2026-11-20 rules/rule-guppi-config updated: a project keeps the commands of GUPPI and adds its own after them · [[decision-case-1031.3]] · generate
+- 2026-11-20 estimates/estimate-morph-sets-up-the-project-at-the-first-hi updated: the Criterion replaced whole — the setup asks on tests and style only where the project holds code of its own · [[decision-case-1031.3]] · generate
+- 2026-11-20 decisions/decision-case-1032 created · raw/2026-11-04/0807/ledger.md#case-1032 · generate
+- 2026-11-20 decisions/decision-case-1032.1 created · raw/2026-11-04/0807/ledger.md#case-1032.1 · generate
+- 2026-11-20 rules/rule-guppi-package updated: each hook runs the code from the folder that Claude Code was opened in, so a cd cannot break it · [[decision-case-1032.1]] · generate
+- 2026-11-20 rules/rule-hook-registry updated: each hook command names .guppi under the folder that Claude Code was opened in · [[decision-case-1032.1]] · generate
+- 2026-11-20 rules/rule-documentation updated: the hook of the librarian names .guppi under the folder that Claude Code was opened in · [[decision-case-1032.1]] · generate
+- 2026-11-20 estimates/estimate-guppi-package-runs-from-its-own-folder updated: the Criterion replaced whole — each hook runs the code from the folder that Claude Code was opened in · [[decision-case-1032.1]] · generate
+- 2026-11-20 decisions/decision-case-1032.2 created · raw/2026-11-04/0807/ledger.md#case-1032.2 · generate
+- 2026-11-20 estimates/estimate-ledger-write-lifts updated: the Criterion replaced whole — its own refusal is a line whose text after its bracket opens with ledger:, and the hook is named apart from the start of its command · [[decision-case-1032.2]] · generate
+- 2026-11-20 decisions/decision-case-1032.3 created · raw/2026-11-04/0807/ledger.md#case-1032.3 · generate
+- 2026-11-20 estimates/estimate-case-check-judges-a-showing-after-a-refusal updated: the Criterion replaced whole — its own refusal is a line whose text after its bracket opens with casecheck:, and the hook is named apart from the start of its command · [[decision-case-1032.3]] · generate
+- 2026-11-20 decisions/decision-case-1033 created · raw/2026-11-04/0807/ledger.md#case-1033 · generate
+- 2026-11-20 estimates/estimate-guppi-package-keeps-python-caches-out-of-git created · [[decision-case-1033]] · generate
+- 2026-11-20 estimates/estimate-guppi-package-keeps-python-caches-out-of-git status: pending → passed · raw/2026-11-04/0807/ledger.md#L48 · generate
+- 2026-11-20 rules/rule-guppi-package estimate estimate-guppi-package-keeps-python-caches-out-of-git added · [[decision-case-1033]] · generate
+- 2026-11-20 rules/rule-guppi-package updated: .guppi/.gitignore keeps the Python caches out of git · [[decision-case-1033]] · generate
+- 2026-11-20 decisions/decision-case-1034 created · raw/2026-11-04/0807/ledger.md#case-1034 · generate
+- 2026-11-20 decisions/decision-case-1034.1 created · raw/2026-11-04/0807/ledger.md#case-1034.1 · generate
+- 2026-11-20 rules/rule-skill-sprint-open updated: on main the opening Case makes the branch of the sprint by its first task, with no stop · [[decision-case-1034.1]] · generate
+- 2026-11-20 estimates/estimate-skill-sprint-open-merges-the-closed-sprint-branch updated: the Criterion replaced whole — on main the opening Case makes the branch of the sprint by its first task, with no stop · [[decision-case-1034.1]] · generate
+- 2026-11-20 decisions/decision-case-1034.2 created · raw/2026-11-04/0807/ledger.md#case-1034.2 · generate
+- 2026-11-20 decisions/decision-case-1008 superseded by decision-case-1034.2 · [[decision-case-1034.2]] · generate
+- 2026-11-20 estimates/estimate-work-mode-runs-the-spec-on-a-branch-from-a-baseline defer by decision-case-1008 superseded · [[decision-case-1034.2]] · generate
+- 2026-11-20 rules/rule-work-mode updated: on main Work Mode runs the branch task of the opening Case of a sprint first, and stops on main for any other Spec · [[decision-case-1034.2]] · generate
+- 2026-11-20 estimates/estimate-work-mode-runs-the-spec-on-a-branch-from-a-baseline updated: the Criterion replaced whole — on main Work Mode runs the branch task of the opening Case of a sprint first; the method names the first /work after the render of that text; the defer of case 1008 retired · [[decision-case-1034.2]] · generate
+- 2026-11-20 decisions/decision-case-1034.3 created · raw/2026-11-04/0807/ledger.md#case-1034.3 · generate
+- 2026-11-20 rules/rule-where-to-stop updated: the branch task of the opening Case is no stop on main, and its refusal is a stop on the sixth condition · [[decision-case-1034.3]] · generate
+- 2026-11-20 estimates/estimate-where-to-stop-stops-only-on-its-conditions updated: the Criterion replaced whole — the branch task of the opening Case is no stop on main, and its refusal is a stop · [[decision-case-1034.3]] · generate
+- 2026-11-20 decisions/decision-case-1035 created · raw/2026-11-04/0807/ledger.md#case-1035 · generate
+- 2026-11-20 decisions/decision-case-1035.1 created · raw/2026-11-04/0807/ledger.md#case-1035.1 · generate
+- 2026-11-20 estimates/estimate-ledger-write-finds-a-refusal-by-the-name-of-its-hook created · [[decision-case-1035.1]] · generate
+- 2026-11-20 estimates/estimate-ledger-write-finds-a-refusal-by-the-name-of-its-hook status: pending → passed · raw/2026-11-04/0807/ledger.md#L54 · generate
+- 2026-11-20 rules/rule-ledger-write estimate estimate-ledger-write-finds-a-refusal-by-the-name-of-its-hook added · [[decision-case-1035.1]] · generate
+- 2026-11-20 rules/rule-ledger-write updated: each Stop hook finds its own refusal by its name, whatever bracket Claude Code writes · [[decision-case-1035.1]] · generate
+- 2026-11-20 decisions/decision-case-1035.2 created · raw/2026-11-04/0807/ledger.md#case-1035.2 · generate
+- 2026-11-20 estimates/estimate-retro-onward-sends-the-agent-to-the-handoff updated: the Criterion replaced whole — its own refusal is found by its name, whatever the bracket holds · [[decision-case-1035.2]] · generate
+- 2026-11-20 decisions/decision-case-1035.3 created · raw/2026-11-04/0807/ledger.md#case-1035.3 · generate
+- 2026-11-20 rules/rule-prespec-onward updated: the plan run of onward opens its lines with onward --plan:, so its refusals are found under its own name · [[decision-case-1035.3]] · generate
+- 2026-11-20 estimates/estimate-prespec-onward-sends-the-agent-on updated: the Criterion replaced whole — its lines open with onward --plan:, and its own refusal is found by that name · [[decision-case-1035.3]] · generate
+- 2026-11-20 decisions/decision-case-1036 created · raw/2026-11-04/0807/ledger.md#case-1036 · generate
+- 2026-11-20 rules/rule-git-context updated: the person types git init -b main in a new folder, since /hi stands in Plan Mode · [[decision-case-1036]] · generate
+- 2026-11-20 rules/rule-skill-hi updated: the person, not the agent, runs git init -b main in a new folder · [[decision-case-1036]] · generate
+- 2026-11-20 rules/rule-default-mode updated: no write of the agent comes before a Case; the person makes the repository · [[decision-case-1036]] · generate
+- 2026-11-20 estimates/estimate-git-context-offers-git-init updated: the Criterion replaced whole — the person types git init -b main, and the agent asks nothing and runs nothing · [[decision-case-1036]] · generate
+- 2026-11-20 decisions/decision-case-1037 created · raw/2026-11-04/0807/ledger.md#case-1037 · generate
+- 2026-11-20 estimates/estimate-ask-searches-at-prespec deferred · [[decision-case-1037]] · generate
+- 2026-11-20 decisions/decision-case-1038 created · raw/2026-11-04/0807/ledger.md#case-1038 · generate
+- 2026-11-20 estimates/estimate-case-build-searches-the-names-of-what-it-changes deferred · [[decision-case-1038]] · generate
+- 2026-11-20 decisions/decision-case-1032.4 created · raw/2026-11-04/0807/ledger.md#case-1032.4 · generate
+- 2026-11-20 estimates/estimate-case-check-refuses-text-before-a-round updated: the Criterion replaced whole — the registration of guppi casecheck --prompt names .guppi under the folder that Claude Code was opened in · [[decision-case-1032.4]] · generate
+- 2026-11-20 estimates/estimate-clean-branch-writes-the-session-files updated: the method follows the git step of /hi, where the person types git init -b main · [[decision-case-1036]] · generate
+- 2026-11-20 estimates/estimate-clean-branch-ships-the-tests status: pending → passed · raw/2026-11-04/0807/ledger.md#L47 · generate
+- 2026-11-20 estimates/estimate-ledger-write-lifts status: pending → passed · raw/2026-11-04/0807/ledger.md#L49 · generate
+- 2026-11-20 estimates/estimate-case-check-judges-a-showing-after-a-refusal status: pending → passed · raw/2026-11-04/0807/ledger.md#L50 · generate
+- 2026-11-20 estimates/estimate-case-check-refuses-text-before-a-round status: pending → passed · raw/2026-11-04/0807/ledger.md#L51 · generate
+- 2026-11-20 estimates/estimate-retro-onward-sends-the-agent-to-the-handoff status: pending → passed · raw/2026-11-04/0807/ledger.md#L52 · generate
+- 2026-11-20 estimates/estimate-prespec-onward-sends-the-agent-on status: pending → passed · raw/2026-11-04/0807/ledger.md#L53 · generate
+- 2026-11-20 estimates/estimate-skill-sprint-open-merges-the-closed-sprint-branch status: pending → passed · raw/2026-11-04/0807/ledger.md#L55 · generate
+- 2026-11-20 estimates/estimate-where-to-stop-stops-only-on-its-conditions status: pending → passed · raw/2026-11-04/0807/ledger.md#L56 · generate
+- 2026-11-20 estimates/estimate-case-build-offers-a-page-for-code-no-page-covers status: pending → failed · raw/2026-11-04/0807/ledger.md#L57 · generate
+- 2026-11-20 lessons/lesson-session-background-agent-stopped-at-process-end created · raw/2026-11-04/0807/ledger.md#L58 · generate
+- 2026-11-20 lessons/lesson-harness-empty-grep-taken-as-absence created · raw/2026-11-04/0807/ledger.md#L59 · generate
+- 2026-11-20 lessons/lesson-case-build-a-later-case-leaves-a-ratified-text-stale created · raw/2026-11-04/0807/ledger.md#L60 · generate
+- 2026-11-20 insights/insight-case-build-sibling-texts-unchecked-before-the-showing updated: child lesson-case-build-a-later-case-leaves-a-ratified-text-stale added (synthesis) · raw/2026-11-04/0807/ledger.md#L60 · generate
+- 2026-11-20 lessons/lesson-case-build-a-later-case-leaves-a-ratified-text-stale updated: clustered under insight-case-build-sibling-texts-unchecked-before-the-showing (synthesis) · raw/2026-11-04/0807/ledger.md#L60 · generate
+- 2026-11-20 rules/rule-guppi-package status: built → draft · cascade · generate
+- 2026-11-20 decisions/decision-case-1008 archived · superseded · generate
+- 2026-11-20 decisions/decision-case-1008 archived · cleanup
+- 2026-11-23 decisions/decision-case-1039 created · raw/2026-11-20/1353/ledger.md#case-1039 · generate
+- 2026-11-23 decisions/decision-case-1039.1 created · raw/2026-11-20/1353/ledger.md#case-1039.1 · generate
+- 2026-11-23 rules/rule-case-check updated: the note of names lists the Case files of the session too · [[decision-case-1039.1]] · generate
+- 2026-11-23 estimates/estimate-case-check-notes-the-files-that-name-what-a-case-changes updated: the Criterion replaced whole — the note searches the Case files of the session too · [[decision-case-1039.1]] · generate
+- 2026-11-23 insights/insight-case-build-sibling-texts-unchecked-before-the-showing updated: actioned: the note of names lists the Case files of the session, and case-guppi sends a stale line to its Case · [[decision-case-1039.1]] · generate
+- 2026-11-23 decisions/decision-case-1039.2 created · raw/2026-11-20/1353/ledger.md#case-1039.2 · generate
+- 2026-11-23 rules/rule-case-build updated: case-guppi sends a line of a listed Case file that its change makes false to that Case by a line Other Case · [[decision-case-1039.2]] · generate
+- 2026-11-23 rules/rule-orchestration updated: a line Other Case for a stale line of another Case is sent back as after a clash · [[decision-case-1039.2]] · generate
+- 2026-11-23 estimates/estimate-case-build-names-a-stale-line-of-another-case created · [[decision-case-1039.2]] · generate
+- 2026-11-23 rules/rule-case-build estimate estimate-case-build-names-a-stale-line-of-another-case added · [[decision-case-1039.2]] · generate
+- 2026-11-23 decisions/decision-case-1040 created · raw/2026-11-20/1353/ledger.md#case-1040 · generate
+- 2026-11-23 rules/rule-plugin-install updated: in Plan Mode the install shows one plan of the files it copies and sets aside, and asks the approval once · [[decision-case-1040]] · generate
+- 2026-11-23 estimates/estimate-plugin-install-asks-one-approval-in-plan-mode created · [[decision-case-1040]] · generate
+- 2026-11-23 rules/rule-plugin-install estimate estimate-plugin-install-asks-one-approval-in-plan-mode added · [[decision-case-1040]] · generate
+- 2026-11-23 decisions/decision-case-1041 created · raw/2026-11-20/1353/ledger.md#case-1041 · generate
+- 2026-11-23 rules/rule-case-build updated: context gives why the page of code that no page covers was chosen · [[decision-case-1041]] · generate
+- 2026-11-23 estimates/estimate-case-build-offers-a-page-for-code-no-page-covers updated: pending again — the Render now asks for the reason, the Criterion as it stood · [[decision-case-1041]] · generate
+- 2026-11-23 decisions/decision-case-1042 created · raw/2026-11-20/1353/ledger.md#case-1042 · generate
+- 2026-11-23 decisions/decision-case-1042.1 created · raw/2026-11-20/1353/ledger.md#case-1042.1 · generate
+- 2026-11-23 rules/rule-clean-branch updated: the workflow of prod runs the style and the tests over a copy before it commits · [[decision-case-1042.1]] · generate
+- 2026-11-23 estimates/estimate-clean-branch-prod-commits-only-a-tested-copy created · [[decision-case-1042.1]] · generate
+- 2026-11-23 rules/rule-clean-branch estimate estimate-clean-branch-prod-commits-only-a-tested-copy added · [[decision-case-1042.1]] · generate
+- 2026-11-23 decisions/decision-case-1042.2 created · raw/2026-11-20/1353/ledger.md#case-1042.2 · generate
+- 2026-11-23 estimates/estimate-clean-branch-copy-passes-its-style-and-tests updated: the Criterion replaced whole — the line that prod.yml runs neither command is gone, since the workflow now runs both · [[decision-case-1042.2]] · generate
+- 2026-11-23 decisions/decision-case-1043 created · raw/2026-11-20/1353/ledger.md#case-1043 · generate
+- 2026-11-23 decisions/decision-case-1043.1 created · raw/2026-11-20/1353/ledger.md#case-1043.1 · generate
+- 2026-11-23 entities/entity-guppi-repository updated: code_ref names README.md and LICENSE, the files of the repository on GitHub · [[decision-case-1043.1]] · generate
+- 2026-11-23 decisions/decision-case-1043.2 created · raw/2026-11-20/1353/ledger.md#case-1043.2 · generate
+- 2026-11-23 estimates/estimate-guppi-repository-carries-the-mit-license created · [[decision-case-1043.2]] · generate
+- 2026-11-23 estimates/estimate-guppi-repository-carries-the-mit-license status: pending → passed · raw/2026-11-20/1353/ledger.md#L22 · generate
+- 2026-11-23 entities/entity-guppi-repository estimate estimate-guppi-repository-carries-the-mit-license added · [[decision-case-1043.2]] · generate
+- 2026-11-23 estimates/estimate-sprint-plugin-readme-describes-the-project updated: the Criterion replaced whole — it reads README.md at the root of the branch of the session that wrote it and names each section the person chose · [[decision-case-1043.1]] · generate
+- 2026-11-23 entities/entity-sprint-plugin updated: the Backlog keeps the MIT license text of the clean copy · [[decision-case-1043.2]] · generate
+- 2026-11-23 estimates/estimate-guppi-package-runs-from-its-own-folder status: pending → passed · raw/2026-11-20/1353/ledger.md#L18 · generate
+- 2026-11-23 estimates/estimate-work-mode-runs-the-spec-on-a-branch-from-a-baseline status: pending → passed · raw/2026-11-20/1353/ledger.md#L19 · generate
+- 2026-11-23 estimates/estimate-case-check-notes-the-files-that-name-what-a-case-changes status: pending → passed · raw/2026-11-20/1353/ledger.md#L20 · generate
+- 2026-11-23 estimates/estimate-clean-branch-copy-passes-its-style-and-tests status: pending → passed · raw/2026-11-20/1353/ledger.md#L21 · generate
+- 2026-11-23 lessons/lesson-case-build-context-claims-a-run-it-did-not-make created · raw/2026-11-20/1353/ledger.md#L23 · generate
+- 2026-11-23 rules/rule-clean-branch status: built → draft · cascade · generate
+- 2026-11-23 rules/rule-guppi-package status: draft → built · cascade · generate
+- 2026-11-23 rules/rule-work-mode status: draft → built · cascade · generate
+- 2026-11-23 lessons/lesson-orchestration-batch-asks-one-fork-twice-with-opposite-answers archived · insight actioned · generate
+- 2026-11-23 lessons/lesson-case-build-a-later-case-leaves-a-ratified-text-stale archived · insight actioned · generate
+- 2026-11-23 lessons/lesson-case-build-a-later-case-leaves-a-ratified-text-stale archived · cleanup
+- 2026-11-23 lessons/lesson-orchestration-batch-asks-one-fork-twice-with-opposite-answers archived · cleanup
+- 2026-11-25 estimates/estimate-orchestration-dispatches-case-guppi-at-a-level status: pending → failed · raw/2026-11-25/0605/ledger.md#L1 · generate
+- 2026-11-25 estimates/estimate-case-build-writes-the-case status: pending → passed · raw/2026-11-25/0605/ledger.md#L2 · generate
+- 2026-11-25 estimates/estimate-case-build-settles-form-by-itself status: pending → failed · raw/2026-11-25/0605/ledger.md#L3 · generate
+- 2026-11-25 lessons/lesson-event-log-cuts-the-path-of-the-plan-file created · raw/2026-11-25/0605/ledger.md#L4 · generate
+- 2026-11-25 decisions/decision-case-1045 created · raw/2026-11-25/0605/ledger.md#case-1045 · generate
+- 2026-11-25 estimates/estimate-event-log-keeps-the-whole-path created · [[decision-case-1045]] · generate
+- 2026-11-25 estimates/estimate-event-log-keeps-the-whole-path status: pending → passed · raw/2026-11-25/0605/ledger.md#L21 · generate
+- 2026-11-25 rules/rule-event-log estimate estimate-event-log-keeps-the-whole-path added · [[decision-case-1045]] · generate
+- 2026-11-25 decisions/decision-case-1046 created · raw/2026-11-25/0605/ledger.md#case-1046 · generate
+- 2026-11-25 entities/entity-sprint-plugin updated: a one-off Estimate is done once it is read · [[decision-case-1046]] · generate
+- 2026-11-25 estimates/estimate-sprint-plugin-done-counts-a-one-off-reading created · [[decision-case-1046]] · generate
+- 2026-11-25 entities/entity-sprint-plugin estimate estimate-sprint-plugin-done-counts-a-one-off-reading added · [[decision-case-1046]] · generate
+- 2026-11-25 decisions/decision-case-1047 created · raw/2026-11-25/0605/ledger.md#case-1047 · generate
+- 2026-11-25 decisions/decision-case-1038 superseded by decision-case-1047 · [[decision-case-1047]] · generate
+- 2026-11-25 estimates/estimate-case-build-searches-the-names-of-what-it-changes defer by decision-case-1038 superseded · [[decision-case-1047]] · generate
+- 2026-11-25 estimates/estimate-case-build-searches-the-names-of-what-it-changes updated: pending again after the failed reading, the Criterion unchanged; read on the builds of a later session · [[decision-case-1047]] · generate
+- 2026-11-25 decisions/decision-case-1048 created · raw/2026-11-25/0605/ledger.md#case-1048 · generate
+- 2026-11-25 decisions/decision-case-1037 superseded by decision-case-1048 · [[decision-case-1048]] · generate
+- 2026-11-25 estimates/estimate-ask-searches-at-prespec defer by decision-case-1037 superseded · [[decision-case-1048]] · generate
+- 2026-11-25 estimates/estimate-ask-searches-at-prespec updated: pending again after the failed reading of session 0358, the Criterion unchanged; read at the /pre-spec of session 0605 · [[decision-case-1048]] · generate
+- 2026-11-25 decisions/decision-case-1049 created · raw/2026-11-25/0605/ledger.md#case-1049 · generate
+- 2026-11-25 decisions/decision-case-1049.1 created · raw/2026-11-25/0605/ledger.md#case-1049.1 · generate
+- 2026-11-25 rules/rule-clean-branch updated: the clean version holds LICENSE at its root and at .guppi/LICENSE · [[decision-case-1049.1]] · generate
+- 2026-11-25 estimates/estimate-clean-branch-ships-the-license created · [[decision-case-1049.1]] · generate
+- 2026-11-25 estimates/estimate-clean-branch-ships-the-license status: pending → passed · raw/2026-11-25/0605/ledger.md#L22 · generate
+- 2026-11-25 rules/rule-clean-branch estimate estimate-clean-branch-ships-the-license added · [[decision-case-1049.1]] · generate
+- 2026-11-25 decisions/decision-case-1049.2 created · raw/2026-11-25/0605/ledger.md#case-1049.2 · generate
+- 2026-11-25 decisions/decision-case-1049.2 superseded by decision-case-1052 · [[decision-case-1052]] · generate
+- 2026-11-25 decisions/decision-case-1050 created · raw/2026-11-25/0605/ledger.md#case-1050 · generate
+- 2026-11-25 entities/entity-sprint-plugin deferred · [[decision-case-1050]] · generate
+- 2026-11-25 decisions/decision-case-1051 created · raw/2026-11-25/0605/ledger.md#case-1051 · generate
+- 2026-11-25 rules/rule-sprint updated: a read one-off Estimate is ticked under Done when · [[decision-case-1051]] · generate
+- 2026-11-25 estimates/estimate-sprint-ticks-a-read-one-off-estimate created · [[decision-case-1051]] · generate
+- 2026-11-25 estimates/estimate-sprint-ticks-a-read-one-off-estimate status: pending → passed · raw/2026-11-25/0605/ledger.md#L23 · generate
+- 2026-11-25 rules/rule-sprint estimate estimate-sprint-ticks-a-read-one-off-estimate added · [[decision-case-1051]] · generate
+- 2026-11-25 decisions/decision-case-1052 created · raw/2026-11-25/0605/ledger.md#case-1052 · generate
+- 2026-11-25 rules/rule-plugin-install updated: the install leaves the LICENSE at the root of the plugin out, and the project gets the license text as .guppi/LICENSE · [[decision-case-1052]] · generate
+- 2026-11-25 estimates/estimate-plugin-install-writes-guppi-into-an-empty-project updated: the Criterion replaced whole — the install leaves the LICENSE at the root of the plugin out and keeps the LICENSE of the project; its reading by hand waits for the librarian's run of the session · [[decision-case-1052]] · generate
+- 2026-11-25 entities/entity-sprint-plugin updated: the Backlog line of the MIT license text of the clean copy leaves, decided by case 1049 and case 1052 · [[decision-case-1052]] · generate
+- 2026-11-25 estimates/estimate-ask-searches-at-prespec status: pending → passed · raw/2026-11-25/0605/ledger.md#L24 · generate
+- 2026-11-25 estimates/estimate-case-build-searches-the-names-of-what-it-changes status: pending → passed · raw/2026-11-25/0605/ledger.md#L25 · generate
+- 2026-11-25 lessons/lesson-case-build-numbers-a-new-case-from-the-case-files-alone created · raw/2026-11-25/0605/ledger.md#L26 · generate
+- 2026-11-25 lessons/lesson-case-build-puts-a-reading-before-the-render-it-tests created · raw/2026-11-25/0605/ledger.md#L27 · generate
+- 2026-11-25 insights/insight-event-log-cuts-the-plan-path created · raw/2026-11-25/0605/ledger.md#L4 · generate
+- 2026-11-25 insights/insight-event-log-cuts-the-plan-path updated: born actioned, its cause closed by case 1045 (synthesis) · raw/2026-11-25/0605/ledger.md#L4 · generate
+- 2026-11-25 lessons/lesson-gate-plan-path-cut-by-the-event-log-detail-limit updated: clustered under insight-event-log-cuts-the-plan-path (synthesis) · raw/2026-11-25/0605/ledger.md#L4 · generate
+- 2026-11-25 lessons/lesson-event-log-cuts-the-path-of-the-plan-file updated: clustered under insight-event-log-cuts-the-plan-path (synthesis) · raw/2026-11-25/0605/ledger.md#L4 · generate
+- 2026-11-25 insights/insight-workflow-code-live-before-the-page-it-reads updated: child lesson-case-build-puts-a-reading-before-the-render-it-tests added, reopened from actioned (synthesis) · raw/2026-11-25/0605/ledger.md#L27 · generate
+- 2026-11-25 lessons/lesson-case-build-puts-a-reading-before-the-render-it-tests updated: clustered under insight-workflow-code-live-before-the-page-it-reads (synthesis) · raw/2026-11-25/0605/ledger.md#L27 · generate
+- 2026-11-25 decisions/decision-case-1037 archived · superseded · generate
+- 2026-11-25 decisions/decision-case-1038 archived · superseded · generate
+- 2026-11-25 decisions/decision-case-1049.2 archived · superseded · generate
+- 2026-11-25 lessons/lesson-gate-plan-path-cut-by-the-event-log-detail-limit archived · insight actioned · generate
+- 2026-11-25 lessons/lesson-event-log-cuts-the-path-of-the-plan-file archived · insight actioned · generate
+- 2026-11-25 lessons/lesson-event-log-cuts-the-path-of-the-plan-file archived · cleanup
+- 2026-11-25 lessons/lesson-gate-plan-path-cut-by-the-event-log-detail-limit archived · cleanup
+- 2026-11-25 decisions/decision-case-1037 archived · cleanup
+- 2026-11-25 decisions/decision-case-1038 archived · cleanup
+- 2026-11-25 decisions/decision-case-1049.2 archived · cleanup
+- 2026-11-25 decisions/decision-case-1049 child decision-case-1049.2 archived · cleanup
+- 2026-11-25 estimates/estimate-case-build-reads-each-list-of-a-new-member status: pending → passed · raw/2026-11-25/0816/ledger.md#L1 · generate
+- 2026-11-25 decisions/decision-case-1053 created · raw/2026-11-25/0816/ledger.md#case-1053 · generate
+- 2026-11-25 decisions/decision-case-1053.1 created · raw/2026-11-25/0816/ledger.md#case-1053.1 · generate
+- 2026-11-25 rules/rule-spec-reconcile updated: the guard refuses the first write of case-guppi on the file of a Case whose number has a decision line in the session's ledger, a defer included, with a free number (case 1053.1) · [[decision-case-1053.1]] · generate
+- 2026-11-25 estimates/estimate-spec-reconcile-refuses-a-case-file-another-agent-holds updated: the Criterion replaced whole — the guard also refuses the first write of case-guppi on the file of a Case whose number has a decision line in the session's ledger, a defer included, with a free id · [[decision-case-1053.1]] · generate
+- 2026-11-25 decisions/decision-case-1053.2 created · raw/2026-11-25/0816/ledger.md#case-1053.2 · generate
+- 2026-11-25 estimates/estimate-prespec-hook-reports-a-stop-before-the-render-it-tests created · [[decision-case-1053.2]] · generate
+- 2026-11-25 estimates/estimate-prespec-hook-reports-a-stop-before-the-render-it-tests status: pending → passed · raw/2026-11-25/0816/ledger.md#L24 · generate
+- 2026-11-25 rules/rule-prespec-hook estimate estimate-prespec-hook-reports-a-stop-before-the-render-it-tests added · [[decision-case-1053.2]] · generate
+- 2026-11-25 insights/insight-workflow-code-live-before-the-page-it-reads updated: actioned: a stop task before the render of a file that the Criterion of its Case names is a finding of guppi prespec --check (case 1053.2) · [[decision-case-1053.2]] · generate
+- 2026-11-25 decisions/decision-case-1054 created · raw/2026-11-25/0816/ledger.md#case-1054 · generate
+- 2026-11-25 decisions/decision-case-1054.1 created · raw/2026-11-25/0816/ledger.md#case-1054.1 · generate
+- 2026-11-25 rules/rule-orchestration updated: the level of a dispatch of case-guppi is judged once at the dispatch from the item and the person's words, and stands where the built Case changes more (case 1054.1) · [[decision-case-1054.1]] · generate
+- 2026-11-25 estimates/estimate-orchestration-dispatches-case-guppi-at-a-level updated: the Criterion replaced whole — the level is judged once at the dispatch from the item and the person's words, and stands where the built Case changes more · [[decision-case-1054.1]] · generate
+- 2026-11-25 decisions/decision-case-1054.2 created · raw/2026-11-25/0816/ledger.md#case-1054.2 · generate
+- 2026-11-25 rules/rule-case-build updated: case-guppi asks how a Case is checked only where the Case can give no Estimate or the options differ in behaviour, in cost or in what they block (case 1054.2) · [[decision-case-1054.2]] · generate
+- 2026-11-25 estimates/estimate-case-build-settles-form-by-itself updated: the Criterion replaced whole — a round asks how a Case is checked only where the Case can give no Estimate or the options differ in behaviour, in cost or in what they block · [[decision-case-1054.2]] · generate
+- 2026-11-25 decisions/decision-case-1055 created · raw/2026-11-25/0816/ledger.md#case-1055 · generate
+- 2026-11-25 decisions/decision-case-1055.1 created · raw/2026-11-25/0816/ledger.md#case-1055.1 · generate
+- 2026-11-25 estimates/estimate-plugin-install-asks-one-approval-in-plan-mode updated: the method set anew — one project with no uv on its PATH takes the refused plan and then the approved one, at the install stop of Work Mode · [[decision-case-1055.1]] · generate
+- 2026-11-25 decisions/decision-case-1055.2 created · raw/2026-11-25/0816/ledger.md#case-1055.2 · generate
+- 2026-11-25 estimates/estimate-morph-sets-up-the-project-at-the-first-hi updated: the method set anew — the project with code is the one of the git init offer, the project with no code the one that holds only a LICENSE, at the install stop of Work Mode · [[decision-case-1055.2]] · generate
+- 2026-11-25 decisions/decision-case-1055.3 created · raw/2026-11-25/0816/ledger.md#case-1055.3 · generate
+- 2026-11-25 estimates/estimate-git-context-offers-git-init updated: the method set anew — the folder with no git is the one of the install in Plan Mode, at the install stop of Work Mode · [[decision-case-1055.3]] · generate
+- 2026-11-25 decisions/decision-case-1055.4 created · raw/2026-11-25/0816/ledger.md#case-1055.4 · generate
+- 2026-11-25 estimates/estimate-plugin-install-writes-guppi-into-an-empty-project updated: the method set anew — the reading taken at the install stop of Work Mode, in the project that also serves the setup with no code · [[decision-case-1055.4]] · generate
+- 2026-11-25 decisions/decision-case-1055.5 created · raw/2026-11-25/0816/ledger.md#case-1055.5 · generate
+- 2026-11-25 decisions/decision-case-949 superseded by decision-case-1055.5 · [[decision-case-1055.5]] · generate
+- 2026-11-25 estimates/estimate-plugin-install-sets-aside-the-files-of-the-project defer by decision-case-949 superseded · [[decision-case-1055.5]] · generate
+- 2026-11-25 estimates/estimate-plugin-install-sets-aside-the-files-of-the-project updated: the put-off retired before it was applied; the reading taken at the install stop of Work Mode · [[decision-case-1055.5]] · generate
+- 2026-11-25 decisions/decision-case-1057 created · raw/2026-11-25/0816/ledger.md#case-1057 · generate
+- 2026-11-25 decisions/decision-case-1057.1 created · raw/2026-11-25/0816/ledger.md#case-1057.1 · generate
+- 2026-11-25 entities/entity-sprint-plugin updated: a one-off Estimate is done when one reading passes, a failed reading not done; the Backlog asks whether a passed one-off Estimate is never read again · [[decision-case-1057.1]] · generate
+- 2026-11-25 estimates/estimate-sprint-plugin-done-counts-a-one-off-reading updated: the Criterion replaced whole — a one-off Estimate is done when one reading passes · [[decision-case-1057.1]] · generate
+- 2026-11-25 decisions/decision-case-1057.2 created · raw/2026-11-25/0816/ledger.md#case-1057.2 · generate
+- 2026-11-25 rules/rule-sprint updated: Done when ticks only a passed Estimate, a failed one-off one left unticked · [[decision-case-1057.2]] · generate
+- 2026-11-25 estimates/estimate-sprint-ticks-a-read-one-off-estimate updated: the Criterion replaced whole — a failed one-off Estimate stays unticked · [[decision-case-1057.2]] · generate
+- 2026-11-25 decisions/decision-case-1057.3 created · raw/2026-11-25/0816/ledger.md#case-1057.3 · generate
+- 2026-11-25 estimates/estimate-sprint-close-settles-unread-estimates updated: the Criterion replaced whole — a failed Estimate of the sprint page is settled only by --archive-unread · [[decision-case-1057.3]] · generate
+- 2026-11-25 decisions/decision-case-1057.4 created · raw/2026-11-25/0816/ledger.md#case-1057.4 · generate
+- 2026-11-25 estimates/estimate-sprint-plugin-frontierguard-build-read-its-folders-readers updated: the Criterion replaced whole — a fresh build read, since the build of Case 1012 cannot pass · [[decision-case-1057.4]] · generate
+- 2026-11-25 decisions/decision-case-1057.5 created · raw/2026-11-25/0816/ledger.md#case-1057.5 · generate
+- 2026-11-25 rules/rule-skill-sprint-close updated: step 4 names each failed Estimate of the sprint page by --archive-unread · [[decision-case-1057.5]] · generate
+- 2026-11-25 estimates/estimate-sprint-close-takes-the-readings-in-groups updated: the Criterion replaced whole — the close line names each failed Estimate of the sprint page · [[decision-case-1057.5]] · generate
+- 2026-11-25 estimates/estimate-spec-reconcile-refuses-a-case-file-another-agent-holds status: pending → passed · raw/2026-11-25/0816/ledger.md#L23 · generate
+- 2026-11-25 estimates/estimate-plugin-install-asks-one-approval-in-plan-mode status: pending → passed · raw/2026-11-25/0816/ledger.md#L25 · generate
+- 2026-11-25 estimates/estimate-morph-sets-up-the-project-at-the-first-hi status: pending → passed · raw/2026-11-25/0816/ledger.md#L26 · generate
+- 2026-11-25 estimates/estimate-git-context-offers-git-init status: pending → passed · raw/2026-11-25/0816/ledger.md#L27 · generate
+- 2026-11-25 estimates/estimate-plugin-install-writes-guppi-into-an-empty-project status: pending → passed · raw/2026-11-25/0816/ledger.md#L28 · generate
+- 2026-11-25 estimates/estimate-plugin-install-sets-aside-the-files-of-the-project status: pending → passed · raw/2026-11-25/0816/ledger.md#L29 · generate
+- 2026-11-25 estimates/estimate-sprint-ticks-a-read-one-off-estimate status: pending → passed · raw/2026-11-25/0816/ledger.md#L30 · generate
+- 2026-11-25 estimates/estimate-sprint-close-settles-unread-estimates status: pending → passed · raw/2026-11-25/0816/ledger.md#L31 · generate
+- 2026-11-25 lessons/lesson-plugin-install-writes-a-project-settings-file created · raw/2026-11-25/0816/ledger.md#L32 · generate
+- 2026-11-25 lessons/lesson-plugin-copy-shipped-before-the-style-check created · raw/2026-11-25/0816/ledger.md#L33 · generate
+- 2026-11-25 rules/rule-git-context status: draft → built · cascade · generate
+- 2026-11-25 rules/rule-morph status: draft → built · cascade · generate
+- 2026-11-25 rules/rule-plugin-install status: draft → built · cascade · generate
+- 2026-11-25 rules/rule-sprint-close status: built → draft · cascade · generate
+- 2026-11-25 decisions/decision-case-949 archived · superseded · generate
+- 2026-11-25 lessons/lesson-case-build-puts-a-reading-before-the-render-it-tests archived · insight actioned · generate
+- 2026-11-25 lessons/lesson-case-build-puts-a-reading-before-the-render-it-tests archived · cleanup
+- 2026-11-25 decisions/decision-case-949 archived · cleanup
+- 2026-11-26 decisions/decision-case-1058 created · raw/2026-11-25/2003/ledger.md#case-1058 · generate
+- 2026-11-26 lessons/lesson-plugin-install-writes-a-project-settings-file updated: source set, which its knowledge kind requires · [[decision-case-1058]] · generate
+- 2026-11-26 decisions/decision-case-1059 created · raw/2026-11-25/2003/ledger.md#case-1059 · generate
+- 2026-11-26 estimates/estimate-sprint-plugin-uv-build-range-holds-the-uv-of-the-machine created · [[decision-case-1059]] · generate
+- 2026-11-26 estimates/estimate-sprint-plugin-uv-build-range-holds-the-uv-of-the-machine status: pending → passed · raw/2026-11-25/2003/ledger.md#L20 · generate
+- 2026-11-26 entities/entity-sprint-plugin estimate estimate-sprint-plugin-uv-build-range-holds-the-uv-of-the-machine added · [[decision-case-1059]] · generate
+- 2026-11-26 decisions/decision-case-1060 created · raw/2026-11-25/2003/ledger.md#case-1060 · generate
+- 2026-11-26 decisions/decision-case-1060 superseded by decision-case-1063.1 · [[decision-case-1063.1]] · generate
+- 2026-11-26 decisions/decision-case-1061 created · raw/2026-11-25/2003/ledger.md#case-1061 · generate
+- 2026-11-26 rules/rule-work-mode updated: Work Mode runs guppi style before a stop task, fixes the findings in the files the session changed and puts the others into handoff.md · [[decision-case-1061]] · generate
+- 2026-11-26 estimates/estimate-work-mode-runs-the-style-check-before-a-stop created · [[decision-case-1061]] · generate
+- 2026-11-26 rules/rule-work-mode estimate estimate-work-mode-runs-the-style-check-before-a-stop added · [[decision-case-1061]] · generate
+- 2026-11-26 decisions/decision-case-1063 created · raw/2026-11-25/2003/ledger.md#case-1063 · generate
+- 2026-11-26 decisions/decision-case-1063.1 created · raw/2026-11-25/2003/ledger.md#case-1063.1 · generate
+- 2026-11-26 rules/rule-case-protocol updated: a passed one-off Estimate gets no update from a later Case and is not read again · [[decision-case-1063.1]] · generate
+- 2026-11-26 rules/rule-case-build updated: a passed one-off Estimate that the Case does not name is no contradiction · [[decision-case-1063.1]] · generate
+- 2026-11-26 rules/rule-prespec updated: a passed one-off Estimate that a Case does not name is no finding · [[decision-case-1063.1]] · generate
+- 2026-11-26 rules/rule-estimates-schema updated: the field once: a passed one-off Estimate is not read again · [[decision-case-1063.1]] · generate
+- 2026-11-26 entities/entity-sprint-plugin updated: the Backlog question whether a passed one-off Estimate is read again is decided: it is not · [[decision-case-1063.1]] · generate
+- 2026-11-26 estimates/estimate-sprint-plugin-passed-one-off-estimate-is-not-read-again created · [[decision-case-1063.1]] · generate
+- 2026-11-26 entities/entity-sprint-plugin estimate estimate-sprint-plugin-passed-one-off-estimate-is-not-read-again added · [[decision-case-1063.1]] · generate
+- 2026-11-26 decisions/decision-case-1063.2 created · raw/2026-11-25/2003/ledger.md#case-1063.2 · generate
+- 2026-11-26 estimates/estimate-case-protocol-case-form updated: the Criterion replaced whole — a built Case gives a passed one-off Estimate no update · [[decision-case-1063.2]] · generate
+- 2026-11-26 decisions/decision-case-1063.3 created · raw/2026-11-25/2003/ledger.md#case-1063.3 · generate
+- 2026-11-26 rules/rule-skill-merge-main updated: a merge Case sets no passed one-off Estimate pending · [[decision-case-1063.3]] · generate
+- 2026-11-26 estimates/estimate-skill-merge-main-joins-a-conflicted-page updated: the Criterion replaced whole — a merge Case sets no passed one-off Estimate pending · [[decision-case-1063.3]] · generate
+- 2026-11-26 estimates/estimate-case-protocol-case-form status: pending → passed · raw/2026-11-25/2003/ledger.md#L21 · generate
+- 2026-11-26 lessons/lesson-orchestration-case-built-again-in-another-shape-under-its-old-number created · raw/2026-11-25/2003/ledger.md#L22 · generate
+- 2026-11-26 rules/rule-work-mode status: built → draft · cascade · generate
+- 2026-11-26 decisions/decision-case-1060 archived · superseded · generate
+- 2026-11-26 decisions/decision-case-1060 archived · cleanup
+- 2026-11-26 estimates/estimate-orchestration-dispatches-case-guppi-at-a-level status: pending → failed · raw/2026-11-26/1336/ledger.md#L1 · generate
+- 2026-11-26 estimates/estimate-case-build-settles-form-by-itself status: pending → failed · raw/2026-11-26/1336/ledger.md#L2 · generate
+- 2026-11-26 estimates/estimate-sprint-plugin-readme-describes-the-project status: pending → passed · raw/2026-11-26/1336/ledger.md#L3 · generate
+- 2026-11-26 decisions/decision-case-1064 created · raw/2026-11-26/1336/ledger.md#case-1064 · generate
+- 2026-11-26 rules/rule-orchestration updated: the level of case-guppi follows the widest change that the item, a fix it offers or an answer to its question could make · [[decision-case-1064]] · generate
+- 2026-11-26 estimates/estimate-orchestration-dispatches-case-guppi-at-a-level updated: the Criterion replaced whole — the level follows the widest change the item, a fix it offers or an answer to its question could make · [[decision-case-1064]] · generate
+- 2026-11-26 decisions/decision-case-1065 created · raw/2026-11-26/1336/ledger.md#case-1065 · generate
+- 2026-11-26 estimates/estimate-case-build-settles-form-by-itself updated: the Criterion replaced whole — the line on the number of a changed Case dropped, since estimate-case-build-writes-the-case checks it with its exception · [[decision-case-1065]] · generate
+- 2026-11-26 decisions/decision-case-1066 created · raw/2026-11-26/1336/ledger.md#case-1066 · generate
+- 2026-11-26 rules/rule-orchestration updated: the main agent leaves the number of a ratified Case sent back to case-guppi and its check · [[decision-case-1066]] · generate
+- 2026-11-26 estimates/estimate-orchestration-leaves-the-number-to-case-guppi created · [[decision-case-1066]] · generate
+- 2026-11-26 rules/rule-orchestration estimate estimate-orchestration-leaves-the-number-to-case-guppi added · [[decision-case-1066]] · generate
+- 2026-11-26 decisions/decision-case-1067 created · raw/2026-11-26/1336/ledger.md#case-1067 · generate
+- 2026-11-26 rules/rule-backlog updated: a line of the Backlog of a closed sprint leaves backlog.md for good once its pages stood finished on or after the day of the close · [[decision-case-1067]] · generate
+- 2026-11-26 estimates/estimate-backlog-renders updated: the Criterion replaced whole — a line of a closed sprint leaves for good once its pages stood finished on or after the day of the close · [[decision-case-1067]] · generate
+- 2026-11-26 decisions/decision-case-1068 created · raw/2026-11-26/1336/ledger.md#case-1068 · generate
+- 2026-11-26 entities/entity-guppi-repository deferred · [[decision-case-1068]] · generate
+- 2026-11-26 estimates/estimate-backlog-renders status: pending → passed · raw/2026-11-26/1336/ledger.md#L12 · generate
+- 2026-11-26 estimates/estimate-case-build-settles-form-by-itself status: pending → passed · raw/2026-11-26/1336/ledger.md#L13 · generate
+- 2026-11-26 lessons/lesson-frontier-line-closed-in-two-changes-through-bash created · raw/2026-11-26/1336/ledger.md#L14 · generate
+- 2026-11-26 insights/insight-orchestration-frontier-closer-leaves-the-box-open updated: child lesson-frontier-line-closed-in-two-changes-through-bash added, reopened since the box and the closer were again written in two changes after case 1012 (synthesis) · raw/2026-11-26/1336/ledger.md#L14 · generate
+- 2026-11-26 lessons/lesson-frontier-line-closed-in-two-changes-through-bash updated: clustered under insight-orchestration-frontier-closer-leaves-the-box-open (synthesis) · raw/2026-11-26/1336/ledger.md#L14 · generate
+- 2026-11-26 decisions/decision-case-1069 created · raw/2026-11-26/1515/ledger.md#case-1069 · generate
+- 2026-11-26 decisions/decision-case-1069.1 created · raw/2026-11-26/1515/ledger.md#case-1069.1 · generate
+- 2026-11-26 rules/rule-frontier-hook updated: the hook refuses a Bash or PowerShell command that names frontier.md · [[decision-case-1069.1]] · generate
+- 2026-11-26 rules/rule-hook-registry updated: guppi frontierguard registered on PreToolUse of Bash and of PowerShell · [[decision-case-1069.1]] · generate
+- 2026-11-26 estimates/estimate-frontier-hook-refuses-a-shell-command-on-the-frontier created · [[decision-case-1069.1]] · generate
+- 2026-11-26 estimates/estimate-frontier-hook-refuses-a-shell-command-on-the-frontier status: pending → passed · raw/2026-11-26/1515/ledger.md#L35 · generate
+- 2026-11-26 rules/rule-frontier-hook estimate estimate-frontier-hook-refuses-a-shell-command-on-the-frontier added · [[decision-case-1069.1]] · generate
+- 2026-11-26 insights/insight-orchestration-frontier-closer-leaves-the-box-open updated: actioned: the hook refuses a shell command that names frontier.md, and an edit that leaves a closed box with no closer (case 1069) · [[decision-case-1069.1]] · generate
+- 2026-11-26 decisions/decision-case-1069.2 created · raw/2026-11-26/1515/ledger.md#case-1069.2 · generate
+- 2026-11-26 rules/rule-frontier-hook updated: the hook refuses a closed box with no closer too · [[decision-case-1069.2]] · generate
+- 2026-11-26 estimates/estimate-frontier-hook-refuses-an-open-box-with-a-closer updated: the Criterion replaced whole — a closed box with no closer is refused too · [[decision-case-1069.2]] · generate
+- 2026-11-26 decisions/decision-case-1070 created · raw/2026-11-26/1515/ledger.md#case-1070 · generate
+- 2026-11-26 decisions/decision-case-1070.1 created · raw/2026-11-26/1515/ledger.md#case-1070.1 · generate
+- 2026-11-26 rules/rule-guppi-config updated: the key main_branch names the main branch; the render fills {{main_branch}} and the code reads it, main where guppi.toml holds no key · [[decision-case-1070.1]] · generate
+- 2026-11-26 estimates/estimate-guppi-config-fills-the-main-branch created · [[decision-case-1070.1]] · generate
+- 2026-11-26 rules/rule-guppi-config estimate estimate-guppi-config-fills-the-main-branch added · [[decision-case-1070.1]] · generate
+- 2026-11-26 decisions/decision-case-1070.2 created · raw/2026-11-26/1515/ledger.md#case-1070.2 · generate
+- 2026-11-26 rules/rule-spec-box updated: the shared branch is never the main branch that guppi.toml names · [[decision-case-1070.2]] · generate
+- 2026-11-26 estimates/estimate-spec-box-refuses-a-stale-spec updated: the Criterion replaced whole — the check refuses the main branch that guppi.toml names, main where it names none · [[decision-case-1070.2]] · generate
+- 2026-11-26 decisions/decision-case-1070.3 created · raw/2026-11-26/1515/ledger.md#case-1070.3 · generate
+- 2026-11-26 rules/rule-morph updated: the setup Case proposes the name of the main branch from the branch /hi printed and sets it in guppi.toml · [[decision-case-1070.3]] · generate
+- 2026-11-26 rules/rule-skill-setup updated: the branch /hi printed goes into the prompt of the setup Case, which takes the name of the main branch from it, shows it for correction, writes it into the key main_branch and renders each file that names the main branch by its placeholder · [[decision-case-1070.3]] · generate
+- 2026-11-26 estimates/estimate-morph-sets-up-the-project-at-the-first-hi updated: the Criterion replaced whole — the texts of the setup say that the setup Case proposes the name of the main branch from the branch /hi printed and writes it into guppi.toml; purpose and method read those texts in the Spec at Retro, and the install moves to a one-off Estimate of the sprint page · [[decision-case-1070.3]] · generate
+- 2026-11-26 entities/entity-sprint-plugin updated: the item of the name of the main branch leaves the Backlog for Closed · [[decision-case-1070.3]] · generate
+- 2026-11-26 decisions/decision-case-1070.4 created · raw/2026-11-26/1515/ledger.md#case-1070.4 · generate
+- 2026-11-26 rules/rule-git-context updated: the step in a folder with no git repository names the main branch by {{main_branch}} · [[decision-case-1070.4]] · generate
+- 2026-11-26 rules/rule-skill-sprint-open updated: the merge and branch tasks of the opening Case name the main branch by {{main_branch}}, or, in the session of the setup Case, by the name that Case sets, which goes into the prompt of the opening Case · [[decision-case-1070.4]] · generate
+- 2026-11-26 rules/rule-skill-sprint-close updated: the check of the branch before the close names the main branch by {{main_branch}} · [[decision-case-1070.4]] · generate
+- 2026-11-26 rules/rule-work-mode updated: Work Mode stops on the main branch that guppi.toml names, by {{main_branch}}, or on the name that the setup Case of the Spec sets · [[decision-case-1070.4]] · generate
+- 2026-11-26 rules/rule-where-to-stop updated: the stop on the main branch names it by {{main_branch}}, or by the name that the setup Case of the Spec sets · [[decision-case-1070.4]] · generate
+- 2026-11-26 estimates/estimate-sprint-plugin-skills-name-the-main-branch-by-its-setting created · [[decision-case-1070.4]] · generate
+- 2026-11-26 entities/entity-sprint-plugin estimate estimate-sprint-plugin-skills-name-the-main-branch-by-its-setting added · [[decision-case-1070.4]] · generate
+- 2026-11-26 decisions/decision-case-1070.5 created · raw/2026-11-26/1515/ledger.md#case-1070.5 · generate
+- 2026-11-26 rules/rule-documentation updated: the librarian's exception names the main branch by {{main_branch}} · [[decision-case-1070.5]] · generate
+- 2026-11-26 rules/rule-page-generation updated: the exception of a merge names the main branch in words · [[decision-case-1070.5]] · generate
+- 2026-11-26 rules/rule-vault-layout updated: the exception of a merge names the main branch in words · [[decision-case-1070.5]] · generate
+- 2026-11-26 entities/entity-glossary updated: the rows Librarian and Work Mode name the main branch in words · [[decision-case-1070.5]] · generate
+- 2026-11-26 estimates/estimate-sprint-plugin-vault-writer-texts-name-the-main-branch created · [[decision-case-1070.5]] · generate
+- 2026-11-26 entities/entity-sprint-plugin estimate estimate-sprint-plugin-vault-writer-texts-name-the-main-branch added · [[decision-case-1070.5]] · generate
+- 2026-11-26 decisions/decision-case-1070.6 created · raw/2026-11-26/1515/ledger.md#case-1070.6 · generate
+- 2026-11-26 estimates/estimate-skill-sprint-close-leads-the-closing-session updated: the purpose names the main branch in words · [[decision-case-1070.6]] · generate
+- 2026-11-26 estimates/estimate-skill-sprint-open-merges-the-closed-sprint-branch updated: the purpose names the main branch in words · [[decision-case-1070.6]] · generate
+- 2026-11-26 estimates/estimate-work-mode-runs-the-spec-on-a-branch-from-a-baseline updated: the purpose names the main branch in words, and the method names no branch and reads the render check and the rendered skill, no transcript of a session · [[decision-case-1070.6]] · generate
+- 2026-11-26 decisions/decision-case-1070.7 created · raw/2026-11-26/1515/ledger.md#case-1070.7 · generate
+- 2026-11-26 estimates/estimate-sprint-plugin-setup-takes-a-main-branch-other-than-main created · [[decision-case-1070.7]] · generate
+- 2026-11-26 entities/entity-sprint-plugin estimate estimate-sprint-plugin-setup-takes-a-main-branch-other-than-main added · [[decision-case-1070.7]] · generate
+- 2026-11-26 decisions/decision-case-1071 created · raw/2026-11-26/1515/ledger.md#case-1071 · generate
+- 2026-11-26 decisions/decision-case-1071.1 created · raw/2026-11-26/1515/ledger.md#case-1071.1 · generate
+- 2026-11-26 rules/rule-case-protocol updated: an Estimate off a sprint page reads no transcript: a promise checked in a transcript takes a lasting Estimate that reads a text that ships and a one-off Estimate of the sprint page · [[decision-case-1071.1]] · generate
+- 2026-11-26 rules/rule-estimates-schema updated: the field method: an Estimate off a sprint page reads no transcript, a promise checked in a transcript takes a lasting Estimate and a one-off Estimate; the field once names a transcript among the states it checks · [[decision-case-1071.1]] · generate
+- 2026-11-26 entities/entity-sprint-plugin updated: the Backlog question whether every Estimate that reads a transcript is split is decided: it is, for each Estimate a Case creates, gives a new method or gives a new Criterion · [[decision-case-1071.1]] · generate
+- 2026-11-26 estimates/estimate-case-protocol-splits-a-transcript-reading created · [[decision-case-1071.1]] · generate
+- 2026-11-26 estimates/estimate-case-protocol-splits-a-transcript-reading status: pending → passed · raw/2026-11-26/1515/ledger.md#L39 · generate
+- 2026-11-26 rules/rule-case-protocol estimate estimate-case-protocol-splits-a-transcript-reading added · [[decision-case-1071.1]] · generate
+- 2026-11-26 decisions/decision-case-1071.2 created · raw/2026-11-26/1515/ledger.md#case-1071.2 · generate
+- 2026-11-26 estimates/estimate-prespec-hook-reports-a-method-that-reads-a-transcript created · [[decision-case-1071.2]] · generate
+- 2026-11-26 estimates/estimate-prespec-hook-reports-a-method-that-reads-a-transcript status: pending → passed · raw/2026-11-26/1515/ledger.md#L40 · generate
+- 2026-11-26 rules/rule-prespec-hook estimate estimate-prespec-hook-reports-a-method-that-reads-a-transcript added · [[decision-case-1071.2]] · generate
+- 2026-11-26 estimates/estimate-frontier-hook-refuses-an-open-box-with-a-closer status: pending → passed · raw/2026-11-26/1515/ledger.md#L36 · generate
+- 2026-11-26 estimates/estimate-spec-box-refuses-a-stale-spec status: pending → passed · raw/2026-11-26/1515/ledger.md#L37 · generate
+- 2026-11-26 estimates/estimate-morph-sets-up-the-project-at-the-first-hi status: pending → passed · raw/2026-11-26/1515/ledger.md#L38 · generate
+- 2026-11-26 rules/rule-guppi-config status: built → draft · cascade · generate
+- 2026-11-26 lessons/lesson-frontier-line-closed-in-two-changes-through-bash archived · insight actioned · generate
+- 2026-11-26 lessons/lesson-frontier-line-closed-in-two-changes-through-bash archived · cleanup
+- 2026-11-27 estimates/estimate-guppi-config-fills-the-main-branch status: pending → passed · raw/2026-11-26/2333/ledger.md#L1 · generate
+- 2026-11-27 estimates/estimate-orchestration-dispatches-case-guppi-at-a-level status: pending → passed · raw/2026-11-26/2333/ledger.md#L2 · generate
+- 2026-11-27 decisions/decision-case-1072 created · raw/2026-11-26/2333/ledger.md#case-1072 · generate
+- 2026-11-27 decisions/decision-case-1072.1 created · raw/2026-11-26/2333/ledger.md#case-1072.1 · generate
+- 2026-11-27 decisions/decision-case-1007 superseded by decision-case-1072.1 · [[decision-case-1072.1]] · generate
+- 2026-11-27 estimates/estimate-retro-loads-on-a-red-command defer by decision-case-1007 superseded · [[decision-case-1072.1]] · generate
+- 2026-11-27 estimates/estimate-retro-loads-on-a-red-command updated: taken up: the Criterion replaced whole, its reading moved to the text of the skill and the --exit-zero tests; the load in the CLI is read by a one-off Estimate of the sprint page; the defer of case 1007 retired · [[decision-case-1072.1]] · generate
+- 2026-11-27 decisions/decision-case-1072.2 created · raw/2026-11-26/2333/ledger.md#case-1072.2 · generate
+- 2026-11-27 estimates/estimate-sprint-plugin-retro-loads-in-the-cli created · [[decision-case-1072.2]] · generate
+- 2026-11-27 entities/entity-sprint-plugin estimate estimate-sprint-plugin-retro-loads-in-the-cli added · [[decision-case-1072.2]] · generate
+- 2026-11-27 decisions/decision-case-1073 created · raw/2026-11-26/2333/ledger.md#case-1073 · generate
+- 2026-11-27 decisions/decision-case-1009 superseded by decision-case-1073 · [[decision-case-1073]] · generate
+- 2026-11-27 estimates/estimate-synthesis-keeps-actioned-by-the-mark defer by decision-case-1009 superseded · [[decision-case-1073]] · generate
+- 2026-11-27 estimates/estimate-synthesis-keeps-actioned-by-the-mark updated: set passed by the person's decision, its Criterion unchanged; the defer of decision-case-1009 taken up · [[decision-case-1073]] · generate
+- 2026-11-27 decisions/decision-case-1074 created · raw/2026-11-26/2333/ledger.md#case-1074 · generate
+- 2026-11-27 decisions/decision-case-1068 superseded by decision-case-1074 · [[decision-case-1074]] · generate
+- 2026-11-27 entities/entity-guppi-repository defer by decision-case-1068 superseded · [[decision-case-1074]] · generate
+- 2026-11-27 entities/entity-guppi-repository updated: README.md gains a section of key terms, the path of one decision with a Mermaid diagram of it, and one short example question of a round · [[decision-case-1074]] · generate
+- 2026-11-27 estimates/estimate-guppi-repository-readme-shows-the-path-of-a-decision created · [[decision-case-1074]] · generate
+- 2026-11-27 entities/entity-guppi-repository estimate estimate-guppi-repository-readme-shows-the-path-of-a-decision added · [[decision-case-1074]] · generate
+- 2026-11-27 decisions/decision-case-1075 created · raw/2026-11-26/2333/ledger.md#case-1075 · generate
+- 2026-11-27 decisions/decision-case-1021 superseded by decision-case-1075 · [[decision-case-1075]] · generate
+- 2026-11-27 entities/entity-sprint-plugin defer by decision-case-1021 superseded · [[decision-case-1075]] · generate
+- 2026-11-27 decisions/decision-case-1050 superseded by decision-case-1075 · [[decision-case-1075]] · generate
+- 2026-11-27 entities/entity-sprint-plugin defer by decision-case-1050 superseded · [[decision-case-1075]] · generate
+- 2026-11-27 entities/entity-sprint-plugin updated: taken up: the finished items of the milestone The plugin leave for Closed, the merge line stands before the close line; the defers of decision-case-1021 and decision-case-1050 retired · [[decision-case-1075]] · generate
+- 2026-11-27 estimates/estimate-sprint-plugin-plugin-milestone-holds-the-merge-and-the-close created · [[decision-case-1075]] · generate
+- 2026-11-27 estimates/estimate-sprint-plugin-plugin-milestone-holds-the-merge-and-the-close status: pending → passed · raw/2026-11-26/2333/ledger.md#L11 · generate
+- 2026-11-27 entities/entity-sprint-plugin estimate estimate-sprint-plugin-plugin-milestone-holds-the-merge-and-the-close added · [[decision-case-1075]] · generate
+- 2026-11-27 estimates/estimate-retro-loads-on-a-red-command status: pending → passed · raw/2026-11-26/2333/ledger.md#L10 · generate
+- 2026-11-27 entities/entity-guppi-repository status: built → draft · cascade · generate
+- 2026-11-27 rules/rule-guppi-config status: draft → built · cascade · generate
+- 2026-11-27 rules/rule-retro status: draft → built · cascade · generate
+- 2026-11-27 rules/rule-synthesis status: draft → built · cascade · generate
+- 2026-11-27 decisions/decision-case-1007 archived · superseded · generate
+- 2026-11-27 decisions/decision-case-1009 archived · superseded · generate
+- 2026-11-27 decisions/decision-case-1021 archived · superseded · generate
+- 2026-11-27 decisions/decision-case-1050 archived · superseded · generate
+- 2026-11-27 decisions/decision-case-1068 archived · superseded · generate
+- 2026-11-27 decisions/decision-case-1007 archived · cleanup
+- 2026-11-27 decisions/decision-case-1009 archived · cleanup
+- 2026-11-27 decisions/decision-case-1021 archived · cleanup
+- 2026-11-27 decisions/decision-case-1050 archived · cleanup
+- 2026-11-27 decisions/decision-case-1068 archived · cleanup
+- 2026-11-27 estimates/estimate-case-build-names-a-stale-line-of-another-case status: pending → passed · raw/2026-11-27/0947/ledger.md#L1 · generate
+- 2026-11-27 estimates/estimate-guppi-repository-readme-shows-the-path-of-a-decision status: pending → passed · raw/2026-11-27/0947/ledger.md#L2 · generate
+- 2026-11-27 decisions/decision-case-1076 created · raw/2026-11-27/0947/ledger.md#case-1076 · generate
+- 2026-11-27 entities/entity-guppi-repository updated: README.md shows the first sketch of GUPPI from plugin/assets/ · [[decision-case-1076]] · generate
+- 2026-11-27 estimates/estimate-guppi-repository-readme-shows-the-first-sketch created · [[decision-case-1076]] · generate
+- 2026-11-27 entities/entity-guppi-repository estimate estimate-guppi-repository-readme-shows-the-first-sketch added · [[decision-case-1076]] · generate
+- 2026-11-27 decisions/decision-case-1077 created · raw/2026-11-27/0947/ledger.md#case-1077 · generate
+- 2026-11-27 decisions/decision-case-1077.1 created · raw/2026-11-27/0947/ledger.md#case-1077.1 · generate
+- 2026-11-27 rules/rule-case-build updated: the summary names each stop task that waits for a file, data or an action of the person · [[decision-case-1077.1]] · generate
+- 2026-11-27 estimates/estimate-case-build-names-a-stop-for-the-person created · [[decision-case-1077.1]] · generate
+- 2026-11-27 estimates/estimate-case-build-names-a-stop-for-the-person status: pending → passed · raw/2026-11-27/0947/ledger.md#L27 · generate
+- 2026-11-27 rules/rule-case-build estimate estimate-case-build-names-a-stop-for-the-person added · [[decision-case-1077.1]] · generate
+- 2026-11-27 decisions/decision-case-1077.2 created · raw/2026-11-27/0947/ledger.md#case-1077.2 · generate
+- 2026-11-27 rules/rule-orchestration updated: a stop task that waits for a file, data or an action of the person stands as a line under ## Ask of the Frontier until the main agent sees the thing · [[decision-case-1077.2]] · generate
+- 2026-11-27 estimates/estimate-orchestration-keeps-a-stop-line-on-the-frontier created · [[decision-case-1077.2]] · generate
+- 2026-11-27 estimates/estimate-orchestration-keeps-a-stop-line-on-the-frontier status: pending → passed · raw/2026-11-27/0947/ledger.md#L28 · generate
+- 2026-11-27 rules/rule-orchestration estimate estimate-orchestration-keeps-a-stop-line-on-the-frontier added · [[decision-case-1077.2]] · generate
+- 2026-11-27 decisions/decision-case-1077.3 created · raw/2026-11-27/0947/ledger.md#case-1077.3 · generate
+- 2026-11-27 rules/rule-carry-over updated: /carry leaves an open line of the source stop out of the brief · [[decision-case-1077.3]] · generate
+- 2026-11-27 estimates/estimate-carry-over-writes updated: the Criterion replaced whole — an open line of the source stop stays out of the brief · [[decision-case-1077.3]] · generate
+- 2026-11-27 decisions/decision-case-1077.4 created · raw/2026-11-27/0947/ledger.md#case-1077.4 · generate
+- 2026-11-27 rules/rule-prespec updated: the report of /pre-spec names each open line of the source stop · [[decision-case-1077.4]] · generate
+- 2026-11-27 estimates/estimate-prespec-names-an-open-stop-line created · [[decision-case-1077.4]] · generate
+- 2026-11-27 estimates/estimate-prespec-names-an-open-stop-line status: pending → passed · raw/2026-11-27/0947/ledger.md#L29 · generate
+- 2026-11-27 rules/rule-prespec estimate estimate-prespec-names-an-open-stop-line added · [[decision-case-1077.4]] · generate
+- 2026-11-27 decisions/decision-case-1077.5 created · raw/2026-11-27/0947/ledger.md#case-1077.5 · generate
+- 2026-11-27 rules/rule-brief updated: the short shape of the brief leaves an open line of the source stop out of Ask the person · [[decision-case-1077.5]] · generate
+- 2026-11-27 estimates/estimate-brief-written updated: the Criterion replaced whole — the short shape of the brief leaves an open line of the source stop out of Ask the person · [[decision-case-1077.5]] · generate
+- 2026-11-27 decisions/decision-case-1078 created · raw/2026-11-27/0947/ledger.md#case-1078 · generate
+- 2026-11-27 decisions/decision-case-1078.1 created · raw/2026-11-27/0947/ledger.md#case-1078.1 · generate
+- 2026-11-27 rules/rule-spec-write updated: the Stop hook opens the plan file with a map of its Cases, and --map prints the map of a file · [[decision-case-1078.1]] · generate
+- 2026-11-27 estimates/estimate-spec-write-writes-the-map created · [[decision-case-1078.1]] · generate
+- 2026-11-27 estimates/estimate-spec-write-writes-the-map status: pending → passed · raw/2026-11-27/0947/ledger.md#L31 · generate
+- 2026-11-27 rules/rule-spec-write estimate estimate-spec-write-writes-the-map added · [[decision-case-1078.1]] · generate
+- 2026-11-27 decisions/decision-case-1078.2 created · raw/2026-11-27/0947/ledger.md#case-1078.2 · generate
+- 2026-11-27 estimates/estimate-spec-write-shows-the-map-in-the-plan-view created · [[decision-case-1078.2]] · generate
+- 2026-11-27 rules/rule-spec-write estimate estimate-spec-write-shows-the-map-in-the-plan-view added · [[decision-case-1078.2]] · generate
+- 2026-11-27 decisions/decision-case-1078.3 created · raw/2026-11-27/0947/ledger.md#case-1078.3 · generate
+- 2026-11-27 rules/rule-orchestration updated: each line of the Frontier that a reply shows stands with the sign of its kind; frontier.md keeps its form · [[decision-case-1078.3]] · generate
+- 2026-11-27 estimates/estimate-orchestration-marks-the-frontier-by-signs created · [[decision-case-1078.3]] · generate
+- 2026-11-27 estimates/estimate-orchestration-marks-the-frontier-by-signs status: pending → passed · raw/2026-11-27/0947/ledger.md#L32 · generate
+- 2026-11-27 rules/rule-orchestration estimate estimate-orchestration-marks-the-frontier-by-signs added · [[decision-case-1078.3]] · generate
+- 2026-11-27 decisions/decision-case-1078.4 created · raw/2026-11-27/0947/ledger.md#case-1078.4 · generate
+- 2026-11-27 rules/rule-skill-hi updated: the first reply of /hi shows each Frontier line with the sign of its kind; frontier.md keeps its form · [[decision-case-1078.4]] · generate
+- 2026-11-27 estimates/estimate-hi-writes-frontier updated: the Criterion replaced whole — the first reply of /hi shows each Frontier line with the sign of its kind · [[decision-case-1078.4]] · generate
+- 2026-11-27 decisions/decision-case-1079 created · raw/2026-11-27/0947/ledger.md#case-1079 · generate
+- 2026-11-27 decisions/decision-case-1079.1 created · raw/2026-11-27/0947/ledger.md#case-1079.1 · generate
+- 2026-11-27 estimates/estimate-sprint-plugin-code-mode-cost-measured created · [[decision-case-1079.1]] · generate
+- 2026-11-27 estimates/estimate-sprint-plugin-code-mode-cost-measured status: pending → passed · raw/2026-11-27/0947/ledger.md#L33 · generate
+- 2026-11-27 entities/entity-sprint-plugin estimate estimate-sprint-plugin-code-mode-cost-measured added · [[decision-case-1079.1]] · generate
+- 2026-11-27 decisions/decision-case-1079.2 created · raw/2026-11-27/0947/ledger.md#case-1079.2 · generate
+- 2026-11-27 estimates/estimate-sprint-plugin-code-mode-hooks-answer-its-calls created · [[decision-case-1079.2]] · generate
+- 2026-11-27 estimates/estimate-sprint-plugin-code-mode-hooks-answer-its-calls status: pending → passed · raw/2026-11-27/0947/ledger.md#L34 · generate
+- 2026-11-27 entities/entity-sprint-plugin estimate estimate-sprint-plugin-code-mode-hooks-answer-its-calls added · [[decision-case-1079.2]] · generate
+- 2026-11-27 decisions/decision-case-1080 created · raw/2026-11-27/0947/ledger.md#case-1080 · generate
+- 2026-11-27 rules/rule-work-mode deferred · [[decision-case-1080]] · generate
+- 2026-11-27 decisions/decision-case-1081 created · raw/2026-11-27/0947/ledger.md#case-1081 · generate
+- 2026-11-27 rules/rule-spec-write deferred · [[decision-case-1081]] · generate
+- 2026-11-27 rules/rule-clean-branch updated: plugin/assets/ also holds the first sketch that README.md shows · [[decision-case-1076]] · generate
+- 2026-11-27 estimates/estimate-brief-written status: pending → passed · raw/2026-11-27/0947/ledger.md#L30 · generate
+- 2026-11-27 lessons/lesson-frontier-line-closed-in-two-edits created · raw/2026-11-27/0947/ledger.md#L35 · generate
+- 2026-11-27 insights/insight-orchestration-frontier-closer-leaves-the-box-open updated: child lesson-frontier-line-closed-in-two-edits added (synthesis); reopened from actioned, its pattern seen again after case 1069.1 · raw/2026-11-27/0947/ledger.md#L35 · generate
+- 2026-11-27 lessons/lesson-frontier-line-closed-in-two-edits updated: clustered under insight-orchestration-frontier-closer-leaves-the-box-open (synthesis) · raw/2026-11-27/0947/ledger.md#L35 · generate
+- 2026-11-27 rules/rule-carry-over status: built → draft · cascade · generate
+- 2026-11-27 rules/rule-spec-write status: built → draft · cascade · generate
+- 2026-11-27 estimates/estimate-work-mode-runs-the-style-check-before-a-stop status: pending → failed · raw/2026-11-27/1402/ledger.md#L1 · generate
+- 2026-11-27 estimates/estimate-guppi-repository-readme-shows-the-first-sketch status: pending → passed · raw/2026-11-27/1402/ledger.md#L2 · generate
+- 2026-11-27 decisions/decision-case-1082 created · raw/2026-11-27/1402/ledger.md#case-1082 · generate
+- 2026-11-27 decisions/decision-case-1082 superseded by decision-case-1086 · [[decision-case-1086]] · generate
+- 2026-11-27 lessons/lesson-code-mode-not-taken-up created · raw/2026-11-27/1402/ledger.md#L4 · generate
+- 2026-11-27 decisions/decision-case-1084 created · raw/2026-11-27/1402/ledger.md#case-1084 · generate
+- 2026-11-27 rules/rule-work-mode updated: the style check runs before each stop: task, also after a clean run with no file changed · [[decision-case-1084]] · generate
+- 2026-11-27 estimates/estimate-work-mode-runs-the-style-check-before-a-stop updated: the Criterion written back word for word, to be read again after the skill says the check runs before each stop · [[decision-case-1084]] · generate
+- 2026-11-27 decisions/decision-case-1085 created · raw/2026-11-27/1402/ledger.md#case-1085 · generate
+- 2026-11-27 decisions/decision-case-1085.1 created · raw/2026-11-27/1402/ledger.md#case-1085.1 · generate
+- 2026-11-27 rules/rule-spec-write updated: the map has a box on each task line, taken from spec.md, and the maps of spec.md follow its boxes · [[decision-case-1085.1]] · generate
+- 2026-11-27 estimates/estimate-spec-write-writes-the-map updated: the Criterion replaced whole — each task line of the map stands after a box taken from spec.md · [[decision-case-1085.1]] · generate
+- 2026-11-27 decisions/decision-case-1085.2 created · raw/2026-11-27/1402/ledger.md#case-1085.2 · generate
+- 2026-11-27 rules/rule-hook-registry updated: guppi ratified --boxes registered on PostToolUse of Edit, Write and MultiEdit · [[decision-case-1085.2]] · generate
+- 2026-11-27 estimates/estimate-spec-write-rebuilds-the-maps-of-the-spec created · [[decision-case-1085.2]] · generate
+- 2026-11-27 estimates/estimate-spec-write-rebuilds-the-maps-of-the-spec status: pending → passed · raw/2026-11-27/1402/ledger.md#L21 · generate
+- 2026-11-27 rules/rule-spec-write estimate estimate-spec-write-rebuilds-the-maps-of-the-spec added · [[decision-case-1085.2]] · generate
+- 2026-11-27 decisions/decision-case-1085.3 created · raw/2026-11-27/1402/ledger.md#case-1085.3 · generate
+- 2026-11-27 estimates/estimate-spec-write-map-follows-the-ticks-of-the-scripts created · [[decision-case-1085.3]] · generate
+- 2026-11-27 estimates/estimate-spec-write-map-follows-the-ticks-of-the-scripts status: pending → passed · raw/2026-11-27/1402/ledger.md#L22 · generate
+- 2026-11-27 rules/rule-spec-write estimate estimate-spec-write-map-follows-the-ticks-of-the-scripts added · [[decision-case-1085.3]] · generate
+- 2026-11-27 decisions/decision-case-1085.4 created · raw/2026-11-27/1402/ledger.md#case-1085.4 · generate
+- 2026-11-27 estimates/estimate-spec-write-shows-the-boxes-in-the-plan-file created · [[decision-case-1085.4]] · generate
+- 2026-11-27 rules/rule-spec-write estimate estimate-spec-write-shows-the-boxes-in-the-plan-file added · [[decision-case-1085.4]] · generate
+- 2026-11-27 decisions/decision-case-1085.5 created · raw/2026-11-27/1402/ledger.md#case-1085.5 · generate
+- 2026-11-27 estimates/estimate-generate-ticks-the-spec updated: the Criterion replaced whole — nothing else in the file changes but the map of an approved document · [[decision-case-1085.5]] · generate
+- 2026-11-27 decisions/decision-case-1085.6 created · raw/2026-11-27/1402/ledger.md#case-1085.6 · generate
+- 2026-11-27 estimates/estimate-render-harness-ticks-the-spec updated: the Criterion replaced whole — nothing else in the file changes but the map of an approved document · [[decision-case-1085.6]] · generate
+- 2026-11-27 decisions/decision-case-1085.7 created · raw/2026-11-27/1402/ledger.md#case-1085.7 · generate
+- 2026-11-27 estimates/estimate-sprint-ticks-the-spec updated: the Criterion replaced whole — nothing else in the file changes but the map of an approved document; the method names the librarian's run as the event it waits for · [[decision-case-1085.7]] · generate
+- 2026-11-27 decisions/decision-case-1085.8 created · raw/2026-11-27/1402/ledger.md#case-1085.8 · generate
+- 2026-11-27 estimates/estimate-glossary-ticks-the-spec updated: the Criterion replaced whole — nothing else in the file changes but the map of an approved document · [[decision-case-1085.8]] · generate
+- 2026-11-27 rules/rule-spec-capture updated: the maps of spec.md are rebuilt by the hooks of rule-spec-write and the scripts that tick it · [[decision-case-1085.1]] · generate
+- 2026-11-27 decisions/decision-case-1085.9 created · raw/2026-11-27/1402/ledger.md#case-1085.9 · generate
+- 2026-11-27 estimates/estimate-sprint-plugin-edit-takes-a-file-a-hook-changed created · [[decision-case-1085.9]] · generate
+- 2026-11-27 estimates/estimate-sprint-plugin-edit-takes-a-file-a-hook-changed status: pending → passed · raw/2026-11-27/1402/ledger.md#L24 · generate
+- 2026-11-27 entities/entity-sprint-plugin estimate estimate-sprint-plugin-edit-takes-a-file-a-hook-changed added · [[decision-case-1085.9]] · generate
+- 2026-11-27 decisions/decision-case-1086 created · raw/2026-11-27/1402/ledger.md#case-1086 · generate
+- 2026-11-27 estimates/estimate-sprint-plugin-first-sketch-picture-is-small created · [[decision-case-1086]] · generate
+- 2026-11-27 estimates/estimate-sprint-plugin-first-sketch-picture-is-small status: pending → passed · raw/2026-11-27/1402/ledger.md#L25 · generate
+- 2026-11-27 entities/entity-sprint-plugin estimate estimate-sprint-plugin-first-sketch-picture-is-small added · [[decision-case-1086]] · generate
+- 2026-11-27 estimates/estimate-spec-write-writes-the-map status: pending → passed · raw/2026-11-27/1402/ledger.md#L20 · generate
+- 2026-11-27 estimates/estimate-generate-ticks-the-spec status: pending → passed · raw/2026-11-27/1402/ledger.md#L23 · generate
+- 2026-11-27 lessons/lesson-work-mode-style-check-skipped-at-a-repeated-stop created · raw/2026-11-27/1402/ledger.md#L26 · generate
+- 2026-11-27 entities/entity-guppi-repository status: draft → built · cascade · generate
+- 2026-11-27 rules/rule-glossary status: built → draft · cascade · generate
+- 2026-11-27 rules/rule-render-harness status: built → draft · cascade · generate
+- 2026-11-27 rules/rule-sprint status: built → draft · cascade · generate
+- 2026-11-27 decisions/decision-case-1082 archived · superseded · generate
+- 2026-11-27 decisions/decision-case-1082 archived · cleanup
+- 2026-11-28 estimates/estimate-render-harness-ticks-the-spec status: pending → passed · raw/2026-11-27/2214/ledger.md#L1 · generate
+- 2026-11-28 estimates/estimate-sprint-ticks-the-spec status: pending → passed · raw/2026-11-27/2214/ledger.md#L2 · generate
+- 2026-11-28 estimates/estimate-glossary-ticks-the-spec status: pending → passed · raw/2026-11-27/2214/ledger.md#L3 · generate
+- 2026-11-28 estimates/estimate-orchestration-leaves-the-number-to-case-guppi status: pending → passed · raw/2026-11-27/2214/ledger.md#L4 · generate
+- 2026-11-28 estimates/estimate-spec-write-shows-the-map-in-the-plan-view status: pending → passed · raw/2026-11-27/2214/ledger.md#L5 · generate
+- 2026-11-28 decisions/decision-case-1087 created · raw/2026-11-27/2214/ledger.md#case-1087 · generate
+- 2026-11-28 decisions/decision-case-1087.1 created · raw/2026-11-27/2214/ledger.md#case-1087.1 · generate
+- 2026-11-28 decisions/decision-case-1081 superseded by decision-case-1087.1 · [[decision-case-1087.1]] · generate
+- 2026-11-28 rules/rule-spec-write defer by decision-case-1081 superseded · [[decision-case-1087.1]] · generate
+- 2026-11-28 rules/rule-spec-write updated: the plan file holds its title line and the map; the Cases of the plan stand in the Cases file beside it · [[decision-case-1087.1]] · generate
+- 2026-11-28 estimates/estimate-spec-write-writes-the-map updated: the Criterion replaced whole — the plan file holds no Case, and the map is cut from the plan file and the Cases file beside it · [[decision-case-1087.1]] · generate
+- 2026-11-28 rules/rule-skill-approve-spec updated: the plan file holds the map of the Cases alone · [[decision-case-1087.1]] · generate
+- 2026-11-28 decisions/decision-case-1087.2 created · raw/2026-11-27/2214/ledger.md#case-1087.2 · generate
+- 2026-11-28 estimates/estimate-spec-write-rebuilds-the-maps-of-the-spec updated: the Criterion replaced whole — the head line of the map of the plan file names its Cases file · [[decision-case-1087.2]] · generate
+- 2026-11-28 decisions/decision-case-1087.3 created · raw/2026-11-27/2214/ledger.md#case-1087.3 · generate
+- 2026-11-28 estimates/estimate-spec-write-copies-the-ratified-case updated: the Criterion replaced whole — a ratified Case is written into the Cases file beside the plan file, never into the plan file · [[decision-case-1087.3]] · generate
+- 2026-11-28 rules/rule-orchestration updated: a Case and a defer are written into the Cases file of the plan · [[decision-case-1087.3]] · generate
+- 2026-11-28 rules/rule-case-protocol updated: the Cases of the plan stand in the Cases file beside the plan file, and the human approves the map · [[decision-case-1087.3]] · generate
+- 2026-11-28 entities/entity-glossary updated: the Spec is written into spec.md under the map the person approves · [[decision-case-1087.3]] · generate
+- 2026-11-28 decisions/decision-case-1087.4 created · raw/2026-11-27/2214/ledger.md#case-1087.4 · generate
+- 2026-11-28 estimates/estimate-spec-write-reaches-the-approved-spec updated: the Criterion replaced whole — the Case reaches spec.md beside the Cases file of the plan · [[decision-case-1087.4]] · generate
+- 2026-11-28 decisions/decision-case-1087.5 created · raw/2026-11-27/2214/ledger.md#case-1087.5 · generate
+- 2026-11-28 estimates/estimate-spec-write-checks-the-written-case updated: the Criterion replaced whole — the check after the write reads the plan file and its Cases file · [[decision-case-1087.5]] · generate
+- 2026-11-28 decisions/decision-case-1087.6 created · raw/2026-11-27/2214/ledger.md#case-1087.6 · generate
+- 2026-11-28 estimates/estimate-spec-write-answers-a-refusal updated: the Criterion replaced whole — a Case repeated after a refusal is written into the Cases file of the plan · [[decision-case-1087.6]] · generate
+- 2026-11-28 decisions/decision-case-1087.7 created · raw/2026-11-27/2214/ledger.md#case-1087.7 · generate
+- 2026-11-28 estimates/estimate-spec-write-reads-a-new-tag updated: the Criterion replaced whole — the Case with a tag line is written into the Cases file of the plan · [[decision-case-1087.7]] · generate
+- 2026-11-28 decisions/decision-case-1087.8 created · raw/2026-11-27/2214/ledger.md#case-1087.8 · generate
+- 2026-11-28 estimates/estimate-spec-write-writes-a-defer updated: the Criterion replaced whole — a short-form defer goes under ## Deferred of the Cases file before the approval · [[decision-case-1087.8]] · generate
+- 2026-11-28 decisions/decision-case-1087.9 created · raw/2026-11-27/2214/ledger.md#case-1087.9 · generate
+- 2026-11-28 estimates/estimate-spec-write-copies-a-built-defer-only-case updated: the Criterion replaced whole — a built Case of defer lines is written into the Cases file of the plan · [[decision-case-1087.9]] · generate
+- 2026-11-28 decisions/decision-case-1087.10 created · raw/2026-11-27/2214/ledger.md#case-1087.10 · generate
+- 2026-11-28 estimates/estimate-spec-write-removes-a-superseded-case updated: the Criterion replaced whole — a superseded Case leaves the Cases file of the plan · [[decision-case-1087.10]] · generate
+- 2026-11-28 decisions/decision-case-1087.11 created · raw/2026-11-27/2214/ledger.md#case-1087.11 · generate
+- 2026-11-28 estimates/estimate-orchestration-takes-back-a-ratified-case updated: the Criterion replaced whole — the short Case and the removal act on the Cases file of the plan · [[decision-case-1087.11]] · generate
+- 2026-11-28 decisions/decision-case-1087.12 created · raw/2026-11-27/2214/ledger.md#case-1087.12 · generate
+- 2026-11-28 rules/rule-spec-capture updated: the approval writes the map of the plan and then the Cases file beside it into spec.md · [[decision-case-1087.12]] · generate
+- 2026-11-28 estimates/estimate-spec-capture-appends updated: the Criterion replaced whole — the map of the plan and then its Cases file are appended · [[decision-case-1087.12]] · generate
+- 2026-11-28 decisions/decision-case-1087.13 created · raw/2026-11-27/2214/ledger.md#case-1087.13 · generate
+- 2026-11-28 estimates/estimate-spec-write-readers-take-the-cases-file created · [[decision-case-1087.13]] · generate
+- 2026-11-28 rules/rule-spec-write estimate estimate-spec-write-readers-take-the-cases-file added · [[decision-case-1087.13]] · generate
+- 2026-11-28 rules/rule-prespec-hook updated: the exit gate and --check read the Cases file beside the plan file · [[decision-case-1087.13]] · generate
+- 2026-11-28 rules/rule-prespec updated: ask-guppi gets the path of the Cases file beside the plan file · [[decision-case-1087.13]] · generate
+- 2026-11-28 decisions/decision-case-1088 created · raw/2026-11-27/2214/ledger.md#case-1088 · generate
+- 2026-11-28 rules/rule-orchestration updated: a Frontier line closes by one Edit of the whole line, its box and its closer together · [[decision-case-1088]] · generate
+- 2026-11-28 insights/insight-orchestration-frontier-closer-leaves-the-box-open updated: actioned: orchestration.md says that a Frontier line closes by one Edit of the whole line, while the hook of rule-frontier-hook refuses any other edit (case 1088) · [[decision-case-1088]] · generate
+- 2026-11-28 decisions/decision-case-1087.14 created · raw/2026-11-27/2214/ledger.md#case-1087.14 · generate
+- 2026-11-28 estimates/estimate-compact-recall-reloads updated: the Criterion replaced whole — before the approval the Cases file beside the plan file is named with it · [[decision-case-1087.14]] · generate
+- 2026-11-28 estimates/estimate-spec-write-writes-the-map status: pending → passed · raw/2026-11-27/2214/ledger.md#L30 · generate
+- 2026-11-28 estimates/estimate-spec-write-rebuilds-the-maps-of-the-spec status: pending → passed · raw/2026-11-27/2214/ledger.md#L31 · generate
+- 2026-11-28 estimates/estimate-spec-write-copies-the-ratified-case status: pending → passed · raw/2026-11-27/2214/ledger.md#L32 · generate
+- 2026-11-28 estimates/estimate-spec-write-reaches-the-approved-spec status: pending → passed · raw/2026-11-27/2214/ledger.md#L33 · generate
+- 2026-11-28 estimates/estimate-spec-write-checks-the-written-case status: pending → passed · raw/2026-11-27/2214/ledger.md#L34 · generate
+- 2026-11-28 estimates/estimate-spec-write-answers-a-refusal status: pending → passed · raw/2026-11-27/2214/ledger.md#L35 · generate
+- 2026-11-28 estimates/estimate-spec-write-reads-a-new-tag status: pending → passed · raw/2026-11-27/2214/ledger.md#L36 · generate
+- 2026-11-28 estimates/estimate-spec-write-writes-a-defer status: pending → passed · raw/2026-11-27/2214/ledger.md#L37 · generate
+- 2026-11-28 estimates/estimate-spec-write-copies-a-built-defer-only-case status: pending → passed · raw/2026-11-27/2214/ledger.md#L38 · generate
+- 2026-11-28 estimates/estimate-spec-write-removes-a-superseded-case status: pending → passed · raw/2026-11-27/2214/ledger.md#L39 · generate
+- 2026-11-28 estimates/estimate-orchestration-takes-back-a-ratified-case status: pending → passed · raw/2026-11-27/2214/ledger.md#L40 · generate
+- 2026-11-28 rules/rule-compact-recall status: built → draft · cascade · generate
+- 2026-11-28 rules/rule-glossary status: draft → built · cascade · generate
+- 2026-11-28 rules/rule-render-harness status: draft → built · cascade · generate
+- 2026-11-28 rules/rule-spec-capture status: built → draft · cascade · generate
+- 2026-11-28 rules/rule-sprint status: draft → built · cascade · generate
+- 2026-11-28 decisions/decision-case-1081 archived · superseded · generate
+- 2026-11-28 lessons/lesson-frontier-line-closed-in-two-edits archived · insight actioned · generate
+- 2026-11-28 lessons/lesson-frontier-line-closed-in-two-edits archived · cleanup
+- 2026-11-28 decisions/decision-case-1081 archived · cleanup
+- 2026-11-28 estimates/estimate-spec-write-readers-take-the-cases-file status: pending → passed · raw/2026-11-28/0041/ledger.md#L1 · generate
+- 2026-11-28 decisions/decision-case-1090 created · raw/2026-11-28/0041/ledger.md#case-1090 · generate
+- 2026-11-28 rules/rule-clean-branch updated: the tag prod-0.4.0 pushed by the owner on the last commit of plugin, so that a run of prod.yml tests the clean copy before it commits · [[decision-case-1090]] · generate
+- 2026-11-28 decisions/decision-case-1091 created · raw/2026-11-28/0041/ledger.md#case-1091 · generate
+- 2026-11-28 rules/rule-event-log updated: the tests of plan_path in test_event.py and test_gate.py build their paths by Path, with the separator of the machine where they run, so that they pass on the Linux runner of prod.yml · [[decision-case-1091]] · generate
+- 2026-11-28 estimates/estimate-clean-branch-prod-commits-only-a-tested-copy status: pending → failed · raw/2026-11-28/0041/ledger.md#L4 · generate
+- 2026-11-28 estimates/estimate-clean-branch-prod-commits-only-a-tested-copy status: failed → passed · raw/2026-11-28/0041/ledger.md#L5 · generate
+- 2026-11-28 estimates/estimate-spec-capture-appends status: pending → passed · raw/2026-11-28/0041/ledger.md#L6 · generate
+- 2026-11-28 estimates/estimate-work-mode-runs-the-style-check-before-a-stop status: pending → passed · raw/2026-11-28/0041/ledger.md#L7 · generate
+- 2026-11-28 lessons/lesson-ci-tests-write-windows-paths-by-hand created · raw/2026-11-28/0041/ledger.md#L8 · generate
+- 2026-11-28 rules/rule-clean-branch status: draft → built · cascade · generate
+- 2026-11-28 rules/rule-spec-capture status: draft → built · cascade · generate
+- 2026-11-28 rules/rule-work-mode status: draft → built · cascade · generate
+- 2026-11-28 estimates/estimate-spec-write-shows-the-boxes-in-the-plan-file status: pending → passed · raw/2026-11-28/1134/ledger.md#L1 · generate
+- 2026-11-28 decisions/decision-case-1092 created · raw/2026-11-28/1134/ledger.md#case-1092 · generate
+- 2026-11-28 rules/rule-spec-write updated: a map holds no marker line: it opens with its first line and ends before the first heading below it · [[decision-case-1092]] · generate
+- 2026-11-28 estimates/estimate-spec-write-map-has-no-marker-lines created · [[decision-case-1092]] · generate
+- 2026-11-28 estimates/estimate-spec-write-map-has-no-marker-lines status: pending → passed · raw/2026-11-28/1134/ledger.md#L15 · generate
+- 2026-11-28 rules/rule-spec-write estimate estimate-spec-write-map-has-no-marker-lines added · [[decision-case-1092]] · generate
+- 2026-11-28 decisions/decision-case-1093 created · raw/2026-11-28/1134/ledger.md#case-1093 · generate
+- 2026-11-28 rules/rule-orchestration updated: the main agent knows the working note of case-guppi, which goes to the archive with its session folder · [[decision-case-1093]] · generate
+- 2026-11-28 estimates/estimate-orchestration-names-the-working-note-of-case-guppi created · [[decision-case-1093]] · generate
+- 2026-11-28 estimates/estimate-orchestration-names-the-working-note-of-case-guppi status: pending → passed · raw/2026-11-28/1134/ledger.md#L16 · generate
+- 2026-11-28 rules/rule-orchestration estimate estimate-orchestration-names-the-working-note-of-case-guppi added · [[decision-case-1093]] · generate
+- 2026-11-28 decisions/decision-case-1094 created · raw/2026-11-28/1134/ledger.md#case-1094 · generate
+- 2026-11-28 decisions/decision-case-1094.1 created · raw/2026-11-28/1134/ledger.md#case-1094.1 · generate
+- 2026-11-28 rules/rule-github-repository updated: the job test-linux of checks.yml runs guppi test on ubuntu-latest and blocks no merge · [[decision-case-1094.1]] · generate
+- 2026-11-28 estimates/estimate-github-repository-checks-run-the-tests-on-linux created · [[decision-case-1094.1]] · generate
+- 2026-11-28 rules/rule-github-repository estimate estimate-github-repository-checks-run-the-tests-on-linux added · [[decision-case-1094.1]] · generate
+- 2026-11-28 decisions/decision-case-1094.2 created · raw/2026-11-28/1134/ledger.md#case-1094.2 · generate
+- 2026-11-28 estimates/estimate-clean-branch-prod-commits-only-a-tested-copy updated: the Criterion replaced whole, without its line that checks.yml does not change, since case 1094.1 adds the job test-linux to it · [[decision-case-1094.2]] · generate
+- 2026-11-28 decisions/decision-case-1095 created · raw/2026-11-28/1134/ledger.md#case-1095 · generate
+- 2026-11-28 decisions/decision-case-1095.1 created · raw/2026-11-28/1134/ledger.md#case-1095.1 · generate
+- 2026-11-28 estimates/estimate-sprint-plugin-lesson-root-cause-holds-no-bare-link updated: the Criterion written back word for word and the method read at the Retro of this session, so that the reading is taken before the close · [[decision-case-1095.1]] · generate
+- 2026-11-28 decisions/decision-case-1095.2 created · raw/2026-11-28/1134/ledger.md#case-1095.2 · generate
+- 2026-11-28 estimates/estimate-sprint-plugin-link-graph-is-gone updated: the search of the Criterion leaves out sprint.md, which renders the purpose of this check, the rest of the Criterion kept word for word, and the method read at the Retro of this session, so that the reading is taken before the close · [[decision-case-1095.2]] · generate
+- 2026-11-28 decisions/decision-case-1095.3 created · raw/2026-11-28/1134/ledger.md#case-1095.3 · generate
+- 2026-11-28 estimates/estimate-sprint-plugin-skills-name-the-main-branch-by-its-setting updated: the When of the Criterion names the render it waits for, its Then kept word for word, and the method read at the Retro of this session, so that the reading is taken before the close · [[decision-case-1095.3]] · generate
+- 2026-11-28 decisions/decision-case-1095.4 created · raw/2026-11-28/1134/ledger.md#case-1095.4 · generate
+- 2026-11-28 estimates/estimate-sprint-plugin-vault-writer-texts-name-the-main-branch updated: the When of the Criterion names the run it waits for, its Then kept word for word, and the method read at the Retro of this session, so that the reading is taken before the close · [[decision-case-1095.4]] · generate
+- 2026-11-28 decisions/decision-case-1095.5 created · raw/2026-11-28/1134/ledger.md#case-1095.5 · generate
+- 2026-11-28 estimates/estimate-sprint-plugin-done-counts-a-one-off-reading updated: the When of the Criterion names the run it waits for, its Then kept word for word, and the method read at the Retro of this session, so that the reading is taken before the close · [[decision-case-1095.5]] · generate
+- 2026-11-28 decisions/decision-case-1095.6 created · raw/2026-11-28/1134/ledger.md#case-1095.6 · generate
+- 2026-11-28 estimates/estimate-sprint-plugin-passed-one-off-estimate-is-not-read-again updated: the Criterion written back word for word and the method read at the Retro of this session, so that the reading is taken before the close · [[decision-case-1095.6]] · generate
+- 2026-11-28 estimates/estimate-sprint-plugin-lesson-root-cause-holds-no-bare-link status: pending → passed · raw/2026-11-28/1134/ledger.md#L17 · generate
+- 2026-11-28 estimates/estimate-sprint-plugin-link-graph-is-gone status: pending → passed · raw/2026-11-28/1134/ledger.md#L18 · generate
+- 2026-11-28 estimates/estimate-sprint-plugin-skills-name-the-main-branch-by-its-setting status: pending → passed · raw/2026-11-28/1134/ledger.md#L19 · generate
+- 2026-11-28 estimates/estimate-sprint-plugin-vault-writer-texts-name-the-main-branch status: pending → passed · raw/2026-11-28/1134/ledger.md#L20 · generate
+- 2026-11-28 estimates/estimate-sprint-plugin-done-counts-a-one-off-reading status: pending → passed · raw/2026-11-28/1134/ledger.md#L21 · generate
+- 2026-11-28 estimates/estimate-sprint-plugin-passed-one-off-estimate-is-not-read-again status: pending → passed · raw/2026-11-28/1134/ledger.md#L22 · generate
+- 2026-11-28 rules/rule-clean-branch status: built → draft · cascade · generate
+- 2026-11-28 rules/rule-spec-write status: draft → built · cascade · generate

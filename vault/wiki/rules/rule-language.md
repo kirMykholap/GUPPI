@@ -12,15 +12,13 @@ origin: raw/2026-09-20/1308/ledger.md#case-272.2
 sprint: migration
 created: 2026-09-20
 tags: [harness, render, workflow]
+core: true
 ---
 
 ## Purpose
 
-Keeps the repository in the documentation language and the chat with the owner in the chat language, `documentation_lang` and `chat_lang` set in `rule-guppi-config` and rendered into `guppi.toml` — English and Russian in this project (case 476.4). Until case 272 the
-rule was a section of the Render of `rule-claude-md`: a standing condition with no page and
-no Estimate. A Case is discussed in Russian and read in English, whole, in the file the agent sends the person (cases 123, 387.1, 452.5); the
-manner of the English that lands in the vault — ASD-STE100 Simplified Technical English —
-is the `## Language` section of `case-schema.md`, which this rule does not repeat.
+Keeps the repository in the documentation language and the chat with the owner in the chat language, `documentation_lang` and `chat_lang` set in `rule-guppi-config` and rendered into `guppi.toml` as codes, such as `en` and `ru` (case 476.4; until case 272 the rule was a section of the Render of `rule-claude-md`, a standing condition with no page and no Estimate). A Case is discussed in the chat language and read in the documentation language, whole, in the file the agent sends the person (cases 123, 387.1, 452.5); the
+manner of the text that lands in the vault — ASD-STE100 Simplified Technical English when the documentation language is English — is the `## Language` section of `case-schema.md`, which this rule does not repeat.
 
 ## Render
 
@@ -44,3 +42,7 @@ is the `## Language` section of `case-schema.md`, which this rule does not repea
 - 2026-09-28 status: draft → built · cascade
 - 2026-10-02 status: built → draft · cascade
 - 2026-10-02 status: draft → built · cascade
+- 2026-10-13 updated: ships in the clean version (case 804) · [[decision-case-804.5]]
+- 2026-10-14 updated: the history of the rule stands in the bracket of its pointer · [[decision-case-809]]
+- 2026-10-15 updated: the Purpose names the two languages by their role · [[decision-case-822.7]]
+- 2026-10-15 updated: the Purpose names ASD-STE100 only for a documentation language that is English · [[decision-case-824]]

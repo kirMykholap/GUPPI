@@ -7,16 +7,17 @@ enforcement: render
 governs: vault/wiki/rules/schema.yaml
 render_mode: full
 parent: "[[rule-page-schemas]]"
-estimates: ["[[estimate-rules-schema-checked]]"]
+estimates: ["[[estimate-rules-schema-checked]]", "[[estimate-rules-schema-leaf-carries-no-how-it-works]]"]
 origin: raw/2026-09-22/0014/ledger.md#case-305.1
 sprint: migration
 created: 2026-09-22
 tags: [harness, render, schema]
+core: true
 ---
 
 ## Purpose
 
-Prevents a Rule page from carrying a field or section outside the shape lint checks, or lacking one it needs. The Render is `vault/wiki/rules/schema.yaml`, the file `guppi lint` reads for every page of `wiki/rules/`. The lists are what lint reads; `description`, `fields`, `sections` and `examples` are the prose of the former `schema.md` as data — lint refuses a listed name without a description and a description without a name (case 304.8). `applies_to` is the edge Rule → Entity, written in the Case; the Entity's `rules` is its backlink, computed (case 305).
+Prevents a Rule page from carrying a field or section outside the shape lint checks, or lacking one it needs. The Render is `vault/wiki/rules/schema.yaml`, the file `guppi lint` reads for every page of `wiki/rules/`. The lists are what lint reads; `description`, `fields`, `sections` and `examples` are the prose of the schema as data — lint refuses a listed name without a description and a description without a name (case 304.8). `applies_to` is the edge Rule → Entity, written in the Case; the Entity's `rules` is its backlink, computed (case 305).
 
 ## Render
 
@@ -25,23 +26,24 @@ type: rule
 description: |
   Three blocks: properties, body, history. Mirrors Entity, with three differences that matter: how it is enforced, what a MOC means, and that children are ordered.
 
-  A Rule is a standing condition one case can break, with a guard that refuses that case when it occurs. The check: can one case refute it, and is there something to refuse that case? Yes to both → a Rule, and its Estimate is the test that the guard works. A condition no single case can break — a measure of the whole — is not a Rule but an Estimate on an Entity; a condition with no guard is not one either. A Leaf is a condition on each case; a MOC a sequence whose Estimate promises the order — one run out of order breaks it. A Rule is of the harness or of an Entity: on an Entity it is a checkable requirement, and its Estimate promises how the requirement is controlled. That single definition covers both harness hooks and code constraints — see Enforcement below (case 240.2).
+  A Rule is a standing condition one case can break, with a guard that refuses that case when it occurs or prevents it from occurring. The check: can one case refute it, and is there something to refuse or prevent that case? Yes to both → a Rule, and its Estimate is the test that the guard works. A condition no single case can break — a measure of the whole — is not a Rule but an Estimate on an Entity; a condition with no guard is not one either. A Leaf is a condition on each case; a MOC a sequence whose Estimate promises the order — one run out of order breaks it. A Rule is of the harness or of an Entity: on an Entity it is a checkable requirement, and its Estimate promises how the requirement is controlled. That single definition covers both harness hooks and code constraints — see Enforcement below (case 240.2).
 
   Ordering. `children` on a Rule MOC is an ordered list, and the order is the content. A workflow MOC says `retro → handoff → documentation`; sorting those alphabetically destroys the only thing the page was recording. Scripts that rebuild backlinks must preserve the order given, and lint must not normalize it. This is the one place a Rule MOC differs structurally from an Entity MOC, where children are independent requirements and order is arbitrary.
 
   MOCs and enforcement. `hook` and `check` are meaningless on a MOC: grouping does not fire on an event and does not run against code. The force there lives in the children. `render` is the exception. A MOC that renders holds the frame of a harness file — its structure and the markers its children splice into — while each child renders one section. The frame is not separable from the grouping: a MOC over three sections plus a separate Leaf holding an empty template with markers would be two pages describing one thing. So a rendering MOC uses `render_mode: full` on the target file, and its children with a Render use `partial` into the same file. Child order is the order of sections in the output, which is the ordinary Rule-MOC rule about order being content, applied literally. A child without a Render — a script the frame calls by name — is a step of the workflow that contributes nothing to the file; the renderer skips it, and a marker line for it is an error. Not every step of a workflow is a child page. The atomicity rule of [[rule-atomicity]] applies as everywhere: split when parts fail independently and are fixed differently. Four `@`-imports from the vault fail the same way (missing file, wrong path) and are fixed the same way — one Leaf, listed in its body. But `git pull` and `gh issue list` fail differently, on conflicts versus authentication, so those are separate Leaves. Intermediate MOCs need justification too. A MOC earns its place when a cross-cutting Estimate can be stated for it; "internal storage" has none of its own — the only meaningful check covers the whole load, and that belongs to the workflow MOC.
 
-  Enforcement. Three ways a rule has force. `hook` — fires during the session lifecycle. Blocks a ledger write, appends to `log.md` on every page change, refuses a commit while tests are red. `implementation_ref` points at the script. `check` — runs against the code. This is where constraints live: "synchronous API only in this module" is not a hook, it is a linter rule that catches `async` there. `implementation_ref` points at the linter config or test. `render` — the rule's own body is the harness text. `governs` names the target file, `render_mode` says whether the body replaces it entirely or is spliced between markers `<!-- rule-slug -->` … `<!-- /rule-slug -->`. `render` is what closes the self-improvement loop. Where `hook` and `check` describe something implemented elsewhere, a `render` rule is the implementation — the page is the source of truth and a script regenerates the harness from it. Change the rule through a ratified decision and the skill changes; there is no second copy to drift. `render` applies to harness rules and to the vault files a rule renders — `case-schema.md` from `rule-case-protocol` (case 273.1), each `schema.yaml` from a child of `rule-page-schemas` (case 304). A constraint on an Entity — async in the pricing module — is a `check`: it has no `render_mode`, because there is nothing in the harness to write it into; a `check` rule whose script writes a file names that file in `governs`, so the guard reads the field alike (`rule-sprint`, case 209.7). A constraint that no hook, check or render can detect is not a Rule at all. It is a sentence in an Entity's `How it works`. The one exception is the agent's own conduct — how it writes, splits and implements — which no script can judge in substance: its `render` rule puts the text into a file the agent reads when it acts — `CLAUDE.md` in every context, `case-schema.md` in a working session —, `render --check` and the governed-files hook refuse its drift, and its Estimate reads the render, and what the agent did by hand where it names that; the text in the context is the guard (case 372). Keeping that line sharp is what stops `rules/` from filling with unenforceable declarations. Every Rule requires an Estimate. A broken hook breaks the workflow as thoroughly as broken product code breaks the product — there is no "documentation-class" exemption. In the harness a thing is a Rule when its code is a guard — it refuses a case: a hook, a check, a render that refuses drift. A thing is an Entity when it is measured and has no guard of its own; its guard is a separate Rule. The sprint is an Entity by this criterion — its Definition of done is read, and `rule-sprint` is its guard — not an exception (case 240.2). A rule of an Entity names it in `applies_to`, the edge Rule → Entity; the Entity's `rules` is the backlink, computed by the cascade of `generate`. A rule constrains a case — a page, a session, a file — never another rule: what a rule reads or guards among the rules follows from `implementation_ref` and `governs` and is never written (case 305).
+  Enforcement. Three ways a rule has force. `hook` — fires during the session lifecycle. Blocks a ledger write, appends to `log.md` on every page change, refuses a commit while tests are red. `implementation_ref` points at the script. `check` — runs against the code. This is where constraints live: "synchronous API only in this module" is not a hook, it is a linter rule that catches `async` there. `implementation_ref` points at the linter config or test. `render` — the rule's own body is the harness text. `governs` names the target file, `render_mode` says whether the body replaces it entirely or is spliced between markers `<!-- rule-slug -->` … `<!-- /rule-slug -->`. `render` is what closes the self-improvement loop. Where `hook` and `check` describe something implemented elsewhere, a `render` rule is the implementation — the page is the source of truth and a script regenerates the harness from it. Change the rule through a ratified decision and the skill changes; there is no second copy to drift. `render` applies to harness rules and to the vault files a rule renders — `case-schema.md` from `rule-case-protocol` (case 273.1), each `schema.yaml` from a child of `rule-page-schemas` (case 304). A constraint on an Entity — async in the pricing module — is a `check`: it has no `render_mode`, because there is nothing in the harness to write it into; a `check` rule whose script writes a file names that file in `governs`, so the guard reads the field alike, as `rule-sprint` sets it (case 209.7). A constraint that no hook, check or render can detect is not a Rule at all. It is a sentence in an Entity's `How it works`. The one exception is the agent's own conduct — how it writes, splits and implements — which no script can judge in substance: its `render` rule puts the text into a file the agent reads when it acts — `CLAUDE.md` in every context, `case-schema.md` in a working session —, `render --check` and the governed-files hook refuse its drift, and its Estimate reads the render, and what the agent did by hand where it names that; the text in the context is the guard (case 372). Keeping that line sharp is what stops `rules/` from filling with unenforceable declarations. Every Rule requires an Estimate; a page with `core: true` comes into a new project with each of its Estimates that passed in the repository of GUPPI and whose `method` names no target of the `Makefile`, and that project writes its other Estimates through its Cases (as set in cases 804 and 822). A broken hook breaks the workflow as thoroughly as broken product code breaks the product — there is no "documentation-class" exemption. In the harness a thing is a Rule when its code is a guard — it refuses a case: a hook, a check, a render that refuses drift — or it prevents a case: a hook that writes the file, or gives the agent the text, whose absence or age would be that case, so that the case never occurs, such as a hook that writes a file at the start of a session (as set in case 975). A thing is an Entity when it is measured and has no guard of its own; its guard is a separate Rule. The sprint is an Entity by this criterion — its Definition of done is read, and `rule-sprint` is its guard — not an exception (case 240.2). A rule of an Entity names it in `applies_to`, the edge Rule → Entity; the Entity's `rules` is the backlink, computed by the cascade of `generate`. A rule constrains a case — a page, a session, a file — never another rule: what a rule reads or guards among the rules follows from `implementation_ref` and `governs` and is never written (case 305).
 
-  No body section is derived from a ref field: `estimates`, `children`, `parent` and `implementation_ref` are the link, seen by Obsidian since case 148.1 (case 166.1). `deferred_by` is written on a defer and cleared on a `supersedes` by `guppi generate`, under the condition that `rule-case-protocol` sets, never by hand (case 52.3).
+  No body section is derived from a ref field: `estimates`, `children`, `parent` and `implementation_ref` are the link, seen by Obsidian (since case 148.1; case 166.1). `deferred_by` is written on a defer and cleared on a `supersedes` by `guppi generate`, under the condition that `rule-case-protocol` sets, never by hand (case 52.3).
 properties:
   required: [type, kind, purpose, status, estimates, origin, sprint, created, tags]
-  optional: [enforcement, implementation_ref, governs, render_mode, parent, children, deferred_by, applies_to]
+  optional: [enforcement, implementation_ref, governs, render_mode, parent, children, deferred_by, applies_to, core]
   values:
     kind: [MOC, Leaf]
     status: [draft, built, archived]
     enforcement: [hook, check, render]
     render_mode: [full, partial]
+    core: [true]
   conditional:
     - when: {enforcement: hook}
       required: [implementation_ref]
@@ -87,9 +89,11 @@ fields:
   applies_to: |
     optional; list of quoted wikilinks `"[[entity-slug]]"`. The Entities this rule is the guard of (case 240.2): a rule that guards a thing names it here — `rule-sprint` → `entity-sprint`, `rule-harness` → `entity-guppi`; a rule of the process — a phase MOC and its steps — carries none; written in the Case, never computed. The Entity's `rules` is the backlink, written by the cascade of `generate` (case 305). The field is the link; no body section repeats it.
   origin: |
-    required; `raw/YYYY-MM-DD/HHMM/ledger.md#case-N` — the date form, `raw/YYYY-MM-DD/ledger.md#case-N`, on pages born before 2026-09-13 (case 103.6).
+    required; `raw/YYYY-MM-DD/HHMM/ledger.md#case-N`, and lint also accepts the date form `raw/YYYY-MM-DD/ledger.md#case-N` (the form of the pages of the repository of GUPPI born before 2026-09-13, case 103.6). On a page with `core: true` in the clean version that `guppi ship` writes, it is `guppi`, and lint accepts it there (case 804).
   sprint: |
-    required; the sprint id.
+    required; the sprint id; `guppi` on a page with `core: true` in the clean version that `guppi ship` writes (case 804).
+  core: |
+    optional; `true`. The page is part of GUPPI: in the repository of GUPPI, `guppi ship` writes it into the clean version that a project installs; a page without it is a page of the project that holds it. Set by a Case, never by hand (case 804).
   created: |
     required; date.
   tags: |
@@ -100,7 +104,7 @@ sections:
   "## Render": |
     required on `render`. The text written into `governs`, wrapped in `<!-- slug -->` markers. This section is the implementation. On a rendering MOC it is the frame, containing the children's markers.
   "## How it works": |
-    optional. MOC only: why the steps are in this order, and what breaks if they are reordered. On a Leaf the promise lives in its Estimates and the mechanism in the docstring of its code, or in its Render; a Leaf that still carries the section keeps it until its next touch, when the section leaves (cases 193, 200.2).
+    optional. MOC only: why the steps are in this order, and what breaks if they are reordered. A Leaf carries none: its promise lives in its Estimates and its mechanism in the docstring of its code, or in its Render (as set in cases 193, 200.2 and 942.2).
   "## History": |
     required. Appended by hook, never by an agent. Always the last section.
 examples:
@@ -168,11 +172,6 @@ examples:
     Both are vault files, both fail the same way — missing file or wrong path — so they are
     one rule rather than two.
 
-    ## How it works
-    `case-schema.md` is listed here since case 273; the glossary arrives through `@import`
-    in `CLAUDE.md`, the category schemas are read when a page of their category is written,
-    and re-reading either would duplicate context that is already present.
-
     ## Render
     <!-- rule-internal-context -->
     @wiki/sprint.md
@@ -202,10 +201,6 @@ examples:
     anything — exit 2 is a no-op there — so without this guard a decision ratified before the
     workspace resolves would silently land outside the session.
 
-    ## How it works
-    PreToolUse, matched on writes to `ledger.md`. Reads the readiness flag written when the
-    workspace was resolved; exits 2 and blocks the write if it is missing.
-
     ## History
     - 2026-09-08 created · raw/2026-09-08/ledger.md#case-6
     - 2026-09-09 status: draft → built
@@ -216,7 +211,7 @@ examples:
     purpose: Prevents async calls leaking into the pricing module
     status: built
     enforcement: check
-    implementation_ref: [ruff.toml, tests/lint/test_pricing_sync.py]
+    implementation_ref: [ruff.toml, lint/tests/test_pricing_sync.py]
     estimates: [estimate-pricing-sync-check]
     origin: raw/2026-09-12/ledger.md#case-2
     sprint: 2026-Q3-s4
@@ -227,10 +222,6 @@ examples:
     ## Purpose
     Prevents async calls leaking into the pricing module. Pricing runs inside a synchronous
     transaction; an await there does not fail loudly, it produces a partially applied price.
-
-    ## How it works
-    A lint rule flags `async def` and `await` under `src/pricing/`. Runs in CI, so the
-    violation surfaces at the change that introduces it rather than at the next incident.
 
     ## History
     - 2026-09-12 created · raw/2026-09-12/ledger.md#case-2
@@ -247,3 +238,21 @@ examples:
 - 2026-09-29 status: built → draft · cascade
 - 2026-09-29 status: draft → built · cascade
 - 2026-09-30 updated: deferred_by is cleared on a supersedes under the condition that rule-case-protocol sets (case 549) · [[decision-case-549]]
+- 2026-10-13 updated: the field core, and the value guppi of origin and sprint on a page of the clean version (case 804) · [[decision-case-804.2]]
+- 2026-10-13 updated: ships in the clean version (case 804) · [[decision-case-804.5]]
+- 2026-10-14 updated: each pointer stands in a bracket of its own, the slug of rule-sprint outside it · [[decision-case-809]]
+- 2026-10-15 updated: the example names a test path that the reword of rule-guppi-package does not touch · [[decision-case-819.1]]
+- 2026-10-15 deferred · [[decision-case-828]]
+- 2026-10-16 updated: the description of core names the repository of GUPPI and says that a page without it is a page of the project that holds it · [[decision-case-856.1]]
+- 2026-10-16 defer by decision-case-828 superseded · [[decision-case-856.3]]
+- 2026-10-16 updated: a page with core: true comes into a new project with its passed Estimates · [[decision-case-856.3]]
+- 2026-10-16 status: built → draft · cascade
+- 2026-10-17 status: draft → built · cascade
+- 2026-10-26 updated: the old forms said by what lint accepts, their dates in brackets · [[decision-case-881.19]]
+- 2026-10-30 estimate estimate-rules-schema-leaf-carries-no-how-it-works added · [[decision-case-942.1]]
+- 2026-10-30 updated: a Leaf carries no How it works; the section leaves the three examples of a Leaf · [[decision-case-942.2]]
+- 2026-10-30 status: built → draft · cascade
+- 2026-10-31 status: draft → built · cascade
+- 2026-11-01 updated: a guard refuses a case or prevents it; a hook that writes a file or gives the agent a text is a guard · [[decision-case-975]]
+- 2026-11-01 status: built → draft · cascade
+- 2026-11-01 status: draft → built · cascade

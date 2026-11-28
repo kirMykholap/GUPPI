@@ -4,8 +4,8 @@ kind: QA
 status: passed
 target: "[[rule-page-generation]]"
 purpose: What generate writes to a page for each kind of entry of a materialize.yaml, and nothing an entry does not carry
-method: pytest in tests/test_generate.py against a temp vault; the live reading once by hand
-checked: 2026-10-04
+method: pytest in .guppi/tests/test_generate.py against a temp vault; the live reading once by hand
+checked: 2026-10-30
 origin: raw/2026-09-10/ledger.md#case-32
 sprint: migration
 created: 2026-09-10
@@ -19,24 +19,30 @@ When:
 
 Then:
 A `create` becomes a page: `type`, the fields of the entry, `status` by category (entity and rule `draft`, estimate `pending`, lesson `new`, insight `open`), `origin`, `sprint` — the `sprint` of the yaml, which `guppi materialize` takes from the first `## <id>` of `sprint.md` or, in a unit whose ledger creates `entity-sprint-<id>`, from that `<id>`, `created` — the yaml's date, `tags`; the body sections from `sections`, `## Purpose` from `purpose` on a rule or an entity; a `ref` lands in the parent's `children` or the target's `estimates` with History `child <slug> added` / `estimate <slug> added`, at the end of the run when the parent comes later in the yaml.
-**＋** An Estimate page carries `purpose`, `method` and `checked` as fields, in that order after `target`; `## Criterion` from `sections`; neither `## Context` nor `## Method` is written.
+**＋** An Estimate page carries `purpose`, `method` and `checked` as fields, in that order after `target`, and `deferred_by` after `checked` once a `defer` marks it; `## Criterion` from `sections`; neither `## Context` nor `## Method` is written.
 **＋** A `create` whose slug is a placeholder (`draft`, no `kind`) fills it: `created` and `deferred_by` kept, History `created over placeholder`; any other existing page is a collision, not a rename.
 **＋** An `update` applies `set` to the frontmatter, `sections` as whole replacements, `replace` inside the body (whitespace collapsed, exactly one occurrence), History `updated: <change>`; an `update` of an Estimate with `sections.Criterion` replaces the section whole.
+**＋** An `update` whose item carries `drop`, a list of section names, removes each section it names from the page, its heading and its text; an item that carries `drop` alone applies.
 **＋** An `update`, `estimate`, `delete` or `defer` whose slug is not under `vault/wiki/` finds the page under `vault/archive/` (`raw/` folders excluded) and edits it there.
 **＋** An `estimate` sets `status`, overwrites `## Result`, writes `checked` — the date the `result` opens with, else the yaml's date — and appends History `status: a → b · <ledger pointer>`.
 **＋** A `delete` sets `archived` with History `deleted`; a `delete` outside the vault is a line on stdout, the entry applied, no page written.
-**＋** A `defer` with a page appends the decision slug to `deferred_by` (rule, entity, insight) with History `deferred`; without a page it writes a placeholder `draft` with the Case's fields and `deferred_by`.
+**＋** A `defer` with a page appends the decision slug to `deferred_by` (rule, entity, insight, estimate) with History `deferred`; without a page it writes a placeholder `draft` with the Case's fields and `deferred_by` for a rule or an entity only.
+**＋** The folders whose page takes `deferred_by` are `DEFERRABLE` of `.guppi/guppi/materialize.py`, which `.guppi/guppi/generate.py` imports; they are the folders whose `schema.yaml` under `vault/wiki/` lists `deferred_by`.
 **＋** A `lesson` writes the lesson only, `source` when the line carries it; no Estimate is created.
 **＋** Every ref field is written as `"[[slug]]"`, a list as `["[[a]]", "[[b]]"]`; a slug without a category prefix stays bare; read through the brackets.
 **＋** A `create` in `insights` applies only with the mark `librarian`; a `delete` of an Insight is refused always.
 **＋** History lines and `log.md` lines carry the date of the run and end with `[[decision-case-N]]` or the ledger pointer; `log.md` is appended after each entry; a tag of `new_tags` lands in `tags.md`, a used and undeclared one goes to stderr.
-**－** No body section is derived from a ref field; a section the entry does not name under `sections` or reach by `replace` is not touched.
-**－** An `update` of an Estimate whose `set` carries `method` drops no section.
+**－** A name under `drop` of a section the page does not carry fails the entry alone (`estimate-generate-fails-alone`), with the name on stderr, and nothing of `set`, `sections`, `replace` or `drop` of the item is written to the page.
+**－** A name under `drop` of a section that the schema of the page's category requires of the page fails the entry the same way: `check_schema` of `.guppi/guppi/lint.py`, run over the page with the section and without it, gives a finding without it that it does not give with it.
+**－** A `defer` of a Lesson or a Decision page, by `defers_a_record` of `.guppi/guppi/materialize.py`, whether its page stands or not, changes no page and appends nothing to `vault/wiki/log.md`: the entry fails alone (`estimate-generate-fails-alone`), with `generate: <slug>: a Lesson or a Decision page carries no deferred_by, so no list shows its defer — defer the rule or entity page whose change settles it` on stderr.
+**－** A `defer` of an Estimate or an Insight whose page stands neither under `vault/wiki/<category>/` nor in a folder `<category>` under `vault/archive/` outside a `raw/` folder, by `defer_writes_no_page` of `.guppi/guppi/materialize.py`, which asks `has_page`, writes no page: the entry fails alone (`estimate-generate-fails-alone`), with `generate: <slug>: an Estimate is deferred only with its page — defer the page it would check` on stderr for an Estimate, and `generate: <slug>: a placeholder is written only for a rule or an entity — defer a page that stands` for an Insight.
+**－** No body section is derived from a ref field; a section the entry does not name under `sections` or `drop`, or reach by `replace`, is not touched.
+**－** The `set` of an `update` of an Estimate that carries `method` removes no section by itself.
 **－** `criterion_block` on an `update` and an entry of kind `remove_criterion` are not applied: a shape the script does not know — the entry fails alone (`estimate-generate-fails-alone`).
 
 ## Result
 
-2026-10-04, at the /hi of session 2041: uv run pytest tests/test_generate.py 104 passed; by hand on the librarian's run of c04578e2, the yamls of 1439 and 1934 both sprint migration: the 33 pages it created all carry sprint migration; estimate-sprint-close-runs-in-the-librarian-run carries type, kind, status pending, target, purpose, method in order and the sections Criterion and History only; estimate-ask-finds stands failed with its Result overwritten, checked 2026-10-04 and the History line status pending to failed with the pointer raw/2026-10-04/1934/ledger.md#L1; estimate-spec-write-reaches-the-approved-spec has the History line deferred by decision-case-630; the 5 log.md lines read end in the decision or the ledger pointer; not exercised live: the sprint of a unit that creates entity-sprint-<id>
+2026-10-30, Retro of session 1713, uv run --project .guppi pytest -q .guppi/tests/test_generate.py: 150 passed, among them the drop tests of case 931 — a drop of How it works removes heading and text with History updated, a drop alone applies, a name the page lacks fails and leaves the page, a drop of Purpose, of Render on a render rule and of Criterion on an Estimate fails as required by the schema, a drop of Render on a check rule applies
 
 ## History
 
@@ -83,3 +89,15 @@ A `create` becomes a page: `type`, the fields of the entry, `status` by category
 - 2026-09-30 status: pending → passed · raw/2026-09-30/1736/ledger.md#L25
 - 2026-10-04 updated: the Criterion replaced whole — a page's sprint is the sprint of the yaml, the new sprint's id in the unit that creates its page (case 628.6) · [[decision-case-628.6]]
 - 2026-10-04 status: pending → passed · raw/2026-10-04/2041/ledger.md#L6
+- 2026-10-12 updated: the Criterion replaced whole — a defer marks an Estimate deferred_by, written after checked · [[decision-case-781.6]]
+- 2026-10-12 status: pending → passed · raw/2026-10-12/1604/ledger.md#L26
+- 2026-10-12 updated: the Criterion replaced whole — a defer of an Estimate with no page writes no placeholder and fails alone · [[decision-case-783.1]]
+- 2026-10-12 status: pending → passed · raw/2026-10-12/2252/ledger.md#L13
+- 2026-10-13 updated: the Criterion replaced whole — a defer with no page of anything but a rule or an entity writes no placeholder and fails alone · [[decision-case-786.1]]
+- 2026-10-13 status: pending → passed · raw/2026-10-12/2349/ledger.md#L45
+- 2026-10-15 reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]]
+- 2026-10-15 reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]]
+- 2026-10-17 updated: the Criterion replaced whole — a defer of a Lesson or a Decision page fails alone, whether the page stands or not · [[decision-case-865.1]]
+- 2026-10-17 status: pending → passed · raw/2026-10-16/2104/ledger.md#L42
+- 2026-10-30 updated: the Criterion replaced whole — an update drops a named section, and a section the page lacks or its schema requires fails the entry · [[decision-case-931]]
+- 2026-10-30 status: pending → passed · raw/2026-10-30/1713/ledger.md#L23

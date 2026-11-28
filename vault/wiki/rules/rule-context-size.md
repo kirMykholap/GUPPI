@@ -4,18 +4,19 @@ kind: Leaf
 purpose: Prevents a session from running on while the person cannot see how full the context window is
 status: built
 enforcement: hook
-implementation_ref: [guppi/context.py, tests/test_context.py, .claude/settings.json]
+implementation_ref: [.guppi/guppi/context.py, .guppi/tests/test_context.py, .guppi/guppi/agents.py, .guppi/tests/test_agents.py, .claude/settings.json]
 parent: "[[rule-harness]]"
-estimates: ["[[estimate-context-size-shown-after-each-reply]]", "[[estimate-context-size-warns-past-the-limit]]", "[[estimate-context-size-shows-its-error]]"]
+estimates: ["[[estimate-context-size-shown-after-each-reply]]", "[[estimate-context-size-warns-past-the-limit]]", "[[estimate-context-size-shows-its-error]]", "[[estimate-context-size-agents-counts-each-agent]]"]
 origin: raw/2026-09-24/1303/ledger.md#case-392.1
 sprint: migration
 created: 2026-09-24
 tags: [hooks, harness, session]
+core: true
 ---
 
 ## Purpose
 
-Prevents a session from running on while the person cannot see how full the context window is. In the VS Code extension the context indicator shows only past half of the window, and `/context` is typed by hand; no hook payload carries the size, only `transcript_path`. The size is counted from the transcript, where every API call of the model carries its `usage`.
+Prevents a session from running on while the person cannot see how full the context window is. In the VS Code extension the context indicator shows only past half of the window, and `/context` is typed by hand; no hook payload carries the size, only `transcript_path`. The size is counted from the transcript, where every API call of the model carries its `usage`. The command `guppi agents` counts from the same records the calls, tokens and seconds of the main agent and of each agent of a session, so that a choice of how agents run rests on a count (as set in case 1029.3).
 
 ## History
 
@@ -40,3 +41,8 @@ Prevents a session from running on while the person cannot see how full the cont
 - 2026-10-02 updated: ## How it works left the Leaf, its mechanism in the docstring of guppi/context.py; D counts from the start of the turn, named by the function of guppi/ledger.py (case 590.2) · [[decision-case-590.2]]
 - 2026-10-02 status: built → draft · cascade
 - 2026-10-02 status: draft → built · cascade
+- 2026-10-13 updated: ships in the clean version (case 804) · [[decision-case-804.5]]
+- 2026-10-15 reworded: `guppi/` → `.guppi/guppi/` · [[decision-case-819.1]]
+- 2026-10-15 reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]]
+- 2026-11-20 updated: guppi agents counts the cost of each agent of a session · [[decision-case-1029.3]]
+- 2026-11-20 estimate estimate-context-size-agents-counts-each-agent added · [[decision-case-1029.3]]

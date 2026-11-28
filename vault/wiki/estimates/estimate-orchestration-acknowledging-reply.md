@@ -4,8 +4,8 @@ kind: QA
 status: passed
 target: "[[rule-orchestration]]"
 purpose: The reply that acknowledges a ratification has four parts in order
-method: one reading by hand of the first acknowledging reply of a session, and of the first reply that acknowledges Cases ratified together in one answer
-checked: 2026-10-07
+method: "by hand, after the librarian's render that writes into vault/wiki/orchestration.md the sentence of rule-orchestration that lets a heading or a label of the acknowledging reply keep a term of the harness in English: an acknowledging reply and a reply that acknowledges Cases ratified together in one answer, each written after that render, each read against the Criterion in the transcript of its session under ~/.claude/projects/; by hand, after the librarian's run of the session that replaces this Criterion and a setup Case ratified in a new project installed in a repository that holds the module of the command ship, from a copy that uv run --project .guppi guppi ship --allow-draft wrote: the reply that acknowledges that setup Case read against the Criterion in the transcript of its session under ~/.claude/projects/"
+checked: 2026-11-04
 origin: raw/2026-09-16/1034/ledger.md#case-188
 sprint: migration
 created: 2026-09-16
@@ -18,7 +18,8 @@ When:
 The person ratifies a Case, ratifies again a Case shown again after its ratification, or ratifies in one answer Cases shown together, and the agent writes the reply that acknowledges it, with `vault/wiki/orchestration.md` rendered from `rule-orchestration`.
 
 Then:
-The reply has four parts, in this order. First, the `LEDGER` block. Second, the heading `## Case N — ratified` and a paragraph `Changes:` that says what changes, in one or two sentences. Third, a paragraph `Notes:` with facts that did not enter the Case, left out when there are none. Last, the heading `## Frontier` and the lines of `raw/<date>/<hi HHMM>/frontier.md` as a checklist.
+The reply has four parts, in this order. First, the `LEDGER` block, before which stands nothing but the `STOP:` line that `estimate-orchestration-acknowledging-reply-opens-with-stop-after-prespec` checks. Second, the heading `## Case N — ratified` and a paragraph `Changes:` that says what changes, in one or two sentences. Third, a paragraph `Notes:` with facts that did not enter the Case, left out when there are none. Last, the heading `## Frontier` and the lines of `raw/<date>/<hi HHMM>/frontier.md` as a checklist.
+**＋** Each heading and label of the reply stands in the language of the chat that `CLAUDE.md` sets, but for the terms of the harness it holds: the words of the heading `## Case N — ratified` and of the labels `Changes:` and `Notes:` other than such a term stand in that language, not in the English words by which this Criterion names them.
 **＋** In the checklist the closed lines are folded into one line, and the lines put off stand as `[-] … · sprint · defer`, `[-] … · backlog · kept` or `[-] … · defer case N`.
 **＋** The open `W` lines are folded into one line that lists their ids, and each other open line stands on its own line with a short title.
 **＋** While a line under `## Cases` is open, the question which item is next ends the reply.
@@ -26,14 +27,16 @@ The reply has four parts, in this order. First, the `LEDGER` block. Second, the 
 **＋** When none is open after `/pre-spec`, the reply ends with the Frontier and asks nothing, and the hook of `rule-prespec-onward` sends the agent on.
 **＋** One reply acknowledges every Case and sub-case ratified in one answer, a Case with its sub-cases or Cases shown together for one ratification: one `LEDGER` block with all their lines, one heading `## Case N — ratified` that names their ids, one paragraph `Changes:`, one Frontier.
 **＋** The reply that acknowledges a re-ratification carries the `LEDGER` block with the decision lines of each Case ratified again, as at its first ratification.
-**＋** The headings and labels are in the language of the chat.
 **＋** No tool call follows the `LEDGER` block in the same reply.
+**－** The reply that acknowledges the setup Case of `rule-morph`, built by `/setup` of `rule-skill-setup`, holds no Frontier and ends with the open question on what the first sprint is to build, and no tool call follows its `LEDGER` block.
+**－** A term of the harness that a heading or a label holds, such as Case or Frontier, may stay in English, untransliterated as `CLAUDE.md` sets it, and the heading of the Frontier may be that term alone, such as `## Frontier`.
+**－** Slugs, paths, the tag of the `LEDGER` block, the ledger lines and the word `STOP:` that opens a reply keep their own words in any language of the chat; the rest of the `STOP:` line stands in the language of the chat.
 **－** The ledger hook of `rule-ledger-write` does not append a repeated decision line a second time.
 **－** When a `Stop` hook other than the ledger hook of `rule-ledger-write` refuses the reply with exit 2, the agent's answer to the refusal is a reply of its own and may call tools. The `LEDGER` block stands written, but for a decision line the ledger hook holds, as `estimate-ledger-write-holds-a-decision-line-off-the-stored-case` sets it.
 
 ## Result
 
-2026-10-07, Retro, the new Render of rule-orchestration in raw/2026-10-07/0211/spec.md (case 697.1): its replace anchor stands once on the page, and the new text ends the reply on an empty Frontier before /pre-spec with the question whether to go on, the Frontier with no question after /pre-spec, as the Criterion sets
+2026-11-04, Work Mode of session 0358, the transcript ~/.claude/projects/c--PROJECTS-GUPPI/76379bf1-2c92-4f48-9167-3191a6e77843.jsonl, on vault/wiki/orchestration.md whose line 82 holds the sentence on a term of the harness: the replies at L393 (Case 1022), L584 (1025 with its sub-cases), L674 (1026), L796 (1027) and L1092 (1025, 1026 and 1028 ratified in one answer after /pre-spec) open with the LEDGER block, hold one Russian heading that keeps Case, the labels Изменения and Заметки, the Frontier as a checklist with closed and put-off lines folded, end with the question which item is next or, at L1092, with the Frontier and no question, and no tool call follows the block in the same reply; the replies that acknowledge the setup Case, empty-git L246, own-files L168 and no-git L251, hold the LEDGER block, the heading and the changes, no Frontier, end with the question on what the first sprint is to build, and no tool call follows
 
 ## History
 
@@ -60,3 +63,18 @@ The reply has four parts, in this order. First, the `LEDGER` block. Second, the 
 - 2026-10-06 status: pending → passed · raw/2026-10-06/0104/ledger.md#L43
 - 2026-10-07 updated: the Criterion replaced whole — on an empty Frontier before /pre-spec the reply asks whether to go on · [[decision-case-697.1]]
 - 2026-10-07 status: pending → passed · raw/2026-10-07/0211/ledger.md#L36
+- 2026-11-01 updated: the Criterion replaced whole — after /pre-spec, a reply that waits for the person opens with STOP:, the LEDGER block right after it · [[decision-case-992.2]]
+- 2026-11-01 status: pending → passed · raw/2026-11-01/2038/ledger.md#L22
+- 2026-11-02 updated: the Criterion replaced whole — the STOP: line after /pre-spec split off into its own Estimate · [[decision-case-993.1]]
+- 2026-11-02 status: pending → failed · raw/2026-11-01/2227/ledger.md#L21
+- 2026-11-02 updated: the Criterion replaced whole — each heading and label of the reply stands translated into the language of the chat; the reading waits for the render · [[decision-case-997]]
+- 2026-11-02 status: pending → failed · raw/2026-11-02/0254/ledger.md#L4
+- 2026-11-02 updated: the reading waits for the render of the text that names each heading and label by what it says · [[decision-case-1002]]
+- 2026-11-02 status: failed → passed · raw/2026-11-02/1548/ledger.md#L7
+- 2026-11-02 status: passed → passed · raw/2026-11-02/1548/ledger.md#L9
+- 2026-11-03 updated: the Criterion replaced whole — a heading or a label may keep a term of the harness in English, the heading of the Frontier that term alone included · [[decision-case-1013]]
+- 2026-11-03 deferred · [[decision-case-1014]]
+- 2026-11-03 updated: the Criterion replaced whole — the reply that acknowledges the setup Case of rule-morph shows no Frontier and asks what the first sprint is to build · [[decision-case-1017.7]]
+- 2026-11-04 defer by decision-case-1014 superseded · [[decision-case-1026.5]]
+- 2026-11-04 updated: the put-off retired; the reading taken from the acknowledging replies of this session and the reply that acknowledges the setup Case in the empty git project of the install stop · [[decision-case-1026.5]]
+- 2026-11-04 status: pending → passed · raw/2026-11-04/0358/ledger.md#L29

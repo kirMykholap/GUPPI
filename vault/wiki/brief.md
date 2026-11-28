@@ -1,71 +1,76 @@
-# Brief — 2026-10-10, after the librarian run of session 1555
+# Brief — 2026-11-28, librarian of session 1134
 
 ## Where things stand
 
-- Session 1555 ratified Case 755, the closing Case of `migration`, twice, the second time after `/pre-spec` (handoff, What actually got done).
-- No code file and no test changed. `docs/migration/migration-plan.md` deleted; `docs/` is gone. `make test`: 1490 passed, 6 skipped. `make style`: clean (handoff).
-- Readings: `estimate-sprint-migration-leftovers-gone` `passed`, `estimate-sprint-migration-merges` `passed`, `estimate-sprint-migration-lint-clean` `failed`, `estimate-sprint-close-takes-the-readings-in-groups` `passed`. Lessons: `lesson-prespec-preview-expected-before-generate-applies-the-readings` (handoff).
-- Pages created: decisions 1 (`decision-case-755`), lessons 1 (`lesson-prespec-preview-expected-before-generate-applies-the-readings`).
-- Pages updated: entities 1 (`entity-sprint-migration`), estimates 4 (the four readings above), insights 1 (`insight-workflow-code-live-before-the-page-it-reads`, synthesis), lessons 1 (the new lesson, set `clustered`, synthesis).
-- The yaml of session 1555 holds 8 entries, 6 lifted from the 6 lines of the ledger and 2 added by the synthesis, all `applied`. The yaml of session 1508 was extended with 0 entries.
-- Handoff check before the close: after `generate`, `estimate-sprint-migration-leftovers-gone` and `estimate-sprint-migration-merges` stand `passed`, `estimate-sprint-migration-lint-clean` `failed`, `estimate-sprint-close-takes-the-readings-in-groups` `passed`.
-- Close: the librarian ran the close line of `vault/raw/2026-10-10/1555/spec.md` after `generate`: exit 0, no stderr line. It printed 6 `unread` lines (5 `carried into the next sprint`, `estimate-sprint-migration-lint-clean` `goes with the sprint page, its status kept`), `sprint-close: migration: 1422 page(s) marked archived; cleanup: 1422 page(s) moved`, and 30 `archive` lines (`raw/2026-10-10/1508` and 29 event logs, 2026-09-09 to 2026-10-08). The close line stands ticked in `spec.md`.
-- Moved to `vault/archive/migration/2026-10-10/1555/`: decisions 1331, lessons 49, insights 35, estimates 6, entities 1 (`entity-sprint-migration`).
-- Close against the Work Mode preview (handoff): preview 1423 `move` (1331 decisions, 49 lessons, 36 insights, 6 estimates, 1 entity), 30 `archive`, 9 `unread`, 4 `not settled`, 30 `keep`; the close moved 1422 (1331 decisions, 49 lessons, 35 insights, 6 estimates, 1 entity), printed 30 `archive`, 6 `unread`, no `not settled` line and no `keep` line. `insight-workflow-code-live-before-the-page-it-reads`, reopened by the synthesis, stayed live; `decision-case-473.2` stayed live; `decision-case-755`, created by this run, was moved.
-- `guppi sprint` wrote `vault/wiki/sprint.md`: `## migration — closed`, "No sprint is open since the close of migration." `entity-sprint` lost its child `entity-sprint-migration`.
-- Index check: no `create` entry in the yaml; no Grep run for it.
-- Synthesis: Grep `^(root_cause|deferred_by):` over `vault/wiki/lessons/` printed 74 lines; Grep `^(pattern|deferred_by):` over `vault/wiki/insights/` printed 36 lines.
-  - `lesson-prespec-preview-expected-before-generate-applies-the-readings` joined `insight-workflow-code-live-before-the-page-it-reads`.
-  - The pair: the Insight stood `actioned` with `addressed_by: decision-case-473.2`; the lesson entry carries no `addressed_by`, so the update set it `open`. Its `addressed_by` stands.
-- Archive: `guppi archive` printed no line on stdout or stderr and moved no unit; session 1555 stays.
+- Session 1134 of the sprint `plugin`, 2026-11-28. Cases ratified: 1092 (a map of the Cases holds no marker line), 1093 (`rule-orchestration` names the working note of `case-guppi`), 1094 (1094.1 the job `test-linux` of `checks.yml`; 1094.2 the Criterion of `estimate-clean-branch-prod-commits-only-a-tested-copy` replaced), 1095 (1095.1 to 1095.6, a new `method` and Criterion for six Estimates of `entity-sprint-plugin`) (handoff).
+- Code: `.guppi/guppi/ratified.py` — `case_map` writes no `MAP_OPEN` and no `MAP_CLOSE`; `map_spans`, `map_in`, `ends_map` and `cut_spans` find each map one document at a time; `without_map`, `without_maps` and `rebuild_spec_maps` use them. `.github/workflows/checks.yml` — the job `test-linux` on `ubuntu-latest`. Tests in `.guppi/tests/test_ratified.py` and `.guppi/tests/test_spec.py`. `guppi test` 2082 passed, 6 skipped, 2 deselected; `guppi style` clean (handoff).
+- Readings: L1 `estimate-spec-write-shows-the-boxes-in-the-plan-file` passed at `/hi`; at Retro `estimate-spec-write-map-has-no-marker-lines` (folded L15), `estimate-orchestration-names-the-working-note-of-case-guppi` (folded L16) and the six Estimates of Case 1095 (L17 to L22) passed. No lesson (handoff, yaml).
+- `guppi materialize` printed `written with 22 entries` for `vault/raw/2026-11-28/1134/materialize.yaml` and `extended with 0 entries` for the yaml of 0041. The ledger has 22 lines (`wc -l`); the `entries` list holds 20 records, lines 1 to 14 and 17 to 22, and lines 15 and 16 are folded into the creates of lines 3 and 5, so every line is accounted for; `unparsed: []`. 12 records under `decisions`.
+- Entries by kind: 3 `create` (all estimates), 10 `update`, 7 `estimate`, 0 `lesson`. After `generate`, the yaml holds 32 `applied` marks: the 20 entries and the 12 decision records (`grep`). None carries `failed`, `exists`, `incomplete`, `near`, `librarian` or `merged`.
+- Index check: the three `create` entries are Estimates, which have no index, so no Grep of a category was run; no entry merged, none marked `near`.
+- Handoff instructions: (1) the `old` texts of the `replace` pairs of `rule-spec-write`, `rule-orchestration` and `rule-github-repository` each stood once on their pages before `generate` (Grep, 1 hit each); after it, each page holds its new sentence once (Grep for `(as set in case 1092|1093|1094).`, 1 hit each), and `guppi render` rewrote `vault/wiki/orchestration.md` (`git status`). (2) Case 1094.2 set `estimate-clean-branch-prod-commits-only-a-tested-copy` `passed → pending` and dropped its line "`.github/workflows/checks.yml` does not change"; the cascade set `rule-clean-branch` `built → draft` (`git diff`, `log.md`), and `guppi sprint` wrote the milestone The clean branch as `### [ ]` with its item line again. (3) The six `update` lines of Case 1095 stand in `log.md` before the six `pending → passed` lines of L17 to L22, in ledger order; each of the six pages ends `passed`.
+- `guppi generate` printed 27 pages written or changed for 1134 and 0 for 0041, no line on stderr. It ticked every task line of the four Cases in `vault/raw/2026-11-28/1134/spec.md` but the `read` lines of `estimate-github-repository-checks-run-the-tests-on-linux` (lines 59, 278) and `estimate-clean-branch-prod-commits-only-a-tested-copy` (lines 62, 308); the render lines of 1093 (lines 52, 215) were ticked after `guppi render` (`git diff`, `grep`). No unticked Spec line holds `guppi sprint-close --apply`. The cascade set `rule-clean-branch` `built → draft` and `rule-spec-write` `draft → built` (`log.md`).
+- Pages created (`git status`, `log.md`): decisions 12 (`decision-case-1092`, `1093`, `1094`, `1094.1`, `1094.2`, `1095`, `1095.1` to `1095.6`); estimates 3 (`estimate-spec-write-map-has-no-marker-lines`, `estimate-orchestration-names-the-working-note-of-case-guppi`, `estimate-github-repository-checks-run-the-tests-on-linux`).
+- Pages updated (`git status`, `log.md`): estimates 8 (`estimate-spec-write-shows-the-boxes-in-the-plan-file`, `estimate-clean-branch-prod-commits-only-a-tested-copy` and the six of Case 1095); rules 4 (`rule-spec-write`, `rule-orchestration`, `rule-github-repository` by their entries; `rule-clean-branch` by the cascade).
+- `guppi cleanup` printed `0 page(s) moved`. `guppi render` printed nothing and wrote `vault/wiki/orchestration.md`; `guppi render --check` exit 0, no line. `guppi sprint` rewrote `sprint.md` (seven readings ticked `passed`; The clean branch open with its item; The plugin as one line `— 2 items`); `guppi backlog` and `guppi glossary` left their files unchanged (`git status`). None of cleanup, render, sprint, backlog and glossary printed a line on stderr.
+
+Synthesis. Greps: `^(root_cause|deferred_by):` over `vault/wiki/lessons/` printed 76 lines; `^(pattern|deferred_by):` over `vault/wiki/insights/` printed 19 lines.
+- No `lesson` entry in the yaml; nothing clustered.
 
 ## Readings due
 
-- `estimate-sprint-migration-lint-clean` — `failed` — `entity-sprint-migration` (`archived` by the close) — `make lint` in Work Mode of the closing session, before the librarian's run (`read` line of `vault/raw/2026-10-10/1555/spec.md`, ticked by this run). Result: exit 2, 10 finding lines; not excused: `rules/rule-morph: deferred: 3 times since case 239` and `estimates/estimate-sprint-close-takes-the-readings-in-groups: unread: pending`. The page went to the archive with the sprint page.
-- `estimate-sprint-close-runs-in-the-librarian-run` — `pending` — `rule-sprint-close` (`draft`) — after the librarian's run of this session, carried (`spec.md` of session 1555). This run: the ledger holds 6 lines, 1 decision line (case 755, `update` of `entity-sprint-migration`) and no `defer`; `generate` applied ledger lines 2 to 5 at 16:25:05, before the close line ran; the close line ran after `generate` and before `cleanup`, exit 0, no stderr line; the close line stands ticked in `spec.md` (`git diff`); handoff, Debt: "No box is debt", and the close line named among "6 boxes wait for the librarian"; `vault/archive/migration/2026-10-10/1555/` holds 1422 pages.
-- `estimate-brief-written` — `pending` — `rule-brief` (`draft`) — at the `/hi` after the librarian's run of this session, carried (`spec.md` of session 1555). This run: this brief holds Where things stand, Readings due, Flags, Next session, Readings at the close, and no Deferred list.
-- `estimate-sprint-close-next-session-opens-the-sprint` — `pending` — `rule-sprint-close` (`draft`) — in the session that opens the next sprint, carried (`spec.md` of session 1555). This run: `vault/wiki/sprint.md` reads "No sprint is open since the close of migration."; `guppi sprint` printed no stderr line.
-- `estimate-hi-writes-frontier` — `pending` — `rule-skill-hi` (`draft`) — at the `/hi` of the session that opens the next sprint, carried (`spec.md` of session 1555).
-- `estimate-hi-takes-a-conserved-spec` — `pending` — `rule-skill-hi` (`draft`) — at the `/hi` of the session that opens the next sprint, carried (`spec.md` of session 1555).
+21 Estimates: 0 `failed`, 21 `pending` (Grep of `^status: (pending|failed)` over `vault/wiki/estimates/`). Unticked `read` lines: `vault/raw/2026-11-28/1134/spec.md` lines 59 and 278 (`estimate-github-repository-checks-run-the-tests-on-linux`) and 62 and 308 (`estimate-clean-branch-prod-commits-only-a-tested-copy`); no other Spec under `vault/raw/` holds an unticked line (`grep`).
+
+- `estimate-github-repository-checks-run-the-tests-on-linux` — `rule-github-repository` (draft) — `read` lines 59 and 278 of the 1134 Spec — method: by hand, `checks.yml` read against the Criterion; by hand, after a push of a branch other than `prod` to GitHub, `gh run view --log` of the run of `checks.yml` and the required checks of the ruleset on `main`. `git status -sb`: `plugin` is ahead 5 of `origin/plugin`; no push seen since `checks.yml` changed.
+- `estimate-clean-branch-prod-commits-only-a-tested-copy` — `rule-clean-branch` (draft) — `read` lines 62 and 308 of the 1134 Spec — method: by hand, `prod.yml` read against the Criterion; by hand, after a run of `prod.yml` on GitHub whose step `guppi ship` exits 0, `gh run view --log` of that run. The handoff says it waits for such a run.
+- `estimate-orchestration-acknowledging-reply-opens-with-stop-after-prespec` — `rule-orchestration` (draft) — method: by hand, after an acknowledging reply after `/pre-spec` that waits for the person's word, its transcript.
+- `estimate-orchestration-signs-items-taken-together` — `rule-orchestration` (draft) — method: by hand, after the first batch taken up together in Plan Mode in which a summary carries a line Other Case naming a Case of the session.
+- `estimate-compact-recall-reloads` — `rule-compact-recall` (draft) — method: `pytest test_recall.py`; by hand, after the first compaction in Plan Mode of a later session with a Cases file beside its plan file.
+- `estimate-carry-over-writes` — `rule-carry-over` (draft) — method: `guppi render --check`; by hand, after a `/carry` of a session whose `frontier.md` holds an open line of the source `stop`.
+- `estimate-hi-writes-frontier` — `rule-skill-hi` (draft) — method: by hand, after the reply that acknowledges the opening Case of `/sprint-open` in the session after the close of a sprint, the person's answer.
+- `estimate-ask-query-before-a-create` — `rule-ask` (draft) — method: by hand, after the first build of `case-guppi` whose Case proposes a create without a ref. The three creates of this yaml each carry a `ref`.
+- `estimate-case-build-runs-the-vault-query-first` — `rule-case-build` (draft) — method: by hand, after the first build whose Case proposes a create without a ref.
+- `estimate-case-build-goes-on-after-a-live-compaction` — `rule-case-build` (draft) — method: by hand, after the first compaction of a `case-guppi` in a working session. The handoff names none.
+- `estimate-case-build-keeps-the-old-form-until-the-writer-is-live` — `rule-case-build` (draft) — method: by hand, after the first Case built under the Render that names a test over a live file and changes a reader in code and the text or the writer it reads.
+- `estimate-case-build-offers-a-page-for-code-no-page-covers` — `rule-case-build` (draft) — method: by hand, at the Retro of the session whose Render asks `context` for why the page was chosen; by hand, after a session in which `case-guppi` settles a page for code that no page covers.
+- `estimate-skill-merge-main-joins-a-conflicted-page` — `rule-skill-merge-main` (draft) — method: by hand, after the first `/merge-main` whose merge of `main` leaves a conflicted page. `git log --merges` printed no merge commit; the handoff says `/merge-main` built no Case.
+- `estimate-skill-pr-review-takes-a-pull-request-whole` — `rule-skill-pr-review` (draft) — method: by hand, after the first pull request from another account merged by `/pr-review` after the close of `plugin`.
+- `estimate-sprint-close-takes-the-readings-in-groups` — `rule-sprint-close` (draft) — method: by hand, after the Work Mode of a session that closed a sprint, its closing Case and ledger.
+- `estimate-sprint-plugin-case-guppi-level-trial-decided` — `entity-sprint-plugin` (draft) — method: by hand, in the session that closes the sprint `plugin`, the output of `guppi agents` and the findings of `ask-guppi`, the person's answer.
+- `estimate-sprint-plugin-close-steps-run-from-the-line` — `entity-sprint-plugin` (draft) — method: by hand, at the end of Work Mode of the session that closes `entity-sprint-plugin`.
+- `estimate-sprint-plugin-pull-requests-reviewed-on-github` — `entity-sprint-plugin` (draft) — method: by hand, a pull request from a second account read on GitHub, before the close of the sprint.
+- `estimate-sprint-plugin-frontierguard-build-read-its-folders-readers` — `entity-sprint-plugin` (draft) — method: by hand, after a `case-guppi` build of the sprint `plugin` whose Case adds a file outside `vault/wiki/`, its agent transcript and case file.
+- `estimate-sprint-plugin-retro-loads-in-the-cli` — `entity-sprint-plugin` (draft) — method: by hand, after a call of `/retro` by the agent at the end of `/work` in the Claude Code CLI, the transcript of that session.
+- `estimate-sprint-plugin-setup-takes-a-main-branch-other-than-main` — `entity-sprint-plugin` (draft) — method: by hand, after the librarian's run of the session that sets this method, an install from a copy of `guppi ship --allow-draft` in a project made by `git init -b master`, taken to its own librarian's run. This run ran no `guppi ship` and no install.
+
+`guppi archive` printed no line on stdout or stderr, exit 0, and moved nothing (3540 files under `vault/archive/` before and after). `raw/2026-11-28/0041` is dated the day of the run, so it is not looked at; `raw/2026-11-28/1134` is the session of the run; `raw/2026-10-14/1907` holds no `ledger.md`, so it is no unit (`.guppi/guppi/archive.py`, `ls`). No `pending` Estimate's `method` names the archive step.
 
 ## Flags
 
-- Entries marked `incomplete`, `failed`, `near` or `unparsed`: none.
-- Failed Estimate: `estimate-sprint-migration-lint-clean` `failed`; archived with the sprint page, the close record keeps its status.
-- Stale defer: `rules/rule-morph: deferred: 3 times since case 239`.
-- Contradiction (handoff, Observations): `estimate-sprint-close-settles-unread-estimates` (`passed`) says a `failed` Estimate outside the sprint page "is carried into the next sprint"; `guppi/sprint_close.py` settles it only when `--carry` or `--archive-unread` names it.
-- Contradiction (handoff, Observations): the `－` line of `estimate-sprint-migration-merges` puts the merge on a line of the `## Backlog` of `entity-sprint-migration`, and that page holds no such line; both pages are now in the archive.
-- Synthesis reopened an Insight: `insight-workflow-code-live-before-the-page-it-reads` `actioned` → `open`, `addressed_by: decision-case-473.2` kept.
-- MOC candidates: none.
-- `make lint`, after `glossary`: exit 2, 6 lines:
-  - `rules/rule-morph: deferred: 3 times since case 239`
-  - `estimates/estimate-brief-written: unread: pending`
-  - `estimates/estimate-hi-takes-a-conserved-spec: unread: pending`
-  - `estimates/estimate-hi-writes-frontier: unread: pending`
-  - `estimates/estimate-sprint-close-next-session-opens-the-sprint: unread: pending`
-  - `estimates/estimate-sprint-close-runs-in-the-librarian-run: unread: pending`
-- Reads outside the frame: none.
+- No entry `incomplete`, `failed`, `near` or `unparsed`. No failed Estimate.
+- Lint (`guppi check`, exit 0): no line.
+- No MOC candidate, no stale defer and no contradiction printed by `guppi check`, `guppi backlog` or this run.
+- Cascade: `rule-clean-branch` went `built → draft`, since its Estimate `estimate-clean-branch-prod-commits-only-a-tested-copy` is `pending` again; the milestone The clean branch of `sprint.md` is open again, and The plugin is written as one line `— 2 items` (`git diff`).
+- Handoff note: the task of `.guppi/tests/test_spec.py` in Case 1092 asks to "append a plan with no Cases file before a later approval and find its map kept whole"; the test written takes a plan file with no Cases file that holds its Case itself, since a document with a map and no Case loses its map at its own rebuild.
+- Handoff note: the `Stop` check of `rule-case-check` refused the showing of 1092 once after its rebuild, as its file differed from the stored text; `case-guppi` wrote the file again with no change of contract.
+- Handoff note: `/sprint-close` was not run, since the ledger of this session holds decision lines other than a `defer`; `/merge-main` built no Case, since `git merge-base --is-ancestor` exit 0.
+- Handoff observation: whether the full suite passes on Linux is not known until the first run of `test-linux`; `test-linux` blocks no merge.
+- Handoff observation: the maps of past `spec.md` files keep the old form until a ticker of the librarian's run rebuilds them; the code reads both forms.
 
 ## Next session
 
 Cases
-- open the next sprint — no sprint is open since the close of migration
-- handoff, For the next session: the first work after the opening Case is the merge of `migration` into `main`, the last task line of `vault/raw/2026-10-10/1555/spec.md`, left unticked by design.
-- handoff, For the next session: `rule-morph` stays deferred, the stale-defer lint line with it, into the next sprint.
-- handoff, For the next session: the sentence of `estimate-sprint-close-settles-unread-estimates` on a `failed` Estimate outside the sprint page disagrees with `guppi/sprint_close.py`; one of them needs a decision.
-- failed Estimate: `estimate-sprint-migration-lint-clean`, archived with the sprint page.
+- The close of `plugin` by `/sprint-close`, in a session of its own; the branch already holds `main` of GitHub, so no `/merge-main` session is needed before it unless `main` moves (handoff, For the next session).
+- Push `plugin` to GitHub before or at the close, so that the first run of `test-linux` gives the reading of `estimate-github-repository-checks-run-the-tests-on-linux` (handoff, For the next session).
 
 Work
-- `estimate-sprint-close-runs-in-the-librarian-run`
-- `estimate-brief-written`
-- `estimate-sprint-close-next-session-opens-the-sprint`
-- `estimate-hi-takes-a-conserved-spec`
+- none
 
 Ask the person
-- `estimate-hi-writes-frontier` — needs the person — at the `/hi` of the session that opens the next sprint: did the Frontier come out as the Criterion says, an item closed `defer` or `kept` with no short Case but the short Case of a take-back, and no second line for a brief line that repeats a milestone item?
+- none
 
 ## Readings at the close
 
-- `make test`: 1490 passed, 6 skipped.
-- `make lint`: exit 2, 6 lines (Flags).
-- Live pages: decisions 5, entities 3, estimates 257, insights 1, lessons 27, rules 79.
+- `uv run --project .guppi guppi test`: exit 0, 2082 passed, 6 skipped, 2 deselected.
+- `uv run --project .guppi guppi check`: exit 0, no line.
+- Live pages (`find vault/wiki/<category> -name "*.md"`): decisions 716, rules 90, entities 5, estimates 408, lessons 76, insights 19; 11 files at the root of `vault/wiki/`. Files under `vault/archive/` (`find -name "*.md"`): 3540 before and after `guppi archive`.

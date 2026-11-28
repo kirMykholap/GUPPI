@@ -12,11 +12,12 @@ origin: raw/2026-09-22/0014/ledger.md#case-304.5
 sprint: migration
 created: 2026-09-22
 tags: [harness, render, schema]
+core: true
 ---
 
 ## Purpose
 
-Prevents a Lesson page from carrying a field or section outside the shape lint checks, or lacking one it needs. The Render is `vault/wiki/lessons/schema.yaml`, the file `guppi lint` reads for every page of `wiki/lessons/`. The lists are what lint reads; `description`, `fields`, `sections` and `examples` are the prose of the former `schema.md` as data — lint refuses a listed name without a description and a description without a name (case 304.8).
+Prevents a Lesson page from carrying a field or section outside the shape lint checks, or lacking one it needs. The Render is `vault/wiki/lessons/schema.yaml`, the file `guppi lint` reads for every page of `wiki/lessons/`. The lists are what lint reads; `description`, `fields`, `sections` and `examples` are the prose of the schema as data — lint refuses a listed name without a description and a description without a name (case 304.8).
 
 ## Render
 
@@ -31,7 +32,7 @@ description: |
 
   There is no Estimate. A lesson is a recorded fact: the trigger is the observation, and nothing about it is checked again. An Estimate exists only for a page with a contract — an Entity or a Rule. A `knowledge` claim is checked where it is leaned on: by the Estimate of the Rule built on it (case 53.1).
 
-  There is no `reviewed` status. An intermediate "the librarian looked at it" state records nothing useful — a lesson with no pair is simply still `new`, and will be reconsidered next session anyway, until the close of its sprint archives a `new` lesson of kind `error` (`rule-sprint-close`, case 627.2). Only membership in an Insight is a real change of state.
+  There is no `reviewed` status. An intermediate "the librarian looked at it" state records nothing useful — a lesson with no pair is simply still `new`, and will be reconsidered next session anyway, until the close of its sprint archives a `new` lesson of kind `error`, as `rule-sprint-close` sets it (case 627.2). Only membership in an Insight is a real change of state.
 
   No `## Insight` section: the `insight` field is the link (case 166.1).
 properties:
@@ -55,13 +56,13 @@ fields:
   root_cause: |
     required; one line. Why it happened (`error`), or the mechanism the source claims (`knowledge`). Lives in properties because the index line of the category is built from it, and clustering into an Insight compares exactly this.
   status: |
-    required; `new` | `clustered` | `archived`. `clustered` once it belongs to an Insight. Archived when its Insight is `actioned`, or, a `new` Lesson of kind `error`, at the close of its sprint (`rule-sprint-close`, case 627.2).
+    required; `new` | `clustered` | `archived`. `clustered` once it belongs to an Insight. Archived when its Insight is `actioned`, or, a `new` Lesson of kind `error`, at the close of its sprint, as `rule-sprint-close` sets it (case 627.2).
   source: |
     required on `knowledge`; url or reference. Where the material came from.
   insight: |
     required on `clustered`; quoted wikilink `"[[slug]]"`. The Insight this belongs to, once clustered. Written by the script. The scripts read the slug through the brackets; a slug without a category prefix stays bare (case 148.2). The field is the link; no body section repeats it (case 166.1).
   origin: |
-    required; `raw/YYYY-MM-DD/HHMM/ledger.md#L<n>` — the date form, `raw/YYYY-MM-DD/ledger.md#L<n>`, on pages born before 2026-09-13 (case 103.6). The ledger line. Unlike Entity and Rule, this points at a `lesson[...]` line rather than a `decision[...]` one.
+    required; `raw/YYYY-MM-DD/HHMM/ledger.md#L<n>`, and lint also accepts the date form `raw/YYYY-MM-DD/ledger.md#L<n>` (the form of the pages of the repository of GUPPI born before 2026-09-13, case 103.6). The ledger line. Unlike Entity and Rule, this points at a `lesson[...]` line rather than a `decision[...]` one.
   sprint: |
     required; the sprint id.
   created: |
@@ -138,3 +139,6 @@ examples:
 - 2026-09-29 status: built → draft · cascade
 - 2026-09-29 status: draft → built · cascade
 - 2026-10-04 updated: a new error Lesson is archived at the close of its sprint (case 627.2) · [[decision-case-627.2]]
+- 2026-10-13 updated: ships in the clean version (case 804) · [[decision-case-804.5]]
+- 2026-10-14 updated: the slug of rule-sprint-close stands outside the brackets of its pointers · [[decision-case-809]]
+- 2026-10-26 updated: the old forms said by what lint accepts, their dates in brackets · [[decision-case-881.9]]

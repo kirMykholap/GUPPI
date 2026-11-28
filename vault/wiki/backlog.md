@@ -1,11 +1,13 @@
 # Backlog
 
-3 items
+5 items
 
 ## Conserved Specs
 
 ## Deferred
 
-- `entity-guppi` — GUPPI as the thing this repository builds — the harness and the vault it keeps; its parts the sprint and the glossary · put off in 1 session
-- `rule-morph` — The initiation at install: the person sets the category set of the project — the development set entity, rule, estimate by default — and the harness holds it as data, so a changed set rewrites no rule; it also sets the name of this project's folder of saved transcripts under ~/.claude/projects in the read rules of the allow list of rule-permissions, which name the folder of one machine until then (case 693); the categories discussion of session 1119, raw/2026-09-17/1119/categories-discussion.md; Slice 5 · put off in 6 sessions
-- `insight-workflow-code-live-before-the-page-it-reads` — A Case changes a reader in code and the text it reads in a page or a governed file; the code of the working tree runs at once, the page lands at the librarian's run and the file at the render, so the reader refuses or goes red in between, by construction. · severity 1 · put off in 14 sessions
+- `rule-ratification` — Prevents an agent of a working session from acting without the one rule and the form of the ledger lines: the one rule, the form of the ledger lines, atomicity and the harness stand in ratification.md, which /hi loads and case-guppi reads · put off in 4 sessions
+- `rule-work-mode` — Prevents implementation starting before the plan, branch and baseline exist · put off in 31 sessions
+- The category set as data: the person sets the categories of a project, the development set entity, rule, estimate by default, and the harness holds them as data, so a changed set rewrites no rule; taken out of rule-morph (case 802); the categories discussion of session 1119, vault/archive/migration/2026-09-17/1119/raw/categories-discussion.md · put off in 0 sessions
+- The rest of Work Mode past the skill /work: the test of each Estimate written first and turned green, and the full model the person plans; taken out of rule-work-mode (case 962) · put off in 0 sessions
+- The Spec box, its second part: a conserved Spec checked against the pages changed after it was conserved, a Case on such a page built again, ratified again and written into the folder of the conserved Spec, and a conserved Spec taken after other Cases of its session; taken out of rule-spec-box (case 962) · put off in 0 sessions

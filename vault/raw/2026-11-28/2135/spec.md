@@ -6,7 +6,7 @@
 
 | Case | Name | ⛔ open stops | 🔍 open checks |
 |---|---|---|---|
-| 1101 | The Frontier guard refuses a shell command only on the name frontier.md | 0 | 1 |
+| 1101 | The Frontier guard refuses a shell command only on the name frontier.md | 0 | 0 |
 | 1102 | A sprint keeps plain Case ids by the origin of its page, not by a list of names | 0 | 1 |
 | 1103 | The README names the approach, links the case study and credits its sources | 0 | 1 |
 
@@ -20,24 +20,24 @@ flowchart TD
 ```
 
 - 🧩 **1101 — The Frontier guard refuses a shell command only on the name frontier.md** · `vault/raw/2026-11-28/2135/cases/case-1101.md`
-  - [ ] update `rule-frontier-hook` — the hook refuses a shell command only where frontier.md stands as a name of its own
-  - [ ] update `estimate-frontier-hook-refuses-a-shell-command-on-the-frontier` — the Criterion replaced whole — a command is refused only where frontier.md stands as a name of its own
+  - [x] update `rule-frontier-hook` — the hook refuses a shell command only where frontier.md stands as a name of its own
+  - [x] update `estimate-frontier-hook-refuses-a-shell-command-on-the-frontier` — the Criterion replaced whole — a command is refused only where frontier.md stands as a name of its own
   - [x] `.guppi/guppi/frontierguard.py`: `names_frontier` searches the command by `re.compile(name_pattern(FRONTIER), re.IGNORECASE)`, `name_pattern` imported from `.guppi/guppi/casecheck.py`; the docstring of the module and of `names_frontier` say that the name stands as a name of its own, with no letter, digit, `_` or `-` right before or after it, so the path of a page whose slug ends in `frontier` passes, each pointer in a bracket at the end of its sentence.
   - [x] `.guppi/tests/test_frontierguard.py`: a `Bash` `cat` and a `PowerShell` `Get-Content` of `vault/wiki/estimates/estimate-hi-writes-frontier.md` exit 0 with no line on stderr and no line in the event log; one test runs `names_frontier` and `re.search(casecheck.name_pattern("frontier.md"), command, re.IGNORECASE)` over that path, the session path, `FRONTIER.MD`, `frontier.md.bak` and `-ffrontier.md` and asserts they answer alike; the docstring of the module names the change; the tests that stand pass unchanged.
-  - [ ] 🔍 read `estimate-frontier-hook-refuses-a-shell-command-on-the-frontier`
+  - [x] read `estimate-frontier-hook-refuses-a-shell-command-on-the-frontier`
 - 🧩 **1102 — A sprint keeps plain Case ids by the origin of its page, not by a list of names** · `vault/raw/2026-11-28/2135/cases/case-1102.md`
-  - [ ] update `rule-ratification` — a sprint keeps plain Case ids by the origin of its live page, and no list of the names of sprints stands
-  - [ ] update `estimate-ratification-case-id-carries-the-sprint` — the Criterion replaced whole — a sprint keeps plain ids by the origin of its live page, not by the list PLAIN_SPRINTS; the reading of the Renders waits for the librarian's run
+  - [x] update `rule-ratification` — a sprint keeps plain Case ids by the origin of its live page, and no list of the names of sprints stands
+  - [x] update `estimate-ratification-case-id-carries-the-sprint` — the Criterion replaced whole — a sprint keeps plain ids by the origin of its live page, not by the list PLAIN_SPRINTS; the reading of the Renders waits for the librarian's run
   - [x] `.guppi/guppi/caseid.py`: `PLAIN_SPRINTS` and `is_plain` go; a new function `keeps_plain_ids(project_dir, sprint)` returns True when the live page `vault/wiki/entities/<SPRINT_PAGE><sprint>.md` stands, its prefix `SPRINT_PAGE` imported inside the function from `.guppi/guppi/ledger.py`, the one judgment of a sprint page, and its `origin`, read by `read_page` of `.guppi/guppi/pages.py`, matches `ORIGIN_CASE` of `.guppi/guppi/lint.py`, imported inside the function, with a Case id whose `parse` has no sprint, and False otherwise; `next_id` counts the plain ids only when its sprint is None; `run` passes None to `next_id` when `keeps_plain_ids` answers True for the open sprint; the docstring of the module and of `next_id` say that a sprint keeps plain ids by the `origin` of its live page, each pointer in a bracket at the end of its sentence.
   - [x] `.guppi/tests/test_caseid.py`: `test_next_id_counts_the_sprint_or_the_plain_ids` asserts `next_id("plugin", ids) == "plugin-1"` in place of `"787"`; `test_next_of_the_sprint_plugin_stays_plain` writes `vault/wiki/entities/entity-sprint-plugin.md` with an `origin` of a plain Case id and still expects `792` and `793`; new tests assert that `keeps_plain_ids` answers False with no page, for an `origin` of a sprint id such as `#case-kir-a-1`, and for an `origin` of the form `#L<n>`, and that `guppi caseid --next` prints `plugin-1` for sprint `plugin` with no sprint page.
   - [x] `.guppi/tests/test_casecheck.py`: `test_subagent_shape_new_number_and_the_command_give_the_same_id` writes `vault/wiki/entities/entity-sprint-plugin.md` with an `origin` of a plain Case id, so that the command still prints `13`.
-  - [ ] `uv run --project .guppi guppi render`: `vault/wiki/ratification.md`
+  - [x] `uv run --project .guppi guppi render`: `vault/wiki/ratification.md`
   - [ ] 🔍 read `estimate-ratification-case-id-carries-the-sprint`
 - 🧩 **1103 — The README names the approach, links the case study and credits its sources** · `vault/raw/2026-11-28/2135/cases/case-1103.md`
   - [x] `README.md`: the opening names the approach with two sentences on the lean, a line links `plugin/case-study.md`, and a section `## Acknowledgements` before `## License` credits superpowers and the skills of Matt Pocock.
   - [x] `plugin/case-study.md`: added to git as it stands.
-  - [ ] update `entity-guppi-repository` — README.md names the approach, links plugin/case-study.md and credits superpowers and the skills of Matt Pocock
-  - [ ] create `estimate-guppi-repository-readme-names-the-approach-and-its-sources` — Whether README.md calls GUPPI spec-driven with a lean to decision-driven development and explains it, links the case study and credits superpowers and the skills of Matt Pocock, as the person confirms
+  - [x] update `entity-guppi-repository` — README.md names the approach, links plugin/case-study.md and credits superpowers and the skills of Matt Pocock
+  - [x] create `estimate-guppi-repository-readme-names-the-approach-and-its-sources` — Whether README.md calls GUPPI spec-driven with a lean to decision-driven development and explains it, links the case study and credits superpowers and the skills of Matt Pocock, as the person confirms
   - [ ] 🔍 read `estimate-guppi-repository-readme-names-the-approach-and-its-sources` — Whether README.md calls GUPPI spec-driven with a lean to decision-driven development and explains it, links the case study and credits superpowers and the skills of Matt Pocock, as the person confirms
 
 ## Case 1101 — The Frontier guard refuses a shell command only on the name frontier.md
@@ -96,11 +96,11 @@ update:
 ```
 
 ```tasks
-- [ ] update `rule-frontier-hook`
-- [ ] update `estimate-frontier-hook-refuses-a-shell-command-on-the-frontier`
+- [x] update `rule-frontier-hook`
+- [x] update `estimate-frontier-hook-refuses-a-shell-command-on-the-frontier`
 - [x] `.guppi/guppi/frontierguard.py`: `names_frontier` searches the command by `re.compile(name_pattern(FRONTIER), re.IGNORECASE)`, `name_pattern` imported from `.guppi/guppi/casecheck.py`; the docstring of the module and of `names_frontier` say that the name stands as a name of its own, with no letter, digit, `_` or `-` right before or after it, so the path of a page whose slug ends in `frontier` passes, each pointer in a bracket at the end of its sentence.
 - [x] `.guppi/tests/test_frontierguard.py`: a `Bash` `cat` and a `PowerShell` `Get-Content` of `vault/wiki/estimates/estimate-hi-writes-frontier.md` exit 0 with no line on stderr and no line in the event log; one test runs `names_frontier` and `re.search(casecheck.name_pattern("frontier.md"), command, re.IGNORECASE)` over that path, the session path, `FRONTIER.MD`, `frontier.md.bak` and `-ffrontier.md` and asserts they answer alike; the docstring of the module names the change; the tests that stand pass unchanged.
-- [ ] read `estimate-frontier-hook-refuses-a-shell-command-on-the-frontier`
+- [x] read `estimate-frontier-hook-refuses-a-shell-command-on-the-frontier`
 ```
 
 ## Case 1102 — A sprint keeps plain Case ids by the origin of its page, not by a list of names
@@ -168,12 +168,12 @@ update:
 ```
 
 ```tasks
-- [ ] update `rule-ratification`
-- [ ] update `estimate-ratification-case-id-carries-the-sprint`
+- [x] update `rule-ratification`
+- [x] update `estimate-ratification-case-id-carries-the-sprint`
 - [x] `.guppi/guppi/caseid.py`: `PLAIN_SPRINTS` and `is_plain` go; a new function `keeps_plain_ids(project_dir, sprint)` returns True when the live page `vault/wiki/entities/<SPRINT_PAGE><sprint>.md` stands, its prefix `SPRINT_PAGE` imported inside the function from `.guppi/guppi/ledger.py`, the one judgment of a sprint page, and its `origin`, read by `read_page` of `.guppi/guppi/pages.py`, matches `ORIGIN_CASE` of `.guppi/guppi/lint.py`, imported inside the function, with a Case id whose `parse` has no sprint, and False otherwise; `next_id` counts the plain ids only when its sprint is None; `run` passes None to `next_id` when `keeps_plain_ids` answers True for the open sprint; the docstring of the module and of `next_id` say that a sprint keeps plain ids by the `origin` of its live page, each pointer in a bracket at the end of its sentence.
 - [x] `.guppi/tests/test_caseid.py`: `test_next_id_counts_the_sprint_or_the_plain_ids` asserts `next_id("plugin", ids) == "plugin-1"` in place of `"787"`; `test_next_of_the_sprint_plugin_stays_plain` writes `vault/wiki/entities/entity-sprint-plugin.md` with an `origin` of a plain Case id and still expects `792` and `793`; new tests assert that `keeps_plain_ids` answers False with no page, for an `origin` of a sprint id such as `#case-kir-a-1`, and for an `origin` of the form `#L<n>`, and that `guppi caseid --next` prints `plugin-1` for sprint `plugin` with no sprint page.
 - [x] `.guppi/tests/test_casecheck.py`: `test_subagent_shape_new_number_and_the_command_give_the_same_id` writes `vault/wiki/entities/entity-sprint-plugin.md` with an `origin` of a plain Case id, so that the command still prints `13`.
-- [ ] `uv run --project .guppi guppi render`: `vault/wiki/ratification.md`
+- [x] `uv run --project .guppi guppi render`: `vault/wiki/ratification.md`
 - [ ] read `estimate-ratification-case-id-carries-the-sprint`
 ```
 
@@ -232,7 +232,7 @@ update:
 ```tasks
 - [x] `README.md`: the opening names the approach with two sentences on the lean, a line links `plugin/case-study.md`, and a section `## Acknowledgements` before `## License` credits superpowers and the skills of Matt Pocock.
 - [x] `plugin/case-study.md`: added to git as it stands.
-- [ ] update `entity-guppi-repository`
-- [ ] create `estimate-guppi-repository-readme-names-the-approach-and-its-sources`
+- [x] update `entity-guppi-repository`
+- [x] create `estimate-guppi-repository-readme-names-the-approach-and-its-sources`
 - [ ] read `estimate-guppi-repository-readme-names-the-approach-and-its-sources`
 ```

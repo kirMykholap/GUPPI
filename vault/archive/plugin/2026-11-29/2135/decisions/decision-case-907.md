@@ -1,8 +1,9 @@
 ---
 type: decision
 case: "907"
-status: current
+status: archived
 defer: ["[[rule-ratification]]"]
+superseded_by: ["[[decision-case-1102]]"]
 origin: raw/2026-10-29/1930/ledger.md#case-907
 sprint: plugin
 created: 2026-10-29
@@ -26,3 +27,6 @@ Remove PLAIN_SPRINTS from .guppi/guppi/caseid.py after sprint plugin closes, so 
 ## History
 
 - 2026-10-29 created · raw/2026-10-29/1930/ledger.md#case-907
+- 2026-11-29 superseded by decision-case-1102 · [[decision-case-1102]]
+- 2026-11-29 archived · superseded
+- 2026-11-29 archived · cleanup

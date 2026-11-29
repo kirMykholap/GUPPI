@@ -13726,3 +13726,26 @@ instruction. The global feed; a page's own `## History` is the per-page view.
 - 2026-11-28 lessons/lesson-chat-replies-written-in-english-in-plan-mode created · raw/2026-11-28/2034/ledger.md#L5 · generate
 - 2026-11-28 rules/rule-clean-branch status: draft → built · cascade · generate
 - 2026-11-28 rules/rule-skill-hi status: draft → built · cascade · generate
+- 2026-11-29 decisions/decision-case-1101 created · raw/2026-11-28/2135/ledger.md#case-1101 · generate
+- 2026-11-29 rules/rule-frontier-hook updated: the hook refuses a shell command only where frontier.md stands as a name of its own · [[decision-case-1101]] · generate
+- 2026-11-29 estimates/estimate-frontier-hook-refuses-a-shell-command-on-the-frontier updated: the Criterion replaced whole — a command is refused only where frontier.md stands as a name of its own · [[decision-case-1101]] · generate
+- 2026-11-29 decisions/decision-case-1102 created · raw/2026-11-28/2135/ledger.md#case-1102 · generate
+- 2026-11-29 decisions/decision-case-907 superseded by decision-case-1102 · [[decision-case-1102]] · generate
+- 2026-11-29 rules/rule-ratification defer by decision-case-907 superseded · [[decision-case-1102]] · generate
+- 2026-11-29 rules/rule-ratification updated: a sprint keeps plain Case ids by the origin of its live page, and no list of the names of sprints stands · [[decision-case-1102]] · generate
+- 2026-11-29 estimates/estimate-ratification-case-id-carries-the-sprint updated: the Criterion replaced whole — a sprint keeps plain ids by the origin of its live page, not by the list PLAIN_SPRINTS; the reading of the Renders waits for the librarian's run · [[decision-case-1102]] · generate
+- 2026-11-29 decisions/decision-case-1103 created · raw/2026-11-28/2135/ledger.md#case-1103 · generate
+- 2026-11-29 entities/entity-guppi-repository updated: README.md names the approach, links plugin/case-study.md and credits superpowers and the skills of Matt Pocock · [[decision-case-1103]] · generate
+- 2026-11-29 estimates/estimate-guppi-repository-readme-names-the-approach-and-its-sources created · [[decision-case-1103]] · generate
+- 2026-11-29 entities/entity-guppi-repository estimate estimate-guppi-repository-readme-names-the-approach-and-its-sources added · [[decision-case-1103]] · generate
+- 2026-11-29 estimates/estimate-frontier-hook-refuses-a-shell-command-on-the-frontier status: pending → passed · raw/2026-11-28/2135/ledger.md#L7 · generate
+- 2026-11-29 lessons/lesson-orchestration-frontier-closer-edited-at-the-tail-alone created · raw/2026-11-28/2135/ledger.md#L8 · generate
+- 2026-11-29 lessons/lesson-orchestration-batch-showing-copies-the-fence-of-the-wrong-case created · raw/2026-11-28/2135/ledger.md#L9 · generate
+- 2026-11-29 insights/insight-orchestration-frontier-closer-leaves-the-box-open updated: child lesson-orchestration-frontier-closer-edited-at-the-tail-alone added, status actioned to open (synthesis) · raw/2026-11-28/2135/ledger.md#L8 · generate
+- 2026-11-29 lessons/lesson-orchestration-frontier-closer-edited-at-the-tail-alone updated: clustered under insight-orchestration-frontier-closer-leaves-the-box-open (synthesis) · raw/2026-11-28/2135/ledger.md#L8 · generate
+- 2026-11-29 insights/insight-orchestration-writes-from-its-own-reading updated: child lesson-orchestration-batch-showing-copies-the-fence-of-the-wrong-case added, status actioned to open (synthesis) · raw/2026-11-28/2135/ledger.md#L9 · generate
+- 2026-11-29 lessons/lesson-orchestration-batch-showing-copies-the-fence-of-the-wrong-case updated: clustered under insight-orchestration-writes-from-its-own-reading (synthesis) · raw/2026-11-28/2135/ledger.md#L9 · generate
+- 2026-11-29 entities/entity-guppi-repository status: built → draft · cascade · generate
+- 2026-11-29 rules/rule-ratification status: built → draft · cascade · generate
+- 2026-11-29 decisions/decision-case-907 archived · superseded · generate
+- 2026-11-29 decisions/decision-case-907 archived · cleanup

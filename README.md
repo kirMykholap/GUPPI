@@ -5,6 +5,13 @@
 A harness for Claude Code in which nothing in the code or its docs changes without a decision you
 ratified, and an Obsidian vault in the repository is the project's memory.
 
+GUPPI is a harness for spec-driven development that leans toward decision-driven development. The
+plan that the agent carries out is built from decisions you ratify one at a time. Each decision
+keeps its options, your answer and its check.
+
+How one decision went from a question to the code, with its numbers:
+[the case study](plugin/case-study.md).
+
 GUPPI ships as a Claude Code plugin. It adds hooks, skills, agents and a small Python package to a
 project, and runs each working session through a fixed order: plan, ratify, build, review, record.
 
@@ -221,6 +228,16 @@ Pull requests into `main` are welcome. CI runs the tests, the vault checks and t
 each pull request. The owner reviews each one with `/pr-review`, as one Case to ratify whole. The
 one rule holds for contributions too: a change to the code or the docs comes with the decision
 that ratifies it.
+
+## Acknowledgements
+
+GUPPI draws on two projects:
+
+- [superpowers](https://github.com/obra/superpowers) by Jesse Vincent, a framework of agent skills
+  and a method of development with them;
+- [the skills of Matt Pocock](https://github.com/mattpocock/skills), from which GUPPI takes
+  `grill-me`, the round of questions behind every Case, and `wait-what`, the plain re-explanation
+  of a reply.
 
 ## License
 

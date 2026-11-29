@@ -804,6 +804,13 @@ def test_subagent_shape_new_number_and_the_command_give_the_same_id(working):
 
     sprint = working / "vault" / "wiki" / "sprint.md"
     sprint.write_text("# Sprint\n\n## plugin\n", encoding="utf-8")
+    # the live page whose origin names a plain Case id keeps the ids plain (case 1102)
+    page = working / "vault" / "wiki" / "entities" / "entity-sprint-plugin.md"
+    page.parent.mkdir(parents=True, exist_ok=True)
+    page.write_text(
+        "---\ntype: entity\norigin: raw/2026-10-10/1713/ledger.md#case-756.1\n---\n",
+        encoding="utf-8",
+    )
     ledger(working, "decision[case 9][update][rule-x]{ref:rule-x}")
     plan = working / "home" / ".claude" / "plans" / "plan.md"
     casecheck.write_store(plan, {"12": {"agent_id": "a"}})

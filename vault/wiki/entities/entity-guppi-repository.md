@@ -2,7 +2,7 @@
 type: entity
 kind: Leaf
 purpose: The repository of GUPPI on GitHub, with rules of its own that a repository of another person who uses GUPPI need not share
-status: draft
+status: built
 parent: "[[entity-guppi]]"
 estimates: ["[[estimate-guppi-repository-remote-on-github]]", "[[estimate-guppi-repository-keeps-the-development-project]]", "[[estimate-guppi-repository-stops-in-the-merge-tasks]]", "[[estimate-guppi-repository-carries-the-mit-license]]", "[[estimate-guppi-repository-readme-shows-the-path-of-a-decision]]", "[[estimate-guppi-repository-readme-shows-the-first-sketch]]", "[[estimate-guppi-repository-readme-names-the-approach-and-its-sources]]"]
 rules: ["[[rule-clean-branch]]", "[[rule-github-repository]]"]
@@ -40,3 +40,4 @@ The repository of GUPPI on GitHub, as a thing of its own. Its rules are `rule-gi
 - 2026-11-29 updated: README.md names the approach, links plugin/case-study.md and credits superpowers and the skills of Matt Pocock · [[decision-case-1103]]
 - 2026-11-29 estimate estimate-guppi-repository-readme-names-the-approach-and-its-sources added · [[decision-case-1103]]
 - 2026-11-29 status: built → draft · cascade
+- 2026-11-29 status: draft → built · cascade

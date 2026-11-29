@@ -1,11 +1,11 @@
 ---
 type: estimate
 kind: QA
-status: pending
+status: passed
 target: "[[rule-ratification]]"
 purpose: Whether every reader of a Case id takes an id that carries its sprint and a plain id alike, and guppi caseid --next --session <stamp> prints and holds the next id of the open sprint, which the main agent runs only for the id of a new top-level Case and never to check an id, and prints no id without --session or without the plan file of the session
 method: "uv run --project .guppi pytest .guppi/tests/test_caseid.py; by hand, after the librarian's run of the session that replaces this Criterion: the Render of rule-orchestration in vault/wiki/orchestration.md and the Render of rule-ratification in vault/wiki/ratification.md read against the Criterion"
-checked: 2026-10-30
+checked: 2026-11-29
 origin: raw/2026-10-12/2349/ledger.md#case-788.2
 sprint: plugin
 created: 2026-10-12
@@ -35,7 +35,7 @@ A Case id of a sprint that keeps no plain ids is the sprint id, a hyphen and the
 
 ## Result
 
-2026-10-30, Retro of session 0304, uv run --project .guppi pytest .guppi/tests/test_caseid.py, vault/wiki/orchestration.md and vault/wiki/ratification.md read against the Criterion of case 922: tests passed; ratification.md gives the sprint id form, PLAIN_SPRINTS keeping plain ids to their close with, in the repository of GUPPI, the sprints migration and plugin, every reader taking both forms, no id renamed, and caseid --next printing no id without --session or the plan file; orchestration.md has the plan file created first, the command run only for the id of a new top-level Case, once each, and the opening Case's id set by /sprint-open
+2026-11-29, /hi of session 0238, uv run --project .guppi pytest .guppi/tests/test_caseid.py, then vault/wiki/orchestration.md and vault/wiki/ratification.md read against the Criterion after the librarian's run of session 2135: 25 passed; ratification.md gives the sprint id form such as case kir-plugin-12.1, plain ids kept to the close by a sprint whose live page entity-sprint-<id> has an origin naming a Case with no sprint part (cases 788.2, 1102), no PLAIN_SPRINTS, every reader taking both forms, no id renamed, and caseid --next --session printing no id without --session or the plan file; orchestration.md has the plan file created with its title line before the first run, the command run only for the id of a new top-level Case, once each, never to check an id, and the opening Case's id set by /sprint-open
 
 ## History
 
@@ -57,3 +57,4 @@ A Case id of a sprint that keeps no plain ids is the sprint id, a hyphen and the
 - 2026-10-30 updated: the Criterion replaced whole — a sentence states that, in the repository of GUPPI, PLAIN_SPRINTS names the sprints opened before sprint ids came in · [[decision-case-922]]
 - 2026-10-30 status: pending → passed · raw/2026-10-30/0304/ledger.md#L37
 - 2026-11-29 updated: the Criterion replaced whole — a sprint keeps plain ids by the origin of its live page, not by the list PLAIN_SPRINTS; the reading of the Renders waits for the librarian's run · [[decision-case-1102]]
+- 2026-11-29 status: pending → passed · raw/2026-11-29/0238/ledger.md#L1

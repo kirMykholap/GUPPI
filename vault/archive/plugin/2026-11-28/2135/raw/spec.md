@@ -7,8 +7,8 @@
 | Case | Name | ⛔ open stops | 🔍 open checks |
 |---|---|---|---|
 | 1101 | The Frontier guard refuses a shell command only on the name frontier.md | 0 | 0 |
-| 1102 | A sprint keeps plain Case ids by the origin of its page, not by a list of names | 0 | 1 |
-| 1103 | The README names the approach, links the case study and credits its sources | 0 | 1 |
+| 1102 | A sprint keeps plain Case ids by the origin of its page, not by a list of names | 0 | 0 |
+| 1103 | The README names the approach, links the case study and credits its sources | 0 | 0 |
 
 ```mermaid
 flowchart TD
@@ -32,13 +32,13 @@ flowchart TD
   - [x] `.guppi/tests/test_caseid.py`: `test_next_id_counts_the_sprint_or_the_plain_ids` asserts `next_id("plugin", ids) == "plugin-1"` in place of `"787"`; `test_next_of_the_sprint_plugin_stays_plain` writes `vault/wiki/entities/entity-sprint-plugin.md` with an `origin` of a plain Case id and still expects `792` and `793`; new tests assert that `keeps_plain_ids` answers False with no page, for an `origin` of a sprint id such as `#case-kir-a-1`, and for an `origin` of the form `#L<n>`, and that `guppi caseid --next` prints `plugin-1` for sprint `plugin` with no sprint page.
   - [x] `.guppi/tests/test_casecheck.py`: `test_subagent_shape_new_number_and_the_command_give_the_same_id` writes `vault/wiki/entities/entity-sprint-plugin.md` with an `origin` of a plain Case id, so that the command still prints `13`.
   - [x] `uv run --project .guppi guppi render`: `vault/wiki/ratification.md`
-  - [ ] 🔍 read `estimate-ratification-case-id-carries-the-sprint`
+  - [x] read `estimate-ratification-case-id-carries-the-sprint`
 - 🧩 **1103 — The README names the approach, links the case study and credits its sources** · `vault/raw/2026-11-28/2135/cases/case-1103.md`
   - [x] `README.md`: the opening names the approach with two sentences on the lean, a line links `plugin/case-study.md`, and a section `## Acknowledgements` before `## License` credits superpowers and the skills of Matt Pocock.
   - [x] `plugin/case-study.md`: added to git as it stands.
   - [x] update `entity-guppi-repository` — README.md names the approach, links plugin/case-study.md and credits superpowers and the skills of Matt Pocock
   - [x] create `estimate-guppi-repository-readme-names-the-approach-and-its-sources` — Whether README.md calls GUPPI spec-driven with a lean to decision-driven development and explains it, links the case study and credits superpowers and the skills of Matt Pocock, as the person confirms
-  - [ ] 🔍 read `estimate-guppi-repository-readme-names-the-approach-and-its-sources` — Whether README.md calls GUPPI spec-driven with a lean to decision-driven development and explains it, links the case study and credits superpowers and the skills of Matt Pocock, as the person confirms
+  - [x] read `estimate-guppi-repository-readme-names-the-approach-and-its-sources` — Whether README.md calls GUPPI spec-driven with a lean to decision-driven development and explains it, links the case study and credits superpowers and the skills of Matt Pocock, as the person confirms
 
 ## Case 1101 — The Frontier guard refuses a shell command only on the name frontier.md
 
@@ -174,7 +174,7 @@ update:
 - [x] `.guppi/tests/test_caseid.py`: `test_next_id_counts_the_sprint_or_the_plain_ids` asserts `next_id("plugin", ids) == "plugin-1"` in place of `"787"`; `test_next_of_the_sprint_plugin_stays_plain` writes `vault/wiki/entities/entity-sprint-plugin.md` with an `origin` of a plain Case id and still expects `792` and `793`; new tests assert that `keeps_plain_ids` answers False with no page, for an `origin` of a sprint id such as `#case-kir-a-1`, and for an `origin` of the form `#L<n>`, and that `guppi caseid --next` prints `plugin-1` for sprint `plugin` with no sprint page.
 - [x] `.guppi/tests/test_casecheck.py`: `test_subagent_shape_new_number_and_the_command_give_the_same_id` writes `vault/wiki/entities/entity-sprint-plugin.md` with an `origin` of a plain Case id, so that the command still prints `13`.
 - [x] `uv run --project .guppi guppi render`: `vault/wiki/ratification.md`
-- [ ] read `estimate-ratification-case-id-carries-the-sprint`
+- [x] read `estimate-ratification-case-id-carries-the-sprint`
 ```
 
 ## Case 1103 — The README names the approach, links the case study and credits its sources
@@ -234,5 +234,5 @@ update:
 - [x] `plugin/case-study.md`: added to git as it stands.
 - [x] update `entity-guppi-repository`
 - [x] create `estimate-guppi-repository-readme-names-the-approach-and-its-sources`
-- [ ] read `estimate-guppi-repository-readme-names-the-approach-and-its-sources`
+- [x] read `estimate-guppi-repository-readme-names-the-approach-and-its-sources`
 ```

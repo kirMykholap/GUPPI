@@ -1,10 +1,11 @@
 ---
 type: estimate
 kind: QA
-status: pending
+status: passed
 target: "[[entity-guppi-repository]]"
 purpose: Whether README.md calls GUPPI spec-driven with a lean to decision-driven development and explains it, links the case study and credits superpowers and the skills of Matt Pocock, as the person confirms
 method: "by hand, after the handoff of the session whose Work Mode writes the new text of README.md: the person's answer on README.md, read at the root of the branch of that session at a /hi after that handoff; the estimate line keeps the person's answer"
+checked: 2026-11-29
 origin: raw/2026-11-28/2135/ledger.md#case-1103
 sprint: plugin
 created: 2026-11-28
@@ -25,6 +26,11 @@ The opening of `README.md` calls GUPPI a harness for spec-driven development tha
 **－** No section that `README.md` holds today is removed.
 **－** `README.md` holds no count from `plugin/case-study.md`.
 
+## Result
+
+2026-11-29, /hi of session 0238, the person's answer "ok" on README.md as shown at that /hi: the opening, lines 8–13, with the approach in two sentences and the link to plugin/case-study.md, and ## Acknowledgements, lines 232–240, with superpowers by Jesse Vincent and the skills of Matt Pocock (grill-me, wait-what)
+
 ## History
 
 - 2026-11-29 created · [[decision-case-1103]]
+- 2026-11-29 status: pending → passed · raw/2026-11-29/0238/ledger.md#L4

@@ -13749,3 +13749,12 @@ instruction. The global feed; a page's own `## History` is the per-page view.
 - 2026-11-29 rules/rule-ratification status: built → draft · cascade · generate
 - 2026-11-29 decisions/decision-case-907 archived · superseded · generate
 - 2026-11-29 decisions/decision-case-907 archived · cleanup
+- 2026-11-29 estimates/estimate-ratification-case-id-carries-the-sprint status: pending → passed · raw/2026-11-29/0238/ledger.md#L1 · generate
+- 2026-11-29 decisions/decision-case-1104 created · raw/2026-11-29/0238/ledger.md#case-1104 · generate
+- 2026-11-29 estimates/estimate-sprint-plugin-retro-loads-in-the-cli updated: the Criterion replaced whole — the reading takes a call after the allowed-tools line of /retro, in a project whose skill holds that line; the method set again with the same limits · [[decision-case-1104]] · generate
+- 2026-11-29 decisions/decision-case-1105 created · raw/2026-11-29/0238/ledger.md#case-1105 · generate
+- 2026-11-29 estimates/estimate-sprint-plugin-setup-takes-a-main-branch-other-than-main updated: the Criterion replaced whole — the trial takes a copy written after the fix of the shipped Estimates, and the rendered files that take the branch name include the /hi skill and the librarian's instructions; the method set again in its words · [[decision-case-1105]] · generate
+- 2026-11-29 estimates/estimate-guppi-repository-readme-names-the-approach-and-its-sources status: pending → passed · raw/2026-11-29/0238/ledger.md#L4 · generate
+- 2026-11-29 lessons/lesson-case-build-kept-a-method-whose-event-had-come created · raw/2026-11-29/0238/ledger.md#L5 · generate
+- 2026-11-29 entities/entity-guppi-repository status: draft → built · cascade · generate
+- 2026-11-29 rules/rule-ratification status: draft → built · cascade · generate

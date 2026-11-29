@@ -2,7 +2,7 @@
 type: rule
 kind: MOC
 purpose: "Prevents an agent of a working session from acting without the one rule and the form of the ledger lines: the one rule, the form of the ledger lines, atomicity and the harness stand in ratification.md, which /hi loads and case-guppi reads"
-status: draft
+status: built
 enforcement: render
 implementation_ref: [.guppi/guppi/caseid.py, .guppi/tests/test_caseid.py]
 governs: vault/wiki/ratification.md
@@ -85,3 +85,4 @@ The harness — hooks, skills, agents, `settings.json`, `CLAUDE.md`, this file, 
 - 2026-11-29 defer by decision-case-907 superseded · [[decision-case-1102]]
 - 2026-11-29 updated: a sprint keeps plain Case ids by the origin of its live page, and no list of the names of sprints stands · [[decision-case-1102]]
 - 2026-11-29 status: built → draft · cascade
+- 2026-11-29 status: draft → built · cascade

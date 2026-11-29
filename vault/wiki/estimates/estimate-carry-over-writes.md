@@ -6,6 +6,7 @@ target: "[[rule-carry-over]]"
 purpose: /carry writes the brief and the mark, runs guppi backlog, commits, makes the branch of the Spec at that commit, and runs nothing else
 method: "uv run --project .guppi guppi render --check; by hand, after a /carry of a session whose frontier.md holds an open line of the source stop: the tree, vault/wiki/brief.md, carry.md, vault/wiki/backlog.md, the commit and git branch read against the Criterion"
 checked: 2026-10-03
+deferred_by: ["[[decision-case-1108]]"]
 origin: raw/2026-09-16/1034/ledger.md#case-190.1
 sprint: migration
 created: 2026-09-16
@@ -55,3 +56,4 @@ The skill reads the tree. When the tree holds changes outside the session folder
 - 2026-10-15 reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]]
 - 2026-10-15 reworded: `make style` → `uv run --project .guppi guppi style` · [[decision-case-820.7]]
 - 2026-11-27 updated: the Criterion replaced whole — an open line of the source stop stays out of the brief · [[decision-case-1077.3]]
+- 2026-11-30 deferred · [[decision-case-1108]]

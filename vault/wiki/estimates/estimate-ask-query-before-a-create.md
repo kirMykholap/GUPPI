@@ -6,6 +6,7 @@ target: "[[rule-ask]]"
 purpose: Whether the vault query that case-guppi runs before a create without a ref, by the recipe of ask-guppi, opens with the rules and runs the index Grep of every other category with its pattern as written, finds an existing page by meaning in either language, and names the rule a proposal crosses and the state of a named slug
 method: "by hand, after the first build of case-guppi whose Case proposes a create without a ref and that runs on .claude/agents/ask-guppi.md rendered from the Render of rule-ask that runs every category whatever the question: the Grep, Glob and Read calls of that build, read in its agent transcript under ~/.claude/projects/ against the Criterion, and the context of its case file read with them, the transcript and the line numbers in the estimate line"
 checked: 2026-10-31
+deferred_by: ["[[decision-case-1108]]"]
 origin: raw/2026-10-04/0112/ledger.md#case-626.2
 sprint: migration
 created: 2026-10-04
@@ -40,3 +41,4 @@ The query opens with the Grep `^(purpose|deferred_by):` over `vault/wiki/rules/`
 - 2026-10-31 updated: the method reads the builds of Cases 787 and 804 in their transcripts and case files, the Criterion written back unchanged · [[decision-case-961.4]]
 - 2026-10-31 status: pending → failed · raw/2026-10-31/0431/ledger.md#L44
 - 2026-10-31 updated: the Criterion replaced whole — the query opens with the rules and runs every other index Grep with its pattern as written; the moment in the build is read by estimate-case-build-runs-the-vault-query-first · [[decision-case-970.2]]
+- 2026-11-30 deferred · [[decision-case-1108]]

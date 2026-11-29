@@ -6,8 +6,8 @@
 
 | Case | Name | ⛔ open stops | 🔍 open checks |
 |---|---|---|---|
-| 1104 | The check of /retro in the CLI is read again after its fix | 0 | 1 |
-| 1105 | The trial of a setup on master is read again on the fixed texts | 0 | 1 |
+| 1104 | The check of /retro in the CLI is read again after its fix | 0 | 0 |
+| 1105 | The trial of a setup on master is read again on the fixed texts | 0 | 0 |
 
 ```mermaid
 flowchart TD
@@ -18,10 +18,10 @@ flowchart TD
 
 - 🧩 **1104 — The check of /retro in the CLI is read again after its fix** · `vault/raw/2026-11-29/0238/cases/case-1104.md`
   - [x] update `estimate-sprint-plugin-retro-loads-in-the-cli` — the Criterion replaced whole — the reading takes a call after the allowed-tools line of /retro, in a project whose skill holds that line; the method set again with the same limits
-  - [ ] 🔍 read `estimate-sprint-plugin-retro-loads-in-the-cli`
+  - [x] read `estimate-sprint-plugin-retro-loads-in-the-cli`
 - 🧩 **1105 — The trial of a setup on master is read again on the fixed texts** · `vault/raw/2026-11-29/0238/cases/case-1105.md`
   - [x] update `estimate-sprint-plugin-setup-takes-a-main-branch-other-than-main` — the Criterion replaced whole — the trial takes a copy written after the fix of the shipped Estimates, and the rendered files that take the branch name include the /hi skill and the librarian's instructions; the method set again in its words
-  - [ ] 🔍 read `estimate-sprint-plugin-setup-takes-a-main-branch-other-than-main`
+  - [x] read `estimate-sprint-plugin-setup-takes-a-main-branch-other-than-main`
 
 ## Case 1104 — The check of /retro in the CLI is read again after its fix
 
@@ -66,7 +66,7 @@ update:
 
 ```tasks
 - [x] update `estimate-sprint-plugin-retro-loads-in-the-cli`
-- [ ] read `estimate-sprint-plugin-retro-loads-in-the-cli`
+- [x] read `estimate-sprint-plugin-retro-loads-in-the-cli`
 ```
 
 ## Case 1105 — The trial of a setup on master is read again on the fixed texts
@@ -119,5 +119,5 @@ update:
 
 ```tasks
 - [x] update `estimate-sprint-plugin-setup-takes-a-main-branch-other-than-main`
-- [ ] read `estimate-sprint-plugin-setup-takes-a-main-branch-other-than-main`
+- [x] read `estimate-sprint-plugin-setup-takes-a-main-branch-other-than-main`
 ```

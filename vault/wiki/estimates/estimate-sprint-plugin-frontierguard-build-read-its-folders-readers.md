@@ -1,11 +1,11 @@
 ---
 type: estimate
 kind: QA
-status: pending
+status: passed
 target: "[[entity-sprint-plugin]]"
 purpose: Whether a case-guppi build of the sprint plugin that adds a file outside vault/wiki/ makes and names in context each search and reading for the folders of the new file that rule-case-build sets, the root .gitignore included; passes once
 method: "by hand, after a case-guppi build of the sprint plugin whose Case adds a file outside vault/wiki/: its agent transcript under ~/.claude/projects/ searched by a Grep with lines of context for each search and reading of the Criterion, and its case file read for the list of them in its context; the transcript, the case file and the result in the estimate line"
-checked: 2026-11-04
+checked: 2026-11-29
 origin: raw/2026-11-03/1825/ledger.md#case-1019.3
 sprint: plugin
 created: 2026-11-03
@@ -29,9 +29,7 @@ That build searched `.guppi/guppi/`, `.claude/` and `vault/wiki/rules/` for the 
 
 ## Result
 
-2026-11-04, the person's decision, case 1025.1: the root folder holds both new files and git applies the root .gitignore to every file under it, so the root .gitignore is an ignore file of a folder that holds them, and the build did not read it; a reading of its lines in session 0358 found no pattern that matches either file.
-
-2026-11-03, Work Mode of session 1825, ~/.claude/projects/c--PROJECTS-GUPPI/c818d971-be31-4157-ab5d-802bd511827f/subagents/agent-aaf1016f261a07c9b.jsonl (606 lines, 2 matches of Build Case 1012) listed by its tool calls, and vault/archive/plugin/2026-11-02/2155/raw/cases/case-1012.md read: the build ran Greps of \.guppi/guppi and \.guppi/tests over {.guppi/guppi,.claude,vault/wiki/rules}/** (counts 81 and 52) and of the bare names guppi/ and tests/ (47 and 38), Greps of os\.walk|rglob\(|\.glob\(|iterdir\( over .guppi/guppi and .guppi/tests (29 files), read .guppi/.gitignore, ship.py and casecheck.py (tree_files, named_files), and its context (lines 8 and 10) names each search with its pattern, paths and count, each reader with why it stands; .guppi/guppi/ and .guppi/tests/ hold no .gitignore, and the root .gitignore was not read, judged here as no folder that holds the new files, git check-ignore printing neither file
+2026-11-29, the build of Case 1103 (agent-a80e6fc2d15baf4ba.jsonl of session 50a282c2) and vault/archive/plugin/2026-11-28/2135/raw/cases/case-1103.md, for the new plugin/case-study.md; the build of Case 1076 (session 0947) did not count, since its context says it read only tree_files of 77 walk hits over .guppi/: 1103 grepped plugin/|\bplugin\b over .guppi/guppi/ (4 files), .claude/ (1 file) and vault/wiki/rules/ (18 files), the root left out; it grepped os.walk|rglob|.glob(|iterdir over .guppi/guppi/ (15 files) and .guppi/tests/ (16 files), plus a Grep over .guppi for a walk that names plugin; it ran a Glob for plugin/.gitignore and read the root .gitignore; it read NAMED_IN of casecheck.py and changed_files of shellwrite.py, the one reader of every file, and its context names each search with pattern, paths and count, and says why no reader is made wrong
 
 ## History
 
@@ -39,3 +37,4 @@ That build searched `.guppi/guppi/`, `.claude/` and `vault/wiki/rules/` for the 
 - 2026-11-03 status: pending → passed · raw/2026-11-03/1825/ledger.md#L14
 - 2026-11-04 updated: failed by the person's decision: the root .gitignore is an ignore file of a folder that holds the new files, and the build did not read it · [[decision-case-1025.1]]
 - 2026-11-25 updated: the Criterion replaced whole — a fresh build read, since the build of Case 1012 cannot pass · [[decision-case-1057.4]]
+- 2026-11-30 status: pending → passed · raw/2026-11-29/1943/ledger.md#L15

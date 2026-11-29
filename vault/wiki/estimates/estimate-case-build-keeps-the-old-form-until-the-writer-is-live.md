@@ -6,6 +6,7 @@ target: "[[rule-case-build]]"
 purpose: Whether a Case that changes a reader and the text it reads, where the reader loses what it refuses before the text lands, keeps the old form in its then until the writer is measured live, and whether a Case that changes a test over a live file, or the code of a check it runs, while the same session changes that file, makes the test pass on the old text and the new until the text lands
 method: "by hand, after the first Case case-guppi builds under the Render of rule-case-build that names a test over a live file, which changes a reader in code and the text or the writer it reads, or a test of .guppi/tests/ or the code of a check it runs, and a live file the test reads: the then and tasks of that Case read against the Criterion, recorded in the estimate line"
 checked: 2026-10-13
+deferred_by: ["[[decision-case-1108]]"]
 origin: raw/2026-09-28/0000/ledger.md#case-473.2
 sprint: migration
 created: 2026-09-28
@@ -37,3 +38,4 @@ Where the reader refuses in between and what it refuses is lost, such as a hook 
 - 2026-10-14 status: pending → passed · raw/2026-10-13/2118/ledger.md#L2
 - 2026-10-15 reworded: `make lint` → `uv run --project .guppi guppi check` · [[decision-case-820.7]]
 - 2026-10-17 updated: the Criterion replaced whole — a test over a live file that the same session changes passes on the old text and the new until the text lands · [[decision-case-868]]
+- 2026-11-30 deferred · [[decision-case-1108]]

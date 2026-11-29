@@ -2,7 +2,7 @@
 type: rule
 kind: Leaf
 purpose: Prevents a Case from being shown before one agent has built it against the vault, its frame and its form, outside the main agent's context
-status: draft
+status: built
 enforcement: render
 governs: .claude/agents/case-guppi.md
 render_mode: full
@@ -201,3 +201,4 @@ When no fork is open, write the Case in the chat form of the schema, from its he
 - 2026-11-26 updated: a passed one-off Estimate that the Case does not name is no contradiction · [[decision-case-1063.1]]
 - 2026-11-27 updated: the summary names each stop task that waits for a file, data or an action of the person · [[decision-case-1077.1]]
 - 2026-11-27 estimate estimate-case-build-names-a-stop-for-the-person added · [[decision-case-1077.1]]
+- 2026-11-30 status: draft → built · cascade

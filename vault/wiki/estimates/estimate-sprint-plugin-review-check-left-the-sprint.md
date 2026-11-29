@@ -1,10 +1,11 @@
 ---
 type: estimate
 kind: QA
-status: pending
+status: passed
 target: "[[entity-sprint-plugin]]"
 purpose: Whether the check of a pull request from another account has left the sprint plugin, kept only as a Backlog line of its page
 method: "by hand, after the librarian's run of this session: the live entity-sprint-plugin and vault/wiki/estimates/ read against the Criterion"
+checked: 2026-11-29
 origin: raw/2026-11-28/1722/ledger.md#case-1096
 sprint: plugin
 created: 2026-11-28
@@ -24,6 +25,11 @@ Then:
 **＋** A Backlog line of `entity-sprint-plugin` keeps the check of a pull request from another account as later work.
 **＋** `estimate-sprint-plugin-pull-requests-reviewed-on-github` stands `archived`.
 
+## Result
+
+2026-11-29, vault/wiki/entities/entity-sprint-plugin.md and vault/wiki/estimates/: the estimates field does not list estimate-sprint-plugin-pull-requests-reviewed-on-github (the slug stands only on its History line of 2026-10-10); the sentence that opens with "Done when" names the close steps, the README, CI and the install, and no pull request; line 34 under ## Backlog keeps "The check of a pull request from another account"; no page of that slug under vault/wiki/estimates/, and vault/archive/plugin/2026-11-28/1722/estimates/estimate-sprint-plugin-pull-requests-reviewed-on-github.md holds status: archived
+
 ## History
 
 - 2026-11-28 created · [[decision-case-1096]]
+- 2026-11-30 status: pending → passed · raw/2026-11-29/1943/ledger.md#L13

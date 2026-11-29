@@ -13758,3 +13758,27 @@ instruction. The global feed; a page's own `## History` is the per-page view.
 - 2026-11-29 lessons/lesson-case-build-kept-a-method-whose-event-had-come created · raw/2026-11-29/0238/ledger.md#L5 · generate
 - 2026-11-29 entities/entity-guppi-repository status: draft → built · cascade · generate
 - 2026-11-29 rules/rule-ratification status: draft → built · cascade · generate
+- 2026-11-30 decisions/decision-case-1106 created · raw/2026-11-29/1943/ledger.md#case-1106 · generate
+- 2026-11-30 estimates/estimate-sprint-plugin-setup-takes-a-main-branch-other-than-main updated: taken up for one trial in the CLI on master, session 2026-11-29/1943 · [[decision-case-1106]] · generate
+- 2026-11-30 estimates/estimate-sprint-plugin-retro-loads-in-the-cli updated: taken up for one trial in the CLI on master, session 2026-11-29/1943 · [[decision-case-1106]] · generate
+- 2026-11-30 decisions/decision-case-1107 created · raw/2026-11-29/1943/ledger.md#case-1107 · generate
+- 2026-11-30 estimates/estimate-sprint-plugin-readings-due-taken-before-the-close created · [[decision-case-1107]] · generate
+- 2026-11-30 entities/entity-sprint-plugin estimate estimate-sprint-plugin-readings-due-taken-before-the-close added · [[decision-case-1107]] · generate
+- 2026-11-30 decisions/decision-case-1108 created · raw/2026-11-29/1943/ledger.md#case-1108 · generate
+- 2026-11-30 estimates/estimate-ask-query-before-a-create deferred · [[decision-case-1108]] · generate
+- 2026-11-30 estimates/estimate-case-build-runs-the-vault-query-first deferred · [[decision-case-1108]] · generate
+- 2026-11-30 estimates/estimate-case-build-keeps-the-old-form-until-the-writer-is-live deferred · [[decision-case-1108]] · generate
+- 2026-11-30 estimates/estimate-case-build-offers-a-page-for-code-no-page-covers deferred · [[decision-case-1108]] · generate
+- 2026-11-30 estimates/estimate-orchestration-acknowledging-reply-opens-with-stop-after-prespec deferred · [[decision-case-1108]] · generate
+- 2026-11-30 estimates/estimate-carry-over-writes deferred · [[decision-case-1108]] · generate
+- 2026-11-30 estimates/estimate-skill-pr-review-takes-a-pull-request-whole deferred · [[decision-case-1108]] · generate
+- 2026-11-30 estimates/estimate-sprint-plugin-setup-takes-a-main-branch-other-than-main status: pending → passed · raw/2026-11-29/1943/ledger.md#L11 · generate
+- 2026-11-30 estimates/estimate-sprint-plugin-retro-loads-in-the-cli status: pending → passed · raw/2026-11-29/1943/ledger.md#L12 · generate
+- 2026-11-30 estimates/estimate-sprint-plugin-review-check-left-the-sprint status: pending → passed · raw/2026-11-29/1943/ledger.md#L13 · generate
+- 2026-11-30 estimates/estimate-case-build-goes-on-after-a-live-compaction status: pending → passed · raw/2026-11-29/1943/ledger.md#L14 · generate
+- 2026-11-30 estimates/estimate-sprint-plugin-frontierguard-build-read-its-folders-readers status: pending → passed · raw/2026-11-29/1943/ledger.md#L15 · generate
+- 2026-11-30 estimates/estimate-compact-recall-reloads status: pending → passed · raw/2026-11-29/1943/ledger.md#L16 · generate
+- 2026-11-30 lessons/lesson-prespec-ask-guppi-glob-reached-the-archive created · raw/2026-11-29/1943/ledger.md#L17 · generate
+- 2026-11-30 rules/rule-ask status: draft → built · cascade · generate
+- 2026-11-30 rules/rule-case-build status: draft → built · cascade · generate
+- 2026-11-30 rules/rule-compact-recall status: draft → built · cascade · generate

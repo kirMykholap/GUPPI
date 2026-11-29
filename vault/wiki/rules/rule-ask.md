@@ -2,7 +2,7 @@
 type: rule
 kind: Leaf
 purpose: Prevents a create from being proposed without the vault having been asked whether it already holds the thing, or forbids it
-status: draft
+status: built
 enforcement: render
 governs: .claude/agents/ask-guppi.md
 render_mode: full
@@ -111,3 +111,4 @@ Where the caller's prompt names a trial, named by a ratified Case, of the hook o
 - 2026-10-31 updated: the vault query runs the index Grep of every category whatever the question, each pattern as written with no word added · [[decision-case-970.2]]
 - 2026-11-02 updated: at pre-spec, ask-guppi greps the code and the tests for the folder walks that read a new file of a Case · [[decision-case-995.2]]
 - 2026-11-03 updated: at pre-spec, ask-guppi greps and reads the code, the tests and the harness files as a finding needs, never reaching vault/archive/; the folder-walk Grep is no longer its one search of the code · [[decision-case-1015.1]]
+- 2026-11-30 status: draft → built · cascade

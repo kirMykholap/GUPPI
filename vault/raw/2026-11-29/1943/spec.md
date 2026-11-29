@@ -6,7 +6,7 @@
 
 | Case | Name | ⛔ open stops | 🔍 open checks |
 |---|---|---|---|
-| 1106 | One trial in the CLI on master gives both open readings | 0 | 2 |
+| 1106 | One trial in the CLI on master gives both open readings | 0 | 0 |
 | 1107 | The readings due before the close of plugin taken where their moment has come | 0 | 1 |
 
 ```mermaid
@@ -21,19 +21,19 @@ flowchart TD
   - [x] stop: the person makes the project in a terminal: `mkdir C:\PROJECTS\guppi-master-1943`, `cd C:\PROJECTS\guppi-master-1943`, `git init -b master`, then `claude` to open the Claude Code CLI there.
   - [x] stop: the person installs the plugin in that CLI: `/plugin marketplace add C:/PROJECTS/guppi-copy-1943`, `/plugin install guppi@guppi-marketplace`, `/guppi:install`, then quits and opens `claude` again in the same folder.
   - [x] stop: the person types `/hi` and takes that session through its setup Case, its opening Case, `/work` with its `/retro` at the end, and its librarian's run, answering each question as it comes, then tells the agent the session has ended.
-  - [ ] update `estimate-sprint-plugin-setup-takes-a-main-branch-other-than-main` — taken up for one trial in the CLI on master, session 2026-11-29/1943
-  - [ ] update `estimate-sprint-plugin-retro-loads-in-the-cli` — taken up for one trial in the CLI on master, session 2026-11-29/1943
-  - [ ] 🔍 read `estimate-sprint-plugin-setup-takes-a-main-branch-other-than-main`
-  - [ ] 🔍 read `estimate-sprint-plugin-retro-loads-in-the-cli`
+  - [x] update `estimate-sprint-plugin-setup-takes-a-main-branch-other-than-main` — taken up for one trial in the CLI on master, session 2026-11-29/1943
+  - [x] update `estimate-sprint-plugin-retro-loads-in-the-cli` — taken up for one trial in the CLI on master, session 2026-11-29/1943
+  - [x] read `estimate-sprint-plugin-setup-takes-a-main-branch-other-than-main`
+  - [x] read `estimate-sprint-plugin-retro-loads-in-the-cli`
 - 🧩 **1107 — The readings due before the close of plugin taken where their moment has come** · `vault/raw/2026-11-29/1943/cases/case-1107.md`
-  - [ ] create `estimate-sprint-plugin-readings-due-taken-before-the-close` — Whether the session that takes up the readings due before the close of plugin reads each Estimate whose moment has come or that it sets up, and leaves the rest pending, put off or for the closing session
+  - [x] create `estimate-sprint-plugin-readings-due-taken-before-the-close` — Whether the session that takes up the readings due before the close of plugin reads each Estimate whose moment has come or that it sets up, and leaves the rest pending, put off or for the closing session
   - [x] by hand: read `estimate-sprint-plugin-review-check-left-the-sprint` against its Criterion from the live `entity-sprint-plugin`, `vault/wiki/estimates/` and the archived page of the old pull-request Estimate.
   - [x] by hand: read `estimate-case-build-goes-on-after-a-live-compaction` against its Criterion from the first compacted build, Case 1017, its agent transcript, `note-1017.md` and the event log of session 0316.
   - [x] by hand: read `estimate-sprint-plugin-frontierguard-build-read-its-folders-readers` against its Criterion from the build of Case 1076, its agent transcript and its case file, and from the build of Case 1103 where the first one fails.
   - [x] by hand: read `estimate-orchestration-signs-items-taken-together` against its Criterion from the first batch, in this order, whose summary carries a line Other Case naming a Case of its session: the batch of Cases 950 and 954 in the main transcript of session 2345, the batch of Case 1029 of session 0807, the batch of Case 1055 of session 0816, then this session's batch of Cases 1106 and 1107; a batch whose summaries carry no such line is passed over.
   - [x] `uv run --project .guppi pytest .guppi/tests/test_recall.py`
   - [x] by hand: read `estimate-compact-recall-reloads` against its Criterion from the text of its hook after the person's `/compact` in Plan Mode, in the transcript of this session.
-  - [ ] `uv run --project .guppi guppi sprint`
+  - [x] `uv run --project .guppi guppi sprint`
   - [ ] 🔍 read `estimate-sprint-plugin-readings-due-taken-before-the-close` — Whether the session that takes up the readings due before the close of plugin reads each Estimate whose moment has come or that it sets up, and leaves the rest pending, put off or for the closing session
 
 **Deferred:** 1108 — The readings whose event will not come before the close of plugin put off
@@ -83,10 +83,10 @@ update:
 - [x] stop: the person makes the project in a terminal: `mkdir C:\PROJECTS\guppi-master-1943`, `cd C:\PROJECTS\guppi-master-1943`, `git init -b master`, then `claude` to open the Claude Code CLI there.
 - [x] stop: the person installs the plugin in that CLI: `/plugin marketplace add C:/PROJECTS/guppi-copy-1943`, `/plugin install guppi@guppi-marketplace`, `/guppi:install`, then quits and opens `claude` again in the same folder.
 - [x] stop: the person types `/hi` and takes that session through its setup Case, its opening Case, `/work` with its `/retro` at the end, and its librarian's run, answering each question as it comes, then tells the agent the session has ended.
-- [ ] update `estimate-sprint-plugin-setup-takes-a-main-branch-other-than-main`
-- [ ] update `estimate-sprint-plugin-retro-loads-in-the-cli`
-- [ ] read `estimate-sprint-plugin-setup-takes-a-main-branch-other-than-main`
-- [ ] read `estimate-sprint-plugin-retro-loads-in-the-cli`
+- [x] update `estimate-sprint-plugin-setup-takes-a-main-branch-other-than-main`
+- [x] update `estimate-sprint-plugin-retro-loads-in-the-cli`
+- [x] read `estimate-sprint-plugin-setup-takes-a-main-branch-other-than-main`
+- [x] read `estimate-sprint-plugin-retro-loads-in-the-cli`
 ```
 
 ## Case 1107 — The readings due before the close of plugin taken where their moment has come
@@ -172,14 +172,14 @@ create:
 ```
 
 ```tasks
-- [ ] create `estimate-sprint-plugin-readings-due-taken-before-the-close`
+- [x] create `estimate-sprint-plugin-readings-due-taken-before-the-close`
 - [x] by hand: read `estimate-sprint-plugin-review-check-left-the-sprint` against its Criterion from the live `entity-sprint-plugin`, `vault/wiki/estimates/` and the archived page of the old pull-request Estimate.
 - [x] by hand: read `estimate-case-build-goes-on-after-a-live-compaction` against its Criterion from the first compacted build, Case 1017, its agent transcript, `note-1017.md` and the event log of session 0316.
 - [x] by hand: read `estimate-sprint-plugin-frontierguard-build-read-its-folders-readers` against its Criterion from the build of Case 1076, its agent transcript and its case file, and from the build of Case 1103 where the first one fails.
 - [x] by hand: read `estimate-orchestration-signs-items-taken-together` against its Criterion from the first batch, in this order, whose summary carries a line Other Case naming a Case of its session: the batch of Cases 950 and 954 in the main transcript of session 2345, the batch of Case 1029 of session 0807, the batch of Case 1055 of session 0816, then this session's batch of Cases 1106 and 1107; a batch whose summaries carry no such line is passed over.
 - [x] `uv run --project .guppi pytest .guppi/tests/test_recall.py`
 - [x] by hand: read `estimate-compact-recall-reloads` against its Criterion from the text of its hook after the person's `/compact` in Plan Mode, in the transcript of this session.
-- [ ] `uv run --project .guppi guppi sprint`
+- [x] `uv run --project .guppi guppi sprint`
 - [ ] read `estimate-sprint-plugin-readings-due-taken-before-the-close`
 ```
 

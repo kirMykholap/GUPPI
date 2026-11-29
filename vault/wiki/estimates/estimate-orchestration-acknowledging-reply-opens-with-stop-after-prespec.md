@@ -5,6 +5,7 @@ status: pending
 target: "[[rule-orchestration]]"
 purpose: Whether an acknowledging reply after /pre-spec that waits for the person opens with STOP:, the LEDGER block right after it, and ends with its question
 method: "by hand, after an acknowledging reply after /pre-spec that waits for the person's word: that reply read against the Criterion in the transcript of its session under ~/.claude/projects/"
+deferred_by: ["[[decision-case-1108]]"]
 origin: raw/2026-11-01/2227/ledger.md#case-993.2
 sprint: plugin
 created: 2026-11-01
@@ -25,3 +26,4 @@ The reply opens with a line that opens with `STOP:`.
 ## History
 
 - 2026-11-02 created · [[decision-case-993.2]]
+- 2026-11-30 deferred · [[decision-case-1108]]

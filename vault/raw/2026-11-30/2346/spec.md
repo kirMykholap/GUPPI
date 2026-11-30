@@ -6,7 +6,7 @@
 
 | Case | Name | ⛔ open stops | 🔍 open checks |
 |---|---|---|---|
-| 1122 | The branch plugin takes in main and closes its merge line | 0 | 3 |
+| 1122 | The branch plugin takes in main and closes its merge line | 0 | 1 |
 
 ```mermaid
 flowchart TD
@@ -24,18 +24,18 @@ flowchart TD
   - [x] `git fetch origin`: bring in the commit of `main` that this session read.
   - [x] `git merge --no-ff --no-commit ab99ab9d424c23400de8090faacd70f6e6d79b73`: merge that commit into `plugin` without committing.
   - [x] `git diff --cached --name-only`: the merge stages no file; any output stops the run for the person.
-  - [ ] create `estimate-sprint-plugin-branch-holds-the-merge-of-main` — Whether the branch plugin holds the commit ab99ab9d424c23400de8090faacd70f6e6d79b73 of main through one merge commit that changed no file; read once
+  - [x] create `estimate-sprint-plugin-branch-holds-the-merge-of-main` — Whether the branch plugin holds the commit ab99ab9d424c23400de8090faacd70f6e6d79b73 of main through one merge commit that changed no file; read once
   - [x] `git commit -m "merge: main ab99ab9d424c23400de8090faacd70f6e6d79b73 into plugin — case 1122"`: commit the merge, the last task of this session after the other tasks of Case 1122.
-  - [ ] 🔍 read `estimate-sprint-plugin-branch-holds-the-merge-of-main` — Whether the branch plugin holds the commit ab99ab9d424c23400de8090faacd70f6e6d79b73 of main through one merge commit that changed no file; read once
+  - [x] read `estimate-sprint-plugin-branch-holds-the-merge-of-main` — Whether the branch plugin holds the commit ab99ab9d424c23400de8090faacd70f6e6d79b73 of main through one merge commit that changed no file; read once
 - 🧩 **1122.2 — The merge line of the sprint page moves to Closed** · `vault/raw/2026-11-30/2346/cases/case-1122.md`
-  - [ ] update `entity-sprint-plugin` — the merge of main ab99ab9d424c23400de8090faacd70f6e6d79b73 into plugin done; the merge line leaves the milestone The plugin for Closed
-  - [ ] create `estimate-sprint-plugin-merge-line-is-closed` — Whether the milestone The plugin holds the close line alone and Closed holds the merge of main at ab99ab9d424c23400de8090faacd70f6e6d79b73; read once
-  - [ ] `uv run --project .guppi guppi sprint`
-  - [ ] 🔍 read `estimate-sprint-plugin-merge-line-is-closed` — Whether the milestone The plugin holds the close line alone and Closed holds the merge of main at ab99ab9d424c23400de8090faacd70f6e6d79b73; read once
+  - [x] update `entity-sprint-plugin` — the merge of main ab99ab9d424c23400de8090faacd70f6e6d79b73 into plugin done; the merge line leaves the milestone The plugin for Closed
+  - [x] create `estimate-sprint-plugin-merge-line-is-closed` — Whether the milestone The plugin holds the close line alone and Closed holds the merge of main at ab99ab9d424c23400de8090faacd70f6e6d79b73; read once
+  - [x] `uv run --project .guppi guppi sprint`
+  - [x] read `estimate-sprint-plugin-merge-line-is-closed` — Whether the milestone The plugin holds the close line alone and Closed holds the merge of main at ab99ab9d424c23400de8090faacd70f6e6d79b73; read once
 - 🧩 **1122.3 — Every merge Case closes its line and checks itself** · `vault/raw/2026-11-30/2346/cases/case-1122.md`
-  - [ ] update `rule-skill-merge-main` — a merge Case moves the merge line of the sprint page to Closed and creates two one-off Estimates of the sprint page that check the merge in its session
-  - [ ] update `estimate-skill-merge-main-joins-a-conflicted-page` — the Criterion replaced whole — the merge line moves to Closed, and the merge Case creates two one-off Estimates of the sprint page
-  - [ ] `uv run --project .guppi guppi render`: `.claude/skills/merge-main/SKILL.md`
+  - [x] update `rule-skill-merge-main` — a merge Case moves the merge line of the sprint page to Closed and creates two one-off Estimates of the sprint page that check the merge in its session
+  - [x] update `estimate-skill-merge-main-joins-a-conflicted-page` — the Criterion replaced whole — the merge line moves to Closed, and the merge Case creates two one-off Estimates of the sprint page
+  - [x] `uv run --project .guppi guppi render`: `.claude/skills/merge-main/SKILL.md`
   - [ ] 🔍 read `estimate-skill-merge-main-joins-a-conflicted-page`
 
 ## Case 1122 — The branch plugin takes in main and closes its merge line
@@ -89,9 +89,9 @@ create:
 - [x] `git fetch origin`: bring in the commit of `main` that this session read.
 - [x] `git merge --no-ff --no-commit ab99ab9d424c23400de8090faacd70f6e6d79b73`: merge that commit into `plugin` without committing.
 - [x] `git diff --cached --name-only`: the merge stages no file; any output stops the run for the person.
-- [ ] create `estimate-sprint-plugin-branch-holds-the-merge-of-main`
+- [x] create `estimate-sprint-plugin-branch-holds-the-merge-of-main`
 - [x] `git commit -m "merge: main ab99ab9d424c23400de8090faacd70f6e6d79b73 into plugin — case 1122"`: commit the merge, the last task of this session after the other tasks of Case 1122.
-- [ ] read `estimate-sprint-plugin-branch-holds-the-merge-of-main`
+- [x] read `estimate-sprint-plugin-branch-holds-the-merge-of-main`
 ```
 
 ### Case 1122.2 — The merge line of the sprint page moves to Closed
@@ -137,10 +137,10 @@ update:
 ```
 
 ```tasks
-- [ ] update `entity-sprint-plugin`
-- [ ] create `estimate-sprint-plugin-merge-line-is-closed`
-- [ ] `uv run --project .guppi guppi sprint`
-- [ ] read `estimate-sprint-plugin-merge-line-is-closed`
+- [x] update `entity-sprint-plugin`
+- [x] create `estimate-sprint-plugin-merge-line-is-closed`
+- [x] `uv run --project .guppi guppi sprint`
+- [x] read `estimate-sprint-plugin-merge-line-is-closed`
 ```
 
 ### Case 1122.3 — Every merge Case closes its line and checks itself
@@ -188,8 +188,8 @@ update:
 ```
 
 ```tasks
-- [ ] update `rule-skill-merge-main`
-- [ ] update `estimate-skill-merge-main-joins-a-conflicted-page`
-- [ ] `uv run --project .guppi guppi render`: `.claude/skills/merge-main/SKILL.md`
+- [x] update `rule-skill-merge-main`
+- [x] update `estimate-skill-merge-main-joins-a-conflicted-page`
+- [x] `uv run --project .guppi guppi render`: `.claude/skills/merge-main/SKILL.md`
 - [ ] read `estimate-skill-merge-main-joins-a-conflicted-page`
 ```

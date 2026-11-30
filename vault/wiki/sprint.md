@@ -31,12 +31,13 @@ GUPPI ships as a Claude Code plugin: a clean version built by CI on a branch of 
 - [x] Whether the saved transcript of the earlier trial install into a folder that was no git repository shows /hi telling the person to type ! git init -b main, the person's command making the repository in Plan Mode, and the next /hi printing main and going on · passed
 - [x] Whether the session that takes up the readings due before the close of plugin reads each Estimate whose moment has come or that it sets up, and leaves the rest pending, put off or for the closing session · passed
 - [x] Whether the sprint page holds no milestone The clean branch and Closed holds its line; read once · passed
+- [x] Whether the branch plugin holds the commit ab99ab9d424c23400de8090faacd70f6e6d79b73 of main through one merge commit that changed no file; read once · passed
+- [x] Whether the milestone The plugin holds the close line alone and Closed holds the merge of main at ab99ab9d424c23400de8090faacd70f6e6d79b73; read once · passed
 
 ## Milestones
 
 ### [ ] The plugin
 
-- [ ] the merge of `main` into `plugin` — `/merge-main`, a session of its own
 - [ ] the close of `plugin` — `/sprint-close`, a session of its own
 
 ## Closed
@@ -47,3 +48,4 @@ GUPPI ships as a Claude Code plugin: a clean version built by CI on a branch of 
 - The setup of a new project: `rule-morph` and `rule-skill-setup` built, the setup Case at the first `/hi` after `/guppi:install` before the first sprint (case 1075)
 - The README on what the project is and what it is for and on its main parts and its use, as the person confirmed it (case 1075)
 - The clean branch: CI writes a clean version of the project, with no case references and no session data, to the branch `prod` on a tag of the form `prod-x.y.z`, read on the tag `prod-0.3.0` (case 1119)
+- The merge of `main` into `plugin`: `main` at `ab99ab9d424c23400de8090faacd70f6e6d79b73` merged by `/merge-main`, with no file changed (case 1122)

@@ -4,7 +4,7 @@ kind: Leaf
 purpose: "GUPPI ships as a Claude Code plugin: a clean version built by CI on a branch of its own, on GitHub with a README and ready for pull requests from others, and the close of a sprint works with no fix by hand"
 status: draft
 parent: "[[entity-sprint]]"
-estimates: ["[[estimate-sprint-plugin-close-steps-run-from-the-line]]", "[[estimate-sprint-plugin-readme-describes-the-project]]", "[[estimate-sprint-plugin-ci-writes-a-clean-branch]]", "[[estimate-sprint-plugin-installs-as-a-plugin]]", "[[estimate-sprint-plugin-check-finds-no-bare-slug-link]]", "[[estimate-sprint-plugin-lesson-root-cause-holds-no-bare-link]]", "[[estimate-sprint-plugin-link-graph-is-gone]]", "[[estimate-sprint-plugin-frontierguard-build-read-its-folders-readers]]", "[[estimate-sprint-plugin-case-guppi-level-trial-decided]]", "[[estimate-sprint-plugin-done-counts-a-one-off-reading]]", "[[estimate-sprint-plugin-uv-build-range-holds-the-uv-of-the-machine]]", "[[estimate-sprint-plugin-passed-one-off-estimate-is-not-read-again]]", "[[estimate-sprint-plugin-skills-name-the-main-branch-by-its-setting]]", "[[estimate-sprint-plugin-vault-writer-texts-name-the-main-branch]]", "[[estimate-sprint-plugin-setup-takes-a-main-branch-other-than-main]]", "[[estimate-sprint-plugin-retro-loads-in-the-cli]]", "[[estimate-sprint-plugin-plugin-milestone-holds-the-merge-and-the-close]]", "[[estimate-sprint-plugin-code-mode-cost-measured]]", "[[estimate-sprint-plugin-code-mode-hooks-answer-its-calls]]", "[[estimate-sprint-plugin-edit-takes-a-file-a-hook-changed]]", "[[estimate-sprint-plugin-first-sketch-picture-is-small]]", "[[estimate-sprint-plugin-review-check-left-the-sprint]]", "[[estimate-sprint-plugin-git-init-step-read-from-the-earlier-trial]]", "[[estimate-sprint-plugin-readings-due-taken-before-the-close]]", "[[estimate-sprint-plugin-clean-branch-milestone-is-closed]]"]
+estimates: ["[[estimate-sprint-plugin-close-steps-run-from-the-line]]", "[[estimate-sprint-plugin-readme-describes-the-project]]", "[[estimate-sprint-plugin-ci-writes-a-clean-branch]]", "[[estimate-sprint-plugin-installs-as-a-plugin]]", "[[estimate-sprint-plugin-check-finds-no-bare-slug-link]]", "[[estimate-sprint-plugin-lesson-root-cause-holds-no-bare-link]]", "[[estimate-sprint-plugin-link-graph-is-gone]]", "[[estimate-sprint-plugin-frontierguard-build-read-its-folders-readers]]", "[[estimate-sprint-plugin-case-guppi-level-trial-decided]]", "[[estimate-sprint-plugin-done-counts-a-one-off-reading]]", "[[estimate-sprint-plugin-uv-build-range-holds-the-uv-of-the-machine]]", "[[estimate-sprint-plugin-passed-one-off-estimate-is-not-read-again]]", "[[estimate-sprint-plugin-skills-name-the-main-branch-by-its-setting]]", "[[estimate-sprint-plugin-vault-writer-texts-name-the-main-branch]]", "[[estimate-sprint-plugin-setup-takes-a-main-branch-other-than-main]]", "[[estimate-sprint-plugin-retro-loads-in-the-cli]]", "[[estimate-sprint-plugin-plugin-milestone-holds-the-merge-and-the-close]]", "[[estimate-sprint-plugin-code-mode-cost-measured]]", "[[estimate-sprint-plugin-code-mode-hooks-answer-its-calls]]", "[[estimate-sprint-plugin-edit-takes-a-file-a-hook-changed]]", "[[estimate-sprint-plugin-first-sketch-picture-is-small]]", "[[estimate-sprint-plugin-review-check-left-the-sprint]]", "[[estimate-sprint-plugin-git-init-step-read-from-the-earlier-trial]]", "[[estimate-sprint-plugin-readings-due-taken-before-the-close]]", "[[estimate-sprint-plugin-clean-branch-milestone-is-closed]]", "[[estimate-sprint-plugin-branch-holds-the-merge-of-main]]", "[[estimate-sprint-plugin-merge-line-is-closed]]"]
 origin: raw/2026-10-10/1713/ledger.md#case-756.1
 sprint: plugin
 created: 2026-10-10
@@ -19,7 +19,6 @@ GUPPI ships as a Claude Code plugin: a clean version built by CI on a branch of 
 
 ### The plugin
 
-- the merge of `main` into `plugin` — `/merge-main`, a session of its own
 - the close of `plugin` — `/sprint-close`, a session of its own
 
 ## Backlog
@@ -37,6 +36,7 @@ GUPPI ships as a Claude Code plugin: a clean version built by CI on a branch of 
 - The setup of a new project: `rule-morph` and `rule-skill-setup` built, the setup Case at the first `/hi` after `/guppi:install` before the first sprint (case 1075)
 - The README on what the project is and what it is for and on its main parts and its use, as the person confirmed it (case 1075)
 - The clean branch: CI writes a clean version of the project, with no case references and no session data, to the branch `prod` on a tag of the form `prod-x.y.z`, read on the tag `prod-0.3.0` (case 1119)
+- The merge of `main` into `plugin`: `main` at `ab99ab9d424c23400de8090faacd70f6e6d79b73` merged by `/merge-main`, with no file changed (case 1122)
 
 ## History
 
@@ -100,3 +100,6 @@ GUPPI ships as a Claude Code plugin: a clean version built by CI on a branch of 
 - 2026-11-30 estimate estimate-sprint-plugin-readings-due-taken-before-the-close added · [[decision-case-1107]]
 - 2026-11-30 updated: the milestone The clean branch moves to Closed, its CI run read · [[decision-case-1119]]
 - 2026-11-30 estimate estimate-sprint-plugin-clean-branch-milestone-is-closed added · [[decision-case-1119]]
+- 2026-12-01 estimate estimate-sprint-plugin-branch-holds-the-merge-of-main added · [[decision-case-1122.1]]
+- 2026-12-01 updated: the merge of main ab99ab9d424c23400de8090faacd70f6e6d79b73 into plugin done; the merge line leaves the milestone The plugin for Closed · [[decision-case-1122.2]]
+- 2026-12-01 estimate estimate-sprint-plugin-merge-line-is-closed added · [[decision-case-1122.2]]

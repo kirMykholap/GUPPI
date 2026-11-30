@@ -1,0 +1,688 @@
+date: '2026-11-30'
+sprint: plugin
+ledger: vault/raw/2026-11-30/2346/ledger.md
+spec:
+- vault/raw/2026-11-30/2346/spec.md
+entries:
+- line: 1
+  text: decision[case 1121][update][entity-sprint-plugin]{ref:entity-sprint-plugin}
+  case: '1121'
+  kind: update
+  slug: entity-sprint-plugin
+  origin: raw/2026-11-30/2346/ledger.md#case-1121
+  decision: decision-case-1121
+  ref: entity-sprint-plugin
+  category: entities
+  superseded_by:
+  - '1122.1'
+  - '1122.2'
+- line: 2
+  text: decision[case 1122.1][create][estimate-sprint-plugin-branch-holds-the-merge-of-main]{ref:entity-sprint-plugin}{tags:git,sprint}{supersedes:case
+    1121}
+  case: '1122.1'
+  kind: create
+  slug: estimate-sprint-plugin-branch-holds-the-merge-of-main
+  origin: raw/2026-11-30/2346/ledger.md#case-1122.1
+  decision: decision-case-1122.1
+  ref: entity-sprint-plugin
+  supersedes:
+  - '1121'
+  tags:
+  - git
+  - sprint
+  category: estimates
+  fields:
+    kind: QA
+    purpose: Whether the branch plugin holds the commit ab99ab9d424c23400de8090faacd70f6e6d79b73 of main
+      through one merge commit that changed no file; read once
+    method: 'by hand, at the end of Work Mode of the session that ratified this Criterion: the output
+      of git diff --cached --name-only before the commit, git log -1 --format="%P %s" HEAD and git merge-base
+      --is-ancestor ab99ab9d424c23400de8090faacd70f6e6d79b73 HEAD read against the Criterion, written
+      into the estimate line'
+    once: true
+    tags:
+    - git
+    - sprint
+    type: estimate
+  sections:
+    Criterion: 'When:
+
+      Work Mode of the session of `vault/raw/2026-11-30/2346/merge.md` runs the merge tasks of this Case
+      on the branch `plugin`, after `git fetch origin` brings in the commit `ab99ab9d424c23400de8090faacd70f6e6d79b73`
+      of `main`.
+
+
+      Then:
+
+      `git diff --cached --name-only` prints nothing after `git merge --no-ff --no-commit ab99ab9d424c23400de8090faacd70f6e6d79b73`
+      and before the commit.
+
+      **＋** HEAD is a merge commit whose message names this Case and whose second parent is `ab99ab9d424c23400de8090faacd70f6e6d79b73`.
+
+      **＋** `git merge-base --is-ancestor ab99ab9d424c23400de8090faacd70f6e6d79b73 HEAD` exits 0.
+
+      **－** No file takes a joined text, and no Estimate is set `pending` for the merge.'
+  status: passed
+  result: '2026-12-01, Work Mode of session 2346: `git diff --cached --name-only` after `git merge --no-ff
+    --no-commit ab99ab9d424c23400de8090faacd70f6e6d79b73` printed nothing; `git log -1 --format="%P %s"
+    HEAD` printed `e0e32d56d09128f86667501cd3fdb7f3d41dfff8 ab99ab9d424c23400de8090faacd70f6e6d79b73 merge:
+    main ab99ab9d424c23400de8090faacd70f6e6d79b73 into plugin — case 1122`; `git merge-base --is-ancestor
+    ab99ab9d424c23400de8090faacd70f6e6d79b73 HEAD` exit 0'
+  folded:
+  - 7
+  applied: 00:25:27
+- line: 3
+  text: decision[case 1122.2][update][entity-sprint-plugin]{ref:entity-sprint-plugin}{supersedes:case
+    1121}
+  case: '1122.2'
+  kind: update
+  slug: entity-sprint-plugin
+  origin: raw/2026-11-30/2346/ledger.md#case-1122.2
+  decision: decision-case-1122.2
+  ref: entity-sprint-plugin
+  supersedes:
+  - '1121'
+  category: entities
+  replace:
+  - old: '- the merge of `main` into `plugin` — `/merge-main`, a session of its own
+
+      - the close of `plugin`'
+    new: '- the close of `plugin`'
+  - old: read on the tag `prod-0.3.0` (case 1119)
+    new: 'read on the tag `prod-0.3.0` (case 1119)
+
+      - The merge of `main` into `plugin`: `main` at `ab99ab9d424c23400de8090faacd70f6e6d79b73` merged
+      by `/merge-main`, with no file changed (case 1122)'
+  change: the merge of main ab99ab9d424c23400de8090faacd70f6e6d79b73 into plugin done; the merge line
+    leaves the milestone The plugin for Closed
+  applied: 00:25:27
+- line: 4
+  text: decision[case 1122.2][create][estimate-sprint-plugin-merge-line-is-closed]{ref:entity-sprint-plugin}{tags:sprint,workflow}
+  case: '1122.2'
+  kind: create
+  slug: estimate-sprint-plugin-merge-line-is-closed
+  origin: raw/2026-11-30/2346/ledger.md#case-1122.2
+  decision: decision-case-1122.2
+  ref: entity-sprint-plugin
+  tags:
+  - sprint
+  - workflow
+  category: estimates
+  fields:
+    kind: QA
+    purpose: Whether the milestone The plugin holds the close line alone and Closed holds the merge of
+      main at ab99ab9d424c23400de8090faacd70f6e6d79b73; read once
+    method: 'by hand, at the Retro of the session that ratified this Criterion: the update of entity-sprint-plugin
+      in the Spec read against the Criterion, recorded in the estimate line'
+    once: true
+    tags:
+    - sprint
+    - workflow
+    type: estimate
+  sections:
+    Criterion: 'When:
+
+      Someone reads the `## Milestones` and the `## Closed` of `entity-sprint-plugin` in the Spec, at
+      the Retro of the session that ratified this Criterion.
+
+
+      Then:
+
+      The milestone The plugin holds the close line ``- the close of `plugin` — `/sprint-close`, a session
+      of its own`` alone.
+
+      **＋** `## Closed` holds, after the lines it held, a line for the merge of `main` into `plugin` that
+      names `ab99ab9d424c23400de8090faacd70f6e6d79b73`.
+
+      **－** The Purpose, the `## Backlog` and the words of the close line stay as they were.'
+  status: passed
+  result: '2026-12-01, Retro of session 2346, the `update` of `entity-sprint-plugin` in `vault/raw/2026-11-30/2346/spec.md`
+    (Case 1122.2) against the live page: its first `old` matches lines 22–23 of the page and leaves ``-
+    the close of `plugin` — `/sprint-close`, a session of its own`` alone under `### The plugin`; its
+    second `old` matches the end of line 39, the last line of `## Closed`, and adds after it a line for
+    the merge of `main` that names `ab99ab9d424c23400de8090faacd70f6e6d79b73`; the Purpose, `## Backlog`
+    and the words of the close line are not touched'
+  folded:
+  - 8
+  applied: 00:25:27
+- line: 5
+  text: decision[case 1122.3][update][rule-skill-merge-main]{ref:rule-skill-merge-main}
+  case: '1122.3'
+  kind: update
+  slug: rule-skill-merge-main
+  origin: raw/2026-11-30/2346/ledger.md#case-1122.3
+  decision: decision-case-1122.3
+  ref: rule-skill-merge-main
+  category: rules
+  replace:
+  - old: its decision lines are an `update` of the live sprint page `entity-sprint-<id>` with only a `change`
+      that names the merge and `<hash>`, and
+    new: its decision lines are an `update` of the live sprint page `entity-sprint-<id>` that takes the
+      merge line out of its milestone, adds a line for the merge to `## Closed` and names the merge and
+      `<hash>` in its `change`, and
+  - old: with no file that both sides changed, the `update` of the sprint page is its one decision line;
+    new: "it creates two one-off Estimates of the live sprint page, each with `once: true`: one whose\
+      \ `method` reads, at the end of Work Mode of its session, the output of `git diff --cached --name-only`\
+      \ before the commit, the parents of the merge commit and `git merge-base --is-ancestor <hash> HEAD`,\
+      \ and one whose `method` reads the `update` of the sprint page in the Spec at the Retro of its session;\n\
+      \   - with no file that both sides changed, the `update` of the sprint page and these two Estimates\
+      \ are its decision lines;"
+  change: a merge Case moves the merge line of the sprint page to Closed and creates two one-off Estimates
+    of the sprint page that check the merge in its session
+  applied: 00:25:27
+- line: 6
+  text: decision[case 1122.3][update][estimate-skill-merge-main-joins-a-conflicted-page]{ref:rule-skill-merge-main}
+  case: '1122.3'
+  kind: update
+  slug: estimate-skill-merge-main-joins-a-conflicted-page
+  origin: raw/2026-11-30/2346/ledger.md#case-1122.3
+  decision: decision-case-1122.3
+  ref: rule-skill-merge-main
+  category: estimates
+  set:
+    status: pending
+  change: the Criterion replaced whole — the merge line moves to Closed, and the merge Case creates two
+    one-off Estimates of the sprint page
+  sections:
+    Criterion: 'When:
+
+      The person types `/merge-main` on `UserPromptSubmit` in Plan Mode, or the main agent calls it on
+      `PreToolUse Skill`, in a session on the branch of an open sprint, `.claude/skills/merge-main/SKILL.md`
+      rendered from `rule-skill-merge-main`; Work Mode then runs the tasks of `raw/<date>/<hi HHMM>/spec.md`.
+
+
+      Then:
+
+      Writing nothing into the tree or into `.git` and running no `git fetch`, the main agent reads by
+      `gh api` the commit of `main` on GitHub and the files that `main` changed since the last commit
+      of `main` that the branch holds, and by `git` the files that the branch changed. It writes that
+      output and the text on both sides of each file that both sides changed into `raw/<date>/<hi HHMM>/merge.md`,
+      and dispatches `case-guppi` for the merge Case with that path.
+
+      **＋** The merge Case is the one Case of the session; its tasks run `git fetch origin`, merge the
+      commit of `main` that the session read into the branch, and commit the merge with a message that
+      names the Case.
+
+      **＋** Each conflicted file that a command writes takes the text of `main` and is written again by
+      `uv run --project .guppi guppi render`, `uv run --project .guppi guppi glossary`, `uv run --project
+      .guppi guppi sprint` or `uv run --project .guppi guppi backlog`, and `vault/wiki/brief.md` by the
+      librarian; git keeps the lines of both sides of `vault/wiki/log.md` and `vault/wiki/tags.md` by
+      their `merge=union` lines in `.gitattributes`.
+
+      **＋** For each other file that both sides changed, the merge Case shows its text on the branch and
+      on `main` and holds the joined text that the person signs or corrects; Work Mode writes that text
+      into the file, and runs `git add` on each such path before the commit.
+
+      **＋** Its decision lines update the live sprint page `entity-sprint-<id>`, which takes the merge
+      line out of its milestone and adds a line for the merge to `## Closed`, its `change` naming the
+      merge; they create two one-off Estimates of that page, each with `once: true`, one read at the end
+      of Work Mode of the session on the merge commit and one read at its Retro on the `update` of the
+      page in the Spec; they update each joined page under `vault/wiki/` with only a `change`; and each
+      Estimate whose Criterion speaks of a joined text, but for a one-off Estimate, one with `once: true`,
+      that has passed, is set `pending` by a sub-case of its own, whose `when` and `then` are that Criterion;
+      the librarian writes no other text of a joined page.
+
+      **＋** `rule-page-generation`, `rule-vault-layout`, `rule-documentation`, `entity-glossary`, `.claude/agents/librarian-guppi.md`
+      and `vault/wiki/glossary.md` name that joined text, and the lines of `log.md` and `tags.md` that
+      git joins, as what a merge of `main` writes into `vault/wiki/` besides the script.
+
+      **＋** `.claude/skills/merge-main/SKILL.md` says that the pull request into `main` follows `/sprint-close`
+      of `.claude/skills/sprint-close/SKILL.md`, and that another person runs `git push` and `gh pr create
+      --base main` after the close, for the owner to review by `/pr-review` of `.claude/skills/pr-review/SKILL.md`.
+
+      **－** With no file that both sides changed, the update of the sprint page and the two one-off Estimates
+      are the decision lines of the merge Case.
+
+      **－** When the branch is `main`, when the first heading of `vault/wiki/sprint.md` marks the last
+      sprint closed, or when the branch already holds `origin/main`, no Case is built and nothing is merged;
+      the main agent tells the person why.
+
+      **－** The merge Case archives nothing: what goes to the archive is what `/sprint-close` of `.claude/skills/sprint-close/SKILL.md`
+      moves.'
+  applied: 00:25:27
+- line: 9
+  text: 'lesson[error][lesson-merge-main-base-from-stale-origin-main]{tags:git,workflow} trigger: at `/merge-main`
+    in session 2346, step 3 took `<base>` from `git merge-base HEAD origin/main`, which printed `a8ec5d49`,
+    since step 2 forbids `git fetch` and the local `origin/main` stood at the old main; the compare from
+    it listed 300 files on both sides (the API cap), while `main` was PR #1 of `plugin` and changed no
+    file over the branch tip `973ea837` that HEAD holds root_cause: step 3 of `rule-skill-merge-main`
+    reads the merge base from the local `origin/main`, which goes stale with no fetch, instead of from
+    the parents of the commit of `main` on GitHub, so a `main` that merged the branch itself shows every
+    file of the branch as changed on both sides'
+  kind: lesson
+  category: lessons
+  slug: lesson-merge-main-base-from-stale-origin-main
+  origin: raw/2026-11-30/2346/ledger.md#L9
+  fields:
+    type: lesson
+    kind: error
+    root_cause: step 3 of `rule-skill-merge-main` reads the merge base from the local `origin/main`, which
+      goes stale with no fetch, instead of from the parents of the commit of `main` on GitHub, so a `main`
+      that merged the branch itself shows every file of the branch as changed on both sides
+  sections:
+    Trigger: 'at `/merge-main` in session 2346, step 3 took `<base>` from `git merge-base HEAD origin/main`,
+      which printed `a8ec5d49`, since step 2 forbids `git fetch` and the local `origin/main` stood at
+      the old main; the compare from it listed 300 files on both sides (the API cap), while `main` was
+      PR #1 of `plugin` and changed no file over the branch tip `973ea837` that HEAD holds'
+    Root cause: step 3 of `rule-skill-merge-main` reads the merge base from the local `origin/main`, which
+      goes stale with no fetch, instead of from the parents of the commit of `main` on GitHub, so a `main`
+      that merged the branch itself shows every file of the branch as changed on both sides
+  tags:
+  - git
+  - workflow
+  applied: 00:25:27
+decisions:
+- case: '1121'
+  decision: decision-case-1121
+  origin: raw/2026-11-30/2346/ledger.md#case-1121
+  targets:
+  - kind: update
+    category: entities
+    slug: entity-sprint-plugin
+    ref: entity-sprint-plugin
+  tags: []
+  superseded_by:
+  - decision-case-1122.1
+  - decision-case-1122.2
+  applied: 00:25:27
+- case: '1122.1'
+  decision: decision-case-1122.1
+  origin: raw/2026-11-30/2346/ledger.md#case-1122.1
+  targets:
+  - kind: create
+    category: estimates
+    slug: estimate-sprint-plugin-branch-holds-the-merge-of-main
+    ref: entity-sprint-plugin
+  tags:
+  - git
+  - sprint
+  case_text:
+    given: '`.claude/skills/merge-main/SKILL.md`: the skill whose step 4 sets the terms of the merge Case.
+
+      **＋** `vault/raw/2026-11-30/2346/merge.md`: the output of `git` and `gh api` that this session read.
+
+      **＋** `estimate-sprint-plugin-branch-holds-the-merge-of-main`: the new one-off check of the merge.
+
+      **＋** `entity-sprint-plugin`: its target, the live sprint page.
+
+      **＋** `vault/wiki/where-to-stop.md`: the stops of the run in Work Mode.'
+    when: Work Mode of the session of `vault/raw/2026-11-30/2346/merge.md` runs the merge tasks of this
+      Case on the branch `plugin`, after `git fetch origin` brings in the commit `ab99ab9d424c23400de8090faacd70f6e6d79b73`
+      of `main`.
+    then: '`git diff --cached --name-only` prints nothing after `git merge --no-ff --no-commit ab99ab9d424c23400de8090faacd70f6e6d79b73`
+      and before the commit.
+
+      **＋** HEAD is a merge commit whose message names this Case and whose second parent is `ab99ab9d424c23400de8090faacd70f6e6d79b73`.
+
+      **＋** `git merge-base --is-ancestor ab99ab9d424c23400de8090faacd70f6e6d79b73 HEAD` exits 0.
+
+      **－** No file takes a joined text, and no Estimate is set `pending` for the merge.'
+    context: '`/merge-main` merges the commit of `main` on GitHub into the branch of the open sprint before
+      its close, as `.claude/skills/merge-main/SKILL.md` sets it. Case 1122 builds Case 1121 again after
+      the findings of `/pre-spec`. Case 1121 had a decision line in the ledger and no sub-cases, so this
+      Case takes a new number, its decision lines carry `{supersedes:case 1121}`, and the file of Case
+      1121 stays as it is. The facts come from `vault/raw/2026-11-30/2346/merge.md`. `gh api` printed
+      `ab99ab9d424c23400de8090faacd70f6e6d79b73` as the commit of `main`. Its parents are `a8ec5d49fce03ae1c31f8af2ecf72df5d37af74c`,
+      the old `main`, and `973ea837b2205641087d45227905140f72f65e2c`, the tip of `plugin` that PR #1 merged.
+      `git merge-base --is-ancestor 973ea837b2205641087d45227905140f72f65e2c HEAD` exited 0, and `gh api
+      compare 973ea837b2205641087d45227905140f72f65e2c...ab99ab9d424c23400de8090faacd70f6e6d79b73` printed
+      ahead 1, behind 0, files 0. So `main` changed no file over the branch. The two long file lists of
+      `merge.md` run from the stale local `origin/main` at `a8ec5d49`; the files they name on the side
+      of `main` were changed by the commits of `plugin` that PR #1 merged, and HEAD already holds them.
+      No file needs a joined text and no file that a command writes can be left in conflict, so the Case
+      holds no `git checkout --theirs`, no command that writes such a file again for the merge, and no
+      `git add`. The outcome of the merge in the working tree was not run, since Plan Mode writes nothing
+      into `.git`; it rests on the compare of `merge.md`. So 1122.1 runs `git diff --cached --name-only`
+      after the merge and before any later task, and output that is not empty stops Work Mode on the first
+      condition of `vault/wiki/where-to-stop.md`. The merge line of the milestone The plugin of `entity-sprint-plugin`
+      has no wikilink, so by `rule-sprint` it is a note: it is never ticked, and it keeps its milestone
+      open until an `update` removes it. An `update` with only a `change`, as the skill set it, would
+      leave the line open for the closing session. The person chose that the `update` moves the line to
+      `## Closed`, as Cases 794, 1075 and 1119 did, and that `rule-skill-merge-main` sets this for every
+      merge Case (1122.2, 1122.3). No Estimate that stands could read the merge in this session: `estimate-skill-sprint-close-leads-the-closing-session`
+      reads the text of a skill, and its target is `rule-skill-sprint-close`. The person chose that every
+      merge Case creates its own one-off Estimates of the live sprint page, each with `once: true`, read
+      in its own session; 1122.1 and 1122.2 create them for this merge, and 1122.3 writes the term into
+      the skill. The new term makes two lines of the Criterion of `estimate-skill-merge-main-joins-a-conflicted-page`
+      false: the line that the sprint page takes only a `change`, and the line that its `update` is the
+      only decision line. So 1122.3 replaces that Criterion whole. The Estimate stays `pending`, since
+      its `method` waits for a merge that leaves a conflicted page. A Grep for ``only a `change`|one decision
+      line`` over `vault/wiki/`, `.claude/`, `.guppi/guppi/` and `.guppi/tests/` printed `.claude/agents/case-guppi.md`,
+      `.claude/skills/merge-main/SKILL.md`, `.claude/skills/pr-review/SKILL.md`, `.guppi/guppi/prespec.py`,
+      `estimate-case-build-marks-the-lesson-its-case-fixes.md`, `estimate-prespec-matches-lines-and-items.md`,
+      `estimate-skill-merge-main-joins-a-conflicted-page.md`, `estimate-skill-pr-review-takes-a-pull-request-whole.md`,
+      `estimate-sprint-close-runs-in-the-librarian-run.md`, `log.md`, `rule-case-build.md`, `rule-orchestration.md`,
+      `rule-skill-merge-main.md` and `rule-skill-pr-review.md`. The merge-main hits enter the Case. The
+      hits of `/pr-review` stand: its review Case records a pull request, which is no milestone line.
+      The other hits speak of decision lines in general, not of the merge Case. The texts that name the
+      moved line stand too. `estimate-sprint-plugin-plugin-milestone-holds-the-merge-and-the-close` quotes
+      it, and `estimate-sprint-plugin-readings-due-taken-before-the-close` names the first merge of the
+      main branch; both are one-off Estimates that have passed, so the Case gives them no `update`. The
+      librarian writes `vault/wiki/brief.md` again. The check of the file listed the other texts that
+      name `entity-sprint-plugin`, `rule-skill-merge-main`, a `SKILL.md` or `/merge-main`, and each stands.
+      By their purpose lines, the pages speak of other promises. `rule-page-generation`, `rule-vault-layout`,
+      `rule-documentation` and `entity-glossary` name the joined texts as what a merge writes besides
+      the script, and the new `update` of the sprint page is applied by the script, so they stay true.
+      `vault/wiki/sprint.md` and `vault/wiki/backlog.md` are rendered by their commands. `.claude/skills/pr-review/SKILL.md`
+      and `.guppi/guppi/gitstate.py` name `/merge-main` only as the step before the close. A Grep for
+      `entity-sprint-plugin` over `.guppi/` showed that the code and the tests use the slug as a string
+      or on a page under a temporary folder. The two lines of the old Criterion of `estimate-skill-merge-main-joins-a-conflicted-page`
+      that 1122.3 leaves out are the ones the new term makes false. Only the librarian''s run writes the
+      History line of a page. The ledger of the session holds no `error` lesson, so no decision line carries
+      `{addresses:...}`. The Case archives nothing.'
+  parent: decision-case-1122
+  spec: vault/raw/2026-11-30/2346/spec.md
+  supersedes:
+  - decision-case-1121
+  applied: 00:25:27
+- case: '1122.2'
+  decision: decision-case-1122.2
+  origin: raw/2026-11-30/2346/ledger.md#case-1122.2
+  targets:
+  - kind: update
+    category: entities
+    slug: entity-sprint-plugin
+    ref: entity-sprint-plugin
+  - kind: create
+    category: estimates
+    slug: estimate-sprint-plugin-merge-line-is-closed
+    ref: entity-sprint-plugin
+  tags:
+  - sprint
+  - workflow
+  case_text:
+    given: '`entity-sprint-plugin`: the live sprint page, whose milestone The plugin loses the merge line.
+
+      **＋** `estimate-sprint-plugin-merge-line-is-closed`: the new one-off check of the page.
+
+      **＋** `rule-sprint`: the rule of the milestones, the notes and `vault/wiki/sprint.md`.
+
+      **＋** `vault/wiki/sprint.md`: the file rendered from the sprint page.
+
+      **＋** `/sprint-close`: the skill named by the close line.'
+    when: Someone reads the `## Milestones` and the `## Closed` of `entity-sprint-plugin` in the Spec,
+      at the Retro of the session that ratified this Criterion.
+    then: 'The milestone The plugin holds the close line ``- the close of `plugin` — `/sprint-close`,
+      a session of its own`` alone.
+
+      **＋** `## Closed` holds, after the lines it held, a line for the merge of `main` into `plugin` that
+      names `ab99ab9d424c23400de8090faacd70f6e6d79b73`.
+
+      **－** The Purpose, the `## Backlog` and the words of the close line stay as they were.'
+    context: '`/merge-main` merges the commit of `main` on GitHub into the branch of the open sprint before
+      its close, as `.claude/skills/merge-main/SKILL.md` sets it. Case 1122 builds Case 1121 again after
+      the findings of `/pre-spec`. Case 1121 had a decision line in the ledger and no sub-cases, so this
+      Case takes a new number, its decision lines carry `{supersedes:case 1121}`, and the file of Case
+      1121 stays as it is. The facts come from `vault/raw/2026-11-30/2346/merge.md`. `gh api` printed
+      `ab99ab9d424c23400de8090faacd70f6e6d79b73` as the commit of `main`. Its parents are `a8ec5d49fce03ae1c31f8af2ecf72df5d37af74c`,
+      the old `main`, and `973ea837b2205641087d45227905140f72f65e2c`, the tip of `plugin` that PR #1 merged.
+      `git merge-base --is-ancestor 973ea837b2205641087d45227905140f72f65e2c HEAD` exited 0, and `gh api
+      compare 973ea837b2205641087d45227905140f72f65e2c...ab99ab9d424c23400de8090faacd70f6e6d79b73` printed
+      ahead 1, behind 0, files 0. So `main` changed no file over the branch. The two long file lists of
+      `merge.md` run from the stale local `origin/main` at `a8ec5d49`; the files they name on the side
+      of `main` were changed by the commits of `plugin` that PR #1 merged, and HEAD already holds them.
+      No file needs a joined text and no file that a command writes can be left in conflict, so the Case
+      holds no `git checkout --theirs`, no command that writes such a file again for the merge, and no
+      `git add`. The outcome of the merge in the working tree was not run, since Plan Mode writes nothing
+      into `.git`; it rests on the compare of `merge.md`. So 1122.1 runs `git diff --cached --name-only`
+      after the merge and before any later task, and output that is not empty stops Work Mode on the first
+      condition of `vault/wiki/where-to-stop.md`. The merge line of the milestone The plugin of `entity-sprint-plugin`
+      has no wikilink, so by `rule-sprint` it is a note: it is never ticked, and it keeps its milestone
+      open until an `update` removes it. An `update` with only a `change`, as the skill set it, would
+      leave the line open for the closing session. The person chose that the `update` moves the line to
+      `## Closed`, as Cases 794, 1075 and 1119 did, and that `rule-skill-merge-main` sets this for every
+      merge Case (1122.2, 1122.3). No Estimate that stands could read the merge in this session: `estimate-skill-sprint-close-leads-the-closing-session`
+      reads the text of a skill, and its target is `rule-skill-sprint-close`. The person chose that every
+      merge Case creates its own one-off Estimates of the live sprint page, each with `once: true`, read
+      in its own session; 1122.1 and 1122.2 create them for this merge, and 1122.3 writes the term into
+      the skill. The new term makes two lines of the Criterion of `estimate-skill-merge-main-joins-a-conflicted-page`
+      false: the line that the sprint page takes only a `change`, and the line that its `update` is the
+      only decision line. So 1122.3 replaces that Criterion whole. The Estimate stays `pending`, since
+      its `method` waits for a merge that leaves a conflicted page. A Grep for ``only a `change`|one decision
+      line`` over `vault/wiki/`, `.claude/`, `.guppi/guppi/` and `.guppi/tests/` printed `.claude/agents/case-guppi.md`,
+      `.claude/skills/merge-main/SKILL.md`, `.claude/skills/pr-review/SKILL.md`, `.guppi/guppi/prespec.py`,
+      `estimate-case-build-marks-the-lesson-its-case-fixes.md`, `estimate-prespec-matches-lines-and-items.md`,
+      `estimate-skill-merge-main-joins-a-conflicted-page.md`, `estimate-skill-pr-review-takes-a-pull-request-whole.md`,
+      `estimate-sprint-close-runs-in-the-librarian-run.md`, `log.md`, `rule-case-build.md`, `rule-orchestration.md`,
+      `rule-skill-merge-main.md` and `rule-skill-pr-review.md`. The merge-main hits enter the Case. The
+      hits of `/pr-review` stand: its review Case records a pull request, which is no milestone line.
+      The other hits speak of decision lines in general, not of the merge Case. The texts that name the
+      moved line stand too. `estimate-sprint-plugin-plugin-milestone-holds-the-merge-and-the-close` quotes
+      it, and `estimate-sprint-plugin-readings-due-taken-before-the-close` names the first merge of the
+      main branch; both are one-off Estimates that have passed, so the Case gives them no `update`. The
+      librarian writes `vault/wiki/brief.md` again. The check of the file listed the other texts that
+      name `entity-sprint-plugin`, `rule-skill-merge-main`, a `SKILL.md` or `/merge-main`, and each stands.
+      By their purpose lines, the pages speak of other promises. `rule-page-generation`, `rule-vault-layout`,
+      `rule-documentation` and `entity-glossary` name the joined texts as what a merge writes besides
+      the script, and the new `update` of the sprint page is applied by the script, so they stay true.
+      `vault/wiki/sprint.md` and `vault/wiki/backlog.md` are rendered by their commands. `.claude/skills/pr-review/SKILL.md`
+      and `.guppi/guppi/gitstate.py` name `/merge-main` only as the step before the close. A Grep for
+      `entity-sprint-plugin` over `.guppi/` showed that the code and the tests use the slug as a string
+      or on a page under a temporary folder. The two lines of the old Criterion of `estimate-skill-merge-main-joins-a-conflicted-page`
+      that 1122.3 leaves out are the ones the new term makes false. Only the librarian''s run writes the
+      History line of a page. The ledger of the session holds no `error` lesson, so no decision line carries
+      `{addresses:...}`. The Case archives nothing.'
+  parent: decision-case-1122
+  spec: vault/raw/2026-11-30/2346/spec.md
+  supersedes:
+  - decision-case-1121
+  applied: 00:25:27
+- case: '1122.3'
+  decision: decision-case-1122.3
+  origin: raw/2026-11-30/2346/ledger.md#case-1122.3
+  targets:
+  - kind: update
+    category: rules
+    slug: rule-skill-merge-main
+    ref: rule-skill-merge-main
+  - kind: update
+    category: estimates
+    slug: estimate-skill-merge-main-joins-a-conflicted-page
+    ref: rule-skill-merge-main
+  tags: []
+  case_text:
+    given: '`rule-skill-merge-main`: the rule whose Render is the skill.
+
+      **＋** `.claude/skills/merge-main/SKILL.md`: the file rendered from it.
+
+      **＋** `estimate-skill-merge-main-joins-a-conflicted-page`: its Criterion is replaced whole.
+
+      **＋** `rule-page-generation`, `rule-vault-layout`, `rule-documentation`, `entity-glossary`, `.claude/agents/librarian-guppi.md`
+      and `vault/wiki/glossary.md`: the texts that name what a merge writes.
+
+      **＋** `.claude/skills/sprint-close/SKILL.md` and `.claude/skills/pr-review/SKILL.md`: the close
+      and the review after the merge.
+
+      **＋** `raw/<date>/<hi HHMM>/merge.md` and `raw/<date>/<hi HHMM>/spec.md`: the output that the merge
+      Case reads, and the Spec whose tasks Work Mode runs.
+
+      **＋** `entity-sprint-<id>`, `vault/wiki/sprint.md` and `origin/main`: the live sprint page, the
+      file rendered from it, and the `main` of GitHub.
+
+      **＋** `vault/wiki/brief.md`, `vault/wiki/log.md` and `vault/wiki/tags.md`: the files that the librarian
+      or git writes at a merge.'
+    when: The person types `/merge-main` on `UserPromptSubmit` in Plan Mode, or the main agent calls it
+      on `PreToolUse Skill`, in a session on the branch of an open sprint, `.claude/skills/merge-main/SKILL.md`
+      rendered from `rule-skill-merge-main`; Work Mode then runs the tasks of `raw/<date>/<hi HHMM>/spec.md`.
+    then: 'Writing nothing into the tree or into `.git` and running no `git fetch`, the main agent reads
+      by `gh api` the commit of `main` on GitHub and the files that `main` changed since the last commit
+      of `main` that the branch holds, and by `git` the files that the branch changed. It writes that
+      output and the text on both sides of each file that both sides changed into `raw/<date>/<hi HHMM>/merge.md`,
+      and dispatches `case-guppi` for the merge Case with that path.
+
+      **＋** The merge Case is the one Case of the session; its tasks run `git fetch origin`, merge the
+      commit of `main` that the session read into the branch, and commit the merge with a message that
+      names the Case.
+
+      **＋** Each conflicted file that a command writes takes the text of `main` and is written again by
+      `uv run --project .guppi guppi render`, `uv run --project .guppi guppi glossary`, `uv run --project
+      .guppi guppi sprint` or `uv run --project .guppi guppi backlog`, and `vault/wiki/brief.md` by the
+      librarian; git keeps the lines of both sides of `vault/wiki/log.md` and `vault/wiki/tags.md` by
+      their `merge=union` lines in `.gitattributes`.
+
+      **＋** For each other file that both sides changed, the merge Case shows its text on the branch and
+      on `main` and holds the joined text that the person signs or corrects; Work Mode writes that text
+      into the file, and runs `git add` on each such path before the commit.
+
+      **＋** Its decision lines update the live sprint page `entity-sprint-<id>`, which takes the merge
+      line out of its milestone and adds a line for the merge to `## Closed`, its `change` naming the
+      merge; they create two one-off Estimates of that page, each with `once: true`, one read at the end
+      of Work Mode of the session on the merge commit and one read at its Retro on the `update` of the
+      page in the Spec; they update each joined page under `vault/wiki/` with only a `change`; and each
+      Estimate whose Criterion speaks of a joined text, but for a one-off Estimate, one with `once: true`,
+      that has passed, is set `pending` by a sub-case of its own, whose `when` and `then` are that Criterion;
+      the librarian writes no other text of a joined page.
+
+      **＋** `rule-page-generation`, `rule-vault-layout`, `rule-documentation`, `entity-glossary`, `.claude/agents/librarian-guppi.md`
+      and `vault/wiki/glossary.md` name that joined text, and the lines of `log.md` and `tags.md` that
+      git joins, as what a merge of `main` writes into `vault/wiki/` besides the script.
+
+      **＋** `.claude/skills/merge-main/SKILL.md` says that the pull request into `main` follows `/sprint-close`
+      of `.claude/skills/sprint-close/SKILL.md`, and that another person runs `git push` and `gh pr create
+      --base main` after the close, for the owner to review by `/pr-review` of `.claude/skills/pr-review/SKILL.md`.
+
+      **－** With no file that both sides changed, the update of the sprint page and the two one-off Estimates
+      are the decision lines of the merge Case.
+
+      **－** When the branch is `main`, when the first heading of `vault/wiki/sprint.md` marks the last
+      sprint closed, or when the branch already holds `origin/main`, no Case is built and nothing is merged;
+      the main agent tells the person why.
+
+      **－** The merge Case archives nothing: what goes to the archive is what `/sprint-close` of `.claude/skills/sprint-close/SKILL.md`
+      moves.'
+    context: '`/merge-main` merges the commit of `main` on GitHub into the branch of the open sprint before
+      its close, as `.claude/skills/merge-main/SKILL.md` sets it. Case 1122 builds Case 1121 again after
+      the findings of `/pre-spec`. Case 1121 had a decision line in the ledger and no sub-cases, so this
+      Case takes a new number, its decision lines carry `{supersedes:case 1121}`, and the file of Case
+      1121 stays as it is. The facts come from `vault/raw/2026-11-30/2346/merge.md`. `gh api` printed
+      `ab99ab9d424c23400de8090faacd70f6e6d79b73` as the commit of `main`. Its parents are `a8ec5d49fce03ae1c31f8af2ecf72df5d37af74c`,
+      the old `main`, and `973ea837b2205641087d45227905140f72f65e2c`, the tip of `plugin` that PR #1 merged.
+      `git merge-base --is-ancestor 973ea837b2205641087d45227905140f72f65e2c HEAD` exited 0, and `gh api
+      compare 973ea837b2205641087d45227905140f72f65e2c...ab99ab9d424c23400de8090faacd70f6e6d79b73` printed
+      ahead 1, behind 0, files 0. So `main` changed no file over the branch. The two long file lists of
+      `merge.md` run from the stale local `origin/main` at `a8ec5d49`; the files they name on the side
+      of `main` were changed by the commits of `plugin` that PR #1 merged, and HEAD already holds them.
+      No file needs a joined text and no file that a command writes can be left in conflict, so the Case
+      holds no `git checkout --theirs`, no command that writes such a file again for the merge, and no
+      `git add`. The outcome of the merge in the working tree was not run, since Plan Mode writes nothing
+      into `.git`; it rests on the compare of `merge.md`. So 1122.1 runs `git diff --cached --name-only`
+      after the merge and before any later task, and output that is not empty stops Work Mode on the first
+      condition of `vault/wiki/where-to-stop.md`. The merge line of the milestone The plugin of `entity-sprint-plugin`
+      has no wikilink, so by `rule-sprint` it is a note: it is never ticked, and it keeps its milestone
+      open until an `update` removes it. An `update` with only a `change`, as the skill set it, would
+      leave the line open for the closing session. The person chose that the `update` moves the line to
+      `## Closed`, as Cases 794, 1075 and 1119 did, and that `rule-skill-merge-main` sets this for every
+      merge Case (1122.2, 1122.3). No Estimate that stands could read the merge in this session: `estimate-skill-sprint-close-leads-the-closing-session`
+      reads the text of a skill, and its target is `rule-skill-sprint-close`. The person chose that every
+      merge Case creates its own one-off Estimates of the live sprint page, each with `once: true`, read
+      in its own session; 1122.1 and 1122.2 create them for this merge, and 1122.3 writes the term into
+      the skill. The new term makes two lines of the Criterion of `estimate-skill-merge-main-joins-a-conflicted-page`
+      false: the line that the sprint page takes only a `change`, and the line that its `update` is the
+      only decision line. So 1122.3 replaces that Criterion whole. The Estimate stays `pending`, since
+      its `method` waits for a merge that leaves a conflicted page. A Grep for ``only a `change`|one decision
+      line`` over `vault/wiki/`, `.claude/`, `.guppi/guppi/` and `.guppi/tests/` printed `.claude/agents/case-guppi.md`,
+      `.claude/skills/merge-main/SKILL.md`, `.claude/skills/pr-review/SKILL.md`, `.guppi/guppi/prespec.py`,
+      `estimate-case-build-marks-the-lesson-its-case-fixes.md`, `estimate-prespec-matches-lines-and-items.md`,
+      `estimate-skill-merge-main-joins-a-conflicted-page.md`, `estimate-skill-pr-review-takes-a-pull-request-whole.md`,
+      `estimate-sprint-close-runs-in-the-librarian-run.md`, `log.md`, `rule-case-build.md`, `rule-orchestration.md`,
+      `rule-skill-merge-main.md` and `rule-skill-pr-review.md`. The merge-main hits enter the Case. The
+      hits of `/pr-review` stand: its review Case records a pull request, which is no milestone line.
+      The other hits speak of decision lines in general, not of the merge Case. The texts that name the
+      moved line stand too. `estimate-sprint-plugin-plugin-milestone-holds-the-merge-and-the-close` quotes
+      it, and `estimate-sprint-plugin-readings-due-taken-before-the-close` names the first merge of the
+      main branch; both are one-off Estimates that have passed, so the Case gives them no `update`. The
+      librarian writes `vault/wiki/brief.md` again. The check of the file listed the other texts that
+      name `entity-sprint-plugin`, `rule-skill-merge-main`, a `SKILL.md` or `/merge-main`, and each stands.
+      By their purpose lines, the pages speak of other promises. `rule-page-generation`, `rule-vault-layout`,
+      `rule-documentation` and `entity-glossary` name the joined texts as what a merge writes besides
+      the script, and the new `update` of the sprint page is applied by the script, so they stay true.
+      `vault/wiki/sprint.md` and `vault/wiki/backlog.md` are rendered by their commands. `.claude/skills/pr-review/SKILL.md`
+      and `.guppi/guppi/gitstate.py` name `/merge-main` only as the step before the close. A Grep for
+      `entity-sprint-plugin` over `.guppi/` showed that the code and the tests use the slug as a string
+      or on a page under a temporary folder. The two lines of the old Criterion of `estimate-skill-merge-main-joins-a-conflicted-page`
+      that 1122.3 leaves out are the ones the new term makes false. Only the librarian''s run writes the
+      History line of a page. The ledger of the session holds no `error` lesson, so no decision line carries
+      `{addresses:...}`. The Case archives nothing.'
+  parent: decision-case-1122
+  spec: vault/raw/2026-11-30/2346/spec.md
+  applied: 00:25:27
+- case: '1122'
+  decision: decision-case-1122
+  origin: raw/2026-11-30/2346/ledger.md#case-1122
+  children:
+  - decision-case-1122.1
+  - decision-case-1122.2
+  - decision-case-1122.3
+  tags:
+  - git
+  - sprint
+  - workflow
+  case_text:
+    context: '`/merge-main` merges the commit of `main` on GitHub into the branch of the open sprint before
+      its close, as `.claude/skills/merge-main/SKILL.md` sets it. Case 1122 builds Case 1121 again after
+      the findings of `/pre-spec`. Case 1121 had a decision line in the ledger and no sub-cases, so this
+      Case takes a new number, its decision lines carry `{supersedes:case 1121}`, and the file of Case
+      1121 stays as it is. The facts come from `vault/raw/2026-11-30/2346/merge.md`. `gh api` printed
+      `ab99ab9d424c23400de8090faacd70f6e6d79b73` as the commit of `main`. Its parents are `a8ec5d49fce03ae1c31f8af2ecf72df5d37af74c`,
+      the old `main`, and `973ea837b2205641087d45227905140f72f65e2c`, the tip of `plugin` that PR #1 merged.
+      `git merge-base --is-ancestor 973ea837b2205641087d45227905140f72f65e2c HEAD` exited 0, and `gh api
+      compare 973ea837b2205641087d45227905140f72f65e2c...ab99ab9d424c23400de8090faacd70f6e6d79b73` printed
+      ahead 1, behind 0, files 0. So `main` changed no file over the branch. The two long file lists of
+      `merge.md` run from the stale local `origin/main` at `a8ec5d49`; the files they name on the side
+      of `main` were changed by the commits of `plugin` that PR #1 merged, and HEAD already holds them.
+      No file needs a joined text and no file that a command writes can be left in conflict, so the Case
+      holds no `git checkout --theirs`, no command that writes such a file again for the merge, and no
+      `git add`. The outcome of the merge in the working tree was not run, since Plan Mode writes nothing
+      into `.git`; it rests on the compare of `merge.md`. So 1122.1 runs `git diff --cached --name-only`
+      after the merge and before any later task, and output that is not empty stops Work Mode on the first
+      condition of `vault/wiki/where-to-stop.md`. The merge line of the milestone The plugin of `entity-sprint-plugin`
+      has no wikilink, so by `rule-sprint` it is a note: it is never ticked, and it keeps its milestone
+      open until an `update` removes it. An `update` with only a `change`, as the skill set it, would
+      leave the line open for the closing session. The person chose that the `update` moves the line to
+      `## Closed`, as Cases 794, 1075 and 1119 did, and that `rule-skill-merge-main` sets this for every
+      merge Case (1122.2, 1122.3). No Estimate that stands could read the merge in this session: `estimate-skill-sprint-close-leads-the-closing-session`
+      reads the text of a skill, and its target is `rule-skill-sprint-close`. The person chose that every
+      merge Case creates its own one-off Estimates of the live sprint page, each with `once: true`, read
+      in its own session; 1122.1 and 1122.2 create them for this merge, and 1122.3 writes the term into
+      the skill. The new term makes two lines of the Criterion of `estimate-skill-merge-main-joins-a-conflicted-page`
+      false: the line that the sprint page takes only a `change`, and the line that its `update` is the
+      only decision line. So 1122.3 replaces that Criterion whole. The Estimate stays `pending`, since
+      its `method` waits for a merge that leaves a conflicted page. A Grep for ``only a `change`|one decision
+      line`` over `vault/wiki/`, `.claude/`, `.guppi/guppi/` and `.guppi/tests/` printed `.claude/agents/case-guppi.md`,
+      `.claude/skills/merge-main/SKILL.md`, `.claude/skills/pr-review/SKILL.md`, `.guppi/guppi/prespec.py`,
+      `estimate-case-build-marks-the-lesson-its-case-fixes.md`, `estimate-prespec-matches-lines-and-items.md`,
+      `estimate-skill-merge-main-joins-a-conflicted-page.md`, `estimate-skill-pr-review-takes-a-pull-request-whole.md`,
+      `estimate-sprint-close-runs-in-the-librarian-run.md`, `log.md`, `rule-case-build.md`, `rule-orchestration.md`,
+      `rule-skill-merge-main.md` and `rule-skill-pr-review.md`. The merge-main hits enter the Case. The
+      hits of `/pr-review` stand: its review Case records a pull request, which is no milestone line.
+      The other hits speak of decision lines in general, not of the merge Case. The texts that name the
+      moved line stand too. `estimate-sprint-plugin-plugin-milestone-holds-the-merge-and-the-close` quotes
+      it, and `estimate-sprint-plugin-readings-due-taken-before-the-close` names the first merge of the
+      main branch; both are one-off Estimates that have passed, so the Case gives them no `update`. The
+      librarian writes `vault/wiki/brief.md` again. The check of the file listed the other texts that
+      name `entity-sprint-plugin`, `rule-skill-merge-main`, a `SKILL.md` or `/merge-main`, and each stands.
+      By their purpose lines, the pages speak of other promises. `rule-page-generation`, `rule-vault-layout`,
+      `rule-documentation` and `entity-glossary` name the joined texts as what a merge writes besides
+      the script, and the new `update` of the sprint page is applied by the script, so they stay true.
+      `vault/wiki/sprint.md` and `vault/wiki/backlog.md` are rendered by their commands. `.claude/skills/pr-review/SKILL.md`
+      and `.guppi/guppi/gitstate.py` name `/merge-main` only as the step before the close. A Grep for
+      `entity-sprint-plugin` over `.guppi/` showed that the code and the tests use the slug as a string
+      or on a page under a temporary folder. The two lines of the old Criterion of `estimate-skill-merge-main-joins-a-conflicted-page`
+      that 1122.3 leaves out are the ones the new term makes false. Only the librarian''s run writes the
+      History line of a page. The ledger of the session holds no `error` lesson, so no decision line carries
+      `{addresses:...}`. The Case archives nothing.'
+    problem: The branch `plugin` does not hold the merge commit `ab99ab9d424c23400de8090faacd70f6e6d79b73`
+      of `main`, so `/sprint-close` refuses to close the sprint. The merge line of the sprint page would
+      stay open after the merge, and no check could read the merge in its own session.
+    recommend: "- **Does the rule make every merge Case carry its own checks?**\n  - Recommended: (a)\
+      \ the rule allows them for every merge Case.\n  - Answer: agreed, (a).\n- **Change**\n  - Asked:\
+      \ `/pre-spec` found that an `update` of the sprint page with only a `change` leaves the merge line,\
+      \ a note, open. The person chose that the `update` moves the line to `## Closed`, and that a sub-case\
+      \ changes `rule-skill-merge-main` so that every merge Case does the same.\n  - Taken: 1122.2 moves\
+      \ the line to `## Closed`, and 1122.3 sets this in the skill. The `context` now says that the lists\
+      \ of `merge.md` name files and which texts name the merge line. The `then` no longer names the History\
+      \ line, which the librarian writes."
+  spec: vault/raw/2026-11-30/2346/spec.md
+  applied: 00:25:27
+unparsed: []
+session: '2346'

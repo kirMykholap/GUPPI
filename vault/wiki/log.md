@@ -13867,3 +13867,22 @@ instruction. The global feed; a page's own `## History` is the per-page view.
 - 2026-11-30 lessons/lesson-ask-searches-the-archive-by-a-fragment-of-a-slug archived · insight actioned · generate
 - 2026-11-30 lessons/lesson-ask-searches-the-archive-by-a-fragment-of-a-slug archived · cleanup
 - 2026-11-30 lessons/lesson-prespec-ask-guppi-glob-reached-the-archive archived · cleanup
+- 2026-12-01 decisions/decision-case-1121 created · raw/2026-11-30/2346/ledger.md#case-1121 · generate
+- 2026-12-01 decisions/decision-case-1121 superseded by decision-case-1122.1 · [[decision-case-1122.1]] · generate
+- 2026-12-01 decisions/decision-case-1121 superseded by decision-case-1122.2 · [[decision-case-1122.2]] · generate
+- 2026-12-01 decisions/decision-case-1122 created · raw/2026-11-30/2346/ledger.md#case-1122 · generate
+- 2026-12-01 decisions/decision-case-1122.1 created · raw/2026-11-30/2346/ledger.md#case-1122.1 · generate
+- 2026-12-01 estimates/estimate-sprint-plugin-branch-holds-the-merge-of-main created · [[decision-case-1122.1]] · generate
+- 2026-12-01 estimates/estimate-sprint-plugin-branch-holds-the-merge-of-main status: pending → passed · raw/2026-11-30/2346/ledger.md#L7 · generate
+- 2026-12-01 entities/entity-sprint-plugin estimate estimate-sprint-plugin-branch-holds-the-merge-of-main added · [[decision-case-1122.1]] · generate
+- 2026-12-01 decisions/decision-case-1122.2 created · raw/2026-11-30/2346/ledger.md#case-1122.2 · generate
+- 2026-12-01 entities/entity-sprint-plugin updated: the merge of main ab99ab9d424c23400de8090faacd70f6e6d79b73 into plugin done; the merge line leaves the milestone The plugin for Closed · [[decision-case-1122.2]] · generate
+- 2026-12-01 estimates/estimate-sprint-plugin-merge-line-is-closed created · [[decision-case-1122.2]] · generate
+- 2026-12-01 estimates/estimate-sprint-plugin-merge-line-is-closed status: pending → passed · raw/2026-11-30/2346/ledger.md#L8 · generate
+- 2026-12-01 entities/entity-sprint-plugin estimate estimate-sprint-plugin-merge-line-is-closed added · [[decision-case-1122.2]] · generate
+- 2026-12-01 decisions/decision-case-1122.3 created · raw/2026-11-30/2346/ledger.md#case-1122.3 · generate
+- 2026-12-01 rules/rule-skill-merge-main updated: a merge Case moves the merge line of the sprint page to Closed and creates two one-off Estimates of the sprint page that check the merge in its session · [[decision-case-1122.3]] · generate
+- 2026-12-01 estimates/estimate-skill-merge-main-joins-a-conflicted-page updated: the Criterion replaced whole — the merge line moves to Closed, and the merge Case creates two one-off Estimates of the sprint page · [[decision-case-1122.3]] · generate
+- 2026-12-01 lessons/lesson-merge-main-base-from-stale-origin-main created · raw/2026-11-30/2346/ledger.md#L9 · generate
+- 2026-12-01 decisions/decision-case-1121 archived · superseded · generate
+- 2026-12-01 decisions/decision-case-1121 archived · cleanup

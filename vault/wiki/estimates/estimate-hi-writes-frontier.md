@@ -4,7 +4,7 @@ kind: QA
 status: passed
 target: "[[rule-skill-hi]]"
 method: "by hand, at the Retro of the session that changes the Render of rule-skill-hi: that Render in the Spec read against the Criterion; by hand, after a /hi in a session of a sprint whose Frontier holds a Cases line that names an item of a later milestone of the live sprint page: that frontier.md read against the Criterion, written into the estimate line; by hand, after the reply that acknowledges the opening Case of /sprint-open in the session after the close of a sprint: the person's answer on whether the Frontier came out as the Criterion says, written into the estimate line; unit: the frontier findings of guppi prespec --check in .guppi/tests/test_prespec.py"
-checked: 2026-11-28
+checked: 2026-12-01
 origin: raw/2026-09-12/ledger.md#case-59.2
 sprint: migration
 created: 2026-09-12
@@ -24,6 +24,7 @@ The Frontier is written to `raw/<date>/<hi HHMM>/frontier.md` in the lists `## C
 **＋** A line closes by appending the closer and keeping the source. An item ended closes `[x] … · case N` when a decision line of Case N ends it, as `vault/wiki/orchestration.md` sets it, or `[x] … · work` when done with no decision. A line of the sprint page left for a later session closes `[-] … · sprint · defer`. An item of the backlog left as it stands closes `[-] … · backlog · kept`. A decision of any other source put off closes `[-] … · defer case N`. An item closed `defer` or `kept` gets no short Case and no ledger line of its own, but for the short Case of a take-back of a ratified Case, as `vault/wiki/orchestration.md` sets it. A Case built on that item and ratified keeps its decision lines, and a sprint item never closes `· defer case N`.
 **＋** Only the current milestone gives items. A later milestone and Closed give none; a line of the brief or an item the person adds that names an item of a later milestone stands as above. The sprint page's Backlog reaches the Frontier only through the backlog. A decision line of the Tail is not an item.
 **＋** When the first reply of `/hi` shows the Frontier, the Cases are shown as a checklist. Each line stands in the form `raw/<date>/<hi HHMM>/frontier.md` holds it, with its detail on an indented line under it and the `- near` line under that, and the line `Backlog: N items` comes last. Each line of the three lists that the reply shows, a closed line included, stands after its box with the sign that `vault/wiki/orchestration.md` sets for its kind. The Work is shown as one block. Only Cases are cut into sub-cases. A `W` that turns out to need a decision closes `· case N`, and a `C` that needs none closes `· work`.
+**－** The close line of the sprint, the line that names `/sprint-close`, whether the current milestone or a line of the `Cases` of the brief's Next session gives it, is no Cases line while another line enters `## Cases` at the assembly; the line `Backlog: N items` and the lines under `## Work` and `## Ask` do not hold it back.
 **－** `raw/<date>/<hi HHMM>/frontier.md` holds no sign: each sign stands only in the reply.
 **－** While the first line of the `Cases` of the brief's Next session opens with `open the next sprint`, no conserved Spec and no item of `vault/wiki/sprint.md` is a Cases line, and each conserved Spec stays in `vault/wiki/backlog.md`.
 **－** At `/hi` no Case stands in the chat as a bold line, and no Case has its detail as a paragraph.
@@ -31,7 +32,7 @@ The Frontier is written to `raw/<date>/<hi HHMM>/frontier.md` in the lists `## C
 
 ## Result
 
-2026-11-28, Retro of session 2034, the Render of `rule-skill-hi` in `vault/raw/2026-11-28/2034/spec.md` (Case 1100) read against the Criterion of the Spec: the new clause gives a Cases line of the brief, or an item the person adds, that names an item of a later milestone the source `sprint`, its title as its source gives it, closed `[-] … · sprint · defer` when put off; the title that opens with slugs is bound to the current milestone; the sentence that the current milestone alone gives items stands; each `old` of the two `replace` items occurs once in `vault/wiki/rules/rule-skill-hi.md` (`grep -o … | wc -l`: 1 and 1); not read here: the parts of the `method` that wait for a `/hi` of a sprint whose Frontier holds such a line and for the session after the close of a sprint
+2026-12-01, Retro of session 0033, the Render of rule-skill-hi in vault/raw/2026-12-01/0033/spec.md (Case 1124.1) read against the Criterion: the new text after "(case 229.3)" lets the close line of the sprint, from the milestone or the brief, enter only when no other line enters ## Cases, the Backlog line and the lines under ## Work and ## Ask aside; the other lines of the Criterion stand in the unchanged text of the rule page; the parts of the method that wait for a later /hi were not taken
 
 ## History
 
@@ -76,3 +77,5 @@ The Frontier is written to `raw/<date>/<hi HHMM>/frontier.md` in the lists `## C
 - 2026-11-27 updated: the Criterion replaced whole — the first reply of /hi shows each Frontier line with the sign of its kind · [[decision-case-1078.4]]
 - 2026-11-28 updated: the Criterion replaced whole — a Cases line of the brief or added by the person that names an item of a later milestone of the sprint takes the source sprint · [[decision-case-1100]]
 - 2026-11-28 status: pending → passed · raw/2026-11-28/2034/ledger.md#L4
+- 2026-12-01 updated: the Criterion replaced whole — the close line of the sprint comes onto the Frontier last · [[decision-case-1124.1]]
+- 2026-12-01 status: pending → passed · raw/2026-12-01/0033/ledger.md#L11

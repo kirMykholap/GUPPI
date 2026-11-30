@@ -7,7 +7,7 @@
 | Case | Name | ⛔ open stops | 🔍 open checks |
 |---|---|---|---|
 | 1123 | /merge-main takes the base from main on GitHub | 0 | 1 |
-| 1124 | The close of a sprint comes last, and the merge of main is a step of the close | 0 | 4 |
+| 1124 | The close of a sprint comes last, and the merge of main is a step of the close | 0 | 1 |
 
 ```mermaid
 flowchart TD
@@ -26,30 +26,30 @@ flowchart TD
 
 - 🧩 **1123 — /merge-main takes the base from main on GitHub** · `vault/raw/2026-12-01/0033/cases/case-1123.md`
   - [x] by hand, in Bash, before the render: run the walk of the new step 3 over the commit of `main` on GitHub and HEAD, and read that it prints one base that HEAD holds; output that differs stops Work Mode.
-  - [ ] update `rule-skill-merge-main` — step 3 takes the base from the commits of main on GitHub, not the local origin/main, stops on a cut file list, and the commands run in Bash
-  - [ ] create `estimate-skill-merge-main-takes-the-base-from-github` — Whether /merge-main takes the base of its file lists from the commits of main on GitHub that the branch holds, not from the local origin/main, and stops on a cut list
-  - [ ] `uv run --project .guppi guppi render`: `.claude/skills/merge-main/SKILL.md`
+  - [x] update `rule-skill-merge-main` — step 3 takes the base from the commits of main on GitHub, not the local origin/main, stops on a cut file list, and the commands run in Bash
+  - [x] create `estimate-skill-merge-main-takes-the-base-from-github` — Whether /merge-main takes the base of its file lists from the commits of main on GitHub that the branch holds, not from the local origin/main, and stops on a cut list
+  - [x] `uv run --project .guppi guppi render`: `.claude/skills/merge-main/SKILL.md`
   - [ ] 🔍 read `estimate-skill-merge-main-takes-the-base-from-github` — Whether /merge-main takes the base of its file lists from the commits of main on GitHub that the branch holds, not from the local origin/main, and stops on a cut list
 - 🧩 **1124 — The close of a sprint comes last, and the merge of main is a step of the close** · `vault/raw/2026-12-01/0033/cases/case-1124.md`
 - 🧩 **1124.1 — The close line comes onto the Frontier last** · `vault/raw/2026-12-01/0033/cases/case-1124.md`
-  - [ ] update `rule-skill-hi` — the close line of the sprint enters the Frontier only when no other Cases line does
-  - [ ] update `estimate-hi-writes-frontier` — the Criterion replaced whole — the close line of the sprint comes onto the Frontier last
-  - [ ] `uv run --project .guppi guppi render`: `.claude/skills/hi/SKILL.md`
-  - [ ] 🔍 read `estimate-hi-writes-frontier`
+  - [x] update `rule-skill-hi` — the close line of the sprint enters the Frontier only when no other Cases line does
+  - [x] update `estimate-hi-writes-frontier` — the Criterion replaced whole — the close line of the sprint comes onto the Frontier last
+  - [x] `uv run --project .guppi guppi render`: `.claude/skills/hi/SKILL.md`
+  - [x] read `estimate-hi-writes-frontier`
 - 🧩 **1124.2 — /sprint-close starts the merge of main when the branch lacks it** · `vault/raw/2026-12-01/0033/cases/case-1124.md`
-  - [ ] update `rule-skill-sprint-close` — step 1 runs its commands in Bash and starts /merge-main in its session when the branch does not hold the main branch, and the close goes on in a later session
-  - [ ] update `estimate-skill-sprint-close-leads-the-closing-session` — the Criterion replaced whole — on a branch that does not hold the main branch, /sprint-close starts /merge-main and the close waits for a later session
-  - [ ] `uv run --project .guppi guppi render`: `.claude/skills/sprint-close/SKILL.md`
-  - [ ] 🔍 read `estimate-skill-sprint-close-leads-the-closing-session`
+  - [x] update `rule-skill-sprint-close` — step 1 runs its commands in Bash and starts /merge-main in its session when the branch does not hold the main branch, and the close goes on in a later session
+  - [x] update `estimate-skill-sprint-close-leads-the-closing-session` — the Criterion replaced whole — on a branch that does not hold the main branch, /sprint-close starts /merge-main and the close waits for a later session
+  - [x] `uv run --project .guppi guppi render`: `.claude/skills/sprint-close/SKILL.md`
+  - [x] read `estimate-skill-sprint-close-leads-the-closing-session`
 - 🧩 **1124.3 — The opening Case of a sprint writes no merge line** · `vault/raw/2026-12-01/0033/cases/case-1124.md`
-  - [ ] update `rule-skill-sprint-open` — the opening Case writes no merge line; /sprint-close starts the merge of the main branch
-  - [ ] update `estimate-skill-sprint-open-merges-the-closed-sprint-branch` — the Criterion replaced whole — the opening Case writes no /merge-main line
-  - [ ] `uv run --project .guppi guppi render`: `.claude/skills/sprint-open/SKILL.md`
-  - [ ] 🔍 read `estimate-skill-sprint-open-merges-the-closed-sprint-branch`
+  - [x] update `rule-skill-sprint-open` — the opening Case writes no merge line; /sprint-close starts the merge of the main branch
+  - [x] update `estimate-skill-sprint-open-merges-the-closed-sprint-branch` — the Criterion replaced whole — the opening Case writes no /merge-main line
+  - [x] `uv run --project .guppi guppi render`: `.claude/skills/sprint-open/SKILL.md`
+  - [x] read `estimate-skill-sprint-open-merges-the-closed-sprint-branch`
 - 🧩 **1124.4 — /merge-main runs at any time and from the close** · `vault/raw/2026-12-01/0033/cases/case-1124.md`
-  - [ ] update `rule-skill-merge-main` — /merge-main runs at any time during the sprint and from /sprint-close; the merge Case takes a merge line out of the milestone only where one stands
-  - [ ] update `estimate-skill-merge-main-joins-a-conflicted-page` — the Criterion replaced whole — /merge-main runs at any time and from /sprint-close, and the merge Case takes a merge line out only where one stands
-  - [ ] `uv run --project .guppi guppi render`: `.claude/skills/merge-main/SKILL.md`
+  - [x] update `rule-skill-merge-main` — /merge-main runs at any time during the sprint and from /sprint-close; the merge Case takes a merge line out of the milestone only where one stands
+  - [x] update `estimate-skill-merge-main-joins-a-conflicted-page` — the Criterion replaced whole — /merge-main runs at any time and from /sprint-close, and the merge Case takes a merge line out only where one stands
+  - [x] `uv run --project .guppi guppi render`: `.claude/skills/merge-main/SKILL.md`
   - [ ] 🔍 read `estimate-skill-merge-main-joins-a-conflicted-page`
 
 ## Case 1123 — /merge-main takes the base from main on GitHub
@@ -122,9 +122,9 @@ update:
 
 ```tasks
 - [x] by hand, in Bash, before the render: run the walk of the new step 3 over the commit of `main` on GitHub and HEAD, and read that it prints one base that HEAD holds; output that differs stops Work Mode.
-- [ ] update `rule-skill-merge-main`
-- [ ] create `estimate-skill-merge-main-takes-the-base-from-github`
-- [ ] `uv run --project .guppi guppi render`: `.claude/skills/merge-main/SKILL.md`
+- [x] update `rule-skill-merge-main`
+- [x] create `estimate-skill-merge-main-takes-the-base-from-github`
+- [x] `uv run --project .guppi guppi render`: `.claude/skills/merge-main/SKILL.md`
 - [ ] read `estimate-skill-merge-main-takes-the-base-from-github`
 ```
 
@@ -192,10 +192,10 @@ update:
 ```
 
 ```tasks
-- [ ] update `rule-skill-hi`
-- [ ] update `estimate-hi-writes-frontier`
-- [ ] `uv run --project .guppi guppi render`: `.claude/skills/hi/SKILL.md`
-- [ ] read `estimate-hi-writes-frontier`
+- [x] update `rule-skill-hi`
+- [x] update `estimate-hi-writes-frontier`
+- [x] `uv run --project .guppi guppi render`: `.claude/skills/hi/SKILL.md`
+- [x] read `estimate-hi-writes-frontier`
 ```
 
 ### Case 1124.2 — /sprint-close starts the merge of main when the branch lacks it
@@ -247,10 +247,10 @@ update:
 ```
 
 ```tasks
-- [ ] update `rule-skill-sprint-close`
-- [ ] update `estimate-skill-sprint-close-leads-the-closing-session`
-- [ ] `uv run --project .guppi guppi render`: `.claude/skills/sprint-close/SKILL.md`
-- [ ] read `estimate-skill-sprint-close-leads-the-closing-session`
+- [x] update `rule-skill-sprint-close`
+- [x] update `estimate-skill-sprint-close-leads-the-closing-session`
+- [x] `uv run --project .guppi guppi render`: `.claude/skills/sprint-close/SKILL.md`
+- [x] read `estimate-skill-sprint-close-leads-the-closing-session`
 ```
 
 ### Case 1124.3 — The opening Case of a sprint writes no merge line
@@ -298,10 +298,10 @@ update:
 ```
 
 ```tasks
-- [ ] update `rule-skill-sprint-open`
-- [ ] update `estimate-skill-sprint-open-merges-the-closed-sprint-branch`
-- [ ] `uv run --project .guppi guppi render`: `.claude/skills/sprint-open/SKILL.md`
-- [ ] read `estimate-skill-sprint-open-merges-the-closed-sprint-branch`
+- [x] update `rule-skill-sprint-open`
+- [x] update `estimate-skill-sprint-open-merges-the-closed-sprint-branch`
+- [x] `uv run --project .guppi guppi render`: `.claude/skills/sprint-open/SKILL.md`
+- [x] read `estimate-skill-sprint-open-merges-the-closed-sprint-branch`
 ```
 
 ### Case 1124.4 — /merge-main runs at any time and from the close
@@ -351,8 +351,8 @@ update:
 ```
 
 ```tasks
-- [ ] update `rule-skill-merge-main`
-- [ ] update `estimate-skill-merge-main-joins-a-conflicted-page`
-- [ ] `uv run --project .guppi guppi render`: `.claude/skills/merge-main/SKILL.md`
+- [x] update `rule-skill-merge-main`
+- [x] update `estimate-skill-merge-main-joins-a-conflicted-page`
+- [x] `uv run --project .guppi guppi render`: `.claude/skills/merge-main/SKILL.md`
 - [ ] read `estimate-skill-merge-main-joins-a-conflicted-page`
 ```

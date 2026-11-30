@@ -13886,3 +13886,24 @@ instruction. The global feed; a page's own `## History` is the per-page view.
 - 2026-12-01 lessons/lesson-merge-main-base-from-stale-origin-main created · raw/2026-11-30/2346/ledger.md#L9 · generate
 - 2026-12-01 decisions/decision-case-1121 archived · superseded · generate
 - 2026-12-01 decisions/decision-case-1121 archived · cleanup
+- 2026-12-01 decisions/decision-case-1123 created · raw/2026-12-01/0033/ledger.md#case-1123 · generate
+- 2026-12-01 rules/rule-skill-merge-main updated: step 3 takes the base from the commits of main on GitHub, not the local origin/main, stops on a cut file list, and the commands run in Bash · [[decision-case-1123]] · generate
+- 2026-12-01 estimates/estimate-skill-merge-main-takes-the-base-from-github created · [[decision-case-1123]] · generate
+- 2026-12-01 rules/rule-skill-merge-main estimate estimate-skill-merge-main-takes-the-base-from-github added · [[decision-case-1123]] · generate
+- 2026-12-01 decisions/decision-case-1124 created · raw/2026-12-01/0033/ledger.md#case-1124 · generate
+- 2026-12-01 decisions/decision-case-1124.1 created · raw/2026-12-01/0033/ledger.md#case-1124.1 · generate
+- 2026-12-01 rules/rule-skill-hi updated: the close line of the sprint enters the Frontier only when no other Cases line does · [[decision-case-1124.1]] · generate
+- 2026-12-01 estimates/estimate-hi-writes-frontier updated: the Criterion replaced whole — the close line of the sprint comes onto the Frontier last · [[decision-case-1124.1]] · generate
+- 2026-12-01 decisions/decision-case-1124.2 created · raw/2026-12-01/0033/ledger.md#case-1124.2 · generate
+- 2026-12-01 rules/rule-skill-sprint-close updated: step 1 runs its commands in Bash and starts /merge-main in its session when the branch does not hold the main branch, and the close goes on in a later session · [[decision-case-1124.2]] · generate
+- 2026-12-01 estimates/estimate-skill-sprint-close-leads-the-closing-session updated: the Criterion replaced whole — on a branch that does not hold the main branch, /sprint-close starts /merge-main and the close waits for a later session · [[decision-case-1124.2]] · generate
+- 2026-12-01 decisions/decision-case-1124.3 created · raw/2026-12-01/0033/ledger.md#case-1124.3 · generate
+- 2026-12-01 rules/rule-skill-sprint-open updated: the opening Case writes no merge line; /sprint-close starts the merge of the main branch · [[decision-case-1124.3]] · generate
+- 2026-12-01 estimates/estimate-skill-sprint-open-merges-the-closed-sprint-branch updated: the Criterion replaced whole — the opening Case writes no /merge-main line · [[decision-case-1124.3]] · generate
+- 2026-12-01 decisions/decision-case-1124.4 created · raw/2026-12-01/0033/ledger.md#case-1124.4 · generate
+- 2026-12-01 rules/rule-skill-merge-main updated: /merge-main runs at any time during the sprint and from /sprint-close; the merge Case takes a merge line out of the milestone only where one stands · [[decision-case-1124.4]] · generate
+- 2026-12-01 estimates/estimate-skill-merge-main-joins-a-conflicted-page updated: the Criterion replaced whole — /merge-main runs at any time and from /sprint-close, and the merge Case takes a merge line out only where one stands · [[decision-case-1124.4]] · generate
+- 2026-12-01 estimates/estimate-hi-writes-frontier status: pending → passed · raw/2026-12-01/0033/ledger.md#L11 · generate
+- 2026-12-01 estimates/estimate-skill-sprint-close-leads-the-closing-session status: pending → passed · raw/2026-12-01/0033/ledger.md#L12 · generate
+- 2026-12-01 estimates/estimate-skill-sprint-open-merges-the-closed-sprint-branch status: pending → passed · raw/2026-12-01/0033/ledger.md#L13 · generate
+- 2026-12-01 lessons/lesson-sprint-close-line-stands-beside-open-work created · raw/2026-12-01/0033/ledger.md#L14 · generate

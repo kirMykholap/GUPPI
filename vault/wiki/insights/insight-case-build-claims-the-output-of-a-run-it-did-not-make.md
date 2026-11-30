@@ -1,9 +1,10 @@
 ---
 type: insight
 pattern: case-guppi states in a Case what a command or a test run gives — who runs a test, how many tests a selection takes, what lint prints over a copy — from names, lists or the output of another state it read, without running it and with no mark that the output was not run, so the claim proves false at the /pre-spec check or in Work Mode after the person ratified the Case
-status: open
+status: actioned
 children: ["[[lesson-case-build-context-claims-a-run-it-did-not-make]]", "[[lesson-case-build-foresees-the-output-of-a-command-it-did-not-run]]"]
-severity: 2
+severity: 0
+addressed_by: "[[decision-case-1115]]"
 origin: raw/2026-11-30/0009/ledger.md#L11
 sprint: plugin
 created: 2026-11-30
@@ -21,3 +22,4 @@ A suggestion, not a decision: a Case that states what a command prints or how ma
 ## History
 
 - 2026-11-30 created · raw/2026-11-30/0009/ledger.md#L11
+- 2026-11-30 updated: actioned: rule-case-build has a claim of what a run gives name the run behind it or say that it was not run, and a task run that command first in Work Mode (case 1115) · [[decision-case-1115]]

@@ -2,7 +2,7 @@
 type: lesson
 kind: error
 root_cause: the agent chose the shortest unique old_string for a long line instead of the whole line from its box, though orchestration.md sets one Edit of the whole line
-status: clustered
+status: archived
 insight: "[[insight-orchestration-frontier-closer-leaves-the-box-open]]"
 origin: raw/2026-11-28/2135/ledger.md#L8
 sprint: plugin
@@ -22,3 +22,5 @@ the agent chose the shortest unique old_string for a long line instead of the wh
 
 - 2026-11-29 created · raw/2026-11-28/2135/ledger.md#L8
 - 2026-11-29 updated: clustered under insight-orchestration-frontier-closer-leaves-the-box-open (synthesis) · raw/2026-11-28/2135/ledger.md#L8
+- 2026-11-30 archived · insight actioned
+- 2026-11-30 archived · cleanup

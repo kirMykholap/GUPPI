@@ -2,7 +2,7 @@
 type: rule
 kind: Leaf
 purpose: Prevents a reference to a case, a mention of a session of this repository or a page that stays in this repository from reaching the clean version of GUPPI that other people install
-status: draft
+status: built
 enforcement: check
 implementation_ref: [.guppi/guppi/ship.py, .guppi/guppi/codewrite.py, .guppi/tests/test_ship.py, .claude/settings.json, .github/workflows/prod.yml, plugin/plugin.json, plugin/marketplace.json, plugin/assets]
 estimates: ["[[estimate-clean-branch-writes-a-clean-copy]]", "[[estimate-clean-branch-code-holds-pointers-only-in-brackets]]", "[[estimate-clean-branch-pages-hold-pointers-only-in-brackets]]", "[[estimate-clean-branch-installs-as-a-plugin]]", "[[estimate-clean-branch-ships-no-ship-command]]", "[[estimate-clean-branch-ships-the-passed-estimates]]", "[[estimate-clean-branch-ships-the-tests]]", "[[estimate-clean-branch-writes-the-session-files]]", "[[estimate-clean-branch-ships-a-blank-project-description]]", "[[estimate-clean-branch-ships-the-checks-workflow]]", "[[estimate-clean-branch-ships-neutral-texts]]", "[[estimate-clean-branch-refuses-a-draft-core-page]]", "[[estimate-clean-branch-ships-estimates-with-pointers-only-in-brackets]]", "[[estimate-clean-branch-tests-judge-the-live-code]]", "[[estimate-clean-branch-ships-the-plugin-icon]]", "[[estimate-clean-branch-ships-the-setup-not-done]]", "[[estimate-clean-branch-leaves-out-the-source-pictures]]", "[[estimate-clean-branch-names-a-pointer-at-the-write]]", "[[estimate-clean-branch-ships-no-code-write-hook]]", "[[estimate-clean-branch-copy-passes-its-style-and-tests]]", "[[estimate-clean-branch-prod-commits-only-a-tested-copy]]", "[[estimate-clean-branch-ships-the-license]]", "[[estimate-clean-branch-pages-name-no-fixed-main-branch]]", "[[estimate-clean-branch-copy-passes-its-lint]]"]
@@ -108,3 +108,4 @@ The workflow `.github/workflows/prod.yml` runs it on each push to `main`, and on
 - 2026-11-30 updated: a test runs guppi render --sync and then guppi lint over the clean version of this repository, and the build keeps an emptied children list as an empty list · [[decision-case-1112]]
 - 2026-11-30 estimate estimate-clean-branch-copy-passes-its-lint added · [[decision-case-1112]]
 - 2026-11-30 status: built → draft · cascade
+- 2026-11-30 status: draft → built · cascade

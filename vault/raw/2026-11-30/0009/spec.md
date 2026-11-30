@@ -8,7 +8,7 @@
 |---|---|---|---|
 | 1109 | The opening Case gives an unborn main branch its first commit | 0 | 0 |
 | 1111 | The batch check waits for a batch with an Other Case line | 0 | 0 |
-| 1112 | The clean version passes its own lint after its first render | 0 | 1 |
+| 1112 | The clean version passes its own lint after its first render | 0 | 0 |
 
 ```mermaid
 flowchart TD
@@ -32,7 +32,7 @@ flowchart TD
   - [x] create `estimate-clean-branch-copy-passes-its-lint` — Whether guppi lint over the clean version of this repository, after its own guppi render --sync, run as a project that installs GUPPI runs both, prints no line, the emptied children of a MOC and the reading by hand on rule-plan-mode included once its sibling Estimate names pytest
   - [x] `.guppi/guppi/ship.py`: `shipped_page` keeps `children` as an empty list where it keeps none of its pages, as it keeps `estimates`, and the module docstring says so beside the sentence on the link fields.
   - [x] `.guppi/tests/test_ship.py`: `test_own_lint_passes_over_the_copy` runs `guppi.cli render --sync` in the copy by this interpreter with `-P`, the same working folder and environment as its lint, before the lint, and fails on any text that the render prints on stderr; the exception of `WAITING_LINT_LINE` and its comment stay; `test_it_writes_the_shipped_values` gives `rule-b` a `children` list that names only a page without `core: true` and asserts that the copy holds `children` as an empty list; the module docstring names the render step and `estimate-clean-branch-copy-passes-its-lint` (case 1112).
-  - [ ] 🔍 read `estimate-clean-branch-copy-passes-its-lint` — Whether guppi lint over the clean version of this repository, after its own guppi render --sync, run as a project that installs GUPPI runs both, prints no line, the emptied children of a MOC and the reading by hand on rule-plan-mode included once its sibling Estimate names pytest
+  - [x] read `estimate-clean-branch-copy-passes-its-lint` — Whether guppi lint over the clean version of this repository, after its own guppi render --sync, run as a project that installs GUPPI runs both, prints no line, the emptied children of a MOC and the reading by hand on rule-plan-mode included once its sibling Estimate names pytest
 
 ## Case 1109 — The opening Case gives an unborn main branch its first commit
 
@@ -212,5 +212,5 @@ update:
 - [x] create `estimate-clean-branch-copy-passes-its-lint`
 - [x] `.guppi/guppi/ship.py`: `shipped_page` keeps `children` as an empty list where it keeps none of its pages, as it keeps `estimates`, and the module docstring says so beside the sentence on the link fields.
 - [x] `.guppi/tests/test_ship.py`: `test_own_lint_passes_over_the_copy` runs `guppi.cli render --sync` in the copy by this interpreter with `-P`, the same working folder and environment as its lint, before the lint, and fails on any text that the render prints on stderr; the exception of `WAITING_LINT_LINE` and its comment stay; `test_it_writes_the_shipped_values` gives `rule-b` a `children` list that names only a page without `core: true` and asserts that the copy holds `children` as an empty list; the module docstring names the render step and `estimate-clean-branch-copy-passes-its-lint` (case 1112).
-- [ ] read `estimate-clean-branch-copy-passes-its-lint`
+- [x] read `estimate-clean-branch-copy-passes-its-lint`
 ```

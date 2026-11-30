@@ -1,10 +1,10 @@
 ---
 type: insight
 pattern: the main agent closes a Frontier line by an Edit whose old_string holds only the end of the line and appends the closer there, so the box at the start of the line, which marks it closed, stays open and guppi prespec --check prints the line as open
-status: open
+status: actioned
 children: ["[[lesson-orchestration-closes-a-frontier-line-by-its-closer-alone]]", "[[lesson-frontier-closer-appended-without-ticking-the-box]]", "[[lesson-frontier-line-closed-in-two-changes-through-bash]]", "[[lesson-frontier-line-closed-in-two-edits]]", "[[lesson-orchestration-frontier-closer-edited-at-the-tail-alone]]"]
-severity: 1
-addressed_by: "[[decision-case-1088]]"
+severity: 0
+addressed_by: "[[decision-case-1116]]"
 origin: raw/2026-11-02/1548/ledger.md#L12
 sprint: plugin
 created: 2026-11-02
@@ -28,3 +28,4 @@ A suggestion, not a decision: the text of orchestration.md that sets the closers
 - 2026-11-27 updated: child lesson-frontier-line-closed-in-two-edits added (synthesis); reopened from actioned, its pattern seen again after case 1069.1 · raw/2026-11-27/0947/ledger.md#L35
 - 2026-11-28 updated: actioned: orchestration.md says that a Frontier line closes by one Edit of the whole line, while the hook of rule-frontier-hook refuses any other edit (case 1088) · [[decision-case-1088]]
 - 2026-11-29 updated: child lesson-orchestration-frontier-closer-edited-at-the-tail-alone added, status actioned to open (synthesis) · raw/2026-11-28/2135/ledger.md#L8
+- 2026-11-30 updated: actioned: the hook of rule-frontier-hook already refuses an edit that leaves the box and the closer apart, and the lesson that reopened the Insight shows a refused call, not a line left half closed (case 1116) · [[decision-case-1116]]

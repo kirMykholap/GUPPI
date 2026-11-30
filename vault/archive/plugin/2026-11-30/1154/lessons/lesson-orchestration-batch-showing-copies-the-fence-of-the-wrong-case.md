@@ -2,7 +2,7 @@
 type: lesson
 kind: error
 root_cause: the agent wrote the second fence by copying the first one in the same reply instead of from the summary of the case-guppi of Case 1103
-status: clustered
+status: archived
 insight: "[[insight-orchestration-writes-from-its-own-reading]]"
 origin: raw/2026-11-28/2135/ledger.md#L9
 sprint: plugin
@@ -22,3 +22,5 @@ the agent wrote the second fence by copying the first one in the same reply inst
 
 - 2026-11-29 created · raw/2026-11-28/2135/ledger.md#L9
 - 2026-11-29 updated: clustered under insight-orchestration-writes-from-its-own-reading (synthesis) · raw/2026-11-28/2135/ledger.md#L9
+- 2026-11-30 archived · insight actioned
+- 2026-11-30 archived · cleanup

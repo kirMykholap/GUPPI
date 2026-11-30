@@ -13803,3 +13803,38 @@ instruction. The global feed; a page's own `## History` is the per-page view.
 - 2026-11-30 rules/rule-clean-branch status: built → draft · cascade · generate
 - 2026-11-30 decisions/decision-case-1110 archived · superseded · generate
 - 2026-11-30 decisions/decision-case-1110 archived · cleanup
+- 2026-11-30 estimates/estimate-clean-branch-copy-passes-its-lint status: pending → passed · raw/2026-11-30/1154/ledger.md#L1 · generate
+- 2026-11-30 decisions/decision-case-1113 created · raw/2026-11-30/1154/ledger.md#case-1113 · generate
+- 2026-11-30 rules/rule-skill-sprint-open updated: the first commit on an unborn main branch adds .claude/settings.local.json to .git/info/exclude before git add -A · [[decision-case-1113]] · generate
+- 2026-11-30 estimates/estimate-skill-sprint-open-gives-an-unborn-main-branch-a-first-commit updated: the Criterion replaced whole — the first commit adds .claude/settings.local.json to .git/info/exclude before git add -A · [[decision-case-1113]] · generate
+- 2026-11-30 decisions/decision-case-1114 created · raw/2026-11-30/1154/ledger.md#case-1114 · generate
+- 2026-11-30 estimates/estimate-clean-branch-copy-passes-its-lint updated: the Criterion replaced whole — the test passes over no lint line, the exception for the old method of estimate-plan-mode-verified removed; purpose and method set anew · [[decision-case-1114]] · generate
+- 2026-11-30 decisions/decision-case-1115 created · raw/2026-11-30/1154/ledger.md#case-1115 · generate
+- 2026-11-30 rules/rule-case-build updated: a claim of what a run gives names the run behind it or says that it was not run, a count read from a list names the search that printed it, and a task runs that command first in Work Mode · [[decision-case-1115]] · generate
+- 2026-11-30 estimates/estimate-case-build-marks-an-output-it-did-not-run created · [[decision-case-1115]] · generate
+- 2026-11-30 estimates/estimate-case-build-marks-an-output-it-did-not-run status: pending → passed · raw/2026-11-30/1154/ledger.md#L14 · generate
+- 2026-11-30 rules/rule-case-build estimate estimate-case-build-marks-an-output-it-did-not-run added · [[decision-case-1115]] · generate
+- 2026-11-30 insights/insight-case-build-claims-the-output-of-a-run-it-did-not-make updated: actioned: rule-case-build has a claim of what a run gives name the run behind it or say that it was not run, and a task run that command first in Work Mode (case 1115) · [[decision-case-1115]] · generate
+- 2026-11-30 decisions/decision-case-1116 created · raw/2026-11-30/1154/ledger.md#case-1116 · generate
+- 2026-11-30 insights/insight-orchestration-frontier-closer-leaves-the-box-open updated: actioned: the hook of rule-frontier-hook already refuses an edit that leaves the box and the closer apart, and the lesson that reopened the Insight shows a refused call, not a line left half closed (case 1116) · [[decision-case-1116]] · generate
+- 2026-11-30 decisions/decision-case-1117 created · raw/2026-11-30/1154/ledger.md#case-1117 · generate
+- 2026-11-30 rules/rule-case-check updated: the Stop check reads a fence under a Case heading as a list showing only when each line names that Case or one of its sub-cases; a line of another Case is a difference of the Case of the heading · [[decision-case-1117]] · generate
+- 2026-11-30 estimates/estimate-case-check-refuses-a-fence-with-another-cases-line created · [[decision-case-1117]] · generate
+- 2026-11-30 estimates/estimate-case-check-refuses-a-fence-with-another-cases-line status: pending → passed · raw/2026-11-30/1154/ledger.md#L15 · generate
+- 2026-11-30 rules/rule-case-check estimate estimate-case-check-refuses-a-fence-with-another-cases-line added · [[decision-case-1117]] · generate
+- 2026-11-30 insights/insight-orchestration-writes-from-its-own-reading updated: actioned: the Stop check of rule-case-check refuses a shown fence that holds a line of another Case; the rules already say the fence is copied from the summary and a fact of a subagent is read in its transcript (case 1117) · [[decision-case-1117]] · generate
+- 2026-11-30 estimates/estimate-skill-sprint-open-gives-an-unborn-main-branch-a-first-commit status: pending → passed · raw/2026-11-30/1154/ledger.md#L12 · generate
+- 2026-11-30 estimates/estimate-clean-branch-copy-passes-its-lint status: pending → passed · raw/2026-11-30/1154/ledger.md#L13 · generate
+- 2026-11-30 lessons/lesson-ask-searches-the-archive-by-a-fragment-of-a-slug created · raw/2026-11-30/1154/ledger.md#L16 · generate
+- 2026-11-30 insights/insight-ask-guppi-search-reaches-the-archive created · raw/2026-11-30/1154/ledger.md#L16 · generate
+- 2026-11-30 lessons/lesson-prespec-ask-guppi-glob-reached-the-archive updated: clustered under insight-ask-guppi-search-reaches-the-archive (synthesis) · raw/2026-11-30/1154/ledger.md#L16 · generate
+- 2026-11-30 lessons/lesson-ask-searches-the-archive-by-a-fragment-of-a-slug updated: clustered under insight-ask-guppi-search-reaches-the-archive (synthesis) · raw/2026-11-30/1154/ledger.md#L16 · generate
+- 2026-11-30 rules/rule-clean-branch status: draft → built · cascade · generate
+- 2026-11-30 lessons/lesson-case-build-context-claims-a-run-it-did-not-make archived · insight actioned · generate
+- 2026-11-30 lessons/lesson-case-build-foresees-the-output-of-a-command-it-did-not-run archived · insight actioned · generate
+- 2026-11-30 lessons/lesson-orchestration-frontier-closer-edited-at-the-tail-alone archived · insight actioned · generate
+- 2026-11-30 lessons/lesson-orchestration-batch-showing-copies-the-fence-of-the-wrong-case archived · insight actioned · generate
+- 2026-11-30 lessons/lesson-case-build-context-claims-a-run-it-did-not-make archived · cleanup
+- 2026-11-30 lessons/lesson-case-build-foresees-the-output-of-a-command-it-did-not-run archived · cleanup
+- 2026-11-30 lessons/lesson-orchestration-batch-showing-copies-the-fence-of-the-wrong-case archived · cleanup
+- 2026-11-30 lessons/lesson-orchestration-frontier-closer-edited-at-the-tail-alone archived · cleanup

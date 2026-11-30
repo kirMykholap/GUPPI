@@ -6,11 +6,11 @@
 
 | Case | Name | ⛔ open stops | 🔍 open checks |
 |---|---|---|---|
-| 1113 | The first commit leaves out the personal settings of Claude Code | 0 | 1 |
-| 1114 | The lint test of the clean version keeps no exception | 0 | 1 |
-| 1115 | A Case names the run behind an output or marks it as not run | 0 | 1 |
+| 1113 | The first commit leaves out the personal settings of Claude Code | 0 | 0 |
+| 1114 | The lint test of the clean version keeps no exception | 0 | 0 |
+| 1115 | A Case names the run behind an output or marks it as not run | 0 | 0 |
 | 1116 | The Frontier Insight is closed as the guard leaves it | 0 | 0 |
-| 1117 | The check refuses a fence that holds a line of another Case | 0 | 1 |
+| 1117 | The check refuses a fence that holds a line of another Case | 0 | 0 |
 
 ```mermaid
 flowchart TD
@@ -26,29 +26,29 @@ flowchart TD
 ```
 
 - 🧩 **1113 — The first commit leaves out the personal settings of Claude Code** · `vault/raw/2026-11-30/1154/cases/case-1113.md`
-  - [ ] update `rule-skill-sprint-open` — the first commit on an unborn main branch adds .claude/settings.local.json to .git/info/exclude before git add -A
-  - [ ] update `estimate-skill-sprint-open-gives-an-unborn-main-branch-a-first-commit` — the Criterion replaced whole — the first commit adds .claude/settings.local.json to .git/info/exclude before git add -A
-  - [ ] `uv run --project .guppi guppi render`: `.claude/skills/sprint-open/SKILL.md`
-  - [ ] 🔍 read `estimate-skill-sprint-open-gives-an-unborn-main-branch-a-first-commit`
+  - [x] update `rule-skill-sprint-open` — the first commit on an unborn main branch adds .claude/settings.local.json to .git/info/exclude before git add -A
+  - [x] update `estimate-skill-sprint-open-gives-an-unborn-main-branch-a-first-commit` — the Criterion replaced whole — the first commit adds .claude/settings.local.json to .git/info/exclude before git add -A
+  - [x] `uv run --project .guppi guppi render`: `.claude/skills/sprint-open/SKILL.md`
+  - [x] read `estimate-skill-sprint-open-gives-an-unborn-main-branch-a-first-commit`
 - 🧩 **1114 — The lint test of the clean version keeps no exception** · `vault/raw/2026-11-30/1154/cases/case-1114.md`
   - [x] `.guppi/tests/test_ship.py`: remove the constant `WAITING_LINT_LINE` and the comment above it, and from `test_own_lint_passes_over_the_copy` the read of the live page of `estimate-plan-mode-verified` and the filter of that line, so the test asserts that lint prints no line; the import of `read_page` stays.
-  - [ ] update `estimate-clean-branch-copy-passes-its-lint` — the Criterion replaced whole — the test passes over no lint line, the exception for the old method of estimate-plan-mode-verified removed; purpose and method set anew
-  - [ ] 🔍 read `estimate-clean-branch-copy-passes-its-lint`
+  - [x] update `estimate-clean-branch-copy-passes-its-lint` — the Criterion replaced whole — the test passes over no lint line, the exception for the old method of estimate-plan-mode-verified removed; purpose and method set anew
+  - [x] read `estimate-clean-branch-copy-passes-its-lint`
 - 🧩 **1115 — A Case names the run behind an output or marks it as not run** · `vault/raw/2026-11-30/1154/cases/case-1115.md`
-  - [ ] update `rule-case-build` — a claim of what a run gives names the run behind it or says that it was not run, a count read from a list names the search that printed it, and a task runs that command first in Work Mode
-  - [ ] `uv run --project .guppi guppi render`: `.claude/agents/case-guppi.md`
-  - [ ] create `estimate-case-build-marks-an-output-it-did-not-run` — Whether case-guppi states what a command or a test prints or how many items a selection takes only with the run behind it or a plain mark that it was not run, takes a count of a list only from the Glob or the Grep that printed it, and gives a task that runs such a command first in Work Mode where the Case rests on it
-  - [ ] 🔍 read `estimate-case-build-marks-an-output-it-did-not-run` — Whether case-guppi states what a command or a test prints or how many items a selection takes only with the run behind it or a plain mark that it was not run, takes a count of a list only from the Glob or the Grep that printed it, and gives a task that runs such a command first in Work Mode where the Case rests on it
-  - [ ] update `insight-case-build-claims-the-output-of-a-run-it-did-not-make` — actioned: rule-case-build has a claim of what a run gives name the run behind it or say that it was not run, and a task run that command first in Work Mode (case 1115)
+  - [x] update `rule-case-build` — a claim of what a run gives names the run behind it or says that it was not run, a count read from a list names the search that printed it, and a task runs that command first in Work Mode
+  - [x] `uv run --project .guppi guppi render`: `.claude/agents/case-guppi.md`
+  - [x] create `estimate-case-build-marks-an-output-it-did-not-run` — Whether case-guppi states what a command or a test prints or how many items a selection takes only with the run behind it or a plain mark that it was not run, takes a count of a list only from the Glob or the Grep that printed it, and gives a task that runs such a command first in Work Mode where the Case rests on it
+  - [x] read `estimate-case-build-marks-an-output-it-did-not-run` — Whether case-guppi states what a command or a test prints or how many items a selection takes only with the run behind it or a plain mark that it was not run, takes a count of a list only from the Glob or the Grep that printed it, and gives a task that runs such a command first in Work Mode where the Case rests on it
+  - [x] update `insight-case-build-claims-the-output-of-a-run-it-did-not-make` — actioned: rule-case-build has a claim of what a run gives name the run behind it or say that it was not run, and a task run that command first in Work Mode (case 1115)
 - 🧩 **1116 — The Frontier Insight is closed as the guard leaves it** · `vault/raw/2026-11-30/1154/cases/case-1116.md`
-  - [ ] update `insight-orchestration-frontier-closer-leaves-the-box-open` — actioned: the hook of rule-frontier-hook already refuses an edit that leaves the box and the closer apart, and the lesson that reopened the Insight shows a refused call, not a line left half closed (case 1116)
+  - [x] update `insight-orchestration-frontier-closer-leaves-the-box-open` — actioned: the hook of rule-frontier-hook already refuses an edit that leaves the box and the closer apart, and the lesson that reopened the Insight shows a refused call, not a line left half closed (case 1116)
 - 🧩 **1117 — The check refuses a fence that holds a line of another Case** · `vault/raw/2026-11-30/1154/cases/case-1117.md`
-  - [ ] update `rule-case-check` — the Stop check reads a fence under a Case heading as a list showing only when each line names that Case or one of its sub-cases; a line of another Case is a difference of the Case of the heading
+  - [x] update `rule-case-check` — the Stop check reads a fence under a Case heading as a list showing only when each line names that Case or one of its sub-cases; a line of another Case is a difference of the Case of the heading
   - [x] `.guppi/guppi/casecheck.py`: `list_showing` reads a fence as a list showing only when each id its lines name is the heading's Case or one of its sub-cases, by `in_family` of `.guppi/guppi/materialize.py`, and otherwise returns nothing, so that `showings` compares the Case whole; the docstring of `list_showing` and the module docstring on the list of a showing say so.
   - [x] `.guppi/tests/test_casecheck.py`: a test `test_stop_list_a_line_of_another_case_under_a_heading_is_refused` shows a batch where the fence under the heading of one stored Case holds a line of another stored Case, and asserts exit 2 and a reason that names the Case of the heading; the list tests of sub-cases still pass.
-  - [ ] create `estimate-case-check-refuses-a-fence-with-another-cases-line` — Whether the Stop check refuses a shown Case whose ratification fence holds a ledger line of a Case that is neither that Case nor one of its sub-cases, and still reads a fence of its sub-cases as their showing
-  - [ ] 🔍 read `estimate-case-check-refuses-a-fence-with-another-cases-line` — Whether the Stop check refuses a shown Case whose ratification fence holds a ledger line of a Case that is neither that Case nor one of its sub-cases, and still reads a fence of its sub-cases as their showing
-  - [ ] update `insight-orchestration-writes-from-its-own-reading` — actioned: the Stop check of rule-case-check refuses a shown fence that holds a line of another Case; the rules already say the fence is copied from the summary and a fact of a subagent is read in its transcript (case 1117)
+  - [x] create `estimate-case-check-refuses-a-fence-with-another-cases-line` — Whether the Stop check refuses a shown Case whose ratification fence holds a ledger line of a Case that is neither that Case nor one of its sub-cases, and still reads a fence of its sub-cases as their showing
+  - [x] read `estimate-case-check-refuses-a-fence-with-another-cases-line` — Whether the Stop check refuses a shown Case whose ratification fence holds a ledger line of a Case that is neither that Case nor one of its sub-cases, and still reads a fence of its sub-cases as their showing
+  - [x] update `insight-orchestration-writes-from-its-own-reading` — actioned: the Stop check of rule-case-check refuses a shown fence that holds a line of another Case; the rules already say the fence is copied from the summary and a fact of a subagent is read in its transcript (case 1117)
 
 ## Case 1113 — The first commit leaves out the personal settings of Claude Code
 
@@ -101,10 +101,10 @@ update:
 ```
 
 ```tasks
-- [ ] update `rule-skill-sprint-open`
-- [ ] update `estimate-skill-sprint-open-gives-an-unborn-main-branch-a-first-commit`
-- [ ] `uv run --project .guppi guppi render`: `.claude/skills/sprint-open/SKILL.md`
-- [ ] read `estimate-skill-sprint-open-gives-an-unborn-main-branch-a-first-commit`
+- [x] update `rule-skill-sprint-open`
+- [x] update `estimate-skill-sprint-open-gives-an-unborn-main-branch-a-first-commit`
+- [x] `uv run --project .guppi guppi render`: `.claude/skills/sprint-open/SKILL.md`
+- [x] read `estimate-skill-sprint-open-gives-an-unborn-main-branch-a-first-commit`
 ```
 
 ## Case 1114 — The lint test of the clean version keeps no exception
@@ -154,8 +154,8 @@ update:
 
 ```tasks
 - [x] `.guppi/tests/test_ship.py`: remove the constant `WAITING_LINT_LINE` and the comment above it, and from `test_own_lint_passes_over_the_copy` the read of the live page of `estimate-plan-mode-verified` and the filter of that line, so the test asserts that lint prints no line; the import of `read_page` stays.
-- [ ] update `estimate-clean-branch-copy-passes-its-lint`
-- [ ] read `estimate-clean-branch-copy-passes-its-lint`
+- [x] update `estimate-clean-branch-copy-passes-its-lint`
+- [x] read `estimate-clean-branch-copy-passes-its-lint`
 ```
 
 ## Case 1115 — A Case names the run behind an output or marks it as not run
@@ -229,11 +229,11 @@ update:
 ```
 
 ```tasks
-- [ ] update `rule-case-build`
-- [ ] `uv run --project .guppi guppi render`: `.claude/agents/case-guppi.md`
-- [ ] create `estimate-case-build-marks-an-output-it-did-not-run`
-- [ ] read `estimate-case-build-marks-an-output-it-did-not-run`
-- [ ] update `insight-case-build-claims-the-output-of-a-run-it-did-not-make`
+- [x] update `rule-case-build`
+- [x] `uv run --project .guppi guppi render`: `.claude/agents/case-guppi.md`
+- [x] create `estimate-case-build-marks-an-output-it-did-not-run`
+- [x] read `estimate-case-build-marks-an-output-it-did-not-run`
+- [x] update `insight-case-build-claims-the-output-of-a-run-it-did-not-make`
 ```
 
 ## Case 1116 — The Frontier Insight is closed as the guard leaves it
@@ -272,7 +272,7 @@ update:
 ```
 
 ```tasks
-- [ ] update `insight-orchestration-frontier-closer-leaves-the-box-open`
+- [x] update `insight-orchestration-frontier-closer-leaves-the-box-open`
 ```
 
 ## Case 1117 — The check refuses a fence that holds a line of another Case
@@ -338,10 +338,10 @@ update:
 ```
 
 ```tasks
-- [ ] update `rule-case-check`
+- [x] update `rule-case-check`
 - [x] `.guppi/guppi/casecheck.py`: `list_showing` reads a fence as a list showing only when each id its lines name is the heading's Case or one of its sub-cases, by `in_family` of `.guppi/guppi/materialize.py`, and otherwise returns nothing, so that `showings` compares the Case whole; the docstring of `list_showing` and the module docstring on the list of a showing say so.
 - [x] `.guppi/tests/test_casecheck.py`: a test `test_stop_list_a_line_of_another_case_under_a_heading_is_refused` shows a batch where the fence under the heading of one stored Case holds a line of another stored Case, and asserts exit 2 and a reason that names the Case of the heading; the list tests of sub-cases still pass.
-- [ ] create `estimate-case-check-refuses-a-fence-with-another-cases-line`
-- [ ] read `estimate-case-check-refuses-a-fence-with-another-cases-line`
-- [ ] update `insight-orchestration-writes-from-its-own-reading`
+- [x] create `estimate-case-check-refuses-a-fence-with-another-cases-line`
+- [x] read `estimate-case-check-refuses-a-fence-with-another-cases-line`
+- [x] update `insight-orchestration-writes-from-its-own-reading`
 ```

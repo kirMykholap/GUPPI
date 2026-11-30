@@ -238,8 +238,11 @@ Under the heading of a top-level Case, one `ratification` whose fence holds the 
 of its sub-cases — the list of a showing — is read as the showing of each sub-case whose id a
 line names: the lines that name that id are compared with the `ratification` of that sub-case
 in the store, so a stored line that is missing or a line the store lacks is a difference, and
-the parent is compared on its other parts alone (`list_showing`, `showings`) (case 561.10). The
-Spec hook reads a showing by the same `showings`.
+the parent is compared on its other parts alone (`list_showing`, `showings`) (case 561.10). A
+fence is such a list only when each id its lines name is the heading's Case or one of its
+sub-cases, by `in_family`: a fence that holds a line of another Case leaves the Case compared
+whole, its `ratification` included, so that line is a difference of the Case of the heading
+(case 1117). The Spec hook reads a showing by the same `showings`.
 A Case the store does not hold, one that differs, one stored with findings, or one with no
 `SendUserFile` call on `raw/<date>/<hi HHMM>/cases/case-<N>.md` in the turn of the reply, N the
 id of its top-level Case, exits 2 with the reason on stderr (case 452.2); so does a shown Case
@@ -2051,9 +2054,11 @@ def list_showing(case: str, lines: list[str]) -> dict[str, list[str]]:
     """Under the heading of a top-level Case, one `ratification` whose fence holds the
     ledger lines of its sub-cases — the list of a showing (case 561.10). Each id a line names →
     the lines of a `ratification` that holds that id's lines alone, in their order, in the
-    chat form `quoted_sections` reads. Empty when `case` is a sub-case or no line names an id
-    other than its own: then the Case is shown under its own heading, as before. The one
-    reading of `stop` and of the Spec hook's `find_showing`."""
+    chat form `quoted_sections` reads. Empty when `case` is a sub-case, when no line names an
+    id other than its own, or when a line names an id that is neither `case` nor one of its
+    sub-cases, by `in_family` (case 1117): then the Case is compared whole under its own
+    heading, and a line of another Case is a difference of it. The one reading of `stop` and
+    of the Spec hook's `find_showing`."""
     if "." in case:
         return {}
     named: dict[str, list[str]] = {}
@@ -2062,6 +2067,8 @@ def list_showing(case: str, lines: list[str]) -> dict[str, list[str]]:
         if record and record.get("record") == "decision":
             named.setdefault(str(record["case"]), []).append(line)
     if not named or set(named) == {case}:
+        return {}
+    if not all(in_family(sub, case) for sub in named):
         return {}
     return {
         sub: [RATIFICATION_HEAD, "> ```", *(f"> {line}" for line in own), "> ```"]

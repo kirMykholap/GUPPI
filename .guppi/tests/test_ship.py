@@ -1488,14 +1488,6 @@ def test_own_tests_pass_over_the_copy(tmp_path):
 # --- the clean copy passes its own lint, as a project that installs GUPPI runs it,
 # `estimate-clean-branch-copy-passes-its-lint` (case 1112) ----------------------------------
 
-# the finding the copy prints while the live `method` of `estimate-plan-mode-verified` names a
-# target of the `Makefile`, which the copy leaves out with that Estimate; passed by until the
-# librarian's run writes its new `method`, and a Case of a later session removes this exception
-WAITING_LINT_LINE = (
-    "estimates/estimate-plan-mode-names-its-estimates: method: says by hand while "
-    "estimate-prespec-hook-reports-a-method-that-waits-for-another-session names a test file"
-)
-
 
 def test_own_lint_passes_over_the_copy(tmp_path):
     out = tmp_path / "out"
@@ -1520,11 +1512,6 @@ def test_own_lint_passes_over_the_copy(tmp_path):
     assert (out / "guppi.toml").is_file()
     result = guppi_in_copy("lint")
     lines = (result.stdout + result.stderr).splitlines()
-    live = read_page(
-        REPO / "vault" / "wiki" / "estimates" / "estimate-plan-mode-verified.md", "estimates"
-    )
-    if "make test-plan-mode" in str(live.props.get("method") or ""):
-        lines = [line for line in lines if line.strip() != WAITING_LINT_LINE]
     assert lines == [], "\n".join(lines)
 
 

@@ -1464,6 +1464,25 @@ def test_stop_list_a_showing_under_each_heading_passes_as_before(working):
     assert compared_alike(show(working, each))
 
 
+def test_stop_list_a_line_of_another_case_under_a_heading_is_refused(working):
+    # a batch whose fence under the second heading holds the line of the first Case, copied
+    # from the first fence of the reply, is no list showing: the second Case is compared whole
+    # and its ratification differs (case 1117)
+    answer(working, ANSWER)
+    eight = (
+        ANSWER.replace("## Case 7 —", "## Case 8 —")
+        .replace("case 7", "case 8")
+        .replace(">   - old: `` the `old` text ``\n>   - new: `the new text`\n", "")
+    )
+    answer(working, eight)
+    first = SHORT_SHOWING.split("\n---\n")[0]
+    assert show(working, first + "\n---\n\nРатифицируешь?\n") == (0, "")
+    copied = first.replace("## Case 7 —", "## Case 8 —").replace("- **7** —", "- **8** —")
+    code, err = show(working, first + "\n---\n\n" + copied + "\n---\n\nРатифицируешь?\n")
+    assert code == 2 and "case 8: its ratification differ" in err
+    assert "case 7:" not in err
+
+
 # --- the layout of a showing (case 611) -------------------------------------------------
 
 

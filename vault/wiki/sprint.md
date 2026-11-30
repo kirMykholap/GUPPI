@@ -29,11 +29,10 @@ GUPPI ships as a Claude Code plugin: a clean version built by CI on a branch of 
 - [x] Whether plugin/assets/GUPPI.png, the first sketch that README.md shows, is a PNG from 800 to 1200 pixels wide and under 1 000 000 bytes · passed
 - [x] Whether the check of a pull request from another account has left the sprint plugin, kept only as a Backlog line of its page · passed
 - [x] Whether the saved transcript of the earlier trial install into a folder that was no git repository shows /hi telling the person to type ! git init -b main, the person's command making the repository in Plan Mode, and the next /hi printing main and going on · passed
-- [ ] Whether the session that takes up the readings due before the close of plugin reads each Estimate whose moment has come or that it sets up, and leaves the rest pending, put off or for the closing session · pending
+- [x] Whether the session that takes up the readings due before the close of plugin reads each Estimate whose moment has come or that it sets up, and leaves the rest pending, put off or for the closing session · passed
+- [x] Whether the sprint page holds no milestone The clean branch and Closed holds its line; read once · passed
 
 ## Milestones
-
-### [x] The clean branch
 
 ### [ ] The plugin
 
@@ -47,3 +46,4 @@ GUPPI ships as a Claude Code plugin: a clean version built by CI on a branch of 
 - The clean version made into a Claude Code plugin: written into a local folder by `guppi ship --allow-draft`, it installs into an empty project, `/guppi:install` copies GUPPI there and `/hi` runs there (case 1075)
 - The setup of a new project: `rule-morph` and `rule-skill-setup` built, the setup Case at the first `/hi` after `/guppi:install` before the first sprint (case 1075)
 - The README on what the project is and what it is for and on its main parts and its use, as the person confirmed it (case 1075)
+- The clean branch: CI writes a clean version of the project, with no case references and no session data, to the branch `prod` on a tag of the form `prod-x.y.z`, read on the tag `prod-0.3.0` (case 1119)

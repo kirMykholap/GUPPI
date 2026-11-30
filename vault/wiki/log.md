@@ -13838,3 +13838,32 @@ instruction. The global feed; a page's own `## History` is the per-page view.
 - 2026-11-30 lessons/lesson-case-build-foresees-the-output-of-a-command-it-did-not-run archived · cleanup
 - 2026-11-30 lessons/lesson-orchestration-batch-showing-copies-the-fence-of-the-wrong-case archived · cleanup
 - 2026-11-30 lessons/lesson-orchestration-frontier-closer-edited-at-the-tail-alone archived · cleanup
+- 2026-11-30 decisions/decision-case-1118 created · raw/2026-11-30/1355/ledger.md#case-1118 · generate
+- 2026-11-30 decisions/decision-case-1118.1 created · raw/2026-11-30/1355/ledger.md#case-1118.1 · generate
+- 2026-11-30 rules/rule-ask updated: a hook refuses a Glob of ask-guppi that reaches vault/archive/ by less than one whole file name and a Grep inside the archive, and leaves the archive out of a Grep over a folder that holds it · [[decision-case-1118.1]] · generate
+- 2026-11-30 rules/rule-hook-registry updated: guppi grepguard registered on PreToolUse of Glob beside Grep (case 1118.1) · [[decision-case-1118.1]] · generate
+- 2026-11-30 estimates/estimate-ask-keeps-its-searches-off-the-archive created · [[decision-case-1118.1]] · generate
+- 2026-11-30 estimates/estimate-ask-keeps-its-searches-off-the-archive status: pending → passed · raw/2026-11-30/1355/ledger.md#L13 · generate
+- 2026-11-30 rules/rule-ask estimate estimate-ask-keeps-its-searches-off-the-archive added · [[decision-case-1118.1]] · generate
+- 2026-11-30 insights/insight-ask-guppi-search-reaches-the-archive updated: actioned: the hook grepguard refuses a Glob of ask-guppi that reaches vault/archive/ by less than one whole file name and a Grep inside the archive, and leaves the archive out of a Grep over a folder that holds it (case 1118.1) · [[decision-case-1118.1]] · generate
+- 2026-11-30 decisions/decision-case-1118.2 created · raw/2026-11-30/1355/ledger.md#case-1118.2 · generate
+- 2026-11-30 estimates/estimate-search-leaves-out-decisions-by-the-grep-hook updated: the Criterion replaced whole — the hook also refuses a Glob or a Grep of ask-guppi that reaches the archive, and the Decision exclusion stays last; the method drops the Grep by hand in a subagent · [[decision-case-1118.2]] · generate
+- 2026-11-30 decisions/decision-case-1119 created · raw/2026-11-30/1355/ledger.md#case-1119 · generate
+- 2026-11-30 entities/entity-sprint-plugin updated: the milestone The clean branch moves to Closed, its CI run read · [[decision-case-1119]] · generate
+- 2026-11-30 estimates/estimate-sprint-plugin-clean-branch-milestone-is-closed created · [[decision-case-1119]] · generate
+- 2026-11-30 estimates/estimate-sprint-plugin-clean-branch-milestone-is-closed status: pending → passed · raw/2026-11-30/1355/ledger.md#L16 · generate
+- 2026-11-30 entities/entity-sprint-plugin estimate estimate-sprint-plugin-clean-branch-milestone-is-closed added · [[decision-case-1119]] · generate
+- 2026-11-30 estimates/estimate-sprint-plugin-readings-due-taken-before-the-close status: pending → passed · raw/2026-11-30/1355/ledger.md#L8 · generate
+- 2026-11-30 decisions/decision-case-1120 created · raw/2026-11-30/1355/ledger.md#case-1120 · generate
+- 2026-11-30 rules/rule-orchestration updated: the line Backlog: N items takes the sign 📦 before its first word wherever a reply shows the Frontier · [[decision-case-1120]] · generate
+- 2026-11-30 rules/rule-skill-hi updated: the line Backlog: N items takes the sign orchestration.md sets for it (case 1120) · [[decision-case-1120]] · generate
+- 2026-11-30 estimates/estimate-orchestration-marks-the-frontier-by-signs updated: the Criterion replaced whole — the line Backlog: N items takes 📦 before its first word; the method also reads the update of rule-skill-hi in the Spec · [[decision-case-1120]] · generate
+- 2026-11-30 decisions/decision-case-1118.3 created · raw/2026-11-30/1355/ledger.md#case-1118.3 · generate
+- 2026-11-30 estimates/estimate-search-leaves-out-decisions-refuses-ask-guppi updated: the Criterion replaced whole — no Glob of ask-guppi is refused for printing the path of a Decision page, and the archive guard of ask-guppi is read by estimate-ask-keeps-its-searches-off-the-archive; the method drops the trial by ask-guppi · [[decision-case-1118.3]] · generate
+- 2026-11-30 estimates/estimate-search-leaves-out-decisions-by-the-grep-hook status: pending → passed · raw/2026-11-30/1355/ledger.md#L14 · generate
+- 2026-11-30 estimates/estimate-search-leaves-out-decisions-refuses-ask-guppi status: pending → passed · raw/2026-11-30/1355/ledger.md#L15 · generate
+- 2026-11-30 estimates/estimate-orchestration-marks-the-frontier-by-signs status: pending → passed · raw/2026-11-30/1355/ledger.md#L17 · generate
+- 2026-11-30 lessons/lesson-prespec-ask-guppi-glob-reached-the-archive archived · insight actioned · generate
+- 2026-11-30 lessons/lesson-ask-searches-the-archive-by-a-fragment-of-a-slug archived · insight actioned · generate
+- 2026-11-30 lessons/lesson-ask-searches-the-archive-by-a-fragment-of-a-slug archived · cleanup
+- 2026-11-30 lessons/lesson-prespec-ask-guppi-glob-reached-the-archive archived · cleanup

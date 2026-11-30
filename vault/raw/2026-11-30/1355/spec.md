@@ -6,9 +6,9 @@
 
 | Case | Name | ⛔ open stops | 🔍 open checks |
 |---|---|---|---|
-| 1118 | A hook keeps the searches of ask-guppi off the archive | 0 | 3 |
-| 1119 | The milestone The clean branch moves to Closed | 0 | 1 |
-| 1120 | The Backlog line of the Frontier takes a sign | 0 | 1 |
+| 1118 | A hook keeps the searches of ask-guppi off the archive | 0 | 0 |
+| 1119 | The milestone The clean branch moves to Closed | 0 | 0 |
+| 1120 | The Backlog line of the Frontier takes a sign | 0 | 0 |
 
 ```mermaid
 flowchart TD
@@ -28,33 +28,33 @@ flowchart TD
 - 🧩 **1118 — A hook keeps the searches of ask-guppi off the archive** · `vault/raw/2026-11-30/1355/cases/case-1118.md`
 - 🧩 **1118.1 — The hook refuses a search of ask-guppi that reaches the archive by less than a slug** · `vault/raw/2026-11-30/1355/cases/case-1118.md`
   - [x] By hand, first in Work Mode, before the hook changes: the main agent runs a Grep with the pattern `^type: lesson` over `vault/` with the glob `!**/archive/** !**/decisions/**`, in the mode that prints paths, and checks that it prints no path under `vault/archive/` or `vault/wiki/decisions/`; a path there stops Work Mode before the task of `grepguard.py`.
-  - [ ] update `rule-ask` — a hook refuses a Glob of ask-guppi that reaches vault/archive/ by less than one whole file name and a Grep inside the archive, and leaves the archive out of a Grep over a folder that holds it
-  - [ ] update `rule-hook-registry` — guppi grepguard registered on PreToolUse of Glob beside Grep (case 1118.1)
+  - [x] update `rule-ask` — a hook refuses a Glob of ask-guppi that reaches vault/archive/ by less than one whole file name and a Grep inside the archive, and leaves the archive out of a Grep over a folder that holds it
+  - [x] update `rule-hook-registry` — guppi grepguard registered on PreToolUse of Glob beside Grep (case 1118.1)
   - [x] `.guppi/guppi/grepguard.py`: `before` reads Glob beside Grep and Read. For a call whose `agent_type` is `ask-guppi`: a Glob reaches the archive when the folder it searches, its `path` read as `searched_folder` reads it, joined with its `pattern` (an absolute pattern taken as it stands, and a pattern with no `/` read as if `**/` stood before it, since such a pattern matches a file name at any depth below its folder), has a literal head, the parts before the first part that holds `*`, `?`, `[` or `{`, that lies in `archive_root` of `.guppi/guppi/cleanup.py`, or that holds that folder while the parts after the head can match the parts of the archive path below it (a part `**` matches any parts, a part with a wildcard matches by `fnmatch` with the case of a Windows path ignored, a part `{a,b}` when one of its alternatives does); such a Glob is refused by `permissionDecision: deny`, with a reason that names the path, the form `vault/archive/**/<slug>.md`, the folders `vault/wiki/` and `vault/raw/` and `rule-ask`, unless the last part of its pattern holds none of `*`, `?`, `[` and `{`. A Grep of `ask-guppi` whose searched folder lies in the archive, by `inside` of `.guppi/guppi/pageread.py`, is refused with the same kind of reason; a Grep of `ask-guppi` over a folder that holds the archive gets `!**/archive/**` before `!**/decisions/**`. `guarded_glob` takes the list of exclusions the call needs, takes off the words at the end of the glob that are exclusions of the list, and puts the list at the end in its order, `!**/decisions/**` last; it returns None when the end of the glob already holds the list. A Glob of any other agent passes unchanged, and a Grep of any other agent is judged as today. The module docstring says so.
   - [x] `.guppi/tests/test_grepguard.py`: the fixture adds `vault/archive/`; tests assert that a Glob of `ask-guppi` with `vault/**/*cart*` or `**/*cart*` from the root, `*cart*` with the `path` `vault/archive`, `*cart*` with the `path` `vault`, `*cart*` with no `path`, or `vault/*/x*.md` is refused with a reason that names `rule-ask`; that `vault/archive/**/rule-x.md`, `vault/**/rule-x.md`, `vault/wiki/**/*cart*`, `*cart*` with the `path` `vault/wiki`, `vault/wiki/decisions/*.md` and `vault/raw/**/*` pass unchanged; that a Grep of `ask-guppi` with the `path` `guppi` or `vault/raw` passes unchanged; that a Read of `case-guppi`, of the librarian and of a payload with no `agent_type` outside `vault/wiki/decisions/` passes unchanged; that a Grep of `ask-guppi` with the `path` `vault/archive` or a file in it is refused; that a Grep of `ask-guppi` over the root ends its glob with `!**/archive/** !**/decisions/**`, and one with the glob `*.md !**/decisions/**` becomes `*.md !**/archive/** !**/decisions/**`; that the same Glob and Grep of `case-guppi`, of the librarian and of a payload with no `agent_type` get no refusal and no archive exclusion; and that a Read of `ask-guppi` of a file under `vault/archive/` passes unchanged. The existing tests still pass, and the module docstring names `estimate-ask-keeps-its-searches-off-the-archive`.
-  - [ ] create `estimate-ask-keeps-its-searches-off-the-archive` — Whether the PreToolUse hook grepguard refuses a Glob of ask-guppi that can reach vault/archive/ by less than one whole file name and a Grep of ask-guppi inside vault/archive/, leaves the archive out of a Grep of ask-guppi over a folder that holds it, and leaves the same calls of every other agent without a refusal or an archive exclusion
-  - [ ] update `insight-ask-guppi-search-reaches-the-archive` — actioned: the hook grepguard refuses a Glob of ask-guppi that reaches vault/archive/ by less than one whole file name and a Grep inside the archive, and leaves the archive out of a Grep over a folder that holds it (case 1118.1)
-  - [ ] `uv run --project .guppi guppi render`: `.claude/agents/ask-guppi.md`
-  - [ ] `uv run --project .guppi guppi render`: `.claude/settings.json`
-  - [ ] 🔍 read `estimate-ask-keeps-its-searches-off-the-archive` — Whether the PreToolUse hook grepguard refuses a Glob of ask-guppi that can reach vault/archive/ by less than one whole file name and a Grep of ask-guppi inside vault/archive/, leaves the archive out of a Grep of ask-guppi over a folder that holds it, and leaves the same calls of every other agent without a refusal or an archive exclusion
+  - [x] create `estimate-ask-keeps-its-searches-off-the-archive` — Whether the PreToolUse hook grepguard refuses a Glob of ask-guppi that can reach vault/archive/ by less than one whole file name and a Grep of ask-guppi inside vault/archive/, leaves the archive out of a Grep of ask-guppi over a folder that holds it, and leaves the same calls of every other agent without a refusal or an archive exclusion
+  - [x] update `insight-ask-guppi-search-reaches-the-archive` — actioned: the hook grepguard refuses a Glob of ask-guppi that reaches vault/archive/ by less than one whole file name and a Grep inside the archive, and leaves the archive out of a Grep over a folder that holds it (case 1118.1)
+  - [x] `uv run --project .guppi guppi render`: `.claude/agents/ask-guppi.md`
+  - [x] `uv run --project .guppi guppi render`: `.claude/settings.json`
+  - [x] read `estimate-ask-keeps-its-searches-off-the-archive` — Whether the PreToolUse hook grepguard refuses a Glob of ask-guppi that can reach vault/archive/ by less than one whole file name and a Grep of ask-guppi inside vault/archive/, leaves the archive out of a Grep of ask-guppi over a folder that holds it, and leaves the same calls of every other agent without a refusal or an archive exclusion
 - 🧩 **1118.2 — The Decision exclusion stays last in a Grep of ask-guppi** · `vault/raw/2026-11-30/1355/cases/case-1118.md`
-  - [ ] update `estimate-search-leaves-out-decisions-by-the-grep-hook` — the Criterion replaced whole — the hook also refuses a Glob or a Grep of ask-guppi that reaches the archive, and the Decision exclusion stays last; the method drops the Grep by hand in a subagent
-  - [ ] 🔍 read `estimate-search-leaves-out-decisions-by-the-grep-hook`
+  - [x] update `estimate-search-leaves-out-decisions-by-the-grep-hook` — the Criterion replaced whole — the hook also refuses a Glob or a Grep of ask-guppi that reaches the archive, and the Decision exclusion stays last; the method drops the Grep by hand in a subagent
+  - [x] read `estimate-search-leaves-out-decisions-by-the-grep-hook`
 - 🧩 **1118.3 — The Decision refusals of ask-guppi stand beside the archive guard** · `vault/raw/2026-11-30/1355/cases/case-1118.md`
-  - [ ] update `estimate-search-leaves-out-decisions-refuses-ask-guppi` — the Criterion replaced whole — no Glob of ask-guppi is refused for printing the path of a Decision page, and the archive guard of ask-guppi is read by estimate-ask-keeps-its-searches-off-the-archive; the method drops the trial by ask-guppi
-  - [ ] 🔍 read `estimate-search-leaves-out-decisions-refuses-ask-guppi`
+  - [x] update `estimate-search-leaves-out-decisions-refuses-ask-guppi` — the Criterion replaced whole — no Glob of ask-guppi is refused for printing the path of a Decision page, and the archive guard of ask-guppi is read by estimate-ask-keeps-its-searches-off-the-archive; the method drops the trial by ask-guppi
+  - [x] read `estimate-search-leaves-out-decisions-refuses-ask-guppi`
 - 🧩 **1119 — The milestone The clean branch moves to Closed** · `vault/raw/2026-11-30/1355/cases/case-1119.md`
-  - [ ] update `entity-sprint-plugin` — the milestone The clean branch moves to Closed, its CI run read
-  - [ ] create `estimate-sprint-plugin-clean-branch-milestone-is-closed` — Whether the sprint page holds no milestone The clean branch and Closed holds its line; read once
-  - [ ] `uv run --project .guppi guppi sprint`
-  - [ ] 🔍 read `estimate-sprint-plugin-clean-branch-milestone-is-closed` — Whether the sprint page holds no milestone The clean branch and Closed holds its line; read once
+  - [x] update `entity-sprint-plugin` — the milestone The clean branch moves to Closed, its CI run read
+  - [x] create `estimate-sprint-plugin-clean-branch-milestone-is-closed` — Whether the sprint page holds no milestone The clean branch and Closed holds its line; read once
+  - [x] `uv run --project .guppi guppi sprint`
+  - [x] read `estimate-sprint-plugin-clean-branch-milestone-is-closed` — Whether the sprint page holds no milestone The clean branch and Closed holds its line; read once
 - 🧩 **1120 — The Backlog line of the Frontier takes a sign** · `vault/raw/2026-11-30/1355/cases/case-1120.md`
-  - [ ] update `rule-orchestration` — the line Backlog: N items takes the sign 📦 before its first word wherever a reply shows the Frontier
-  - [ ] update `rule-skill-hi` — the line Backlog: N items takes the sign orchestration.md sets for it (case 1120)
-  - [ ] update `estimate-orchestration-marks-the-frontier-by-signs` — the Criterion replaced whole — the line Backlog: N items takes 📦 before its first word; the method also reads the update of rule-skill-hi in the Spec
-  - [ ] `uv run --project .guppi guppi render`: `vault/wiki/orchestration.md`
-  - [ ] `uv run --project .guppi guppi render`: `.claude/skills/hi/SKILL.md`
-  - [ ] 🔍 read `estimate-orchestration-marks-the-frontier-by-signs`
+  - [x] update `rule-orchestration` — the line Backlog: N items takes the sign 📦 before its first word wherever a reply shows the Frontier
+  - [x] update `rule-skill-hi` — the line Backlog: N items takes the sign orchestration.md sets for it (case 1120)
+  - [x] update `estimate-orchestration-marks-the-frontier-by-signs` — the Criterion replaced whole — the line Backlog: N items takes 📦 before its first word; the method also reads the update of rule-skill-hi in the Spec
+  - [x] `uv run --project .guppi guppi render`: `vault/wiki/orchestration.md`
+  - [x] `uv run --project .guppi guppi render`: `.claude/skills/hi/SKILL.md`
+  - [x] read `estimate-orchestration-marks-the-frontier-by-signs`
 
 ## Case 1118 — A hook keeps the searches of ask-guppi off the archive
 
@@ -153,15 +153,15 @@ update:
 
 ```tasks
 - [x] By hand, first in Work Mode, before the hook changes: the main agent runs a Grep with the pattern `^type: lesson` over `vault/` with the glob `!**/archive/** !**/decisions/**`, in the mode that prints paths, and checks that it prints no path under `vault/archive/` or `vault/wiki/decisions/`; a path there stops Work Mode before the task of `grepguard.py`.
-- [ ] update `rule-ask`
-- [ ] update `rule-hook-registry`
+- [x] update `rule-ask`
+- [x] update `rule-hook-registry`
 - [x] `.guppi/guppi/grepguard.py`: `before` reads Glob beside Grep and Read. For a call whose `agent_type` is `ask-guppi`: a Glob reaches the archive when the folder it searches, its `path` read as `searched_folder` reads it, joined with its `pattern` (an absolute pattern taken as it stands, and a pattern with no `/` read as if `**/` stood before it, since such a pattern matches a file name at any depth below its folder), has a literal head, the parts before the first part that holds `*`, `?`, `[` or `{`, that lies in `archive_root` of `.guppi/guppi/cleanup.py`, or that holds that folder while the parts after the head can match the parts of the archive path below it (a part `**` matches any parts, a part with a wildcard matches by `fnmatch` with the case of a Windows path ignored, a part `{a,b}` when one of its alternatives does); such a Glob is refused by `permissionDecision: deny`, with a reason that names the path, the form `vault/archive/**/<slug>.md`, the folders `vault/wiki/` and `vault/raw/` and `rule-ask`, unless the last part of its pattern holds none of `*`, `?`, `[` and `{`. A Grep of `ask-guppi` whose searched folder lies in the archive, by `inside` of `.guppi/guppi/pageread.py`, is refused with the same kind of reason; a Grep of `ask-guppi` over a folder that holds the archive gets `!**/archive/**` before `!**/decisions/**`. `guarded_glob` takes the list of exclusions the call needs, takes off the words at the end of the glob that are exclusions of the list, and puts the list at the end in its order, `!**/decisions/**` last; it returns None when the end of the glob already holds the list. A Glob of any other agent passes unchanged, and a Grep of any other agent is judged as today. The module docstring says so.
 - [x] `.guppi/tests/test_grepguard.py`: the fixture adds `vault/archive/`; tests assert that a Glob of `ask-guppi` with `vault/**/*cart*` or `**/*cart*` from the root, `*cart*` with the `path` `vault/archive`, `*cart*` with the `path` `vault`, `*cart*` with no `path`, or `vault/*/x*.md` is refused with a reason that names `rule-ask`; that `vault/archive/**/rule-x.md`, `vault/**/rule-x.md`, `vault/wiki/**/*cart*`, `*cart*` with the `path` `vault/wiki`, `vault/wiki/decisions/*.md` and `vault/raw/**/*` pass unchanged; that a Grep of `ask-guppi` with the `path` `guppi` or `vault/raw` passes unchanged; that a Read of `case-guppi`, of the librarian and of a payload with no `agent_type` outside `vault/wiki/decisions/` passes unchanged; that a Grep of `ask-guppi` with the `path` `vault/archive` or a file in it is refused; that a Grep of `ask-guppi` over the root ends its glob with `!**/archive/** !**/decisions/**`, and one with the glob `*.md !**/decisions/**` becomes `*.md !**/archive/** !**/decisions/**`; that the same Glob and Grep of `case-guppi`, of the librarian and of a payload with no `agent_type` get no refusal and no archive exclusion; and that a Read of `ask-guppi` of a file under `vault/archive/` passes unchanged. The existing tests still pass, and the module docstring names `estimate-ask-keeps-its-searches-off-the-archive`.
-- [ ] create `estimate-ask-keeps-its-searches-off-the-archive`
-- [ ] update `insight-ask-guppi-search-reaches-the-archive`
-- [ ] `uv run --project .guppi guppi render`: `.claude/agents/ask-guppi.md`
-- [ ] `uv run --project .guppi guppi render`: `.claude/settings.json`
-- [ ] read `estimate-ask-keeps-its-searches-off-the-archive`
+- [x] create `estimate-ask-keeps-its-searches-off-the-archive`
+- [x] update `insight-ask-guppi-search-reaches-the-archive`
+- [x] `uv run --project .guppi guppi render`: `.claude/agents/ask-guppi.md`
+- [x] `uv run --project .guppi guppi render`: `.claude/settings.json`
+- [x] read `estimate-ask-keeps-its-searches-off-the-archive`
 ```
 
 ### Case 1118.2 — The Decision exclusion stays last in a Grep of ask-guppi
@@ -197,8 +197,8 @@ update:
 ```
 
 ```tasks
-- [ ] update `estimate-search-leaves-out-decisions-by-the-grep-hook`
-- [ ] read `estimate-search-leaves-out-decisions-by-the-grep-hook`
+- [x] update `estimate-search-leaves-out-decisions-by-the-grep-hook`
+- [x] read `estimate-search-leaves-out-decisions-by-the-grep-hook`
 ```
 
 ### Case 1118.3 — The Decision refusals of ask-guppi stand beside the archive guard
@@ -232,8 +232,8 @@ update:
 ```
 
 ```tasks
-- [ ] update `estimate-search-leaves-out-decisions-refuses-ask-guppi`
-- [ ] read `estimate-search-leaves-out-decisions-refuses-ask-guppi`
+- [x] update `estimate-search-leaves-out-decisions-refuses-ask-guppi`
+- [x] read `estimate-search-leaves-out-decisions-refuses-ask-guppi`
 ```
 
 ## Case 1119 — The milestone The clean branch moves to Closed
@@ -290,10 +290,10 @@ update:
 ```
 
 ```tasks
-- [ ] update `entity-sprint-plugin`
-- [ ] create `estimate-sprint-plugin-clean-branch-milestone-is-closed`
-- [ ] `uv run --project .guppi guppi sprint`
-- [ ] read `estimate-sprint-plugin-clean-branch-milestone-is-closed`
+- [x] update `entity-sprint-plugin`
+- [x] create `estimate-sprint-plugin-clean-branch-milestone-is-closed`
+- [x] `uv run --project .guppi guppi sprint`
+- [x] read `estimate-sprint-plugin-clean-branch-milestone-is-closed`
 ```
 
 ## Case 1120 — The Backlog line of the Frontier takes a sign
@@ -357,10 +357,10 @@ update:
 ```
 
 ```tasks
-- [ ] update `rule-orchestration`
-- [ ] update `rule-skill-hi`
-- [ ] update `estimate-orchestration-marks-the-frontier-by-signs`
-- [ ] `uv run --project .guppi guppi render`: `vault/wiki/orchestration.md`
-- [ ] `uv run --project .guppi guppi render`: `.claude/skills/hi/SKILL.md`
-- [ ] read `estimate-orchestration-marks-the-frontier-by-signs`
+- [x] update `rule-orchestration`
+- [x] update `rule-skill-hi`
+- [x] update `estimate-orchestration-marks-the-frontier-by-signs`
+- [x] `uv run --project .guppi guppi render`: `vault/wiki/orchestration.md`
+- [x] `uv run --project .guppi guppi render`: `.claude/skills/hi/SKILL.md`
+- [x] read `estimate-orchestration-marks-the-frontier-by-signs`
 ```

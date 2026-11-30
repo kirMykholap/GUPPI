@@ -1,6 +1,6 @@
 # Backlog
 
-13 items
+12 items
 
 ## Conserved Specs
 
@@ -14,7 +14,6 @@
 - `estimate-case-build-runs-the-vault-query-first` — Whether case-guppi makes the Grep of the rules of its vault query its first Grep of vault/wiki/ once it sees that its Case proposes a create without a ref · put off in 0 sessions
 - `estimate-orchestration-acknowledging-reply-opens-with-stop-after-prespec` — Whether an acknowledging reply after /pre-spec that waits for the person opens with STOP:, the LEDGER block right after it, and ends with its question · put off in 0 sessions
 - `estimate-skill-pr-review-takes-a-pull-request-whole` — Whether /pr-review has a pull request into main reviewed as one Case on the facts of gh and git, the conflicted pages and joined texts of the author's merge Case of /merge-main among them when the branch holds one, ratified whole by the owner and merged with a merge commit after the person's word, with no review Case for a pull request in conflict or with a red check · put off in 0 sessions
-- `insight-ask-guppi-search-reaches-the-archive` — ask-guppi, at /pre-spec, runs a Glob or a Grep whose ** over vault/ also matches vault/archive/, by a fragment of a slug or a path pattern, though its frame answers the archive by slug alone, and nothing but the agent's own judgment keeps such a search off the archive · severity 2 · put off in 0 sessions
 - The category set as data: the person sets the categories of a project, the development set entity, rule, estimate by default, and the harness holds them as data, so a changed set rewrites no rule; taken out of rule-morph (case 802); the categories discussion of session 1119, vault/archive/migration/2026-09-17/1119/raw/categories-discussion.md · put off in 0 sessions
 - The rest of Work Mode past the skill /work: the test of each Estimate written first and turned green, and the full model the person plans; taken out of rule-work-mode (case 962) · put off in 0 sessions
 - The Spec box, its second part: a conserved Spec checked against the pages changed after it was conserved, a Case on such a page built again, ratified again and written into the folder of the conserved Spec, and a conserved Spec taken after other Cases of its session; taken out of rule-spec-box (case 962) · put off in 0 sessions

@@ -1,9 +1,10 @@
 ---
 type: insight
 pattern: ask-guppi, at /pre-spec, runs a Glob or a Grep whose ** over vault/ also matches vault/archive/, by a fragment of a slug or a path pattern, though its frame answers the archive by slug alone, and nothing but the agent's own judgment keeps such a search off the archive
-status: open
+status: actioned
 children: ["[[lesson-prespec-ask-guppi-glob-reached-the-archive]]", "[[lesson-ask-searches-the-archive-by-a-fragment-of-a-slug]]"]
-severity: 2
+severity: 0
+addressed_by: "[[decision-case-1118.1]]"
 origin: raw/2026-11-30/1154/ledger.md#L16
 sprint: plugin
 created: 2026-11-30
@@ -21,3 +22,4 @@ A suggestion, not a decision: a PreToolUse guard for ask-guppi that refuses a Gl
 ## History
 
 - 2026-11-30 created · raw/2026-11-30/1154/ledger.md#L16
+- 2026-11-30 updated: actioned: the hook grepguard refuses a Glob of ask-guppi that reaches vault/archive/ by less than one whole file name and a Grep inside the archive, and leaves the archive out of a Grep over a folder that holds it (case 1118.1) · [[decision-case-1118.1]]

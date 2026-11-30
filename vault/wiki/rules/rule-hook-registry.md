@@ -54,7 +54,7 @@ agent's Render and is ratified with it; this page holds the registrations only.
   "hooks": [ { "type": "command", "command": "uv run --project \"${CLAUDE_PROJECT_DIR}/.guppi\" guppi powershellguard", "timeout": 30 }, { "type": "command", "command": "uv run --project \"${CLAUDE_PROJECT_DIR}/.guppi\" guppi frontierguard", "timeout": 30 } ] },
 { "matcher": "Read",
   "hooks": [ { "type": "command", "command": "uv run --project \"${CLAUDE_PROJECT_DIR}/.guppi\" guppi pageread", "timeout": 30 }, { "type": "command", "command": "uv run --project \"${CLAUDE_PROJECT_DIR}/.guppi\" guppi grepguard", "timeout": 30 } ] },
-{ "matcher": "Grep",
+{ "matcher": "Grep|Glob",
   "hooks": [ { "type": "command", "command": "uv run --project \"${CLAUDE_PROJECT_DIR}/.guppi\" guppi grepguard", "timeout": 30 } ] }
 
     ],
@@ -121,3 +121,4 @@ agent's Render and is ratified with it; this page holds the registrations only.
 - 2026-11-20 updated: each hook command names .guppi under the folder that Claude Code was opened in · [[decision-case-1032.1]]
 - 2026-11-26 updated: guppi frontierguard registered on PreToolUse of Bash and of PowerShell · [[decision-case-1069.1]]
 - 2026-11-27 updated: guppi ratified --boxes registered on PostToolUse of Edit, Write and MultiEdit · [[decision-case-1085.2]]
+- 2026-11-30 updated: guppi grepguard registered on PreToolUse of Glob beside Grep (case 1118.1) · [[decision-case-1118.1]]

@@ -4,7 +4,7 @@ kind: QA
 status: passed
 target: "[[rule-plan-mode]]"
 purpose: Across Plan Mode a create whose purpose the vault already carries is named in the Case before ratification, and the pre-spec hook runs before the plan is written, which is still written
-method: make test-plan-mode, the pipeline over .guppi/tests/test_spec.py and .guppi/tests/test_prespec.py; the flagging one live reading by hand, written into the estimate line
+method: "uv run --project .guppi pytest .guppi/tests/test_spec.py .guppi/tests/test_prespec.py, the pipeline over the children; by hand, at the Retro of a session whose Spec holds a create without a ref: the context of that Case in the spec.md of the session folder read against the index lines of the category of its slug and the Criterion, that spec.md named in the estimate line"
 checked: 2026-10-03
 origin: raw/2026-09-09/ledger.md#case-19
 sprint: migration
@@ -35,3 +35,4 @@ A `create` for a page whose `purpose` an index line already carries is named in 
 - 2026-09-29 updated: the Criterion replaced whole — When and Then only, Given out, the writer of the plan named; purpose set (case 493.2) · [[decision-case-493.2]]
 - 2026-10-03 status: pending → passed · raw/2026-10-03/1416/ledger.md#L6
 - 2026-10-15 reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]]
+- 2026-11-30 updated: the method runs pytest with its two test files in place of make test-plan-mode, so the clean version writes it, and its reading reads the Spec of a session at Retro in place of a live reading · [[decision-case-1112]]

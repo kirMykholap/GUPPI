@@ -1,6 +1,6 @@
 # Backlog
 
-14 items
+15 items
 
 ## Conserved Specs
 
@@ -14,6 +14,7 @@
 - `estimate-case-build-runs-the-vault-query-first` — Whether case-guppi makes the Grep of the rules of its vault query its first Grep of vault/wiki/ once it sees that its Case proposes a create without a ref · put off in 0 sessions
 - `estimate-orchestration-acknowledging-reply-opens-with-stop-after-prespec` — Whether an acknowledging reply after /pre-spec that waits for the person opens with STOP:, the LEDGER block right after it, and ends with its question · put off in 0 sessions
 - `estimate-skill-pr-review-takes-a-pull-request-whole` — Whether /pr-review has a pull request into main reviewed as one Case on the facts of gh and git, the conflicted pages and joined texts of the author's merge Case of /merge-main among them when the branch holds one, ratified whole by the owner and merged with a merge commit after the person's word, with no review Case for a pull request in conflict or with a red check · put off in 0 sessions
+- `insight-case-build-claims-the-output-of-a-run-it-did-not-make` — case-guppi states in a Case what a command or a test run gives — who runs a test, how many tests a selection takes, what lint prints over a copy — from names, lists or the output of another state it read, without running it and with no mark that the output was not run, so the claim proves false at the /pre-spec check or in Work Mode after the person ratified the Case · severity 2 · put off in 0 sessions
 - `insight-orchestration-frontier-closer-leaves-the-box-open` — the main agent closes a Frontier line by an Edit whose old_string holds only the end of the line and appends the closer there, so the box at the start of the line, which marks it closed, stays open and guppi prespec --check prints the line as open · severity 1 · put off in 0 sessions
 - `insight-orchestration-writes-from-its-own-reading` — the main agent writes a fact or a line that a source of record holds — a ratification line of a case-guppi summary, the tool calls of a transcript — from its own reading or impression instead of copying it from that source or reading it there first, so what it writes can differ from the source · severity 1 · put off in 0 sessions
 - The category set as data: the person sets the categories of a project, the development set entity, rule, estimate by default, and the harness holds them as data, so a changed set rewrites no rule; taken out of rule-morph (case 802); the categories discussion of session 1119, vault/archive/migration/2026-09-17/1119/raw/categories-discussion.md · put off in 0 sessions

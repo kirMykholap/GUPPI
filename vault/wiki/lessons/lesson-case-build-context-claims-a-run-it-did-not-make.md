@@ -2,7 +2,8 @@
 type: lesson
 kind: error
 root_cause: case-guppi wrote in context who runs a test, how many tests a selection takes and how many children are live from the names and lists it read, without the run, the mark or the status that would bear the claim out
-status: new
+status: clustered
+insight: "[[insight-case-build-claims-the-output-of-a-run-it-did-not-make]]"
 origin: raw/2026-11-20/1353/ledger.md#L23
 sprint: plugin
 created: 2026-11-20
@@ -20,3 +21,4 @@ case-guppi wrote in context who runs a test, how many tests a selection takes an
 ## History
 
 - 2026-11-23 created · raw/2026-11-20/1353/ledger.md#L23
+- 2026-11-30 updated: clustered under insight-case-build-claims-the-output-of-a-run-it-did-not-make (synthesis) · raw/2026-11-30/0009/ledger.md#L11

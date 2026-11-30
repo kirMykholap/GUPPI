@@ -13782,3 +13782,24 @@ instruction. The global feed; a page's own `## History` is the per-page view.
 - 2026-11-30 rules/rule-ask status: draft → built · cascade · generate
 - 2026-11-30 rules/rule-case-build status: draft → built · cascade · generate
 - 2026-11-30 rules/rule-compact-recall status: draft → built · cascade · generate
+- 2026-11-30 decisions/decision-case-1109 created · raw/2026-11-30/0009/ledger.md#case-1109 · generate
+- 2026-11-30 rules/rule-skill-sprint-open updated: on an unborn main branch the first task line of the opening Case makes the first commit before git switch -c · [[decision-case-1109]] · generate
+- 2026-11-30 estimates/estimate-skill-sprint-open-gives-an-unborn-main-branch-a-first-commit created · [[decision-case-1109]] · generate
+- 2026-11-30 estimates/estimate-skill-sprint-open-gives-an-unborn-main-branch-a-first-commit status: pending → passed · raw/2026-11-30/0009/ledger.md#L10 · generate
+- 2026-11-30 rules/rule-skill-sprint-open estimate estimate-skill-sprint-open-gives-an-unborn-main-branch-a-first-commit added · [[decision-case-1109]] · generate
+- 2026-11-30 decisions/decision-case-1110 created · raw/2026-11-30/0009/ledger.md#case-1110 · generate
+- 2026-11-30 decisions/decision-case-1110 superseded by decision-case-1112 · [[decision-case-1112]] · generate
+- 2026-11-30 decisions/decision-case-1111 created · raw/2026-11-30/0009/ledger.md#case-1111 · generate
+- 2026-11-30 estimates/estimate-orchestration-signs-items-taken-together updated: carried: the method still waits for a batch with a line Other Case · [[decision-case-1111]] · generate
+- 2026-11-30 decisions/decision-case-1112 created · raw/2026-11-30/0009/ledger.md#case-1112 · generate
+- 2026-11-30 estimates/estimate-plan-mode-verified updated: the method runs pytest with its two test files in place of make test-plan-mode, so the clean version writes it, and its reading reads the Spec of a session at Retro in place of a live reading · [[decision-case-1112]] · generate
+- 2026-11-30 rules/rule-clean-branch updated: a test runs guppi render --sync and then guppi lint over the clean version of this repository, and the build keeps an emptied children list as an empty list · [[decision-case-1112]] · generate
+- 2026-11-30 estimates/estimate-clean-branch-copy-passes-its-lint created · [[decision-case-1112]] · generate
+- 2026-11-30 rules/rule-clean-branch estimate estimate-clean-branch-copy-passes-its-lint added · [[decision-case-1112]] · generate
+- 2026-11-30 lessons/lesson-case-build-foresees-the-output-of-a-command-it-did-not-run created · raw/2026-11-30/0009/ledger.md#L11 · generate
+- 2026-11-30 insights/insight-case-build-claims-the-output-of-a-run-it-did-not-make created · raw/2026-11-30/0009/ledger.md#L11 · generate
+- 2026-11-30 lessons/lesson-case-build-context-claims-a-run-it-did-not-make updated: clustered under insight-case-build-claims-the-output-of-a-run-it-did-not-make (synthesis) · raw/2026-11-30/0009/ledger.md#L11 · generate
+- 2026-11-30 lessons/lesson-case-build-foresees-the-output-of-a-command-it-did-not-run updated: clustered under insight-case-build-claims-the-output-of-a-run-it-did-not-make (synthesis) · raw/2026-11-30/0009/ledger.md#L11 · generate
+- 2026-11-30 rules/rule-clean-branch status: built → draft · cascade · generate
+- 2026-11-30 decisions/decision-case-1110 archived · superseded · generate
+- 2026-11-30 decisions/decision-case-1110 archived · cleanup

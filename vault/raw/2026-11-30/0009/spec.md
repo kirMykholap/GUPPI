@@ -6,7 +6,7 @@
 
 | Case | Name | ⛔ open stops | 🔍 open checks |
 |---|---|---|---|
-| 1109 | The opening Case gives an unborn main branch its first commit | 0 | 1 |
+| 1109 | The opening Case gives an unborn main branch its first commit | 0 | 0 |
 | 1111 | The batch check waits for a batch with an Other Case line | 0 | 0 |
 | 1112 | The clean version passes its own lint after its first render | 0 | 1 |
 
@@ -20,16 +20,16 @@ flowchart TD
 ```
 
 - 🧩 **1109 — The opening Case gives an unborn main branch its first commit** · `vault/raw/2026-11-30/0009/cases/case-1109.md`
-  - [ ] update `rule-skill-sprint-open` — on an unborn main branch the first task line of the opening Case makes the first commit before git switch -c
-  - [ ] create `estimate-skill-sprint-open-gives-an-unborn-main-branch-a-first-commit` — Whether /sprint-open, on a main branch that holds no commit, has the first task line of the opening Case commit the working tree as it stands onto that branch before git switch -c, and makes no commit and no push otherwise
-  - [ ] `uv run --project .guppi guppi render`: `.claude/skills/sprint-open/SKILL.md`
-  - [ ] 🔍 read `estimate-skill-sprint-open-gives-an-unborn-main-branch-a-first-commit` — Whether /sprint-open, on a main branch that holds no commit, has the first task line of the opening Case commit the working tree as it stands onto that branch before git switch -c, and makes no commit and no push otherwise
+  - [x] update `rule-skill-sprint-open` — on an unborn main branch the first task line of the opening Case makes the first commit before git switch -c
+  - [x] create `estimate-skill-sprint-open-gives-an-unborn-main-branch-a-first-commit` — Whether /sprint-open, on a main branch that holds no commit, has the first task line of the opening Case commit the working tree as it stands onto that branch before git switch -c, and makes no commit and no push otherwise
+  - [x] `uv run --project .guppi guppi render`: `.claude/skills/sprint-open/SKILL.md`
+  - [x] read `estimate-skill-sprint-open-gives-an-unborn-main-branch-a-first-commit` — Whether /sprint-open, on a main branch that holds no commit, has the first task line of the opening Case commit the working tree as it stands onto that branch before git switch -c, and makes no commit and no push otherwise
 - 🧩 **1111 — The batch check waits for a batch with an Other Case line** · `vault/raw/2026-11-30/0009/cases/case-1111.md`
-  - [ ] update `estimate-orchestration-signs-items-taken-together` — carried: the method still waits for a batch with a line Other Case
+  - [x] update `estimate-orchestration-signs-items-taken-together` — carried: the method still waits for a batch with a line Other Case
 - 🧩 **1112 — The clean version passes its own lint after its first render** · `vault/raw/2026-11-30/0009/cases/case-1112.md`
-  - [ ] update `estimate-plan-mode-verified` — the method runs pytest with its two test files in place of make test-plan-mode, so the clean version writes it, and its reading reads the Spec of a session at Retro in place of a live reading
-  - [ ] update `rule-clean-branch` — a test runs guppi render --sync and then guppi lint over the clean version of this repository, and the build keeps an emptied children list as an empty list
-  - [ ] create `estimate-clean-branch-copy-passes-its-lint` — Whether guppi lint over the clean version of this repository, after its own guppi render --sync, run as a project that installs GUPPI runs both, prints no line, the emptied children of a MOC and the reading by hand on rule-plan-mode included once its sibling Estimate names pytest
+  - [x] update `estimate-plan-mode-verified` — the method runs pytest with its two test files in place of make test-plan-mode, so the clean version writes it, and its reading reads the Spec of a session at Retro in place of a live reading
+  - [x] update `rule-clean-branch` — a test runs guppi render --sync and then guppi lint over the clean version of this repository, and the build keeps an emptied children list as an empty list
+  - [x] create `estimate-clean-branch-copy-passes-its-lint` — Whether guppi lint over the clean version of this repository, after its own guppi render --sync, run as a project that installs GUPPI runs both, prints no line, the emptied children of a MOC and the reading by hand on rule-plan-mode included once its sibling Estimate names pytest
   - [x] `.guppi/guppi/ship.py`: `shipped_page` keeps `children` as an empty list where it keeps none of its pages, as it keeps `estimates`, and the module docstring says so beside the sentence on the link fields.
   - [x] `.guppi/tests/test_ship.py`: `test_own_lint_passes_over_the_copy` runs `guppi.cli render --sync` in the copy by this interpreter with `-P`, the same working folder and environment as its lint, before the lint, and fails on any text that the render prints on stderr; the exception of `WAITING_LINT_LINE` and its comment stay; `test_it_writes_the_shipped_values` gives `rule-b` a `children` list that names only a page without `core: true` and asserts that the copy holds `children` as an empty list; the module docstring names the render step and `estimate-clean-branch-copy-passes-its-lint` (case 1112).
   - [ ] 🔍 read `estimate-clean-branch-copy-passes-its-lint` — Whether guppi lint over the clean version of this repository, after its own guppi render --sync, run as a project that installs GUPPI runs both, prints no line, the emptied children of a MOC and the reading by hand on rule-plan-mode included once its sibling Estimate names pytest
@@ -96,10 +96,10 @@ update:
 ```
 
 ```tasks
-- [ ] update `rule-skill-sprint-open`
-- [ ] create `estimate-skill-sprint-open-gives-an-unborn-main-branch-a-first-commit`
-- [ ] `uv run --project .guppi guppi render`: `.claude/skills/sprint-open/SKILL.md`
-- [ ] read `estimate-skill-sprint-open-gives-an-unborn-main-branch-a-first-commit`
+- [x] update `rule-skill-sprint-open`
+- [x] create `estimate-skill-sprint-open-gives-an-unborn-main-branch-a-first-commit`
+- [x] `uv run --project .guppi guppi render`: `.claude/skills/sprint-open/SKILL.md`
+- [x] read `estimate-skill-sprint-open-gives-an-unborn-main-branch-a-first-commit`
 ```
 
 ## Case 1111 — The batch check waits for a batch with an Other Case line
@@ -132,7 +132,7 @@ update:
 ```
 
 ```tasks
-- [ ] update `estimate-orchestration-signs-items-taken-together`
+- [x] update `estimate-orchestration-signs-items-taken-together`
 ```
 
 ## Case 1112 — The clean version passes its own lint after its first render
@@ -207,9 +207,9 @@ update:
 ```
 
 ```tasks
-- [ ] update `estimate-plan-mode-verified`
-- [ ] update `rule-clean-branch`
-- [ ] create `estimate-clean-branch-copy-passes-its-lint`
+- [x] update `estimate-plan-mode-verified`
+- [x] update `rule-clean-branch`
+- [x] create `estimate-clean-branch-copy-passes-its-lint`
 - [x] `.guppi/guppi/ship.py`: `shipped_page` keeps `children` as an empty list where it keeps none of its pages, as it keeps `estimates`, and the module docstring says so beside the sentence on the link fields.
 - [x] `.guppi/tests/test_ship.py`: `test_own_lint_passes_over_the_copy` runs `guppi.cli render --sync` in the copy by this interpreter with `-P`, the same working folder and environment as its lint, before the lint, and fails on any text that the render prints on stderr; the exception of `WAITING_LINT_LINE` and its comment stay; `test_it_writes_the_shipped_values` gives `rule-b` a `children` list that names only a page without `core: true` and asserts that the copy holds `children` as an empty list; the module docstring names the render step and `estimate-clean-branch-copy-passes-its-lint` (case 1112).
 - [ ] read `estimate-clean-branch-copy-passes-its-lint`

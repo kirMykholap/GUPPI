@@ -33,12 +33,11 @@ GUPPI ships as a Claude Code plugin: a clean version built by CI on a branch of 
 
 ## Milestones
 
-### [x] The clean branch
+### [ ] The clean branch
 
-### [ ] The plugin
+- [ ] [[rule-clean-branch]], [[estimate-sprint-plugin-ci-writes-a-clean-branch]] — CI that writes a clean version of the project to a branch of its own with no case references in its texts and no session data such as the Frontier or the sprint; what remains: the owner pushes `plugin` and a tag of the form `prod-x.y.z` on its last commit, and the CI run it starts is read by its Estimate; while a page with `core: true` that blocks the build stands — a `draft` one never `built`, or one with an Estimate `failed` — that run writes nothing to `prod` · draft, passed
 
-- [ ] the merge of `main` into `plugin` — `/merge-main`, a session of its own
-- [ ] the close of `plugin` — `/sprint-close`, a session of its own
+### [ ] The plugin — 2 items: the merge of `main` into `plugin` — `/merge-main`, a session of its own, the close of `plugin` — `/sprint-close`, a session of its own
 
 ## Closed
 

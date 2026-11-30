@@ -38,7 +38,12 @@ passing over it, by `test_own_tests_pass_over_the_copy`, marked `live`;
 `guppi codewrite` removed in each form of its command, by the tests whose names hold
 `no_code_write_hook` (case 1032.1). The text of the root `LICENSE` at `LICENSE` and at
 `.guppi/LICENSE` of the copy, and neither file where the tree holds no `LICENSE`, by the tests
-whose names hold `license`, `estimate-clean-branch-ships-the-license` (case 1049.1)."""
+whose names hold `license`, `estimate-clean-branch-ships-the-license` (case 1049.1). The
+`guppi lint` of the copy of this repository, run there after its own `guppi render --sync` as a
+project that installs GUPPI runs both, printing no line, and the render printing nothing on
+stderr, by `test_own_lint_passes_over_the_copy`, which `guppi test` runs; a `children` list
+that keeps none of its pages written as an empty list, by `test_it_writes_the_shipped_values`;
+`estimate-clean-branch-copy-passes-its-lint` (case 1112)."""
 
 import io
 import json
@@ -315,12 +320,14 @@ def test_it_writes_the_shipped_values(tmp_path):
     root, out = tmp_path / "p", tmp_path / "out"
     links = (
         'parent: "[[rule-a]]"\nestimates: ["[[estimate-x]]"]\ndeferred_by: ["[[decision-case-3]]"]'
+        '\nchildren: ["[[rule-c]]"]'
     )
     tree(
         root,
         rule_a=page("rule", "rule-a"),
         rule_b=page("rule", "rule-b", extra=links),
         estimate_x=page("estimate", "estimate-x", core=False),
+        rule_c=page("rule", "rule-c", core=False),
     )
     run(root, out)
     shipped = read_page(out / "vault" / "wiki" / "rules" / "rule-b.md", "rules")
@@ -330,6 +337,7 @@ def test_it_writes_the_shipped_values(tmp_path):
     assert shipped.props["core"] is True
     assert shipped.props["parent"] == "rule-a"
     assert shipped.props["estimates"] == []
+    assert shipped.props["children"] == []
     assert "deferred_by" not in shipped.props
     assert shipped.sections["## History"] == "- 2026-10-13 shipped with GUPPI"
 
@@ -1475,6 +1483,49 @@ def test_own_tests_pass_over_the_copy(tmp_path):
             command, cwd=out, env=env, capture_output=True, text=True, check=False
         )
         assert result.returncode == 0, result.stdout[-4000:] + result.stderr[-2000:]
+
+
+# --- the clean copy passes its own lint, as a project that installs GUPPI runs it,
+# `estimate-clean-branch-copy-passes-its-lint` (case 1112) ----------------------------------
+
+# the finding the copy prints while the live `method` of `estimate-plan-mode-verified` names a
+# target of the `Makefile`, which the copy leaves out with that Estimate; passed by until the
+# librarian's run writes its new `method`, and a Case of a later session removes this exception
+WAITING_LINT_LINE = (
+    "estimates/estimate-plan-mode-names-its-estimates: method: says by hand while "
+    "estimate-prespec-hook-reports-a-method-that-waits-for-another-session names a test file"
+)
+
+
+def test_own_lint_passes_over_the_copy(tmp_path):
+    out = tmp_path / "out"
+    ship.ship(REPO, out, date(2001, 1, 1), "0.0.0")
+    env = {k: v for k, v in os.environ.items() if k not in ("CLAUDE_PROJECT_DIR", "PYTEST_ADDOPTS")}
+    env["PYTHONPATH"] = str(out / ".guppi")
+
+    def guppi_in_copy(*argv: str) -> subprocess.CompletedProcess:
+        return subprocess.run(
+            [sys.executable, "-P", "-m", "guppi.cli", *argv],
+            cwd=out,
+            env=env,
+            capture_output=True,
+            text=True,
+            check=False,
+        )
+
+    # the copy's own render first, as the `SessionStart` hook of a project that installs GUPPI
+    # runs it, which writes `guppi.toml` there from the Render of `rule-guppi-config`
+    rendered = guppi_in_copy("render", "--sync")
+    assert rendered.stderr == "", rendered.stderr
+    assert (out / "guppi.toml").is_file()
+    result = guppi_in_copy("lint")
+    lines = (result.stdout + result.stderr).splitlines()
+    live = read_page(
+        REPO / "vault" / "wiki" / "estimates" / "estimate-plan-mode-verified.md", "estimates"
+    )
+    if "make test-plan-mode" in str(live.props.get("method") or ""):
+        lines = [line for line in lines if line.strip() != WAITING_LINT_LINE]
+    assert lines == [], "\n".join(lines)
 
 
 # --- the shipped pages name the main branch by its setting, never as a fixed main (case

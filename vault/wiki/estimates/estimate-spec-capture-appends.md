@@ -7,7 +7,7 @@ method: "pytest in .guppi/tests/test_spec.py with piped payloads against a temp 
 checked: 2026-11-28
 origin: guppi
 sprint: guppi
-created: 2026-11-28
+created: 2026-12-01
 tags: [session, hooks, harness, workflow]
 core: true
 ---
@@ -32,4 +32,4 @@ In a session with a `hi`, `raw/<hi date>/<hi HHMM>/spec.md` gets, once, even whe
 
 ## History
 
-- 2026-11-28 shipped with GUPPI
+- 2026-12-01 shipped with GUPPI

@@ -7,7 +7,7 @@ purpose: Whether the ledger hook writes a decision line while no sprint is open 
 method: uv run --project .guppi pytest .guppi/tests/test_ledger.py -k setup
 origin: guppi
 sprint: guppi
-created: 2026-11-28
+created: 2026-12-01
 tags: [ledger, plugin]
 core: true
 ---
@@ -28,4 +28,4 @@ Where `guppi.toml` holds `setup_done = false`, by `setup_pending` of `.guppi/gup
 
 ## History
 
-- 2026-11-28 shipped with GUPPI
+- 2026-12-01 shipped with GUPPI

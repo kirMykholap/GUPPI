@@ -8,7 +8,7 @@ method: "by hand, after a librarian's run that puts a lesson with `addressed_by`
 checked: 2026-11-27
 origin: guppi
 sprint: guppi
-created: 2026-11-28
+created: 2026-12-01
 tags: [harness, workflow, librarian]
 core: true
 ---
@@ -32,4 +32,4 @@ When case N is later than case M — compared number by number, `378.5` after `3
 
 ## History
 
-- 2026-11-28 shipped with GUPPI
+- 2026-12-01 shipped with GUPPI

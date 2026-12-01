@@ -8,7 +8,7 @@ method: "by hand, at the Retro of this session: the new Render of rule-orchestra
 checked: 2026-11-27
 origin: guppi
 sprint: guppi
-created: 2026-11-28
+created: 2026-12-01
 tags: [session, workflow]
 core: true
 ---
@@ -30,4 +30,4 @@ The main agent asks for no number in its message to `case-guppi`.
 
 ## History
 
-- 2026-11-28 shipped with GUPPI
+- 2026-12-01 shipped with GUPPI

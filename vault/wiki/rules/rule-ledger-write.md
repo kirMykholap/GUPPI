@@ -9,7 +9,7 @@ parent: "[[rule-session-start]]"
 estimates: ["[[estimate-ledger-write-lifts]]", "[[estimate-ledger-write-refuses-a-reading-of-a-change-of-the-session]]", "[[estimate-ledger-write-refuses-a-lesson-without-its-prefix]]", "[[estimate-ledger-write-refuses-a-mark-with-no-decision-line]]", "[[estimate-ledger-write-refuses-a-line-it-cannot-read]]", "[[estimate-ledger-write-exits-2-on-an-error]]", "[[estimate-ledger-write-names-the-kind-of-a-user-record]]", "[[estimate-ledger-write-asks-for-the-mark-of-a-lesson]]", "[[estimate-ledger-write-reminds-of-the-mark-on-a-decision-line]]", "[[estimate-ledger-write-holds-a-decision-line-off-the-stored-case]]", "[[estimate-ledger-write-refuses-a-line-that-is-no-record]]", "[[estimate-ledger-write-refuses-a-lesson-with-an-unlisted-tag]]", "[[estimate-ledger-write-refuses-a-defer-of-a-record]]", "[[estimate-ledger-write-keeps-the-window-past-a-later-resume]]", "[[estimate-ledger-write-refuses-a-bare-link-to-no-page]]", "[[estimate-ledger-write-passes-every-line-before-the-setup]]", "[[estimate-ledger-write-finds-a-refusal-by-the-name-of-its-hook]]"]
 origin: guppi
 sprint: guppi
-created: 2026-11-28
+created: 2026-12-01
 tags: [session, hooks, harness, ledger]
 core: true
 ---
@@ -25,4 +25,4 @@ would materialize pages from it the next day. It also refuses, while no live pag
 
 ## History
 
-- 2026-11-28 shipped with GUPPI
+- 2026-12-01 shipped with GUPPI

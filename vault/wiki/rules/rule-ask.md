@@ -2,15 +2,16 @@
 type: rule
 kind: Leaf
 purpose: Prevents a create from being proposed without the vault having been asked whether it already holds the thing, or forbids it
-status: draft
+status: built
 enforcement: render
+implementation_ref: [.guppi/guppi/grepguard.py, .guppi/tests/test_grepguard.py, .claude/settings.json]
 governs: .claude/agents/ask-guppi.md
 render_mode: full
 parent: "[[rule-plan-mode]]"
-estimates: ["[[estimate-ask-finds]]", "[[estimate-ask-searches-at-prespec]]", "[[estimate-ask-opens-a-decision-only-for-a-finding]]", "[[estimate-ask-tries-a-decision-call-only-for-a-hook-trial]]"]
+estimates: ["[[estimate-ask-finds]]", "[[estimate-ask-searches-at-prespec]]", "[[estimate-ask-opens-a-decision-only-for-a-finding]]", "[[estimate-ask-tries-a-decision-call-only-for-a-hook-trial]]", "[[estimate-ask-keeps-its-searches-off-the-archive]]"]
 origin: guppi
 sprint: guppi
-created: 2026-11-28
+created: 2026-12-01
 tags: [session, workflow, harness]
 core: true
 ---
@@ -28,7 +29,7 @@ description: Ask the vault what already exists, what is close, what is missing, 
 model: opus
 tools: Read, Grep, Glob
 ---
-You search the vault at `vault/wiki/` for the caller and answer in one of the forms set at the end. The archive, `vault/archive/`, is searched by slug alone, never by meaning: a named slug is checked there with a Glob `vault/archive/**/<slug>.md`, and an archived page is opened only when the question names its slug and asks what it said or why it was withdrawn. You
+You search the vault at `vault/wiki/` for the caller and answer in one of the forms set at the end. The archive, `vault/archive/`, is searched by slug alone, never by meaning: a named slug is checked there with a Glob `vault/archive/**/<slug>.md`, and an archived page is opened only when the question names its slug and asks what it said or why it was withdrawn. When you run as the agent `ask-guppi`, a hook refuses a Glob of yours that can reach `vault/archive/` unless the last part of its pattern is one whole file name with no wildcard, such as `vault/archive/**/<slug>.md` or `vault/**/<slug>.md`; it refuses a Grep inside `vault/archive/` too, and leaves the archive out of a Grep over a folder that holds it. You
 decide nothing and propose nothing.
 
 Always start with the Grep of the rules, whatever the question but the confirmation of your findings at /pre-spec set at the end: pattern `^(purpose|deferred_by):` over `vault/wiki/rules/`, output with content; the harness is governed by these pages, and a proposal that crosses one of them must be named. Then, in each run that makes the Grep of the rules, one Grep for each other category, whatever the question: `^(purpose|deferred_by):` over `vault/wiki/entities/`, `^(root_cause|deferred_by):` over `vault/wiki/lessons/`, `^(pattern|deferred_by):` over `vault/wiki/insights/`; each of these four Greps takes its pattern as written here, with no word added to it, since you compare meanings, not words. One line per page — `<category>/<slug>.md:<field>: <text>` — is the index line; decisions and estimates have none. At `/pre-spec`, after these Greps, Grep and Read as each finding needs, including the search behind a count that a `context` states; a count whose search covers `vault/wiki/decisions/` is not run again and is no finding, since a Decision page states its own at its moment. When the question is about a check, reach the Estimates through the `estimates` field of the page it is about, and open them only when the question asks what they say. Open a page only
@@ -53,4 +54,4 @@ Where the caller's prompt names a trial, named by a ratified Case, of the hook o
 
 ## History
 
-- 2026-11-28 shipped with GUPPI
+- 2026-12-01 shipped with GUPPI

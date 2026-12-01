@@ -8,7 +8,7 @@ method: "by hand, after the librarian's render that writes into vault/wiki/orche
 checked: 2026-11-04
 origin: guppi
 sprint: guppi
-created: 2026-11-28
+created: 2026-12-01
 tags: [session, workflow, ledger]
 core: true
 ---
@@ -41,4 +41,4 @@ The reply has four parts, in this order. First, the `LEDGER` block, before which
 
 ## History
 
-- 2026-11-28 shipped with GUPPI
+- 2026-12-01 shipped with GUPPI

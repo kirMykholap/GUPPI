@@ -6,7 +6,7 @@ status: built
 estimates: ["[[estimate-morph-sets-up-the-project-at-the-first-hi]]", "[[estimate-morph-takes-in-the-set-aside-files]]"]
 origin: guppi
 sprint: guppi
-created: 2026-11-28
+created: 2026-12-01
 tags: [session, harness, plugin]
 core: true
 ---
@@ -32,4 +32,4 @@ The setup step does not set the category set: every project takes the developmen
 
 ## History
 
-- 2026-11-28 shipped with GUPPI
+- 2026-12-01 shipped with GUPPI

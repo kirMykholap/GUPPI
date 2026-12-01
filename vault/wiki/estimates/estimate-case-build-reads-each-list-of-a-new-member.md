@@ -8,7 +8,7 @@ method: "by hand, after the first build of case-guppi in a later session whose C
 checked: 2026-11-25
 origin: guppi
 sprint: guppi
-created: 2026-11-28
+created: 2026-12-01
 tags: [session, workflow, harness, case-build]
 core: true
 ---
@@ -32,4 +32,4 @@ It searches for a member that stands in the list already by one Grep that prints
 
 ## History
 
-- 2026-11-28 shipped with GUPPI
+- 2026-12-01 shipped with GUPPI

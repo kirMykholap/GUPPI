@@ -8,7 +8,7 @@ method: "by hand at Retro of the session that changes it: the new Render of rule
 checked: 2026-11-28
 origin: guppi
 sprint: guppi
-created: 2026-11-28
+created: 2026-12-01
 tags: [session, workflow, ledger]
 core: true
 ---
@@ -35,4 +35,4 @@ In the same reply the main agent shows a short Case of its own in the form of a 
 
 ## History
 
-- 2026-11-28 shipped with GUPPI
+- 2026-12-01 shipped with GUPPI

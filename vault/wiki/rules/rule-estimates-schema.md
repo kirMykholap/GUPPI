@@ -10,7 +10,7 @@ parent: "[[rule-page-schemas]]"
 estimates: ["[[estimate-estimates-schema-checked]]", "[[estimate-estimates-schema-method-names-its-evidence]]"]
 origin: guppi
 sprint: guppi
-created: 2026-11-28
+created: 2026-12-01
 tags: [harness, render, schema]
 core: true
 ---
@@ -63,7 +63,7 @@ fields:
   status: |
     required; `pending` | `passed` | `failed`. Short state, from a fixed list. The narrative belongs in the body.
   target: |
-    required; quoted wikilink `"[[slug]]"` of an Entity or Rule. The page with a contract this verifies; the scripts read the slug through the brackets; a Lesson or an Insight has no Estimate. Written by the script from the ledger. Without it the cascade — an Entity is `built` only once all its Estimates pass — cannot be computed.
+    required; quoted wikilink `"[[slug]]"` of an Entity or Rule. The page with a contract this verifies; the scripts read the slug through the brackets; a Lesson or an Insight has no Estimate. Written by the script from the ledger. Without it the cascade — an Entity is `built` only once all its Estimates pass, but for a `pending` one that a `defer` put off — cannot be computed.
   purpose: |
     optional; one line. The promise, for the list on the target page: the reader of a rule sees its Estimates by `purpose` and opens only the touched ones. Written from the Case; some older pages carry none, and lint does not ask for it.
   method: |
@@ -71,7 +71,7 @@ fields:
   checked: |
     optional; date. The date of the last reading, or of the person's decision that set the status, which the Case writes: the date the Result opens with, else the date of the reading's unit; written by `generate` on every reading.
   deferred_by: |
-    optional; list. The Decision pages whose `defer` puts the reading of this Estimate off into `backlog.md`; written by `generate` on a defer and cleared by it on a later `supersedes`, under the condition that `rule-case-protocol` sets, never by hand.
+    optional; list. The Decision pages whose `defer` puts the reading of this Estimate off into `backlog.md`; written by `generate` on a defer and cleared by it on a later `supersedes`, under the condition that `rule-case-protocol` sets, never by hand. While the Estimate stands `pending` and the list is not empty, the cascade of `generate` and lint do not count it against its target, which can become `built` without its reading, and lint gives it no `unread` finding; a `failed` one counts whether the list is empty or not.
   origin: |
     required; `raw/YYYY-MM-DD/HHMM/ledger.md#case-N`, and lint also accepts the date form `raw/YYYY-MM-DD/ledger.md#case-N`. The ratified decision that created it. On a page with `core: true` in the clean version that `guppi ship` writes, it is `guppi`, and lint accepts it there.
   sprint: |
@@ -160,4 +160,4 @@ examples:
 
 ## History
 
-- 2026-11-28 shipped with GUPPI
+- 2026-12-01 shipped with GUPPI

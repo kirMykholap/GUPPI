@@ -8,7 +8,7 @@ method: "by hand, after the first /pre-spec that runs once this Criterion is set
 checked: 2026-11-25
 origin: guppi
 sprint: guppi
-created: 2026-11-28
+created: 2026-12-01
 tags: [session, workflow, harness]
 core: true
 ---
@@ -35,4 +35,4 @@ The agent starts with the Grep `^(purpose|deferred_by):` over `vault/wiki/rules/
 
 ## History
 
-- 2026-11-28 shipped with GUPPI
+- 2026-12-01 shipped with GUPPI

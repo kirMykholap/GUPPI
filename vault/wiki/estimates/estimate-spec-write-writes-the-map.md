@@ -8,7 +8,7 @@ method: uv run --project .guppi pytest .guppi/tests/test_ratified.py -k map
 checked: 2026-11-28
 origin: guppi
 sprint: guppi
-created: 2026-11-28
+created: 2026-12-01
 tags: [hooks, harness, workflow]
 core: true
 ---
@@ -36,4 +36,4 @@ Right under its title line, the plan file holds a map of the Cases of the plan, 
 
 ## History
 
-- 2026-11-28 shipped with GUPPI
+- 2026-12-01 shipped with GUPPI

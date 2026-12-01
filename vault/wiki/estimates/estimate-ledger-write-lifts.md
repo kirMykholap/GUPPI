@@ -7,7 +7,7 @@ method: "pytest in .guppi/tests/test_ledger.py and .guppi/tests/test_gate.py wit
 checked: 2026-11-20
 origin: guppi
 sprint: guppi
-created: 2026-11-28
+created: 2026-12-01
 tags: [session, hooks, harness, ledger]
 core: true
 ---
@@ -36,4 +36,4 @@ In a session with a `hi` recorded, every line `- decision[`, `- estimate[`, `- l
 
 ## History
 
-- 2026-11-28 shipped with GUPPI
+- 2026-12-01 shipped with GUPPI

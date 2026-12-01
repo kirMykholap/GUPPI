@@ -8,7 +8,7 @@ method: "by hand, after the session whose Work Mode builds the skill /setup of r
 checked: 2026-11-04
 origin: guppi
 sprint: guppi
-created: 2026-11-28
+created: 2026-12-01
 tags: [session, harness, plugin]
 core: true
 ---
@@ -33,4 +33,4 @@ The setup Case of `rule-morph` that `/setup` of `rule-skill-setup` builds shows 
 
 ## History
 
-- 2026-11-28 shipped with GUPPI
+- 2026-12-01 shipped with GUPPI

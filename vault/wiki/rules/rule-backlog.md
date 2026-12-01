@@ -10,7 +10,7 @@ parent: "[[rule-documentation]]"
 estimates: ["[[estimate-backlog-renders]]", "[[estimate-backlog-checks-the-file]]"]
 origin: guppi
 sprint: guppi
-created: 2026-11-28
+created: 2026-12-01
 tags: [session, workflow, harness, librarian, sprint]
 core: true
 ---
@@ -21,4 +21,4 @@ Prevents a deferred item from dropping out of sight. `vault/wiki/backlog.md` is 
 
 ## History
 
-- 2026-11-28 shipped with GUPPI
+- 2026-12-01 shipped with GUPPI

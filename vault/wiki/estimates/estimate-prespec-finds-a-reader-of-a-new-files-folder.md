@@ -8,7 +8,7 @@ method: "by hand, after the first /pre-spec on the Render of rule-prespec and ru
 checked: 2026-11-04
 origin: guppi
 sprint: guppi
-created: 2026-11-28
+created: 2026-12-01
 tags: [session, workflow, harness]
 core: true
 ---
@@ -33,4 +33,4 @@ Then:
 
 ## History
 
-- 2026-11-28 shipped with GUPPI
+- 2026-12-01 shipped with GUPPI

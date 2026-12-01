@@ -9,7 +9,7 @@ parent: "[[rule-plan-mode]]"
 estimates: ["[[estimate-prespec-onward-sends-the-agent-on]]", "[[estimate-prespec-onward-reads-the-decisions-of-the-session]]", "[[estimate-prespec-onward-tells-the-loop-from-its-end]]"]
 origin: guppi
 sprint: guppi
-created: 2026-11-28
+created: 2026-12-01
 tags: [session, workflow, hooks, harness]
 core: true
 ---
@@ -20,4 +20,4 @@ Prevents Plan Mode from stopping where no person is needed after `/pre-spec`: in
 
 ## History
 
-- 2026-11-28 shipped with GUPPI
+- 2026-12-01 shipped with GUPPI

@@ -8,7 +8,7 @@ method: uv run --project .guppi pytest .guppi/tests/test_backlog.py
 checked: 2026-11-26
 origin: guppi
 sprint: guppi
-created: 2026-11-28
+created: 2026-12-01
 tags: [harness, sprint]
 core: true
 ---
@@ -39,4 +39,4 @@ The script writes `vault/wiki/backlog.md`: the heading `# Backlog`, the line `N 
 
 ## History
 
-- 2026-11-28 shipped with GUPPI
+- 2026-12-01 shipped with GUPPI

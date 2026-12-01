@@ -7,7 +7,7 @@ purpose: Whether pre-spec reports a method that the plan writes, or that the liv
 method: uv run --project .guppi pytest .guppi/tests/test_prespec.py .guppi/tests/test_lint.py -k transcript
 origin: guppi
 sprint: guppi
-created: 2026-11-28
+created: 2026-12-01
 tags: [harness, workflow]
 core: true
 ---
@@ -37,4 +37,4 @@ A `method` that the plan writes, with a part between two `;` that holds `by hand
 
 ## History
 
-- 2026-11-28 shipped with GUPPI
+- 2026-12-01 shipped with GUPPI

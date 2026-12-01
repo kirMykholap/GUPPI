@@ -8,7 +8,7 @@ method: "by hand, after the first /work that loads after the librarian's render 
 checked: 2026-11-28
 origin: guppi
 sprint: guppi
-created: 2026-11-28
+created: 2026-12-01
 tags: [session, workflow, harness]
 core: true
 ---
@@ -30,4 +30,4 @@ Before it stops, the agent runs `uv run --project .guppi guppi style` and fixes 
 
 ## History
 
-- 2026-11-28 shipped with GUPPI
+- 2026-12-01 shipped with GUPPI

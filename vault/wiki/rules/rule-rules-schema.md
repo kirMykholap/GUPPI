@@ -10,7 +10,7 @@ parent: "[[rule-page-schemas]]"
 estimates: ["[[estimate-rules-schema-checked]]", "[[estimate-rules-schema-leaf-carries-no-how-it-works]]"]
 origin: guppi
 sprint: guppi
-created: 2026-11-28
+created: 2026-12-01
 tags: [harness, render, schema]
 core: true
 ---
@@ -69,7 +69,7 @@ fields:
   purpose: |
     required; one line. What this prevents, not what it provides. The index line of the category is built from it.
   status: |
-    required; `draft` | `built` | `archived`. Set by the cascade of `generate` once every Estimate passes, never by hand.
+    required; `draft` | `built` | `archived`. Set by the cascade of `generate` once every Estimate passes, but for a `pending` one that a `defer` put off, never by hand.
   enforcement: |
     optional; `hook` | `check` | `render`. How the rule has force, and which of the fields below apply. On a Leaf, any of the three. On a MOC, only `render` — see MOCs and enforcement.
   implementation_ref: |
@@ -229,4 +229,4 @@ examples:
 
 ## History
 
-- 2026-11-28 shipped with GUPPI
+- 2026-12-01 shipped with GUPPI

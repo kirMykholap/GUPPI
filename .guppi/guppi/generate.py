@@ -152,8 +152,12 @@ agent's.
 
 The cascade after all entries: an entity or rule whose live Estimates are all
 `passed` becomes `built`, a `built` one with a live Estimate not passed returns to `draft` —
-an Estimate standing `archived` is not counted, as a slug with no page is not counted, since
-a `delete` of the same run leaves its file in place until `cleanup`,
+the Estimates that count come from `counted_estimates` of `.guppi/guppi/pages.py`, which
+`check_status` of lint imports too: an Estimate standing `archived` is not counted, as a
+slug with no page or a page of another category is not counted, since a `delete` of the same
+run leaves its file in place until `cleanup`, and a `pending` Estimate that a
+`defer` put off, whose `deferred_by` is not empty, is not counted either, while a `failed`
+one is counted whatever its `deferred_by` holds,
 History `· cascade`; a `superseded` Decision page becomes `archived`, but one
 that a page staying live, not a Decision page, names in a field of `KEEPERS` — `deferred_by`
 or `addressed_by` — stays `superseded` until no such page names it, by `kept_decisions`, which
@@ -205,7 +209,16 @@ from guppi.materialize import (
     units_with,
     yaml_path,
 )
-from guppi.pages import HISTORY, REF_FIELDS, Page, read_page, read_vault, slug_of, wiki_root
+from guppi.pages import (
+    HISTORY,
+    REF_FIELDS,
+    Page,
+    counted_estimates,  # the one judgment of the Estimates that count
+    read_page,
+    read_vault,
+    slug_of,
+    wiki_root,
+)
 from guppi.tags import registered_tags
 
 KEY_ORDER = {
@@ -1421,11 +1434,11 @@ class Vault:
                 page = read_page(path, category)
                 if page.error or str(page.props.get("status")) not in ("draft", "built"):
                     continue
-                own = [estimates.get(s) for s in as_list(page.props.get("estimates"))]
-                # A slug with no page is not counted, and neither is an Estimate standing
-                # `archived` — a `delete` of this run retired it and its file waits under
-                # `wiki/estimates/` until `cleanup`, which runs after this script.
-                own = [e for e in own if e is not None and str(e.props.get("status")) != "archived"]
+                # the one judgment of the Estimates that count, which lint imports too: no
+                # slug with no page, no Estimate standing `archived` — a `delete` of this run
+                # retired it and its file waits under `wiki/estimates/` until `cleanup` (case
+                # 328) — and no `pending` one that a `defer` put off
+                own = counted_estimates(page, estimates)
                 if not own:
                     continue
                 all_passed = all(str(e.props.get("status")) == "passed" for e in own)

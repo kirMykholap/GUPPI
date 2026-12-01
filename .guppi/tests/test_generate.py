@@ -3583,6 +3583,71 @@ def test_the_cascade_passes_over_an_archived_estimate(tmp_path):
     assert f"- {DATE} status: draft → built · cascade" in rule
 
 
+# --- a put-off Estimate keeps no page from built ------------------------------
+
+
+def put_off_text(slug, status, target):
+    """An Estimate whose `deferred_by` names a Decision: a check a `defer` put off."""
+    return estimate_text(slug, status, target).replace(
+        "tags: [harness]\n", 'tags: [harness]\ndeferred_by: ["[[decision-case-9]]"]\n'
+    )
+
+
+def cascade_over(tmp_path, last, status="draft", only=False):
+    """Run `generate` over a rule whose Estimates are a passed one and `last`, or `last` alone
+    with `only`, and give the rule's text."""
+    listed = "[estimate-last]" if only else "[estimate-holds, estimate-last]"
+    pages = [
+        ("rules", "rule-put", page_text("rules", "rule-put", status=status, estimates=listed)),
+        ("estimates", "estimate-last", last),
+    ]
+    if not only:
+        pages.append(("estimates", "estimate-holds", estimate_text("x", "passed", "rule-put")))
+    seed(tmp_path, entries=[ROOT], pages=pages)
+    code, _, err = run(tmp_path)
+    assert code == 0 and err == ""
+    return page(tmp_path, "rules", "rule-put")
+
+
+def test_a_page_whose_last_estimate_is_put_off_becomes_built(tmp_path):
+    rule = cascade_over(tmp_path, put_off_text("y", "pending", "rule-put"))
+    assert props(rule)["status"] == "built"
+    assert f"- {DATE} status: draft → built · cascade" in rule
+
+
+def test_a_put_off_estimate_that_failed_keeps_its_page_draft(tmp_path):
+    rule = cascade_over(tmp_path, put_off_text("y", "failed", "rule-put"))
+    assert props(rule)["status"] == "draft"
+
+
+def test_a_built_page_that_gets_a_put_off_estimate_stays_built(tmp_path):
+    rule = cascade_over(tmp_path, put_off_text("y", "pending", "rule-put"), status="built")
+    assert props(rule)["status"] == "built"
+    assert "· cascade" not in rule
+
+
+def test_a_page_whose_only_estimate_is_put_off_keeps_its_status(tmp_path):
+    rule = cascade_over(tmp_path, put_off_text("y", "pending", "rule-put"), only=True)
+    assert props(rule)["status"] == "draft"
+    assert "· cascade" not in rule
+
+
+def test_a_slug_of_a_rule_page_in_estimates_is_not_counted(tmp_path):
+    pages = [
+        (
+            "rules",
+            "rule-put",
+            page_text("rules", "rule-put", estimates="[estimate-holds, rule-other]"),
+        ),
+        ("rules", "rule-other", page_text("rules", "rule-other")),
+        ("estimates", "estimate-holds", estimate_text("x", "passed", "rule-put")),
+    ]
+    seed(tmp_path, entries=[ROOT], pages=pages)
+    code, _, err = run(tmp_path)
+    assert code == 0 and err == ""
+    assert props(page(tmp_path, "rules", "rule-put"))["status"] == "built"
+
+
 def test_the_cascade_recounts_rules_from_the_applies_to_of_the_live_rules(tmp_path):
     pages = [
         ("entities", "entity-thing", page_text("entities", "entity-thing")),

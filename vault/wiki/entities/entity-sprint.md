@@ -4,11 +4,12 @@ kind: MOC
 purpose: The sprint as a kind — a unit of work over the project with a Definition of done and milestones; its children the sprints, one Leaf per id
 status: built
 parent: "[[entity-guppi]]"
+children: []
 estimates: ["[[estimate-sprint-keeps-one-live-page]]"]
 rules: ["[[rule-sprint]]", "[[rule-sprint-close]]"]
 origin: guppi
 sprint: guppi
-created: 2026-11-28
+created: 2026-12-01
 tags: [sprint, workflow]
 core: true
 ---
@@ -19,4 +20,4 @@ The sprint as a kind. A sprint is a unit of work over the project: its Estimates
 
 ## History
 
-- 2026-11-28 shipped with GUPPI
+- 2026-12-01 shipped with GUPPI

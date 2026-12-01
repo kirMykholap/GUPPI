@@ -1,7 +1,8 @@
 """`guppi grepguard`: the `PreToolUse Grep` hook that ends the glob of every search over the
 wiki with `!**/decisions/**`, and the `PreToolUse` hook on `Read` and `Grep` that refuses a Decision read by
-`ask-guppi`. Rule page:
-`vault/wiki/rules/rule-search-leaves-out-decisions.md`.
+`ask-guppi`, and keeps
+the Glob and Grep searches of `ask-guppi` off the archive. Rule pages:
+`vault/wiki/rules/rule-search-leaves-out-decisions.md`, `vault/wiki/rules/rule-ask.md`.
 
 Every test feeds the payload through a stream, the shape a hook is really handed."""
 
@@ -21,6 +22,10 @@ def project(tmp_path):
     (tmp_path / "vault" / "wiki" / "rules").mkdir()
     (tmp_path / "vault" / "wiki" / "brief.md").write_text("# Brief\n", encoding="utf-8")
     (tmp_path / "guppi").mkdir()
+    lessons = tmp_path / "vault" / "archive" / "plugin" / "2026-11-30" / "1355" / "lessons"
+    lessons.mkdir(parents=True)
+    (lessons / "lesson-cart-x.md").write_text("---\ntype: lesson\n---\n", encoding="utf-8")
+    (tmp_path / "vault" / "raw").mkdir()
     return tmp_path
 
 
@@ -165,6 +170,130 @@ def test_a_grep_of_ask_guppi_over_the_wiki_still_gets_the_exclusion(project):
     tool_input = {"pattern": "x", "path": str(project / "vault" / "wiki")}
     _, out, _ = run(project, tool_input, agent_type="ask-guppi")
     assert changed(out)["glob"] == "!**/decisions/**"
+
+
+# --- the archive searches of ask-guppi ------------------------------------------
+
+ARCHIVE = ("vault", "archive")
+ARCHIVED = ("vault", "archive", "plugin", "2026-11-30", "1355", "lessons", "lesson-cart-x.md")
+OTHERS = [{"agent_type": "case-guppi"}, {"agent_type": "librarian-guppi"}, {}]
+
+
+def glob_input(project, pattern, where):
+    tool_input = {"pattern": pattern}
+    if where is not None:
+        tool_input["path"] = str(project.joinpath(*where))
+    return tool_input
+
+
+@pytest.mark.parametrize(
+    "pattern, where",
+    [
+        ("vault/**/*cart*", ()),
+        ("**/*cart*", ()),
+        ("*cart*", ARCHIVE),
+        ("*cart*", ("vault",)),
+        ("*cart*", None),  # no path: the working directory, the root
+        ("vault/*/x*.md", ()),
+    ],
+)
+def test_a_glob_of_ask_guppi_that_reaches_the_archive_is_refused(project, pattern, where):
+    tool_input = glob_input(project, pattern, where)
+    code, out, err = run(project, tool_input, tool="Glob", agent_type="ask-guppi")
+    assert (code, err) == (0, "")
+    reason = refusal(out)
+    assert "rule-ask" in reason and "vault/archive/**/<slug>.md" in reason
+
+
+def test_an_absolute_glob_of_ask_guppi_into_the_archive_is_refused(project):
+    pattern = str(project / "vault" / "**" / "*cart*")
+    _, out, _ = run(project, {"pattern": pattern}, tool="Glob", agent_type="ask-guppi")
+    assert "rule-ask" in refusal(out)
+
+
+@pytest.mark.parametrize(
+    "pattern, where",
+    [
+        ("vault/archive/**/rule-x.md", ()),
+        ("vault/**/rule-x.md", ()),
+        ("vault/wiki/**/*cart*", ()),
+        ("*cart*", ("vault", "wiki")),
+        ("vault/wiki/decisions/*.md", ()),
+        ("vault/raw/**/*", ()),
+        ("vault/{wiki,raw}/**/*cart*", ()),
+    ],
+)
+def test_a_glob_of_ask_guppi_by_a_whole_name_or_off_the_archive_passes(project, pattern, where):
+    tool_input = glob_input(project, pattern, where)
+    assert run(project, tool_input, tool="Glob", agent_type="ask-guppi") == (0, "", "")
+
+
+def test_a_brace_alternative_into_the_archive_is_refused(project):
+    tool_input = {"pattern": "vault/{wiki,archive}/**/*cart*"}
+    _, out, _ = run(project, tool_input, tool="Glob", agent_type="ask-guppi")
+    assert "rule-ask" in refusal(out)
+
+
+@pytest.mark.parametrize("agent", OTHERS)
+@pytest.mark.parametrize("pattern", ["vault/**/*cart*", "**/*cart*", "*cart*"])
+def test_the_same_glob_of_another_agent_passes_unchanged(project, agent, pattern):
+    assert run(project, {"pattern": pattern}, tool="Glob", **agent) == (0, "", "")
+
+
+@pytest.mark.parametrize("where", [ARCHIVE, ARCHIVED])
+def test_a_grep_of_ask_guppi_inside_the_archive_is_refused(project, where):
+    tool_input = {"pattern": "x", "path": str(project.joinpath(*where))}
+    code, out, err = run(project, tool_input, agent_type="ask-guppi")
+    assert (code, err) == (0, "")
+    assert "rule-ask" in refusal(out)
+
+
+def test_a_grep_of_ask_guppi_over_the_root_leaves_out_the_archive_and_the_decisions(project):
+    _, out, _ = run(project, {"pattern": "x"}, agent_type="ask-guppi")
+    assert changed(out)["glob"] == "!**/archive/** !**/decisions/**"
+
+
+def test_a_grep_of_ask_guppi_puts_the_archive_before_the_decision_exclusion(project):
+    tool_input = {"pattern": "x", "glob": "*.md !**/decisions/**"}
+    _, out, _ = run(project, tool_input, agent_type="ask-guppi")
+    assert changed(out)["glob"] == "*.md !**/archive/** !**/decisions/**"
+
+
+def test_a_grep_of_ask_guppi_whose_glob_ends_with_both_is_not_changed(project):
+    tool_input = {"pattern": "x", "glob": "*.md !**/archive/** !**/decisions/**"}
+    assert run(project, tool_input, agent_type="ask-guppi") == (0, "", "")
+
+
+def test_a_grep_of_ask_guppi_over_the_vault_leaves_out_the_archive(project):
+    tool_input = {"pattern": "x", "path": str(project / "vault")}
+    _, out, _ = run(project, tool_input, agent_type="ask-guppi")
+    assert changed(out)["glob"] == "!**/archive/** !**/decisions/**"
+
+
+@pytest.mark.parametrize("where", [("guppi",), ("vault", "raw")])
+def test_a_grep_of_ask_guppi_off_the_archive_and_the_decisions_passes(project, where):
+    tool_input = {"pattern": "x", "path": str(project.joinpath(*where))}
+    assert run(project, tool_input, agent_type="ask-guppi") == (0, "", "")
+
+
+@pytest.mark.parametrize("agent", OTHERS)
+def test_the_same_grep_of_another_agent_gets_no_archive_exclusion(project, agent):
+    _, out, _ = run(project, {"pattern": "x"}, **agent)
+    assert changed(out)["glob"] == "!**/decisions/**"
+    tool_input = {"pattern": "x", "path": str(project.joinpath(*ARCHIVE))}
+    assert run(project, tool_input, **agent) == (0, "", "")
+
+
+@pytest.mark.parametrize("agent", OTHERS)
+def test_a_read_of_another_agent_outside_the_decisions_passes(project, agent):
+    for where in (("vault", "wiki", "brief.md"), ARCHIVED):
+        tool_input = {"file_path": str(project.joinpath(*where))}
+        assert run(project, tool_input, tool="Read", **agent) == (0, "", "")
+
+
+def test_a_read_of_ask_guppi_in_the_archive_passes_unchanged(project):
+    tool_input = {"file_path": str(project.joinpath(*ARCHIVED))}
+    assert run(project, tool_input, tool="Read", agent_type="ask-guppi") == (0, "", "")
 
 
 def test_a_payload_it_cannot_read_passes_unchanged(project):

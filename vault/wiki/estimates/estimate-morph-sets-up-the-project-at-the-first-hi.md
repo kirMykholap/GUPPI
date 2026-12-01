@@ -8,7 +8,7 @@ method: "by hand, at the Retro of the session that sets this Criterion: the new 
 checked: 2026-11-26
 origin: guppi
 sprint: guppi
-created: 2026-11-28
+created: 2026-12-01
 tags: [session, harness, plugin]
 core: true
 ---
@@ -37,4 +37,4 @@ The two texts say that, after `/guppi:install` of `rule-plugin-install`, the fir
 
 ## History
 
-- 2026-11-28 shipped with GUPPI
+- 2026-12-01 shipped with GUPPI

@@ -8,7 +8,7 @@ method: "by hand, at the Retro of the session that sets this Criterion, the new 
 checked: 2026-11-26
 origin: guppi
 sprint: guppi
-created: 2026-11-28
+created: 2026-12-01
 tags: [session, workflow, harness]
 core: true
 ---
@@ -35,4 +35,4 @@ The call passes the parameter `effort`, judged once at the dispatch by the wides
 
 ## History
 
-- 2026-11-28 shipped with GUPPI
+- 2026-12-01 shipped with GUPPI

@@ -8,7 +8,7 @@ method: uv run --project .guppi guppi test, which runs .guppi/tests/test_frontie
 checked: 2026-11-26
 origin: guppi
 sprint: guppi
-created: 2026-11-28
+created: 2026-12-01
 tags: [hooks, harness, session]
 core: true
 ---
@@ -36,4 +36,4 @@ The hook works out the whole text the call would leave: the `content` of a `Writ
 
 ## History
 
-- 2026-11-28 shipped with GUPPI
+- 2026-12-01 shipped with GUPPI

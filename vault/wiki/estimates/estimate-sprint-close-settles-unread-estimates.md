@@ -8,7 +8,7 @@ method: pytest .guppi/tests/test_sprint_close.py -k settle
 checked: 2026-11-25
 origin: guppi
 sprint: guppi
-created: 2026-11-28
+created: 2026-12-01
 tags: [sprint, workflow]
 core: true
 ---
@@ -34,4 +34,4 @@ Before any page of the close moves, the close lists to the person each Estimate 
 
 ## History
 
-- 2026-11-28 shipped with GUPPI
+- 2026-12-01 shipped with GUPPI

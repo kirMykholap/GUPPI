@@ -10,7 +10,7 @@ parent: "[[rule-page-schemas]]"
 estimates: ["[[estimate-lessons-schema-checked]]"]
 origin: guppi
 sprint: guppi
-created: 2026-11-28
+created: 2026-12-01
 tags: [harness, render, schema]
 core: true
 ---
@@ -91,7 +91,7 @@ examples:
     ---
 
     ## Trigger
-    The first ratified decision of the session was written to `main` instead of the session
+    The first ratified decision of the session was written to the main branch instead of the session
     branch. Noticed only at handoff, when the librarian found a ledger line outside the
     session folder.
 
@@ -132,4 +132,4 @@ examples:
 
 ## History
 
-- 2026-11-28 shipped with GUPPI
+- 2026-12-01 shipped with GUPPI

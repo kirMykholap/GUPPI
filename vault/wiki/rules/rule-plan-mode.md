@@ -5,10 +5,10 @@ purpose: Prevents work being planned against stale or contradictory vault state
 status: built
 parent: "[[rule-session]]"
 children: ["[[rule-ask]]", "[[rule-prespec-hook]]", "[[rule-prespec]]", "[[rule-spec-capture]]", "[[rule-case-protocol]]", "[[rule-spec-write]]", "[[rule-spec-reconcile]]", "[[rule-case-build]]", "[[rule-case-check]]", "[[rule-skill-grill-me]]", "[[rule-skill-wait-what]]", "[[rule-prespec-onward]]", "[[rule-orchestration]]", "[[rule-ratification]]", "[[rule-case-example]]", "[[rule-skill-sprint-close]]", "[[rule-skill-approve-spec]]", "[[rule-frontier-hook]]"]
-estimates: ["[[estimate-plan-mode-names-its-estimates]]"]
+estimates: ["[[estimate-plan-mode-verified]]", "[[estimate-plan-mode-names-its-estimates]]"]
 origin: guppi
 sprint: guppi
-created: 2026-11-28
+created: 2026-12-01
 tags: [session, workflow]
 core: true
 ---
@@ -26,4 +26,4 @@ touches no Estimate; an `update` of a `Render` touches no Estimate of the live r
 
 ## History
 
-- 2026-11-28 shipped with GUPPI
+- 2026-12-01 shipped with GUPPI

@@ -10,7 +10,7 @@ parent: "[[rule-page-schemas]]"
 estimates: ["[[estimate-decisions-schema-checked]]"]
 origin: guppi
 sprint: guppi
-created: 2026-11-28
+created: 2026-12-01
 tags: [harness, render, schema]
 core: true
 ---
@@ -113,4 +113,4 @@ examples:
 
 ## History
 
-- 2026-11-28 shipped with GUPPI
+- 2026-12-01 shipped with GUPPI

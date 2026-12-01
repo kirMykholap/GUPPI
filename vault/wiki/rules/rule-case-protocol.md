@@ -11,7 +11,7 @@ children: []
 estimates: ["[[estimate-case-protocol-loaded]]", "[[estimate-case-protocol-case-form]]", "[[estimate-case-protocol-splits-a-transcript-reading]]"]
 origin: guppi
 sprint: guppi
-created: 2026-11-28
+created: 2026-12-01
 tags: [session, workflow, ledger]
 core: true
 ---
@@ -101,4 +101,4 @@ Silently producing `entity-cart-2` would put a name in the vault that nobody rat
 
 ## History
 
-- 2026-11-28 shipped with GUPPI
+- 2026-12-01 shipped with GUPPI

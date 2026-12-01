@@ -10,7 +10,7 @@ parent: "[[rule-documentation]]"
 estimates: ["[[estimate-brief-written]]", "[[estimate-brief-carries-the-run-facts]]"]
 origin: guppi
 sprint: guppi
-created: 2026-11-28
+created: 2026-12-01
 tags: [harness, workflow, librarian]
 core: true
 ---
@@ -41,4 +41,4 @@ The brief has a second writer, the skill `carry` (`rule-carry-over`): it writes 
 
 ## History
 
-- 2026-11-28 shipped with GUPPI
+- 2026-12-01 shipped with GUPPI

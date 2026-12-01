@@ -78,7 +78,7 @@ def test_next_id_counts_the_sprint_or_the_plain_ids():
     ids = ["785.1", "786", "kir-a-3", "kir-a-12.2", "kir-b-40"]
     assert caseid.next_id("kir-a", ids) == "kir-a-13"
     assert caseid.next_id("kir-c", ids) == "kir-c-1"
-    assert caseid.next_id("plugin", ids) == "787"
+    assert caseid.next_id("plugin", ids) == "plugin-1"
     assert caseid.next_id(None, ids) == "787"
 
 
@@ -191,8 +191,38 @@ def test_next_with_no_plan_file_of_the_session_prints_no_id_and_exits_1(session,
     assert not casecheck.store_of(plan_of(session)).exists()
 
 
+def sprint_page(project: Path, sprint_id: str, origin: str | None) -> None:
+    """The live page `entity-sprint-<id>`, with the `origin` given, or none."""
+    path = project / "vault" / "wiki" / "entities" / f"entity-sprint-{sprint_id}.md"
+    path.parent.mkdir(parents=True, exist_ok=True)
+    head = f"origin: {origin}\n" if origin else ""
+    path.write_text(f"---\ntype: entity\n{head}---\n\n# Sprint {sprint_id}\n", encoding="utf-8")
+
+
+PLAIN_ORIGIN = "raw/2026-10-10/1713/ledger.md#case-756.1"
+
+
+def test_a_sprint_keeps_plain_ids_only_by_the_origin_of_its_live_page(tmp_path):
+    assert not caseid.keeps_plain_ids(tmp_path, "plugin")  # no page
+    sprint_page(tmp_path, "a", PLAIN_ORIGIN)
+    assert caseid.keeps_plain_ids(tmp_path, "a")
+    sprint_page(tmp_path, "b", "raw/2026-10-10/1713/ledger.md#case-kir-a-1")
+    assert not caseid.keeps_plain_ids(tmp_path, "b")
+    sprint_page(tmp_path, "c", "raw/2026-10-10/1713/ledger.md#L12")
+    assert not caseid.keeps_plain_ids(tmp_path, "c")
+    sprint_page(tmp_path, "d", None)
+    assert not caseid.keeps_plain_ids(tmp_path, "d")
+    assert not caseid.keeps_plain_ids(tmp_path, None)
+
+
+def test_next_of_the_sprint_plugin_with_no_sprint_page_carries_the_sprint(session):
+    sprint(session, "plugin")
+    assert next_ids(session) == ["plugin-1", "plugin-2"]
+
+
 def test_next_of_the_sprint_plugin_stays_plain(session):
     sprint(session, "plugin")
+    sprint_page(session, "plugin", PLAIN_ORIGIN)
     decisions = session / "vault" / "wiki" / "decisions"
     decisions.mkdir(parents=True)
     (decisions / "decision-case-790.md").write_text("---\n---\n", encoding="utf-8")

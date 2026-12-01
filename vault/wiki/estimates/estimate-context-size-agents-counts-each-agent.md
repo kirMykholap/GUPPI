@@ -7,7 +7,7 @@ purpose: Whether guppi agents prints from a transcript one line for the main age
 method: uv run --project .guppi pytest .guppi/tests/test_agents.py
 origin: guppi
 sprint: guppi
-created: 2026-11-28
+created: 2026-12-01
 tags: [hooks, harness, session]
 core: true
 ---
@@ -32,4 +32,4 @@ It prints one line for the main agent and one line for each file `subagents/agen
 
 ## History
 
-- 2026-11-28 shipped with GUPPI
+- 2026-12-01 shipped with GUPPI

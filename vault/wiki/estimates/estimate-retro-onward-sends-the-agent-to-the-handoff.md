@@ -8,7 +8,7 @@ method: "uv run --project .guppi pytest .guppi/tests/test_onward.py .guppi/tests
 checked: 2026-11-20
 origin: guppi
 sprint: guppi
-created: 2026-11-28
+created: 2026-12-01
 tags: [session, workflow, hooks, harness]
 core: true
 ---
@@ -38,4 +38,4 @@ It exits 2 when the event log of the session's window holds the mark `retro` of 
 
 ## History
 
-- 2026-11-28 shipped with GUPPI
+- 2026-12-01 shipped with GUPPI

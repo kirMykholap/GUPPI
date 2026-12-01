@@ -7,7 +7,7 @@ purpose: Whether the hook on /hi tells the agent to start /setup before /sprint-
 method: uv run --project .guppi pytest .guppi/tests/test_sprint.py -k setup
 origin: guppi
 sprint: guppi
-created: 2026-11-28
+created: 2026-12-01
 tags: [hooks, harness, plugin]
 core: true
 ---
@@ -28,4 +28,4 @@ When the prompt is `/hi`, the first `## ` heading of `vault/wiki/sprint.md` carr
 
 ## History
 
-- 2026-11-28 shipped with GUPPI
+- 2026-12-01 shipped with GUPPI

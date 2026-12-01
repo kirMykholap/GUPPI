@@ -8,7 +8,7 @@ estimates: []
 applies_to: ["[[entity-guppi]]"]
 origin: guppi
 sprint: guppi
-created: 2026-11-28
+created: 2026-12-01
 tags: [harness, workflow]
 core: true
 ---
@@ -20,4 +20,4 @@ Prevents the tools of the harness from drifting apart from the pages that descri
 
 ## History
 
-- 2026-11-28 shipped with GUPPI
+- 2026-12-01 shipped with GUPPI

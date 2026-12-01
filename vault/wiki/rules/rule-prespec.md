@@ -10,7 +10,7 @@ parent: "[[rule-plan-mode]]"
 estimates: ["[[estimate-prespec-reconciles]]", "[[estimate-prespec-checks-the-plan]]", "[[estimate-prespec-catches-bare-wikilinks]]", "[[estimate-prespec-catches-a-command-line-off-form]]", "[[estimate-prespec-catches-a-superseded-case]]", "[[estimate-prespec-binds-a-sprint-line]]", "[[estimate-prespec-catches-an-unwrapped-render]]", "[[estimate-prespec-simulates-the-pairs]]", "[[estimate-prespec-refuses-a-pair-inside-a-criterion]]", "[[estimate-prespec-checks-the-frame]]", "[[estimate-prespec-notes-a-long-chain]]", "[[estimate-prespec-matches-lines-and-items]]", "[[estimate-prespec-checks-the-frontier]]", "[[estimate-prespec-requires-a-task-line]]", "[[estimate-prespec-checks-the-form-of-an-item]]", "[[estimate-prespec-requires-a-backlog-item-decided-on-its-page]]", "[[estimate-prespec-catches-a-broken-fence]]", "[[estimate-prespec-catches-an-indent-added-twice]]", "[[estimate-prespec-gathers-the-answers-after-findings]]", "[[estimate-prespec-catches-two-cases-on-one-target]]", "[[estimate-prespec-confirms-the-findings-once]]", "[[estimate-prespec-notes-a-page-another-case-defers]]", "[[estimate-prespec-notes-a-page-the-cascade-archives]]", "[[estimate-prespec-finds-a-reader-of-a-new-files-folder]]", "[[estimate-prespec-names-an-open-stop-line]]"]
 origin: guppi
 sprint: guppi
-created: 2026-11-28
+created: 2026-12-01
 tags: [session, workflow, harness]
 core: true
 ---
@@ -48,4 +48,4 @@ Inside this loop the rule of `vault/wiki/orchestration.md` that no Case is taken
 
 ## History
 
-- 2026-11-28 shipped with GUPPI
+- 2026-12-01 shipped with GUPPI

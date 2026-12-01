@@ -176,6 +176,76 @@ def test_a_failed_one_off_estimate_stays_unticked_and_keeps_its_status(tmp_path)
     ]
 
 
+PUT_OFF_PAGE = """---
+type: entity
+kind: Leaf
+purpose: A sprint with a put-off check
+status: draft
+estimates: ["[[estimate-sprint-migration-later]]"]
+origin: raw/2026-09-16/2238/ledger.md#case-209.2
+sprint: migration
+created: 2026-09-16
+tags: [sprint]
+---
+
+## Purpose
+
+A sprint with a put-off check.
+
+## Milestones
+
+### Slice 1 — the put-off check
+
+- [[rule-put]] — a rule built over a put-off Estimate
+
+## History
+
+- 2026-09-16 created
+"""
+
+
+def test_a_milestone_item_ticks_over_a_page_built_over_a_put_off_estimate(tmp_path):
+    # the cascade sets a page `built` over a `pending` Estimate a `defer` put off, and
+    # `guppi sprint` ticks its item as for any built page, while the Done when line of a
+    # put-off Estimate of the sprint page stays unticked with `pending`
+    seed(tmp_path, PUT_OFF_PAGE)
+    wiki = tmp_path / "vault" / "wiki"
+    deferred = '["[[decision-case-9]]"]'
+    for category, slug, props in (
+        (
+            "rules",
+            "rule-put",
+            {
+                "type": "rule",
+                "status": "built",
+                "estimates": '["[[estimate-put-holds]]", "[[estimate-put-later]]"]',
+            },
+        ),
+        ("estimates", "estimate-put-holds", {"type": "estimate", "status": "passed"}),
+        (
+            "estimates",
+            "estimate-put-later",
+            {"type": "estimate", "status": "pending", "deferred_by": deferred},
+        ),
+        (
+            "estimates",
+            "estimate-sprint-migration-later",
+            {
+                "type": "estimate",
+                "status": "pending",
+                "purpose": "a put-off check of the sprint",
+                "deferred_by": deferred,
+            },
+        ),
+    ):
+        (wiki / category / f"{slug}.md").write_text(page(props), encoding="utf-8", newline="\n")
+    assert run(tmp_path) == (0, "", "")
+    text = rendered(tmp_path)
+    assert "- [ ] a put-off check of the sprint · pending" in text
+    # its one item ticked, the milestone stands closed, written as its one heading line
+    assert "### [x] Slice 1 — the put-off check\n" in text
+
+
 def test_the_first_heading_keeps_the_sprint_id(tmp_path):
     from guppi.materialize import sprint_id
 

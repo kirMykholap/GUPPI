@@ -8,7 +8,7 @@ method: "by hand, after the render of the harness by the librarian's run of the 
 checked: 2026-11-23
 origin: guppi
 sprint: guppi
-created: 2026-11-28
+created: 2026-12-01
 tags: [harness, plugin]
 core: true
 ---
@@ -36,4 +36,4 @@ The package `guppi`, its `pyproject.toml`, its lock file `uv.lock`, its tests an
 
 ## History
 
-- 2026-11-28 shipped with GUPPI
+- 2026-12-01 shipped with GUPPI

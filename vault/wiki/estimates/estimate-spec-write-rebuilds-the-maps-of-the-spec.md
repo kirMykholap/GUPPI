@@ -8,7 +8,7 @@ method: uv run --project .guppi pytest .guppi/tests/test_ratified.py -k spec_map
 checked: 2026-11-28
 origin: guppi
 sprint: guppi
-created: 2026-11-28
+created: 2026-12-01
 tags: [hooks, harness, workflow]
 core: true
 ---
@@ -33,4 +33,4 @@ Each approved document of that `spec.md` that holds a map has its map rebuilt fr
 
 ## History
 
-- 2026-11-28 shipped with GUPPI
+- 2026-12-01 shipped with GUPPI

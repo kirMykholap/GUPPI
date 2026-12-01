@@ -10,7 +10,7 @@ parent: "[[rule-settings]]"
 estimates: ["[[estimate-hook-registry-rendered]]"]
 origin: guppi
 sprint: guppi
-created: 2026-11-28
+created: 2026-12-01
 tags: [hooks, harness, render]
 core: true
 ---
@@ -54,7 +54,7 @@ agent's Render and is ratified with it; this page holds the registrations only.
   "hooks": [ { "type": "command", "command": "uv run --project \"${CLAUDE_PROJECT_DIR}/.guppi\" guppi powershellguard", "timeout": 30 }, { "type": "command", "command": "uv run --project \"${CLAUDE_PROJECT_DIR}/.guppi\" guppi frontierguard", "timeout": 30 } ] },
 { "matcher": "Read",
   "hooks": [ { "type": "command", "command": "uv run --project \"${CLAUDE_PROJECT_DIR}/.guppi\" guppi pageread", "timeout": 30 }, { "type": "command", "command": "uv run --project \"${CLAUDE_PROJECT_DIR}/.guppi\" guppi grepguard", "timeout": 30 } ] },
-{ "matcher": "Grep",
+{ "matcher": "Grep|Glob",
   "hooks": [ { "type": "command", "command": "uv run --project \"${CLAUDE_PROJECT_DIR}/.guppi\" guppi grepguard", "timeout": 30 } ] }
 
     ],
@@ -73,4 +73,4 @@ agent's Render and is ratified with it; this page holds the registrations only.
 
 ## History
 
-- 2026-11-28 shipped with GUPPI
+- 2026-12-01 shipped with GUPPI

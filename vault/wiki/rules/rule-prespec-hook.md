@@ -9,7 +9,7 @@ parent: "[[rule-plan-mode]]"
 estimates: ["[[estimate-prespec-hook-gates]]", "[[estimate-prespec-hook-reports-a-method-that-waits-for-another-session]]", "[[estimate-prespec-hook-reports-a-schema-condition-not-met]]", "[[estimate-prespec-hook-reports-a-kept-method-that-waits-for-another-session]]", "[[estimate-prespec-hook-reports-a-create-without-a-required-field]]", "[[estimate-prespec-hook-reports-a-pointer-outside-a-bracket]]", "[[estimate-prespec-hook-reports-a-wait-off-its-form]]", "[[estimate-prespec-hook-reports-a-stop-before-the-render-it-tests]]", "[[estimate-prespec-hook-reports-a-method-that-reads-a-transcript]]"]
 origin: guppi
 sprint: guppi
-created: 2026-11-28
+created: 2026-12-01
 tags: [session, workflow, hooks, harness]
 core: true
 ---
@@ -26,4 +26,4 @@ with the session's ledger lines and frontier; `/pre-spec` runs it, and the hook 
 
 ## History
 
-- 2026-11-28 shipped with GUPPI
+- 2026-12-01 shipped with GUPPI

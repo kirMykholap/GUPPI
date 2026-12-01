@@ -9,7 +9,7 @@ render_mode: full
 estimates: ["[[estimate-where-to-stop-stops-only-on-its-conditions]]", "[[estimate-where-to-stop-writes-each-step-whole]]"]
 origin: guppi
 sprint: guppi
-created: 2026-11-28
+created: 2026-12-01
 tags: [session, workflow, harness, render]
 core: true
 ---
@@ -39,4 +39,4 @@ To stop, end the reply with the question to the person. Where the question asks 
 
 ## History
 
-- 2026-11-28 shipped with GUPPI
+- 2026-12-01 shipped with GUPPI

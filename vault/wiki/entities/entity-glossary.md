@@ -8,7 +8,7 @@ estimates: ["[[estimate-glossary-terms-defined]]"]
 rules: ["[[rule-glossary]]"]
 origin: guppi
 sprint: guppi
-created: 2026-11-28
+created: 2026-12-01
 tags: [session, harness]
 core: true
 ---
@@ -56,8 +56,8 @@ The terms of GUPPI: one row per term — the term, its meaning in one line, and 
 | `CLAUDE.md`, `case-schema.md` | The system prompt, the Render of `rule-claude-md`, whole — the description of the project, `rule-language`, `rule-agent-writing` and `rule-one-judgment-one-implementation` in their markers; the Case schema is the Render of `rule-case-protocol`, read by `case-guppi` alone; `/hi` loads, together with the glossary, `orchestration.md`, the Render of `rule-orchestration`, and `ratification.md`, the Render of `rule-ratification`, which the one rule opens | [[rule-claude-md]] |
 | `deferred_by` | The Decision pages whose `defer` targets the page; written by `guppi generate` on a defer and cleared by it on a later `supersedes` of that one, under the condition that `rule-case-protocol` sets; the index line of a rule, an entity or an Insight carries it, so `ask-guppi` reaches the deferred decision; an Estimate carries it too but has no index line, and `backlog.md` lists a deferred one | [[rule-rules-schema]] |
 | `origin` | On a page a Case created: where that Case was ratified, `raw/<date>/<HHMM>/ledger.md#case-N`, and lint also accepts the date form `raw/<date>/ledger.md#case-N`; the folder holds the Spec with the Case and, for a Case built by `case-guppi`, its Case file; the pointer is not rewritten when the session is archived | [[rule-decisions-schema]] |
-| Entity (status) | `draft` / `built` / `archived`; `built` is set by the cascade of `generate` once every Estimate passes, never by hand | [[rule-entities-schema]] |
-| Rule (status) | `draft` / `built` / `archived`; `built` is set by the cascade of `generate` once every Estimate passes, never by hand | [[rule-rules-schema]] |
+| Entity (status) | `draft` / `built` / `archived`; `built` is set by the cascade of `generate` once every Estimate passes, but for a `pending` one that a `defer` put off, never by hand | [[rule-entities-schema]] |
+| Rule (status) | `draft` / `built` / `archived`; `built` is set by the cascade of `generate` once every Estimate passes, but for a `pending` one that a `defer` put off, never by hand | [[rule-rules-schema]] |
 | Decision (status) | `current` / `superseded` / `archived`; `superseded` once a later Case names it, or the page of a Case it is a sub-case of, in `supersedes`, unless another Case retired that later Case before its entries applied; a page whose own entries never applied, since a later Case's mark skipped them, is written `superseded` and names that later Case, whether or not another Case then retired it, `archived` when the cascade of `generate` then meets it, but for one that a live page other than a Decision page names in `deferred_by` or `addressed_by`, which stays `superseded` until no such page names it; a page already `archived` stays `archived` when a later Case names it | [[rule-decisions-schema]] |
 | Lesson (status) | `new` / `clustered` / `archived`; `clustered` once it belongs to an Insight, `archived` when its Insight is `actioned` | [[rule-lessons-schema]] |
 | Insight (status) | `open` / `actioned` / `archived`; `actioned` when a ratified decision addressed it; a new Lesson of the same root cause reopens it unless its entry carries `addressed_by`, the mark of a decision of its own session that closed its cause; an Insight that a decision of the Lesson's own session sets `actioned`, in the same `materialize.yaml`, counts as `actioned` for that Lesson; `archived` when the cascade finds an `open` Insight with no live child | [[rule-insights-schema]] |
@@ -80,4 +80,4 @@ The terms of GUPPI: one row per term — the term, its meaning in one line, and 
 
 ## History
 
-- 2026-11-28 shipped with GUPPI
+- 2026-12-01 shipped with GUPPI

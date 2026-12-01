@@ -4,11 +4,11 @@ kind: QA
 status: passed
 target: "[[rule-guppi-config]]"
 purpose: Whether the render puts the value of the key main_branch of the Render of rule-guppi-config in place of each {{main_branch}}, the code reads it from guppi.toml with main where it is missing, and both judge the value by one function
-method: "uv run --project .guppi pytest .guppi/tests/test_config.py -k main_branch and uv run --project .guppi pytest .guppi/tests/test_render.py -k main_branch; by hand, after the librarian's run of the session that sets this method: guppi.toml read for main_branch = \"main\" and the output of uv run --project .guppi guppi render --check, recorded in the estimate line"
-checked: 2026-11-26
+method: "uv run --project .guppi pytest .guppi/tests/test_config.py -k main_branch and uv run --project .guppi pytest .guppi/tests/test_render.py -k main_branch; by hand: guppi.toml read for the value of main_branch that the Render of rule-guppi-config sets, and the output of uv run --project .guppi guppi render --check, recorded in the estimate line"
+checked: 2026-11-28
 origin: guppi
 sprint: guppi
-created: 2026-11-28
+created: 2026-12-01
 tags: [harness, render, git]
 core: true
 ---
@@ -24,14 +24,14 @@ Each `{{main_branch}}` in the `## Render` of a render page becomes, in the file 
 **＋** `main_branch` of `.guppi/guppi/config.py` gives the value of the key `main_branch` of `guppi.toml` at the root of the project, and `main` where the file is missing, does not parse or holds no such key.
 **＋** The render and `main_branch` judge the value by one function of `.guppi/guppi/config.py`: a value that is not a string, is empty or holds a space is an error that names its source and the key.
 **＋** A `{{main_branch}}` while the `## Render` of `rule-guppi-config` holds no key `main_branch`, or a value that function refuses, stops the run: nothing is written, the page and the key go to stderr, `guppi render` exits 1, and `guppi render --sync` exits 0 with the same line.
-**＋** The `## Render` of `rule-guppi-config` holds `main_branch = "main"`, and `guppi.toml` holds it after the render.
+**＋** After the render, `guppi.toml` holds the value of the key `main_branch` that the `## Render` of `rule-guppi-config` sets.
 **－** A run in which no `## Render` holds a placeholder reads no `rule-guppi-config` and needs none.
 **－** The render reads the name from the `## Render` of `rule-guppi-config`, never from `guppi.toml`, which is its own output.
 
 ## Result
 
-2026-11-26, passed in the repository of GUPPI.
+2026-11-28, passed in the repository of GUPPI.
 
 ## History
 
-- 2026-11-28 shipped with GUPPI
+- 2026-12-01 shipped with GUPPI

@@ -7,7 +7,7 @@ purpose: Whether the form of a Case and the schema of an Estimate say that an Es
 method: "by hand, at the Retro of the session that sets this Criterion: the new Render of rule-case-protocol and of rule-estimates-schema and the update of entity-sprint-plugin in the Spec read against the Criterion, recorded in the estimate line"
 origin: guppi
 sprint: guppi
-created: 2026-11-28
+created: 2026-12-01
 tags: [harness, workflow]
 core: true
 ---
@@ -34,4 +34,4 @@ Both texts say that an Estimate whose target is not a sprint page `entity-sprint
 
 ## History
 
-- 2026-11-28 shipped with GUPPI
+- 2026-12-01 shipped with GUPPI

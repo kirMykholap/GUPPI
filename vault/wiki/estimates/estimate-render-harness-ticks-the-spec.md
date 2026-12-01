@@ -8,7 +8,7 @@ method: "pytest .guppi/tests/test_render.py; by hand, after a librarian's run: t
 checked: 2026-11-27
 origin: guppi
 sprint: guppi
-created: 2026-11-28
+created: 2026-12-01
 tags: [harness, render]
 core: true
 ---
@@ -30,4 +30,4 @@ In the `spec.md` of every unit whose yaml is applied whole, every unticked task 
 
 ## History
 
-- 2026-11-28 shipped with GUPPI
+- 2026-12-01 shipped with GUPPI

@@ -8,7 +8,7 @@ method: "by hand, after the librarian's run of the session that replaces this Cr
 checked: 2026-11-03
 origin: guppi
 sprint: guppi
-created: 2026-11-28
+created: 2026-12-01
 tags: [sprint, workflow, harness]
 core: true
 ---
@@ -36,4 +36,4 @@ Before any Frontier is assembled and before the skill dispatches anything, the p
 
 ## History
 
-- 2026-11-28 shipped with GUPPI
+- 2026-12-01 shipped with GUPPI

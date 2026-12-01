@@ -17,7 +17,10 @@ open, which Claude Code shows the agent and which blocks the call. On `Bash` and
 it reads `tool_input.command` and exits 2 when the command names `frontier.md` in any letter
 case, since on Windows `Frontier.md` opens the same file, reads and commit messages included:
 the file changes only by an `Edit` of the whole line or by a `Write`, is read by `Read` or
-`Grep`, and a commit message names the Frontier in words. Before each refusal one
+`Grep`, and a commit message names the Frontier in words. The command names the
+file only where `frontier.md` stands as a name of its own, with no letter, digit, `_` or `-`
+right before or after it, judged by `name_pattern` of `.guppi/guppi/casecheck.py`, so the path
+of a page whose slug ends in `frontier` passes. Before each refusal one
 line goes to the day's `event_log.md`, since a blocked call has no `PostToolUse`. A
 text whose open lines carry no closer and whose closed lines each carry one, any other file, any
 other tool, a command that does not name the file, a text that cannot be made — an old string
@@ -30,10 +33,12 @@ still reports a line it leaves wrong.
 Rule page: `vault/wiki/rules/rule-frontier-hook.md`.
 """
 
+import re
 import sys
 from datetime import datetime
 from pathlib import Path
 
+from guppi.casecheck import name_pattern
 from guppi.event import append, format_line, log_path, project_root, read_payload
 from guppi.generate import DAY, SESSION
 from guppi.prespec import closed_boxes_without_closer, open_box_closers
@@ -42,6 +47,7 @@ from guppi.ratified import text_after
 TOOLS = ("Edit", "Write", "MultiEdit")
 SHELLS = ("Bash", "PowerShell")
 FRONTIER = "frontier.md"
+FRONTIER_NAME = re.compile(name_pattern(FRONTIER), re.IGNORECASE)
 
 
 def is_frontier(path) -> bool:
@@ -58,8 +64,10 @@ def is_frontier(path) -> bool:
 
 
 def names_frontier(command: str) -> bool:
-    """Whether a shell command names `frontier.md`, in any letter case."""
-    return FRONTIER in command.lower()
+    """Whether a shell command names `frontier.md` as a name of its own, in any letter case:
+    no letter, digit, `_` or `-` right before or after it, so the path of a page whose slug ends
+    in `frontier` passes."""
+    return FRONTIER_NAME.search(command) is not None
 
 
 def log_refusal(project_dir: Path, payload: dict, path: str, now, stderr) -> None:

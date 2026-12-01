@@ -8,7 +8,7 @@ method: "uv run --project .guppi guppi render --check and json.load of .claude/s
 checked: 2026-10-30
 origin: guppi
 sprint: guppi
-created: 2026-11-28
+created: 2026-12-01
 tags: [harness, session]
 core: true
 ---
@@ -32,4 +32,4 @@ Then:
 
 ## History
 
-- 2026-11-28 shipped with GUPPI
+- 2026-12-01 shipped with GUPPI

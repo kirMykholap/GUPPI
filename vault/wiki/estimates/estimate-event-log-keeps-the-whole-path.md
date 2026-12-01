@@ -7,7 +7,7 @@ purpose: Whether the event log keeps the whole path of a file that a tool call n
 method: pytest in .guppi/tests/test_event.py with piped JSON payloads against a temp vault; by hand at Retro, a tool line of a Read, Write or Edit in the day's event log written after the change whose path is longer than 80 characters read against the Criterion and written into the estimate line
 origin: guppi
 sprint: guppi
-created: 2026-11-28
+created: 2026-12-01
 tags: [session, hooks, harness]
 core: true
 ---
@@ -29,4 +29,4 @@ The `tool` line in `raw/<date>/event_log.md` holds the whole `file_path` on one 
 
 ## History
 
-- 2026-11-28 shipped with GUPPI
+- 2026-12-01 shipped with GUPPI

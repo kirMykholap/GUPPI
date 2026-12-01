@@ -28,9 +28,12 @@ page whose `type` does not match the folder it sits in, a page whose `slug` fiel
 its filename, and a `.md` at the root of `wiki/` that no live rule page names),
 `orphan` (a live entity, rule or estimate no other live page's frontmatter names; a lesson
 is a record and an Insight names it or not; an Insight owns its children through
-`children`, archived or not, and is never one), `status` (a `built` page with an
-Estimate not `passed`, a `draft` one with every Estimate `passed`, a page without Estimates
-not judged for these two; where `ship_stands` of `.guppi/guppi/pages.py` finds the module
+`children`, archived or not, and is never one), `status` (a `built` page with a
+counted Estimate not `passed`, a `draft` one with every counted Estimate `passed`, a page
+without counted Estimates not judged for these two — the counted Estimates come from
+`counted_estimates` of `.guppi/guppi/pages.py`, which the cascade of `guppi generate`
+imports too: no `archived` one, no slug that names no page or a page of another category,
+and no `pending` one that a `defer` put off, while a `failed` one is counted and red; where `ship_stands` of `.guppi/guppi/pages.py` finds the module
 `guppi.ship`, as in the repository that builds the clean version, each rule or entity that
 `is_draft_core` of the same module accepts — one with `core: true` that is `draft` and whose
 `## History` holds no line that set it `built`, or one of whose Estimates stands `failed` —
@@ -41,8 +44,9 @@ version keeps the status of a page and writes only its `passed` Estimates; an Es
 `## Result`; an Estimate whose `target` is not an entity or a rule, or does not list it; an
 Estimate with `once: true`, a one-time check, whose `target` is not a sprint page by
 `is_sprint_page` of `.guppi/guppi/ledger.py`), `unread` (every Estimate `failed`, and every one `pending`
-whose `method` waits for no later moment, one finding each — red between a change of a
-promise and its reading, by design), `method` (the `method` field
+whose `method` waits for no later moment and that no `defer` put off, by `is_put_off` of
+`.guppi/guppi/pages.py`, one finding each — red between a change of a promise and its
+reading, by design; a `failed` one is red whatever its `deferred_by` holds), `method` (the `method` field
 alone: for a MOC's Estimate a `make <target>` of the Makefile passes whatever
 else it says, and so does the word `pytest` with the test files of its pipeline, each of
 which exists; on a MOC with no `parent`, by `has_no_parent` of
@@ -106,9 +110,11 @@ from guppi.pages import (
     HISTORY,
     SHIPPED,
     Page,
+    counted_estimates,  # the one judgment of the Estimates that count
     has_no_parent,  # the one judgment of a page with no parent
     is_core,
     is_draft_core,  # the one judgment of a draft page with `core: true`
+    is_put_off,  # the one judgment of a put-off Estimate
     page_paths,  # the one judgment of a page file
     read_vault,
     ship_stands,  # the one judgment of whether the command `ship` stands
@@ -607,8 +613,9 @@ def check_status(page: Page, by_slug: dict[str, Page], drafts: bool = False) -> 
         return out
     if page.category not in ("entities", "rules"):
         return out
-    estimates = [by_slug.get(slug) for slug in as_list(page.props.get("estimates"))]
-    estimates = [e for e in estimates if e is not None]
+    # the one judgment of the Estimates that count, which the cascade of `guppi generate`
+    # imports too, so a page the cascade sets `built` earns no finding here
+    estimates = counted_estimates(page, by_slug)
     if not estimates:
         return out
     all_passed = all(str(e.props.get("status")) == "passed" for e in estimates)
@@ -800,12 +807,17 @@ def waits_for_a_later_moment(method: str) -> bool:
 
 def check_unread(page: Page) -> list[Finding]:
     """Every `failed` Estimate, and every `pending` one whose `method` does not wait for a
-    later moment by `waits_for_a_later_moment`, is one finding, `unread: <status>` — red
-    between a change of a promise and its reading, by design."""
+    later moment by `waits_for_a_later_moment` and that `is_put_off` of
+    `.guppi/guppi/pages.py` does not accept, is one finding, `unread: <status>` — red
+    between a change of a promise and its reading, by design; a
+    `pending` one that a `defer` put off earns none, and a `failed` one earns its finding
+    whatever its `deferred_by` holds."""
     if page.category != "estimates":
         return []
     status = str(page.props.get("status", ""))
     if status == "pending" and waits_for_a_later_moment(method_of(page) or ""):
+        return []
+    if is_put_off(page):  # a `defer` put it off; a `failed` one stays red
         return []
     if status in ("pending", "failed"):
         return [Finding(page, "unread", status)]

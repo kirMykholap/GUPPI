@@ -9,7 +9,7 @@ parent: "[[rule-plan-mode]]"
 estimates: ["[[estimate-spec-write-copies-the-ratified-case]]", "[[estimate-spec-write-checks-the-written-case]]", "[[estimate-spec-write-writes-a-defer]]", "[[estimate-spec-write-reaches-the-approved-spec]]", "[[estimate-spec-write-removes-a-superseded-case]]", "[[estimate-spec-write-exits-2-on-an-error]]", "[[estimate-spec-write-answers-a-refusal]]", "[[estimate-spec-write-refuses-a-changed-case-file]]", "[[estimate-spec-write-tells-each-reason-once]]", "[[estimate-spec-write-reads-a-new-tag]]", "[[estimate-spec-write-copies-a-built-defer-only-case]]", "[[estimate-spec-write-writes-the-map]]", "[[estimate-spec-write-shows-the-map-in-the-plan-view]]", "[[estimate-spec-write-rebuilds-the-maps-of-the-spec]]", "[[estimate-spec-write-map-follows-the-ticks-of-the-scripts]]", "[[estimate-spec-write-shows-the-boxes-in-the-plan-file]]", "[[estimate-spec-write-readers-take-the-cases-file]]", "[[estimate-spec-write-map-has-no-marker-lines]]"]
 origin: guppi
 sprint: guppi
-created: 2026-11-28
+created: 2026-12-01
 tags: [hooks, harness, workflow, session]
 core: true
 ---
@@ -20,4 +20,4 @@ Prevents a ratified Case from entering the Spec in other words than the Case `ca
 
 ## History
 
-- 2026-11-28 shipped with GUPPI
+- 2026-12-01 shipped with GUPPI

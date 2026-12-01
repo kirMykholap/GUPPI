@@ -11,7 +11,7 @@ children: ["[[rule-materialize]]", "[[rule-index-check]]", "[[rule-synthesis]]",
 estimates: []
 origin: guppi
 sprint: guppi
-created: 2026-11-28
+created: 2026-12-01
 tags: [session, workflow, harness, librarian, render]
 core: true
 ---
@@ -100,4 +100,4 @@ hook writes its commands to the event log; the hook is part of this Render and i
 
 ## History
 
-- 2026-11-28 shipped with GUPPI
+- 2026-12-01 shipped with GUPPI

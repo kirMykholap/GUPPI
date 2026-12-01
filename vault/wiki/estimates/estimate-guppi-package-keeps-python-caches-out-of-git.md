@@ -7,7 +7,7 @@ purpose: Whether .guppi/.gitignore keeps the __pycache__/ folders that Python wr
 method: uv run --project .guppi pytest .guppi/tests/test_guppi_package.py -k caches
 origin: guppi
 sprint: guppi
-created: 2026-11-28
+created: 2026-12-01
 tags: [git, plugin]
 core: true
 ---
@@ -31,4 +31,4 @@ Then:
 
 ## History
 
-- 2026-11-28 shipped with GUPPI
+- 2026-12-01 shipped with GUPPI

@@ -9,7 +9,7 @@ parent: "[[rule-harness]]"
 estimates: ["[[estimate-guppi-package-runs-from-its-own-folder]]", "[[estimate-guppi-package-is-ready-after-the-install]]", "[[estimate-guppi-package-keeps-python-caches-out-of-git]]"]
 origin: guppi
 sprint: guppi
-created: 2026-11-28
+created: 2026-12-01
 tags: [harness, plugin]
 ref: rule-harness
 core: true
@@ -21,4 +21,4 @@ Prevents a project with GUPPI from depending on files at its root that it does n
 
 ## History
 
-- 2026-11-28 shipped with GUPPI
+- 2026-12-01 shipped with GUPPI

@@ -8,7 +8,7 @@ method: by hand, the text of the skill file rendered from rule-skill-hi, or, at 
 checked: 2026-11-03
 origin: guppi
 sprint: guppi
-created: 2026-11-28
+created: 2026-12-01
 tags: [session, harness, workflow]
 core: true
 ---
@@ -39,4 +39,4 @@ Once it writes `raw/<date>/<hi HHMM>/frontier.md`, and before the reply that sho
 
 ## History
 
-- 2026-11-28 shipped with GUPPI
+- 2026-12-01 shipped with GUPPI

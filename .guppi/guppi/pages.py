@@ -94,6 +94,48 @@ def is_draft_core(page: "Page", by_slug: dict[str, "Page"]) -> bool:
     return any(e is not None and str(e.props.get("status")) == "failed" for e in estimates)
 
 
+def list_of(value) -> list[str]:
+    """The slugs of a list field, a single value read as a list of one, an empty or absent
+    field as none."""
+    if not value:
+        return []
+    return [str(v) for v in value] if isinstance(value, list) else [str(value)]
+
+
+def is_put_off(page: "Page") -> bool:
+    """True when the page is an Estimate that stands `pending` and whose `deferred_by` holds
+    at least one slug: a check that a `defer` put off, which keeps no page from `built` and
+    earns no `unread` finding, while a `failed` one is counted whatever its `deferred_by`
+    holds. The one judgment of a put-off Estimate, which `counted_estimates` and
+    `check_unread` of `.guppi/guppi/lint.py` import."""
+    return (
+        page.category == "estimates"
+        and str(page.props.get("status")) == "pending"
+        and bool(list_of(page.props.get("deferred_by")))
+    )
+
+
+def counted_estimates(page: "Page", by_slug: dict[str, "Page"]) -> list["Page"]:
+    """The Estimates that count for the status of a rule or an entity: for each slug of its
+    `estimates`, in order, the page `by_slug` gives when that page is of the category
+    `estimates`, does not stand `archived` — a `delete` of the same run leaves its file under
+    `wiki/estimates/` until `cleanup` — and is not accepted by `is_put_off`. A slug
+    that names no page, or a page of another category, is not counted. The one judgment of
+    the Estimates that count, which `cascade` of `.guppi/guppi/generate.py` and
+    `check_status` of `.guppi/guppi/lint.py` import, so the cascade and lint answer alike."""
+    out = []
+    for slug in list_of(page.props.get("estimates")):
+        estimate = by_slug.get(slug)
+        if (
+            estimate is not None
+            and estimate.category == "estimates"
+            and str(estimate.props.get("status")) != "archived"
+            and not is_put_off(estimate)
+        ):
+            out.append(estimate)
+    return out
+
+
 def ship_stands() -> bool:
     """True when the module `guppi.ship` can be found, by `importlib.util.find_spec`: the
     repository of GUPPI holds it, and the clean version that `guppi ship` writes, which a

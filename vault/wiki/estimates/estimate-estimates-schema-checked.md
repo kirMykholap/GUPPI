@@ -8,7 +8,7 @@ method: "by hand, after the librarian's run that renders vault/wiki/estimates/sc
 checked: 2026-10-31
 origin: guppi
 sprint: guppi
-created: 2026-11-28
+created: 2026-12-01
 tags: [harness, render, schema]
 core: true
 ---
@@ -33,4 +33,4 @@ The file equals the Render. Lint reads from it: required `type, kind, status, ta
 
 ## History
 
-- 2026-11-28 shipped with GUPPI
+- 2026-12-01 shipped with GUPPI

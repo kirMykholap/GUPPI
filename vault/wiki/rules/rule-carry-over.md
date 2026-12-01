@@ -10,7 +10,7 @@ parent: "[[rule-end-of-work]]"
 estimates: []
 origin: guppi
 sprint: guppi
-created: 2026-11-28
+created: 2026-12-01
 tags: [session, workflow, harness, render]
 core: true
 ---
@@ -54,4 +54,4 @@ materialize`, `generate`, `cleanup` or `render`; write no page under `vault/wiki
 
 ## History
 
-- 2026-11-28 shipped with GUPPI
+- 2026-12-01 shipped with GUPPI

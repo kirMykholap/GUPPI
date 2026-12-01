@@ -10,7 +10,7 @@ parent: "[[rule-documentation]]"
 estimates: ["[[estimate-synthesis-clusters]]", "[[estimate-synthesis-keeps-actioned-by-the-mark]]", "[[estimate-synthesis-reads-the-status-its-yaml-sets]]"]
 origin: guppi
 sprint: guppi
-created: 2026-11-28
+created: 2026-12-01
 tags: [harness, workflow, librarian]
 core: true
 ---
@@ -75,4 +75,4 @@ outcome, clustered or not. The archive is not needed: an actioned Insight stays 
 
 ## History
 
-- 2026-11-28 shipped with GUPPI
+- 2026-12-01 shipped with GUPPI

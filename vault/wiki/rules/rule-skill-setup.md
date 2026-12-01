@@ -11,7 +11,7 @@ parent: "[[rule-session-start]]"
 estimates: ["[[estimate-skill-setup-starts-at-hi]]"]
 origin: guppi
 sprint: guppi
-created: 2026-11-28
+created: 2026-12-01
 tags: [session, harness, plugin]
 core: true
 ---
@@ -44,4 +44,4 @@ The `guppi.toml` of this project holds `setup_done = false`: its settings are st
 
 ## History
 
-- 2026-11-28 shipped with GUPPI
+- 2026-12-01 shipped with GUPPI

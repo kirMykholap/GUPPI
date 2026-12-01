@@ -8,7 +8,7 @@ method: uv run --project .guppi pytest .guppi/tests/test_materialize.py
 checked: 2026-10-30
 origin: guppi
 sprint: guppi
-created: 2026-11-28
+created: 2026-12-01
 tags: [harness, workflow, ledger]
 core: true
 ---
@@ -34,4 +34,4 @@ An item that carries `set.status` gets `sections.Criterion`, the text it writes 
 
 ## History
 
-- 2026-11-28 shipped with GUPPI
+- 2026-12-01 shipped with GUPPI

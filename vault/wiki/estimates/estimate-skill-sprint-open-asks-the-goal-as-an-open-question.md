@@ -8,7 +8,7 @@ method: "by hand at Retro: the new Render of rule-skill-sprint-open in the Spec,
 checked: 2026-11-03
 origin: guppi
 sprint: guppi
-created: 2026-11-28
+created: 2026-12-01
 tags: [sprint, workflow, harness]
 core: true
 ---
@@ -29,4 +29,4 @@ The prompt of the call asks that the opening Case word the goal of the sprint in
 
 ## History
 
-- 2026-11-28 shipped with GUPPI
+- 2026-12-01 shipped with GUPPI

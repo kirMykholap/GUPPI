@@ -8,7 +8,7 @@ method: "by hand, after the exit of Plan Mode in the VS Code extension of the ne
 checked: 2026-11-27
 origin: guppi
 sprint: guppi
-created: 2026-11-28
+created: 2026-12-01
 tags: [hooks, harness, workflow]
 core: true
 ---
@@ -30,4 +30,4 @@ The table of the map stands above the Cases, drawn as a table.
 
 ## History
 
-- 2026-11-28 shipped with GUPPI
+- 2026-12-01 shipped with GUPPI

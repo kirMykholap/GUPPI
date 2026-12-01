@@ -10,7 +10,7 @@ parent: "[[rule-skill-hi]]"
 estimates: ["[[estimate-internal-context-loaded]]"]
 origin: guppi
 sprint: guppi
-created: 2026-11-28
+created: 2026-12-01
 tags: [session, harness]
 core: true
 ---
@@ -33,4 +33,4 @@ Prevents work starting without the current sprint and the previous session's han
 
 ## History
 
-- 2026-11-28 shipped with GUPPI
+- 2026-12-01 shipped with GUPPI

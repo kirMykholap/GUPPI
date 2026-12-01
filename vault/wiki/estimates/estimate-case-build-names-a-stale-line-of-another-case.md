@@ -8,7 +8,7 @@ method: "by hand, after the first build in a session on the new Render of rule-c
 checked: 2026-11-27
 origin: guppi
 sprint: guppi
-created: 2026-11-28
+created: 2026-12-01
 tags: [session, workflow, harness, case-build]
 core: true
 ---
@@ -31,4 +31,4 @@ It reads that Case file whole by `Read`, as it reads each Case file of the sessi
 
 ## History
 
-- 2026-11-28 shipped with GUPPI
+- 2026-12-01 shipped with GUPPI

@@ -8,7 +8,7 @@ method: "by hand, after the exit of Plan Mode and the first tick of Work Mode in
 checked: 2026-11-28
 origin: guppi
 sprint: guppi
-created: 2026-11-28
+created: 2026-12-01
 tags: [hooks, harness, workflow]
 core: true
 ---
@@ -30,4 +30,4 @@ The boxes of the map stand drawn as checkboxes.
 
 ## History
 
-- 2026-11-28 shipped with GUPPI
+- 2026-12-01 shipped with GUPPI

@@ -8,7 +8,7 @@ children: ["[[rule-skill-hi]]", "[[rule-event-log]]", "[[rule-ledger-write]]", "
 estimates: []
 origin: guppi
 sprint: guppi
-created: 2026-11-28
+created: 2026-12-01
 tags: [session, workflow, hooks]
 core: true
 ---
@@ -59,4 +59,4 @@ items outright.
 
 ## History
 
-- 2026-11-28 shipped with GUPPI
+- 2026-12-01 shipped with GUPPI

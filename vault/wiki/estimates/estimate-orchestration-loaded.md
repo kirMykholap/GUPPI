@@ -8,7 +8,7 @@ method: uv run --project .guppi guppi render --check; by hand at a /hi of a late
 checked: 2026-10-02
 origin: guppi
 sprint: guppi
-created: 2026-11-28
+created: 2026-12-01
 tags: [session, harness]
 core: true
 ---
@@ -30,4 +30,4 @@ The context of the session holds `vault/wiki/orchestration.md` from the first tu
 
 ## History
 
-- 2026-11-28 shipped with GUPPI
+- 2026-12-01 shipped with GUPPI

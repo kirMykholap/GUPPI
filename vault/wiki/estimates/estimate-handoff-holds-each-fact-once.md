@@ -8,7 +8,7 @@ method: one reading by hand of .claude/skills/handoff/SKILL.md as rendered, or, 
 checked: 2026-10-12
 origin: guppi
 sprint: guppi
-created: 2026-11-28
+created: 2026-12-01
 tags: [session, workflow, harness]
 core: true
 ---
@@ -35,4 +35,4 @@ Then:
 
 ## History
 
-- 2026-11-28 shipped with GUPPI
+- 2026-12-01 shipped with GUPPI

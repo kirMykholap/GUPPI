@@ -7,7 +7,7 @@ purpose: Whether each script of the librarian's run that ticks a line of a spec.
 method: uv run --project .guppi pytest .guppi/tests/test_generate.py .guppi/tests/test_render.py .guppi/tests/test_sprint_close.py -k spec_map
 origin: guppi
 sprint: guppi
-created: 2026-11-28
+created: 2026-12-01
 tags: [harness, workflow]
 core: true
 ---
@@ -28,4 +28,4 @@ Before the script ends, the box of the line it ticked stands ticked in the map a
 
 ## History
 
-- 2026-11-28 shipped with GUPPI
+- 2026-12-01 shipped with GUPPI

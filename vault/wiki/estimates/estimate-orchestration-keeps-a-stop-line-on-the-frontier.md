@@ -7,7 +7,7 @@ purpose: "Whether the main agent writes under ## Ask of the Frontier one line of
 method: "by hand at Retro of the session that changes it: the new Render of rule-orchestration in the Spec, read against the Criterion, recorded in the estimate line"
 origin: guppi
 sprint: guppi
-created: 2026-11-28
+created: 2026-12-01
 tags: [session, workflow]
 core: true
 ---
@@ -32,4 +32,4 @@ Before the reply that acknowledges the Case, the main agent writes under `## Ask
 
 ## History
 
-- 2026-11-28 shipped with GUPPI
+- 2026-12-01 shipped with GUPPI

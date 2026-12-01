@@ -8,7 +8,7 @@ method: uv run --project .guppi pytest .guppi/tests/test_casecheck.py -k round
 checked: 2026-11-20
 origin: guppi
 sprint: guppi
-created: 2026-11-28
+created: 2026-12-01
 tags: [hooks, harness, workflow]
 core: true
 ---
@@ -36,4 +36,4 @@ At `Stop`, `guppi casecheck` refuses no reply for the way it opens a round of `c
 
 ## History
 
-- 2026-11-28 shipped with GUPPI
+- 2026-12-01 shipped with GUPPI

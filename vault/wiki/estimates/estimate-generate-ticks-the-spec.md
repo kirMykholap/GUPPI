@@ -8,7 +8,7 @@ method: uv run --project .guppi pytest .guppi/tests/test_generate.py
 checked: 2026-11-27
 origin: guppi
 sprint: guppi
-created: 2026-11-28
+created: 2026-12-01
 tags: [harness, workflow, ledger]
 core: true
 ---
@@ -37,4 +37,4 @@ For a `create`, `update`, `delete` or `defer` entry that was applied, in the `sp
 
 ## History
 
-- 2026-11-28 shipped with GUPPI
+- 2026-12-01 shipped with GUPPI

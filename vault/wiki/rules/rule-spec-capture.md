@@ -9,7 +9,7 @@ parent: "[[rule-plan-mode]]"
 estimates: ["[[estimate-spec-capture-appends]]", "[[estimate-spec-capture-offers-the-fork]]"]
 origin: guppi
 sprint: guppi
-created: 2026-11-28
+created: 2026-12-01
 tags: [session, hooks, harness, workflow]
 core: true
 ---
@@ -26,4 +26,4 @@ into the context — `/work`, Work Mode on the Spec, or `/carry` to conserve it 
 
 ## History
 
-- 2026-11-28 shipped with GUPPI
+- 2026-12-01 shipped with GUPPI

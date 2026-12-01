@@ -8,7 +8,7 @@ method: by hand, at the Retro of the session that changes it, the new Render of 
 checked: 2026-11-04
 origin: guppi
 sprint: guppi
-created: 2026-11-28
+created: 2026-12-01
 tags: [session, workflow, harness, case-build]
 core: true
 ---
@@ -34,4 +34,4 @@ It searches `.guppi/guppi/`, `.claude/` and the Rule pages of `vault/wiki/` for 
 
 ## History
 
-- 2026-11-28 shipped with GUPPI
+- 2026-12-01 shipped with GUPPI

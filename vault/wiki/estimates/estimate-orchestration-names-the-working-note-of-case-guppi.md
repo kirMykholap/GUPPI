@@ -7,7 +7,7 @@ purpose: Whether the main agent knows from orchestration.md that case-guppi keep
 method: by hand, at the Retro of the session that changes it, the new Render of rule-orchestration in the Spec read against the Criterion, recorded in the estimate line
 origin: guppi
 sprint: guppi
-created: 2026-11-28
+created: 2026-12-01
 tags: [session, harness]
 core: true
 ---
@@ -29,4 +29,4 @@ The main agent holds from `vault/wiki/orchestration.md` that `case-guppi` keeps 
 
 ## History
 
-- 2026-11-28 shipped with GUPPI
+- 2026-12-01 shipped with GUPPI

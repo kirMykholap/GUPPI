@@ -9,7 +9,7 @@ parent: "[[rule-plan-mode]]"
 estimates: ["[[estimate-spec-reconcile-refuses-an-edit-of-the-plan]]", "[[estimate-spec-reconcile-refuses-a-case-file-another-agent-holds]]"]
 origin: guppi
 sprint: guppi
-created: 2026-11-28
+created: 2026-12-01
 tags: [hooks, harness, workflow, session]
 core: true
 ---
@@ -20,4 +20,4 @@ Prevents a ratified Case from changing in what the scripts apply without the per
 
 ## History
 
-- 2026-11-28 shipped with GUPPI
+- 2026-12-01 shipped with GUPPI

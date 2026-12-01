@@ -7,7 +7,7 @@ method: "by hand at the Retro of the session that changes it: the new Render of 
 checked: 2026-11-27
 origin: guppi
 sprint: guppi
-created: 2026-11-28
+created: 2026-12-01
 tags: [harness, workflow, librarian]
 core: true
 ---
@@ -37,4 +37,4 @@ The brief holds, in order: Where things stand, Readings due, Flags, Next session
 
 ## History
 
-- 2026-11-28 shipped with GUPPI
+- 2026-12-01 shipped with GUPPI

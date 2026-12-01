@@ -11,7 +11,7 @@ parent: "[[rule-end-of-work]]"
 estimates: ["[[estimate-spec-box-runs-a-conserved-spec]]", "[[estimate-spec-box-refuses-a-stale-spec]]"]
 origin: guppi
 sprint: guppi
-created: 2026-11-28
+created: 2026-12-01
 tags: [session, workflow, git, harness, render]
 core: true
 ---
@@ -47,4 +47,4 @@ The stops of steps 1, 3 and 5 are condition 6 of `vault/wiki/where-to-stop.md`.
 
 ## History
 
-- 2026-11-28 shipped with GUPPI
+- 2026-12-01 shipped with GUPPI

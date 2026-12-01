@@ -10,7 +10,7 @@ parent: "[[rule-plan-mode]]"
 estimates: ["[[estimate-skill-approve-spec-takes-the-spec]]"]
 origin: guppi
 sprint: guppi
-created: 2026-11-28
+created: 2026-12-01
 tags: [session, workflow, harness, plugin, render]
 core: true
 ---
@@ -35,4 +35,4 @@ Follow the line of that hook in your context, as after `ExitPlanMode`: ask the p
 
 ## History
 
-- 2026-11-28 shipped with GUPPI
+- 2026-12-01 shipped with GUPPI

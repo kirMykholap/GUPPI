@@ -7,7 +7,7 @@ purpose: Whether the summary of case-guppi names, under the item of its Case, ea
 method: "by hand at Retro of the session that changes it: the new Render of rule-case-build in the Spec, read against the Criterion, recorded in the estimate line"
 origin: guppi
 sprint: guppi
-created: 2026-11-28
+created: 2026-12-01
 tags: [session, workflow, harness]
 core: true
 ---
@@ -29,4 +29,4 @@ Where the task waits for a file, data or an action of the person, the summary ho
 
 ## History
 
-- 2026-11-28 shipped with GUPPI
+- 2026-12-01 shipped with GUPPI

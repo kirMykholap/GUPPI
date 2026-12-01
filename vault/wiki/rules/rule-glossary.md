@@ -11,7 +11,7 @@ estimates: ["[[estimate-glossary-renders-the-terms]]", "[[estimate-glossary-chec
 applies_to: ["[[entity-glossary]]"]
 origin: guppi
 sprint: guppi
-created: 2026-11-28
+created: 2026-12-01
 tags: [harness, workflow, librarian, session]
 core: true
 ---
@@ -22,4 +22,4 @@ Prevents `vault/wiki/glossary.md` from drifting from the terms of `entity-glossa
 
 ## History
 
-- 2026-11-28 shipped with GUPPI
+- 2026-12-01 shipped with GUPPI

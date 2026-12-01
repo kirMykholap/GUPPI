@@ -8,7 +8,7 @@ method: "by hand, at the Retro of the session that sets this Criterion, the text
 checked: 2026-11-26
 origin: guppi
 sprint: guppi
-created: 2026-11-28
+created: 2026-12-01
 tags: [session, workflow, harness]
 core: true
 ---
@@ -35,4 +35,4 @@ A choice of form is how the work splits into Cases and sub-cases, whether a prom
 
 ## History
 
-- 2026-11-28 shipped with GUPPI
+- 2026-12-01 shipped with GUPPI

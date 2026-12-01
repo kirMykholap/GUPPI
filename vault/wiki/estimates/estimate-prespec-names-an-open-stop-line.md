@@ -7,7 +7,7 @@ purpose: Whether the report of pre-spec names each open line of the source stop 
 method: "by hand at Retro of the session that changes it: the new Render of rule-prespec in the Spec, read against the Criterion, recorded in the estimate line"
 origin: guppi
 sprint: guppi
-created: 2026-11-28
+created: 2026-12-01
 tags: [session, workflow]
 core: true
 ---
@@ -28,4 +28,4 @@ The report names each such line, with its Case and what the person gives, apart 
 
 ## History
 
-- 2026-11-28 shipped with GUPPI
+- 2026-12-01 shipped with GUPPI

@@ -8,7 +8,7 @@ method: uv run --project .guppi pytest .guppi/tests/test_box.py
 checked: 2026-11-26
 origin: guppi
 sprint: guppi
-created: 2026-11-28
+created: 2026-12-01
 tags: [session, workflow, git, harness]
 core: true
 ---
@@ -34,4 +34,4 @@ It prints one line for each reason the Spec cannot run now, and exits 1 when it 
 
 ## History
 
-- 2026-11-28 shipped with GUPPI
+- 2026-12-01 shipped with GUPPI

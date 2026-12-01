@@ -7,7 +7,7 @@ purpose: Whether each Stop hook of GUPPI finds its own refusals in the transcrip
 method: "uv run --project .guppi pytest .guppi/tests/test_ledger.py .guppi/tests/test_onward.py .guppi/tests/test_casecheck.py .guppi/tests/test_ratified.py, whose refusals stand under [command hook <n>] and under the command; by hand, at the Retro of the session that creates this Estimate: each Stop hook feedback record of the main transcript of that session under ~/.claude/projects/ after the commit of the change read against the Criterion, recorded in the estimate line"
 origin: guppi
 sprint: guppi
-created: 2026-11-28
+created: 2026-12-01
 tags: [session, hooks, harness, ledger]
 core: true
 ---
@@ -35,4 +35,4 @@ A refusal is a `user` record marked `isMeta` whose text opens with `Stop hook fe
 
 ## History
 
-- 2026-11-28 shipped with GUPPI
+- 2026-12-01 shipped with GUPPI

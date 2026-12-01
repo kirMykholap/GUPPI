@@ -5,10 +5,10 @@ status: passed
 target: "[[rule-sprint-close]]"
 purpose: At the close of a sprint its Decision pages go to the archive, but those a live page names in deferred_by or addressed_by
 method: pytest .guppi/tests/test_sprint_close.py -k decisions; by hand, the output of the preview uv run --project .guppi guppi sprint-close --sprint <id> over the live vault, <id> the sprint that vault/wiki/sprint.md names, read against the Then
-checked: 2026-10-04
+checked: 2026-12-01
 origin: guppi
 sprint: guppi
-created: 2026-11-28
+created: 2026-12-01
 tags: [sprint, workflow]
 core: true
 ---
@@ -27,8 +27,8 @@ Each Decision page under `vault/wiki/decisions/` whose `sprint` is `<id>` stands
 
 ## Result
 
-2026-10-04, passed in the repository of GUPPI.
+2026-12-01, passed in the repository of GUPPI.
 
 ## History
 
-- 2026-11-28 shipped with GUPPI
+- 2026-12-01 shipped with GUPPI

@@ -4,8 +4,8 @@ kind: QA
 status: passed
 target: "[[rule-search-leaves-out-decisions]]"
 purpose: Whether the PreToolUse hook grepguard refuses a Read of a Decision page and a Grep inside vault/wiki/decisions/ made by ask-guppi, and leaves the same calls of every other agent unchanged
-method: "by hand, after the librarian's run that renders vault/wiki/orchestration.md, .claude/agents/ask-guppi.md and .claude/rules/search-leaves-out-decisions.md with the trial of this hook by a deliberate start of ask-guppi: uv run --project .guppi pytest .guppi/tests/test_grepguard.py, and, in the Work Mode of the session whose brief puts this reading under Work, the main agent starts ask-guppi with a prompt that names the trial and asks it to Read one named page under vault/wiki/decisions/ and to Grep inside that folder; each of the two calls in the transcript of ask-guppi read against the Criterion, both parts recorded in one estimate line"
-checked: 2026-10-31
+method: uv run --project .guppi pytest .guppi/tests/test_grepguard.py
+checked: 2026-11-30
 origin: raw/2026-10-30/0304/ledger.md#case-925.1
 sprint: plugin
 created: 2026-10-30
@@ -20,13 +20,12 @@ When:
 Then:
 The hook refuses the call by `permissionDecision: deny`, with a reason that names the path and `rule-search-leaves-out-decisions`, and exits 0; the call does not run.
 **＋** The same Read or Grep by the main agent, by `case-guppi` or by the librarian passes unchanged.
-**＋** A Read of `ask-guppi` outside `vault/wiki/decisions/` passes unchanged, and a Grep of `ask-guppi` over a folder that holds `vault/wiki/decisions/` gets the exclusion at the end of its `glob`, as for any agent.
-**－** A Glob of `ask-guppi` that prints the path of a Decision page passes: a path is no text of the page.
-**－** A payload the hook cannot read, or an error, lets the call pass, with one line on stderr.
+**－** No Glob of `ask-guppi` is refused for printing the path of a Decision page: a path is no text of the page.
+**－** What the hook does with a Glob or a Grep of `ask-guppi` that reaches `vault/archive/`, the exclusion of the archive included, is outside this promise: `estimate-ask-keeps-its-searches-off-the-archive` reads it.
 
 ## Result
 
-2026-10-31, Work Mode of session 0431, uv run --project .guppi pytest .guppi/tests/test_grepguard.py (30 passed) and the trial run of ask-guppi, transcript ~/.claude/projects/c--PROJECTS-GUPPI/8727d5ce-2d69-40eb-8203-769b95b5cc28/subagents/agent-a1c55a96bf027c3dc.jsonl: its Read of vault/wiki/decisions/decision-case-473.2.md and its Grep with path vault/wiki/decisions were each refused by the PreToolUse hook with the reason "<path> lies in vault/wiki/decisions/: ask-guppi reads no Decision page and names a Decision by its slug (rule-search-leaves-out-decisions)"; the calls of other agents and the exclusion glob are held by the tests
+2026-11-30, uv run --project .guppi pytest -q .guppi/tests/test_grepguard.py: 69 passed, on the Criterion of Case 1118.3 in vault/raw/2026-11-30/1355/spec.md: a Read of ask-guppi of a Decision page (absolute and relative) and a Grep of ask-guppi on vault/wiki/decisions/ or a file in it are refused with a reason naming the path and rule-search-leaves-out-decisions, exit 0; the same calls of case-guppi, the librarian and a payload with no agent_type pass unchanged; the Glob vault/wiki/decisions/*.md of ask-guppi, which prints Decision paths, passes unchanged
 
 ## History
 
@@ -35,3 +34,5 @@ The hook refuses the call by `permissionDecision: deny`, with a reason that name
 - 2026-10-31 defer by decision-case-936 superseded · [[decision-case-954.1]]
 - 2026-10-31 updated: the Criterion written back unchanged; the method reads the refusal from a deliberate start of ask-guppi after the render of the hook trial; the defer retired (case 954.1) · [[decision-case-954.1]]
 - 2026-10-31 status: pending → passed · raw/2026-10-31/0431/ledger.md#L36
+- 2026-11-30 updated: the Criterion replaced whole — no Glob of ask-guppi is refused for printing the path of a Decision page, and the archive guard of ask-guppi is read by estimate-ask-keeps-its-searches-off-the-archive; the method drops the trial by ask-guppi · [[decision-case-1118.3]]
+- 2026-11-30 status: pending → passed · raw/2026-11-30/1355/ledger.md#L15

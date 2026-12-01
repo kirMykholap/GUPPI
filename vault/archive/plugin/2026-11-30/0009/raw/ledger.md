@@ -1,0 +1,11 @@
+- 00:33:01 decision[case 1109][update][rule-skill-sprint-open]{ref:rule-skill-sprint-open}
+- 00:33:01 decision[case 1109][create][estimate-skill-sprint-open-gives-an-unborn-main-branch-a-first-commit]{ref:rule-skill-sprint-open}{tags:sprint,git,workflow}
+- 00:33:01 decision[case 1110][update][estimate-plan-mode-verified]{ref:rule-plan-mode}
+- 00:33:01 decision[case 1110][update][rule-clean-branch]{ref:rule-clean-branch}
+- 00:33:01 decision[case 1110][create][estimate-clean-branch-copy-passes-its-lint]{ref:rule-clean-branch}{tags:ci,plugin}
+- 00:33:01 decision[case 1111][update][estimate-orchestration-signs-items-taken-together]{ref:rule-orchestration}
+- 11:05:24 decision[case 1112][update][estimate-plan-mode-verified]{ref:rule-plan-mode}{supersedes:case 1110}
+- 11:05:24 decision[case 1112][update][rule-clean-branch]{ref:rule-clean-branch}{supersedes:case 1110}
+- 11:05:24 decision[case 1112][create][estimate-clean-branch-copy-passes-its-lint]{ref:rule-clean-branch}{tags:ci,plugin}{supersedes:case 1110}
+- 11:14:56 estimate[estimate-skill-sprint-open-gives-an-unborn-main-branch-a-first-commit][passed] 2026-11-30, Retro, by hand: the new Render text of rule-skill-sprint-open in vault/raw/2026-11-30/0009/spec.md (Case 1109) read against the Criterion — the prompt says whether {{main_branch}} holds a commit by `git rev-parse --verify --quiet HEAD`; where it holds none, the first task line runs `git add -A` and `git commit -m "chore: first commit"` then `git switch -c <id>`, opens with no `stop:`, and Work Mode runs it first; otherwise the line runs only `git switch -c <id>`; no task pushes {{main_branch}} to a remote
+- 11:15:07 lesson[error][lesson-case-build-foresees-the-output-of-a-command-it-did-not-run]{tags:case-build,plugin} trigger: in Work Mode of session 0009 the test of Case 1110, `test_own_lint_passes_over_the_copy`, found `guppi lint` over the clean version printing three lines, where the Case foresaw one, so Work Mode stopped on a fork and Case 1112 replaced Case 1110 root_cause: case-guppi has no tool that runs a command, and its Case stated what lint prints over the bare clean version from the brief of a trial project that was linted after its first render and its first sprint page, a different state, with no mark that the output was not run

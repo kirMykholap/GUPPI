@@ -5,7 +5,7 @@ status: passed
 target: "[[rule-sprint-close]]"
 purpose: At the close of a sprint its actioned Insights and its error lessons that joined no Insight go to the archive, and its knowledge lessons and open Insights stay
 method: pytest .guppi/tests/test_sprint_close.py -k insights; by hand, the output of the preview uv run --project .guppi guppi sprint-close --sprint <id> over the live vault, <id> the sprint that vault/wiki/sprint.md names, read against the Then
-checked: 2026-10-04
+checked: 2026-12-01
 origin: raw/2026-10-03/0317/ledger.md#case-612.2
 sprint: migration
 created: 2026-10-03
@@ -27,7 +27,7 @@ Each Insight under `vault/wiki/insights/` whose `sprint` is `<id>` and that stan
 
 ## Result
 
-2026-10-04, at the /hi of session 2041: uv run pytest tests/test_sprint_close.py -k insights 1 passed; the preview uv run guppi sprint-close --sprint migration over the live vault names to move the 25 actioned Insights of the sprint and the 42 error lessons of the sprint standing new that no open Insight lists, both sets equal to the frontmatter; none of the 26 knowledge lessons, the 5 open Insights or the 34 lessons their children list is among the moves; nothing moved
+2026-12-01, Work Mode of session 1137, the same preview read against vault/wiki/insights/ and vault/wiki/lessons/: it moves the 20 actioned Insights of plugin and the 45 error lessons of plugin that stand new, and no other Insight or lesson; the 11 knowledge lessons stand as keep lines; no Insight stands open, and none of the 35 lessons that must stay is moved.
 
 ## History
 
@@ -37,3 +37,4 @@ Each Insight under `vault/wiki/insights/` whose `sprint` is `<id>` and that stan
 - 2026-10-15 reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]]
 - 2026-10-15 reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]]
 - 2026-10-16 updated: the hand step previews the open sprint, not migration · [[decision-case-856.2]]
+- 2026-12-01 status: passed → passed · raw/2026-12-01/1137/ledger.md#L4

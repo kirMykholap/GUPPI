@@ -535,6 +535,92 @@ def test_a_failed_estimate_whose_method_waits_for_an_event_is_an_unread_finding(
     ]
 
 
+# --- a put-off Estimate is not counted for a status and earns no unread finding: lint and
+# the cascade of generate take the Estimates that count from one function (case 1097.2) ---
+
+
+def put_off_page(status="pending", method="pytest tests/test_x.py"):
+    """An Estimate of rule-x whose `deferred_by` names a Decision: a check a `defer` put off."""
+    return estimate_page(status=status, method=method).replace(
+        "origin:", 'deferred_by: ["[[decision-case-9]]"]\norigin:', 1
+    )
+
+
+def seed_two(tmp_path, rule_status, last, slug="estimate-x-later", category="estimates"):
+    """The vault of `seed`, rule-x listing its passed Estimate and `slug`, the page `last`
+    under `category`."""
+    estimates = f"[estimate-x-works, {slug}]"
+    wiki = seed(tmp_path, rule=rule_page(status=rule_status, estimates=estimates))
+    write(wiki / category / f"{slug}.md", last)
+    return wiki
+
+
+def class_lines(tmp_path, kind) -> list[str]:
+    _, lines, _ = run(tmp_path)
+    return [line for line in lines if f": {kind}: " in line]
+
+
+def test_a_built_page_whose_last_estimate_is_put_off_earns_no_status_finding(tmp_path):
+    seed_two(tmp_path, "built", put_off_page())
+    assert class_lines(tmp_path, "status") == []
+
+
+def test_a_draft_page_whose_last_estimate_is_put_off_is_draft_while_every_estimate_is_passed(
+    tmp_path, monkeypatch
+):
+    seed_two(tmp_path, "draft", put_off_page())
+    ship_module(monkeypatch, stands=True)
+    assert class_lines(tmp_path, "status") == [
+        "rules/rule-x: status: draft while every Estimate is passed"
+    ]
+
+
+def test_a_put_off_pending_estimate_whose_method_waits_for_nothing_is_no_unread_finding(tmp_path):
+    seed_two(tmp_path, "built", put_off_page())
+    assert class_lines(tmp_path, "unread") == []
+
+
+def test_a_put_off_failed_estimate_is_unread_and_keeps_a_built_page_a_status_finding(tmp_path):
+    seed_two(tmp_path, "built", put_off_page(status="failed"))
+    assert class_lines(tmp_path, "unread") == ["estimates/estimate-x-later: unread: failed"]
+    assert class_lines(tmp_path, "status") == [
+        "rules/rule-x: status: built while estimate-x-later is not passed"
+    ]
+
+
+@pytest.mark.parametrize(
+    "slug, category, text",
+    [
+        ("estimate-x-later", "estimates", estimate_page(status="archived")),  # waits for cleanup
+        ("rule-y", "rules", rule_page(estimates="[]")),  # a slug of a rule page
+        ("estimate-x-later", "estimates", put_off_page()),  # a defer put it off
+    ],
+)
+def test_the_cascade_and_check_status_answer_alike(tmp_path, slug, category, text):
+    from datetime import UTC, datetime
+
+    from guppi import generate
+    from guppi.pages import read_vault
+
+    wiki = seed_two(tmp_path, "draft", text, slug=slug, category=category)
+    now = datetime(2026, 9, 10, 12, 0, 0, tzinfo=UTC)
+    vault = generate.Vault(tmp_path, "2026-09-10", "migration", now, io.StringIO(), io.StringIO())
+    vault.cascade()
+    pages = read_vault(wiki)
+    by_slug = {page.slug: page for group in pages.values() for page in group}
+    rule = by_slug["rule-x"]
+    assert str(rule.props.get("status")) == "built"
+    assert lint.check_status(rule, by_slug) == []
+
+
+def test_generate_and_lint_take_the_estimates_that_count_from_one_function():
+    from guppi import generate, pages
+
+    assert generate.counted_estimates is pages.counted_estimates
+    assert lint.counted_estimates is pages.counted_estimates
+    assert lint.is_put_off is pages.is_put_off
+
+
 # --- a draft page with core: true where the command ship stands; each test name holds
 # draft_core (case 822) ---------------------------------------------------------------------
 

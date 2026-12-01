@@ -1,7 +1,8 @@
 """`guppi frontierguard`: the `PreToolUse` hook that refuses an `Edit`, a `Write` or a
 `MultiEdit` of a session's `frontier.md` which leaves an open box beside a closer (case 1012)
 or a closed box with no closer (case 1069.2), and a `Bash` or `PowerShell` command that names
-`frontier.md` (case 1069.1).
+`frontier.md` (case 1069.1) as a name of its own, so that the path of a page whose slug ends in
+`frontier` passes (case 1101).
 Rule page: `vault/wiki/rules/rule-frontier-hook.md`.
 
 Every test feeds the payload through a stream, the shape a hook is really handed; the session
@@ -10,9 +11,10 @@ folder stands under a temporary folder, and the clock is pinned.
 
 import io
 import json
+import re
 from datetime import UTC, datetime
 
-from guppi import frontierguard, prespec
+from guppi import casecheck, frontierguard, prespec
 
 NOW = datetime(2026, 11, 3, 1, 2, 3, tzinfo=UTC)
 OPEN = "- [ ] C2 — The threshold of the note · brief"
@@ -199,6 +201,34 @@ def test_shell_commands_that_name_no_frontier_pass(tmp_path):
     assert run(shell("Bash", command), tmp_path) == (0, "")
     assert run(shell("PowerShell", "Get-ChildItem vault/raw"), tmp_path) == (0, "")
     assert log(tmp_path) == []
+
+
+PAGE = "vault/wiki/estimates/estimate-hi-writes-frontier.md"
+
+
+def test_a_shell_read_of_a_page_whose_slug_ends_in_frontier_passes(tmp_path):
+    assert run(shell("Bash", f"cat {PAGE}"), tmp_path) == (0, "")
+    assert run(shell("PowerShell", f"Get-Content {PAGE}"), tmp_path) == (0, "")
+    assert log(tmp_path) == []
+
+
+def test_the_guard_and_the_check_of_a_case_file_judge_the_name_alike():
+    commands = [
+        f"cat {PAGE}",
+        "cat vault/raw/2026-11-02/2155/frontier.md",
+        "type vault/raw/2026-11-02/2155/FRONTIER.MD",
+        "cp frontier.md frontier.md.bak",
+        "cat frontier.md.bak",
+        "tar -ffrontier.md",
+    ]
+    pattern = casecheck.name_pattern("frontier.md")
+    for command in commands:
+        assert frontierguard.names_frontier(command) == bool(
+            re.search(pattern, command, re.IGNORECASE)
+        ), command
+    assert not frontierguard.names_frontier(f"cat {PAGE}")
+    assert not frontierguard.names_frontier("tar -ffrontier.md")
+    assert frontierguard.names_frontier("cat frontier.md.bak")
 
 
 def test_an_edit_that_ticks_the_box_of_an_open_line_alone_is_refused(tmp_path):

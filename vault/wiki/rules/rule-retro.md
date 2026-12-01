@@ -7,7 +7,7 @@ enforcement: render
 governs: .claude/skills/retro/SKILL.md
 render_mode: full
 parent: "[[rule-end-of-work]]"
-estimates: ["[[estimate-retro-loads]]", "[[estimate-retro-runs-on-to-the-handoff]]", "[[estimate-retro-red-check-of-an-updated-page-is-a-handoff-note]]", "[[estimate-retro-red-in-the-baseline-is-not-charged]]", "[[estimate-retro-leaves-out-the-sub-cases-of-a-superseded-case]]", "[[estimate-retro-loads-on-a-red-command]]"]
+estimates: ["[[estimate-retro-loads]]", "[[estimate-retro-runs-on-to-the-handoff]]", "[[estimate-retro-red-check-of-an-updated-page-is-a-handoff-note]]", "[[estimate-retro-red-in-the-baseline-is-not-charged]]", "[[estimate-retro-leaves-out-the-sub-cases-of-a-superseded-case]]", "[[estimate-retro-loads-on-a-red-command]]", "[[estimate-retro-skill-approves-its-commands]]"]
 origin: raw/2026-09-10/ledger.md#case-38.1
 sprint: migration
 created: 2026-09-10
@@ -17,7 +17,7 @@ core: true
 
 ## Purpose
 
-Prevents a session from reaching the librarian on work nobody reviewed, or on a change that traces to no decision. Retro is an analysis of this session only, written by the agent for the librarian and the next session: it runs in the turn of `/work`, with no stop for the person, and its report is `handoff.md` (case 531.1). The tests and the style check load before the first turn of the skill, run with `--exit-zero`, which prints the exit code of the run on a last line and exits 0, so a red test does not stop the skill from loading (as set in case 1003.4). The scope rule is mechanical: an edit is allowed when it finishes work a line of this session's ledger ratified, and is new scope otherwise; in a session that `/box` runs, the lines of the conserved Spec's ledger count as this session's (case 591). Retro opens by two paths, both behind `guppi gate`: the agent's call on `PreToolUse Skill` at the end of `/work`, and the person's typed `/retro` on `UserPromptSubmit`; each checks the Spec against the ledger and leaves the mark `retro`, and a refused typed prompt is not expanded (case 169.3, supersedes 150).
+Prevents a session from reaching the librarian on work nobody reviewed, or on a change that traces to no decision. Retro is an analysis of this session only, written by the agent for the librarian and the next session: it runs in the turn of `/work`, with no stop for the person, and its report is `handoff.md` (case 531.1). The tests and the style check load before the first turn of the skill, run with `--exit-zero`, which prints the exit code of the run on a last line and exits 0, so a red test does not stop the skill from loading (as set in case 1003.4). The skill names these three commands in `allowed-tools`, since a `!` command that no permission rule allows did not run as the skill loaded: in the Claude Code CLI 2.1.332 in auto mode, the skill loaded with an instruction to run each such command in place of its output, and the skills page of the Claude Code docs says that outside auto mode such a command stops the skill from loading and that `allowed-tools` approves a command in advance (as set in case 1099.1). The scope rule is mechanical: an edit is allowed when it finishes work a line of this session's ledger ratified, and is new scope otherwise; in a session that `/box` runs, the lines of the conserved Spec's ledger count as this session's (case 591). Retro opens by two paths, both behind `guppi gate`: the agent's call on `PreToolUse Skill` at the end of `/work`, and the person's typed `/retro` on `UserPromptSubmit`; each checks the Spec against the ledger and leaves the mark `retro`, and a refused typed prompt is not expanded (case 169.3, supersedes 150).
 
 ## Render
 
@@ -25,6 +25,7 @@ Prevents a session from reaching the librarian on work nobody reviewed, or on a 
 ---
 name: retro
 description: Review this session's work — tests, style, readings, lessons — commit it and go on to /handoff, in the turn that /work runs, with no stop for the person.
+allowed-tools: Bash(uv run --project .guppi guppi test --exit-zero), Bash(uv run --project .guppi guppi style --exit-zero), Bash(uv run --project .guppi guppi tail)
 ---
 
 
@@ -135,3 +136,5 @@ When the review is done, commit the work: `uv run --project .guppi guppi style` 
 - 2026-11-02 estimate estimate-retro-loads-on-a-red-command added · [[decision-case-1003.4]]
 - 2026-11-02 status: built → draft · cascade
 - 2026-11-27 status: draft → built · cascade
+- 2026-11-28 updated: the frontmatter of /retro approves its three commands by allowed-tools, so that they run as the skill loads in auto mode · [[decision-case-1099.1]]
+- 2026-11-28 estimate estimate-retro-skill-approves-its-commands added · [[decision-case-1099.1]]

@@ -37,3 +37,4 @@ The main agent dispatches a `case-guppi` for each item, and shows no round and n
 - 2026-10-15 updated: the pointers of the method stand in a bracket at its end · [[decision-case-823.1]]
 - 2026-10-17 updated: the Criterion replaced whole — an Other Case line of a batch raises no question, and the other Case joins the batch by itself · [[decision-case-872.5]]
 - 2026-10-30 updated: the method waits for a line Other Case that names a Case of the session · [[decision-case-916.1]]
+- 2026-11-30 updated: carried: the method still waits for a batch with a line Other Case · [[decision-case-1111]]

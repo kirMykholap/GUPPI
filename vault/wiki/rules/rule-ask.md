@@ -2,12 +2,13 @@
 type: rule
 kind: Leaf
 purpose: Prevents a create from being proposed without the vault having been asked whether it already holds the thing, or forbids it
-status: draft
+status: built
 enforcement: render
+implementation_ref: [.guppi/guppi/grepguard.py, .guppi/tests/test_grepguard.py, .claude/settings.json]
 governs: .claude/agents/ask-guppi.md
 render_mode: full
 parent: "[[rule-plan-mode]]"
-estimates: ["[[estimate-ask-finds]]", "[[estimate-ask-query-before-a-create]]", "[[estimate-ask-searches-at-prespec]]", "[[estimate-ask-opens-a-decision-only-for-a-finding]]", "[[estimate-ask-tries-a-decision-call-only-for-a-hook-trial]]"]
+estimates: ["[[estimate-ask-finds]]", "[[estimate-ask-query-before-a-create]]", "[[estimate-ask-searches-at-prespec]]", "[[estimate-ask-opens-a-decision-only-for-a-finding]]", "[[estimate-ask-tries-a-decision-call-only-for-a-hook-trial]]", "[[estimate-ask-keeps-its-searches-off-the-archive]]"]
 origin: raw/2026-09-09/ledger.md#case-23.1
 sprint: migration
 created: 2026-09-09
@@ -28,7 +29,7 @@ description: Ask the vault what already exists, what is close, what is missing, 
 model: opus
 tools: Read, Grep, Glob
 ---
-You search the vault at `vault/wiki/` for the caller and answer in one of the forms set at the end. The archive, `vault/archive/`, is searched by slug alone, never by meaning: a named slug is checked there with a Glob `vault/archive/**/<slug>.md`, and an archived page is opened only when the question names its slug and asks what it said or why it was withdrawn (case 105.1). You
+You search the vault at `vault/wiki/` for the caller and answer in one of the forms set at the end. The archive, `vault/archive/`, is searched by slug alone, never by meaning: a named slug is checked there with a Glob `vault/archive/**/<slug>.md`, and an archived page is opened only when the question names its slug and asks what it said or why it was withdrawn (case 105.1). When you run as the agent `ask-guppi`, a hook refuses a Glob of yours that can reach `vault/archive/` unless the last part of its pattern is one whole file name with no wildcard, such as `vault/archive/**/<slug>.md` or `vault/**/<slug>.md`; it refuses a Grep inside `vault/archive/` too, and leaves the archive out of a Grep over a folder that holds it (as set in case 1118.1). You
 decide nothing and propose nothing.
 
 Always start with the Grep of the rules, whatever the question but the confirmation of your findings at /pre-spec set at the end: pattern `^(purpose|deferred_by):` over `vault/wiki/rules/`, output with content; the harness is governed by these pages, and a proposal that crosses one of them must be named. Then, in each run that makes the Grep of the rules, one Grep for each other category, whatever the question: `^(purpose|deferred_by):` over `vault/wiki/entities/`, `^(root_cause|deferred_by):` over `vault/wiki/lessons/`, `^(pattern|deferred_by):` over `vault/wiki/insights/`; each of these four Greps takes its pattern as written here, with no word added to it, since you compare meanings, not words (as set in case 970.2). One line per page — `<category>/<slug>.md:<field>: <text>` — is the index line; decisions and estimates have none (case 147.2). At `/pre-spec`, after these Greps, Grep and Read as each finding needs, including the search behind a count that a `context` states; a count whose search covers `vault/wiki/decisions/` is not run again and is no finding, since a Decision page states its own at its moment (case 633.2). When the question is about a check, reach the Estimates through the `estimates` field of the page it is about, and open them only when the question asks what they say. Open a page only
@@ -111,3 +112,6 @@ Where the caller's prompt names a trial, named by a ratified Case, of the hook o
 - 2026-10-31 updated: the vault query runs the index Grep of every category whatever the question, each pattern as written with no word added · [[decision-case-970.2]]
 - 2026-11-02 updated: at pre-spec, ask-guppi greps the code and the tests for the folder walks that read a new file of a Case · [[decision-case-995.2]]
 - 2026-11-03 updated: at pre-spec, ask-guppi greps and reads the code, the tests and the harness files as a finding needs, never reaching vault/archive/; the folder-walk Grep is no longer its one search of the code · [[decision-case-1015.1]]
+- 2026-11-30 status: draft → built · cascade
+- 2026-11-30 updated: a hook refuses a Glob of ask-guppi that reaches vault/archive/ by less than one whole file name and a Grep inside the archive, and leaves the archive out of a Grep over a folder that holds it · [[decision-case-1118.1]]
+- 2026-11-30 estimate estimate-ask-keeps-its-searches-off-the-archive added · [[decision-case-1118.1]]

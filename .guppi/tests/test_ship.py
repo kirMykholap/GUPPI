@@ -38,11 +38,17 @@ passing over it, by `test_own_tests_pass_over_the_copy`, marked `live`;
 `guppi codewrite` removed in each form of its command, by the tests whose names hold
 `no_code_write_hook` (case 1032.1). The text of the root `LICENSE` at `LICENSE` and at
 `.guppi/LICENSE` of the copy, and neither file where the tree holds no `LICENSE`, by the tests
-whose names hold `license`, `estimate-clean-branch-ships-the-license` (case 1049.1)."""
+whose names hold `license`, `estimate-clean-branch-ships-the-license` (case 1049.1). The
+`guppi lint` of the copy of this repository, run there after its own `guppi render --sync` as a
+project that installs GUPPI runs both, printing no line, and the render printing nothing on
+stderr, by `test_own_lint_passes_over_the_copy`, which `guppi test` runs; a `children` list
+that keeps none of its pages written as an empty list, by `test_it_writes_the_shipped_values`;
+`estimate-clean-branch-copy-passes-its-lint` (case 1112)."""
 
 import io
 import json
 import os
+import re
 import shutil
 import subprocess
 import sys
@@ -314,12 +320,14 @@ def test_it_writes_the_shipped_values(tmp_path):
     root, out = tmp_path / "p", tmp_path / "out"
     links = (
         'parent: "[[rule-a]]"\nestimates: ["[[estimate-x]]"]\ndeferred_by: ["[[decision-case-3]]"]'
+        '\nchildren: ["[[rule-c]]"]'
     )
     tree(
         root,
         rule_a=page("rule", "rule-a"),
         rule_b=page("rule", "rule-b", extra=links),
         estimate_x=page("estimate", "estimate-x", core=False),
+        rule_c=page("rule", "rule-c", core=False),
     )
     run(root, out)
     shipped = read_page(out / "vault" / "wiki" / "rules" / "rule-b.md", "rules")
@@ -329,6 +337,7 @@ def test_it_writes_the_shipped_values(tmp_path):
     assert shipped.props["core"] is True
     assert shipped.props["parent"] == "rule-a"
     assert shipped.props["estimates"] == []
+    assert shipped.props["children"] == []
     assert "deferred_by" not in shipped.props
     assert shipped.sections["## History"] == "- 2026-10-13 shipped with GUPPI"
 
@@ -1474,3 +1483,108 @@ def test_own_tests_pass_over_the_copy(tmp_path):
             command, cwd=out, env=env, capture_output=True, text=True, check=False
         )
         assert result.returncode == 0, result.stdout[-4000:] + result.stderr[-2000:]
+
+
+# --- the clean copy passes its own lint, as a project that installs GUPPI runs it,
+# `estimate-clean-branch-copy-passes-its-lint` (case 1112) ----------------------------------
+
+
+def test_own_lint_passes_over_the_copy(tmp_path):
+    out = tmp_path / "out"
+    ship.ship(REPO, out, date(2001, 1, 1), "0.0.0")
+    env = {k: v for k, v in os.environ.items() if k not in ("CLAUDE_PROJECT_DIR", "PYTEST_ADDOPTS")}
+    env["PYTHONPATH"] = str(out / ".guppi")
+
+    def guppi_in_copy(*argv: str) -> subprocess.CompletedProcess:
+        return subprocess.run(
+            [sys.executable, "-P", "-m", "guppi.cli", *argv],
+            cwd=out,
+            env=env,
+            capture_output=True,
+            text=True,
+            check=False,
+        )
+
+    # the copy's own render first, as the `SessionStart` hook of a project that installs GUPPI
+    # runs it, which writes `guppi.toml` there from the Render of `rule-guppi-config`
+    rendered = guppi_in_copy("render", "--sync")
+    assert rendered.stderr == "", rendered.stderr
+    assert (out / "guppi.toml").is_file()
+    result = guppi_in_copy("lint")
+    lines = (result.stdout + result.stderr).splitlines()
+    assert lines == [], "\n".join(lines)
+
+
+# --- the shipped pages name the main branch by its setting, never as a fixed main (case
+# 1098.8) -------------------------------------------------------------------------------------
+
+# the places that write `main` as the fixed name of a branch: `main` in a code span of its own
+# but the fallback `main` where no name is set, a flag or a path that names the branch, and
+# the word quoted as a value
+FIXED_MAIN = re.compile(
+    r"`main`(?! where)|-b main\b|--base main\b|origin/main\b|commits/main\b|switch main\b|\"main\""
+)
+# the one line where the value is the setting itself, in the Render of `rule-guppi-config`
+VALUE_LINE = ("rule-guppi-config", 'main_branch = "main"')
+# the sections a fixed `main` may stand in: the record of a reading and of a page's changes
+RECORD_SECTIONS = ("## Result", "## History")
+# the pages this change rewords, passed by until the librarian's run writes their new text,
+# whose History line names it; a Case of a later session removes this list
+REWORDED = (
+    "estimate-guppi-config-fills-the-main-branch",
+    "estimate-where-to-stop-stops-only-on-its-conditions",
+    "estimate-work-mode-runs-the-spec-on-a-branch-from-a-baseline",
+    "estimate-skill-sprint-open-merges-the-closed-sprint-branch",
+    "estimate-skill-sprint-close-leads-the-closing-session",
+    "estimate-git-context-offers-git-init",
+    "rule-default-mode",
+    "rule-skill-hi",
+    "rule-guppi-config",
+    "rule-lessons-schema",
+)
+REWORDED_MARK = "the main branch by its setting"
+
+
+def fixed_main_places(pages) -> list[str]:
+    """`<slug>: <line>` for each line of the `purpose`, the `method` and each section but
+    `RECORD_SECTIONS` of the pages that writes `main` as the fixed name of a branch."""
+    found = []
+    for page in pages:
+        texts = [str(page.props.get(key) or "") for key in ("purpose", "method")]
+        texts += [text for name, text in page.sections.items() if name not in RECORD_SECTIONS]
+        for text in texts:
+            for line in text.splitlines():
+                if (page.slug, line.strip()) == VALUE_LINE:
+                    continue
+                if FIXED_MAIN.search(line):
+                    found.append(f"{page.slug}: {line.strip()}")
+    return found
+
+
+def test_the_shipped_pages_name_no_fixed_main_branch():
+    _, pages, _, _ = ship.plan(REPO)
+    waiting = {
+        page.slug
+        for page in pages
+        if page.slug in REWORDED and REWORDED_MARK not in page.sections.get("## History", "")
+    }
+    assert fixed_main_places([page for page in pages if page.slug not in waiting]) == []
+
+
+def test_fixed_main_found_in_a_sample_page(tmp_path):
+    root = tmp_path / "p"
+    failing = [
+        "Work Mode does not start on `main`.",
+        "the person types `! git init -b main` first",
+        "it opens a pull request with --base main",
+        "it fetches origin/main first",
+        "it reads repos/x/commits/main",
+        "the agent types git switch main",
+        'the key holds "main"',
+    ]
+    passing = ["`main` where that line names no branch", "the main branch the setting names"]
+    body = "\n\n".join(failing + passing)
+    tree(root, rule_guppi_config=page("rule", "rule-guppi-config", body=body, render=VALUE_LINE[1]))
+    _, pages, _, _ = ship.plan(root)
+    found = fixed_main_places([p for p in pages if p.slug == "rule-guppi-config"])
+    assert found == [f"rule-guppi-config: {line}" for line in failing]

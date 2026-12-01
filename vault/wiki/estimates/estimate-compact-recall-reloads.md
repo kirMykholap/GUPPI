@@ -1,11 +1,11 @@
 ---
 type: estimate
 kind: QA
-status: pending
+status: passed
 target: "[[rule-compact-recall]]"
 purpose: After a compaction of a working session the hook's header, the paths of the /hi files, the Spec and the Frontier's text stand in the context; an ordinary session and another source get nothing
 method: "uv run --project .guppi pytest .guppi/tests/test_recall.py on a temp project; by hand, after the first compaction in Plan Mode of a later session with a Cases file beside its plan file: the hook's text in the context read against the Criterion"
-checked: 2026-10-30
+checked: 2026-11-29
 origin: raw/2026-09-21/0019/ledger.md#case-287
 sprint: migration
 created: 2026-09-21
@@ -29,7 +29,7 @@ With a `hi` in the session's window, stdout holds a header line, "recall: the co
 
 ## Result
 
-2026-10-30, Retro of session 0304, uv run --project .guppi pytest .guppi/tests/test_recall.py and the SessionStart:compact text after the person's /compact at 05:14:20: tests passed; the hook printed "recall: the context was compacted at 05:14:20; the session is raw/2026-10-30/0304/. Read before the next reply:", then the seven @ files of .claude/skills/hi/SKILL.md in their order (sprint, backlog, brief, orchestration, where-to-stop, ratification, glossary), then vault/raw/2026-10-30/0304/frontier.md and spec.md, then "Frontier:" and the text of frontier.md as it stood; no text of another file, about 2,700 characters
+2026-11-29, uv run --project .guppi pytest -q .guppi/tests/test_recall.py: 8 passed; the hook_success record SessionStart:compact at line 447 of ~/.claude/projects/c--PROJECTS-GUPPI/9573ad15-5fc0-4739-99d6-10548ad49e8b.jsonl after the person's /compact in Plan Mode, exit 0, 1880 characters: "recall: the context was compacted at 20:24:55; the session is raw/2026-11-29/1943/. Read before the next reply:", then the seven @ files of .claude/skills/hi/SKILL.md in their order (lines 8-14), vault/raw/2026-11-29/1943/frontier.md, the plan file and on the next line its .cases.md, then "Frontier:" and the text of frontier.md; no text of another file
 
 ## History
 
@@ -43,3 +43,4 @@ With a `hi` in the session's window, stdout holds a header line, "recall: the co
 - 2026-10-30 updated: the Criterion replaced whole — the example session folder is a pattern, not a folder of this repository · [[decision-case-920.1]]
 - 2026-10-30 status: pending → passed · raw/2026-10-30/0304/ledger.md#L35
 - 2026-11-28 updated: the Criterion replaced whole — before the approval the Cases file beside the plan file is named with it · [[decision-case-1087.14]]
+- 2026-11-30 status: pending → passed · raw/2026-11-29/1943/ledger.md#L16

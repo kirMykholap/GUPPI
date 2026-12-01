@@ -1,6 +1,7 @@
 ---
 name: work
 description: Work Mode on the approved Spec — check the branch, write the baseline, run the tasks in order and tick each box. The agent calls it when the person picks /work at the fork printed after the approval of the Spec, by ExitPlanMode or by /approve-spec; the person types it to resume; /box calls it with the folder of a conserved Spec.
+allowed-tools: Bash(uv run --project .guppi guppi test --exit-zero), Bash(uv run --project .guppi guppi check --exit-zero)
 ---
 
 
@@ -12,7 +13,7 @@ Tests: !`uv run --project .guppi guppi test --exit-zero`
 
 Lint: !`uv run --project .guppi guppi check --exit-zero`
 
-Tests and Lint run with `--exit-zero`, so each exits 0 whatever it finds, and its last line names the exit code of its run, since Claude Code refuses to load a skill whose `!` command exits non-zero (as set in case 1003.3).
+Tests and Lint run with `--exit-zero`, so each exits 0 whatever it finds, and its last line names the exit code of its run, since Claude Code refuses to load a skill whose `!` command exits non-zero (as set in case 1003.3). The skill names both commands in `allowed-tools`, since in the Claude Code CLI 2.1.332 in auto mode a command that no rule allowed came to you as an instruction to run it, in place of its output (as set in case 1099.2).
 
 Work Mode runs the approved Spec, `vault/raw/<date>/<hi HHMM>/spec.md`, the session's folder. When `/box` calls it with the folder of a conserved Spec, `vault/raw/<date>/<HHMM>/`, the Spec below is that folder's `spec.md`, and `work.md` still stands in the session's folder (case 591). The main branch is `main`, but where the Spec holds the setup Case of `rule-morph`, it is the name that the `update` of `rule-guppi-config` of that Case sets, since this skill takes that name only at the librarian's run of the session; where this paragraph names `main`, it means the main branch so found. If the branch is `main` and the Spec holds the opening Case of a sprint, Case `<id>-1`, whose first task line runs `git switch -c <id>`, run that line before any other task and before `work.md`, tick its box, and run the rest of the Spec on the branch `<id>`; a refusal of it is a stop on the sixth condition of `vault/wiki/where-to-stop.md` (as set in case 1034.2). With any other Spec on `main`, stop and say so: Work Mode does not start on `main`. Write and change nothing until the person moves to another branch and `/work` runs again.
 

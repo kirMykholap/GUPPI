@@ -107,7 +107,9 @@ other string is a sample, put aside with the code around it by `masked_strings` 
 `.guppi/guppi/pointers.py`, so a case id in the data of a test is neither removed nor judged
 (case 822). Each page it writes carries `origin` and `sprint` `SHIPPED`, the date
 of the run in `created` and a `## History` of one line; its link fields, `LINK_FIELDS` of
-`.guppi/guppi/lint.py`, keep only the pages it writes. The page is written by `write_page` of
+`.guppi/guppi/lint.py`, keep only the pages it writes, and `estimates` and `children`,
+`KEPT_EMPTY`, stay as an empty list where they keep none of them, as `guppi generate` writes
+`children` on a new MOC (case 1112). The page is written by `write_page` of
 `.guppi/guppi/generate.py`.
 
 Then it reads what it wrote and prints `ship: <file>:<line>: <what>` for each pointer that
@@ -476,6 +478,11 @@ def drafts(project_dir: Path) -> list[str]:
     ]
 
 
+# the link fields kept as an empty list where they keep none of their pages, so a MOC whose
+# children all stay in this repository keeps the `children` its schema requires (case 1112)
+KEPT_EMPTY = ("estimates", "children")
+
+
 def shipped_page(page: Page, slugs: set[str], day: date) -> tuple[dict, dict]:
     """The props and sections of a page as the copy holds it (case 804.6); an Estimate gets
     `core: true` and a `## Result` of one line (case 822)."""
@@ -484,7 +491,7 @@ def shipped_page(page: Page, slugs: set[str], day: date) -> tuple[dict, dict]:
         value = props.get(field)
         if isinstance(value, list):
             kept = [v for v in value if v in slugs]
-            if kept or field == "estimates" or not value:
+            if kept or field in KEPT_EMPTY or not value:
                 props[field] = kept
             else:
                 del props[field]

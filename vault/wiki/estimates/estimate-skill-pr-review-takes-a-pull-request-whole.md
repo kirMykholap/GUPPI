@@ -5,6 +5,7 @@ status: pending
 target: "[[rule-skill-pr-review]]"
 purpose: Whether /pr-review has a pull request into main reviewed as one Case on the facts of gh and git, the conflicted pages and joined texts of the author's merge Case of /merge-main among them when the branch holds one, ratified whole by the owner and merged with a merge commit after the person's word, with no review Case for a pull request in conflict or with a red check
 method: "by hand, after the first pull request from an account other than the owner's is merged into main by /pr-review after the close of plugin: the review Case in its case file, its decision line, pr-<n>.md and the pull request on GitHub read against the Criterion"
+deferred_by: ["[[decision-case-1108]]"]
 origin: raw/2026-10-12/2349/ledger.md#case-789.2
 sprint: plugin
 created: 2026-10-12
@@ -30,3 +31,4 @@ The main agent runs `gh pr view` and `gh pr checks` on the pull request, has the
 ## History
 
 - 2026-10-13 created · [[decision-case-789.2]]
+- 2026-11-30 deferred · [[decision-case-1108]]

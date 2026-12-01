@@ -5,7 +5,7 @@ status: passed
 target: "[[rule-sprint-close]]"
 purpose: At the close of a sprint the sprint page and its own Estimates go to the archive, and every other passed Estimate stays live
 method: pytest .guppi/tests/test_sprint_close.py -k sprint_page; by hand, the output of the preview uv run --project .guppi guppi sprint-close --sprint <id> over the live vault, <id> the sprint that vault/wiki/sprint.md names, read against the Then
-checked: 2026-10-04
+checked: 2026-12-01
 origin: raw/2026-10-03/0317/ledger.md#case-612.3
 sprint: migration
 created: 2026-10-03
@@ -26,7 +26,7 @@ Then:
 
 ## Result
 
-2026-10-04, at the /hi of session 2041: uv run pytest tests/test_sprint_close.py -k sprint_page 4 passed; the preview uv run guppi sprint-close --sprint migration over the live vault names to move entity-sprint-migration and the 6 Estimates its estimates lists, equal to the frontmatter; none of the 173 other passed Estimates and not entity-sprint; nothing moved
+2026-12-01, Work Mode of session 1137, the same preview read against vault/wiki/entities/ and vault/wiki/estimates/: it moves entity-sprint-plugin and exactly the 27 Estimates its estimates field lists (diff of the two lists: none), no other Estimate, and not the MOC entity-sprint; 385 other passed Estimates stay live.
 
 ## History
 
@@ -36,3 +36,4 @@ Then:
 - 2026-10-15 reworded: `uv run guppi` → `uv run --project .guppi guppi` · [[decision-case-819.1]]
 - 2026-10-15 reworded: `tests/` → `.guppi/tests/` · [[decision-case-819.1]]
 - 2026-10-16 updated: the hand step previews the open sprint, not migration · [[decision-case-856.2]]
+- 2026-12-01 status: passed → passed · raw/2026-12-01/1137/ledger.md#L5

@@ -2,7 +2,7 @@
 type: rule
 kind: Leaf
 purpose: Prevents a pull request from reaching main unchecked, and an account other than the owner's from writing to main, or to prod, which only the owner and the workflow of rule-clean-branch write
-status: draft
+status: built
 enforcement: check
 implementation_ref: [.github/workflows/checks.yml]
 estimates: ["[[estimate-github-repository-checks-run-the-tests-on-linux]]"]
@@ -27,3 +27,4 @@ Prevents a pull request from reaching `main` unchecked, and an account other tha
 - 2026-10-15 reworded: `make style` → `uv run --project .guppi guppi style` · [[decision-case-820.7]]
 - 2026-11-28 updated: the job test-linux of checks.yml runs guppi test on ubuntu-latest and blocks no merge · [[decision-case-1094.1]]
 - 2026-11-28 estimate estimate-github-repository-checks-run-the-tests-on-linux added · [[decision-case-1094.1]]
+- 2026-11-28 status: draft → built · cascade

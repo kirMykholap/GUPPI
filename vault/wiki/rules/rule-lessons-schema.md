@@ -91,7 +91,7 @@ examples:
     ---
 
     ## Trigger
-    The first ratified decision of the session was written to `main` instead of the session
+    The first ratified decision of the session was written to the main branch instead of the session
     branch. Noticed only at handoff, when the librarian found a ledger line outside the
     session folder.
 
@@ -142,3 +142,4 @@ examples:
 - 2026-10-13 updated: ships in the clean version (case 804) · [[decision-case-804.5]]
 - 2026-10-14 updated: the slug of rule-sprint-close stands outside the brackets of its pointers · [[decision-case-809]]
 - 2026-10-26 updated: the old forms said by what lint accepts, their dates in brackets · [[decision-case-881.9]]
+- 2026-11-28 updated: the example lesson names the main branch by its setting, not as main · [[decision-case-1098.8]]

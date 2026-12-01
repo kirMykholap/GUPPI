@@ -4,7 +4,7 @@ kind: MOC
 purpose: The sprint as a kind — a unit of work over the project with a Definition of done and milestones; its children the sprints, one Leaf per id
 status: built
 parent: "[[entity-guppi]]"
-children: ["[[entity-sprint-plugin]]"]
+children: []
 estimates: ["[[estimate-sprint-keeps-one-live-page]]"]
 rules: ["[[rule-sprint]]", "[[rule-sprint-close]]"]
 origin: raw/2026-09-18/1252/ledger.md#case-241
@@ -32,3 +32,4 @@ The sprint as a kind. A sprint is a unit of work over the project: its Estimates
 - 2026-10-31 estimate estimate-sprint-keeps-one-live-page added · [[decision-case-959]]
 - 2026-10-31 updated: the sprint as a kind gets its Estimate over all sprints · [[decision-case-959]]
 - 2026-10-31 status: draft → built · cascade
+- 2026-12-01 child entity-sprint-plugin archived · cleanup

@@ -1,11 +1,11 @@
 ---
 type: estimate
 kind: QA
-status: pending
+status: passed
 target: "[[rule-sprint-close]]"
 purpose: Whether the session that closes a sprint sorts the pending and failed Estimates into groups by the kind of moment their method names, sets up each moment it can in its Work Mode, and names in the close line each one still unread, each one read failed, and each failed Estimate of the sprint page by --archive-unread
 method: "by hand, after the Work Mode of a session that closed a sprint: the closing Case in the spec.md and the ledger.md of that session read against the Criterion"
-checked: 2026-10-10
+checked: 2026-12-01
 origin: raw/2026-10-04/1439/ledger.md#case-628.2
 sprint: migration
 created: 2026-10-04
@@ -27,7 +27,7 @@ The `context` of the closing Case sorts each Estimate under `vault/wiki/estimate
 
 ## Result
 
-2026-10-10, Retro of session 1713, on the Criterion of Case 763.2, by hand over vault/raw/2026-10-10/1555/: the context of Case 755 in spec.md sorts the 9 pending Estimates into four groups by the moment of their method; its tasks hold a by hand task per moment Work Mode set up and one read line per Estimate; ledger.md holds the readings of group 1, whose moment came in Work Mode, and of group 2 at Retro; the close line names by --carry only the 5 Estimates of groups 3 and 4, still unread after Work Mode, and names neither `estimate-sprint-migration-lint-clean`, read failed but listed by the sprint page, nor any other; no Estimate read failed outside the sprint page, so the new line is not exercised; the new step 4 of rule-skill-sprint-close in the Spec names the same two kinds as the Criterion
+2026-12-01, Retro of session 1137, the closing Case 1126 in vault/raw/2026-12-01/1137/spec.md and ledger.md: its context sorts the 13 pending Estimates (none failed) into seven groups by moment; its tasks hold the by hand preview, the by hand stop on a failed reading or a passed carried one, and one read line per Estimate; Work Mode set up the preview, and the ledger holds a reading of each Estimate whose moment came (the two of the sprint page, this one, and the three archive Estimates read again from the preview), while estimate-orchestration-acknowledging-reply-opens-with-stop-after-prespec stays unread, since no acknowledging reply after /pre-spec in this session waited for the person's word; no reading read failed; the close line names by --carry only the ten pending Estimates and none that stands passed.
 
 ## History
 
@@ -37,3 +37,4 @@ The `context` of the closing Case sorts each Estimate under `vault/wiki/estimate
 - 2026-10-10 status: pending → passed · raw/2026-10-10/1713/ledger.md#L22
 - 2026-10-17 updated: the method names no dated session folder · [[decision-case-875]]
 - 2026-11-25 updated: the Criterion replaced whole — the close line names each failed Estimate of the sprint page · [[decision-case-1057.5]]
+- 2026-12-01 status: pending → passed · raw/2026-12-01/1137/ledger.md#L7

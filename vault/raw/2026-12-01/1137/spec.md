@@ -6,7 +6,7 @@
 
 | Case | Name | ⛔ open stops | 🔍 open checks |
 |---|---|---|---|
-| 1126 | The sprint plugin closes | 1 | 15 |
+| 1126 | The sprint plugin closes | 1 | 10 |
 
 ```mermaid
 flowchart TD
@@ -14,16 +14,16 @@ flowchart TD
 ```
 
 - 🧩 **1126 — The sprint plugin closes** · `vault/raw/2026-12-01/1137/cases/case-1126.md`
-  - [ ] update `entity-sprint-plugin` — the close of the sprint, case 1126: its readings taken in the closing session, the close line run by the librarian
+  - [x] update `entity-sprint-plugin` — the close of the sprint, case 1126: its readings taken in the closing session, the close line run by the librarian
   - [ ] ⛔ stop: read `estimate-sprint-plugin-case-guppi-level-trial-decided` — in Work Mode: run `guppi agents` over the transcripts of its Criterion, read the findings of `ask-guppi` in them, and ask the person whether the levels stay, go or stay on trial
   - [ ] 🔍 read `estimate-orchestration-acknowledging-reply-opens-with-stop-after-prespec` — in Work Mode, when an acknowledging reply after `/pre-spec` that waits for the person's word stands in the transcript of this session; otherwise carried
   - [x] by hand: in Work Mode, after the readings above, run the preview `uv run --project .guppi guppi sprint-close --sprint plugin` with the same `--carry` flags as the close line and without `--apply`, and read its output: the lines "not settled" name exactly `estimate-sprint-plugin-case-guppi-level-trial-decided`, `estimate-sprint-plugin-close-steps-run-from-the-line` and `estimate-sprint-close-takes-the-readings-in-groups`, and no other refusal line stands. Any other refusal line stops Work Mode for the person's word.
-  - [ ] 🔍 read `estimate-sprint-close-archives-the-decisions` — in Work Mode, from the output of the preview
-  - [ ] 🔍 read `estimate-sprint-close-archives-done-insights-and-lone-lessons` — in Work Mode, from the output of the preview
-  - [ ] 🔍 read `estimate-sprint-close-archives-the-sprint-page-and-keeps-the-rest` — in Work Mode, from the output of the preview
+  - [x] read `estimate-sprint-close-archives-the-decisions` — in Work Mode, from the output of the preview
+  - [x] read `estimate-sprint-close-archives-done-insights-and-lone-lessons` — in Work Mode, from the output of the preview
+  - [x] read `estimate-sprint-close-archives-the-sprint-page-and-keeps-the-rest` — in Work Mode, from the output of the preview
   - [x] by hand: in Work Mode, a reading that reads `failed`, or `passed` for an Estimate the close line carries, stops Work Mode for the person's word; a new Case in Work Mode replaces this Case and fixes the close line
-  - [ ] 🔍 read `estimate-sprint-plugin-close-steps-run-from-the-line` — the last task of Work Mode
-  - [ ] 🔍 read `estimate-sprint-close-takes-the-readings-in-groups` — at Retro of this session
+  - [x] read `estimate-sprint-plugin-close-steps-run-from-the-line` — the last task of Work Mode
+  - [x] read `estimate-sprint-close-takes-the-readings-in-groups` — at Retro of this session
   - [ ] 🔍 read `estimate-skill-merge-main-takes-the-base-from-github` — after the next `/merge-main`, carried
   - [ ] 🔍 read `estimate-skill-merge-main-joins-a-conflicted-page` — after the first `/merge-main` that leaves a conflicted page, carried
   - [ ] 🔍 read `estimate-ask-query-before-a-create` — after a build of `case-guppi` that proposes a create without a ref, carried
@@ -33,7 +33,7 @@ flowchart TD
   - [ ] 🔍 read `estimate-orchestration-signs-items-taken-together` — after the first batch of items taken up together whose summary carries an Other Case line, carried
   - [ ] 🔍 read `estimate-carry-over-writes` — after a `/carry` of a session whose `frontier.md` holds an open `stop` line, carried
   - [ ] 🔍 read `estimate-skill-pr-review-takes-a-pull-request-whole` — after a pull request from another account merged by `/pr-review`, carried
-  - [ ] `uv run --project .guppi guppi sprint-close --sprint plugin --apply --carry estimate-skill-merge-main-takes-the-base-from-github --carry estimate-skill-merge-main-joins-a-conflicted-page --carry estimate-ask-query-before-a-create --carry estimate-case-build-runs-the-vault-query-first --carry estimate-case-build-keeps-the-old-form-until-the-writer-is-live --carry estimate-case-build-offers-a-page-for-code-no-page-covers --carry estimate-orchestration-acknowledging-reply-opens-with-stop-after-prespec --carry estimate-orchestration-signs-items-taken-together --carry estimate-carry-over-writes --carry estimate-skill-pr-review-takes-a-pull-request-whole`
+  - [x] `uv run --project .guppi guppi sprint-close --sprint plugin --apply --carry estimate-skill-merge-main-takes-the-base-from-github --carry estimate-skill-merge-main-joins-a-conflicted-page --carry estimate-ask-query-before-a-create --carry estimate-case-build-runs-the-vault-query-first --carry estimate-case-build-keeps-the-old-form-until-the-writer-is-live --carry estimate-case-build-offers-a-page-for-code-no-page-covers --carry estimate-orchestration-acknowledging-reply-opens-with-stop-after-prespec --carry estimate-orchestration-signs-items-taken-together --carry estimate-carry-over-writes --carry estimate-skill-pr-review-takes-a-pull-request-whole`
 
 ## Case 1126 — The sprint plugin closes
 
@@ -88,16 +88,16 @@ update:
 ```
 
 ```tasks
-- [ ] update `entity-sprint-plugin`
+- [x] update `entity-sprint-plugin`
 - [ ] stop: read `estimate-sprint-plugin-case-guppi-level-trial-decided` — in Work Mode: run `guppi agents` over the transcripts of its Criterion, read the findings of `ask-guppi` in them, and ask the person whether the levels stay, go or stay on trial
 - [ ] read `estimate-orchestration-acknowledging-reply-opens-with-stop-after-prespec` — in Work Mode, when an acknowledging reply after `/pre-spec` that waits for the person's word stands in the transcript of this session; otherwise carried
 - [x] by hand: in Work Mode, after the readings above, run the preview `uv run --project .guppi guppi sprint-close --sprint plugin` with the same `--carry` flags as the close line and without `--apply`, and read its output: the lines "not settled" name exactly `estimate-sprint-plugin-case-guppi-level-trial-decided`, `estimate-sprint-plugin-close-steps-run-from-the-line` and `estimate-sprint-close-takes-the-readings-in-groups`, and no other refusal line stands. Any other refusal line stops Work Mode for the person's word.
-- [ ] read `estimate-sprint-close-archives-the-decisions` — in Work Mode, from the output of the preview
-- [ ] read `estimate-sprint-close-archives-done-insights-and-lone-lessons` — in Work Mode, from the output of the preview
-- [ ] read `estimate-sprint-close-archives-the-sprint-page-and-keeps-the-rest` — in Work Mode, from the output of the preview
+- [x] read `estimate-sprint-close-archives-the-decisions` — in Work Mode, from the output of the preview
+- [x] read `estimate-sprint-close-archives-done-insights-and-lone-lessons` — in Work Mode, from the output of the preview
+- [x] read `estimate-sprint-close-archives-the-sprint-page-and-keeps-the-rest` — in Work Mode, from the output of the preview
 - [x] by hand: in Work Mode, a reading that reads `failed`, or `passed` for an Estimate the close line carries, stops Work Mode for the person's word; a new Case in Work Mode replaces this Case and fixes the close line
-- [ ] read `estimate-sprint-plugin-close-steps-run-from-the-line` — the last task of Work Mode
-- [ ] read `estimate-sprint-close-takes-the-readings-in-groups` — at Retro of this session
+- [x] read `estimate-sprint-plugin-close-steps-run-from-the-line` — the last task of Work Mode
+- [x] read `estimate-sprint-close-takes-the-readings-in-groups` — at Retro of this session
 - [ ] read `estimate-skill-merge-main-takes-the-base-from-github` — after the next `/merge-main`, carried
 - [ ] read `estimate-skill-merge-main-joins-a-conflicted-page` — after the first `/merge-main` that leaves a conflicted page, carried
 - [ ] read `estimate-ask-query-before-a-create` — after a build of `case-guppi` that proposes a create without a ref, carried
@@ -107,5 +107,5 @@ update:
 - [ ] read `estimate-orchestration-signs-items-taken-together` — after the first batch of items taken up together whose summary carries an Other Case line, carried
 - [ ] read `estimate-carry-over-writes` — after a `/carry` of a session whose `frontier.md` holds an open `stop` line, carried
 - [ ] read `estimate-skill-pr-review-takes-a-pull-request-whole` — after a pull request from another account merged by `/pr-review`, carried
-- [ ] `uv run --project .guppi guppi sprint-close --sprint plugin --apply --carry estimate-skill-merge-main-takes-the-base-from-github --carry estimate-skill-merge-main-joins-a-conflicted-page --carry estimate-ask-query-before-a-create --carry estimate-case-build-runs-the-vault-query-first --carry estimate-case-build-keeps-the-old-form-until-the-writer-is-live --carry estimate-case-build-offers-a-page-for-code-no-page-covers --carry estimate-orchestration-acknowledging-reply-opens-with-stop-after-prespec --carry estimate-orchestration-signs-items-taken-together --carry estimate-carry-over-writes --carry estimate-skill-pr-review-takes-a-pull-request-whole`
+- [x] `uv run --project .guppi guppi sprint-close --sprint plugin --apply --carry estimate-skill-merge-main-takes-the-base-from-github --carry estimate-skill-merge-main-joins-a-conflicted-page --carry estimate-ask-query-before-a-create --carry estimate-case-build-runs-the-vault-query-first --carry estimate-case-build-keeps-the-old-form-until-the-writer-is-live --carry estimate-case-build-offers-a-page-for-code-no-page-covers --carry estimate-orchestration-acknowledging-reply-opens-with-stop-after-prespec --carry estimate-orchestration-signs-items-taken-together --carry estimate-carry-over-writes --carry estimate-skill-pr-review-takes-a-pull-request-whole`
 ```
